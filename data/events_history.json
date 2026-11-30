@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29 23:23 COT",
+  "generated_at": "2026-11-30 00:23 COT",
   "stats": {
     "total": 199,
     "pogo": 185,
     "tcgp": 14,
     "codes_active": 4,
-    "active": 57,
-    "upcoming": 112,
+    "active": 59,
+    "upcoming": 110,
     "ended": 30
   },
   "events": [
@@ -192,6 +192,85 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
+      "id": "pogo:cryogonal-during-dynamax-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Cryogonal Dynamax durante Lunes Max",
+      "title_original": "Dynamax Cryogonal during Max Monday",
+      "summary": "Cryogonal Dynamax puede aparecer en los Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en los Combates Max durante toda esta temporada. Los Combates Max estarán disponibles los lunes de 6:00 a 21:00, hora local. Los Nodos Energéticos se actualizarán con más frecuencia. Los lunes habrá más Nodos Energéticos activos que el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "date_range_label": "30 nov 2026 -> 30 nov 2026",
+      "status": "activo",
+      "tactical_summary": "Cryogonal: PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
+      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Cryogonal",
+          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo",
+            "PC 100% Nv.20: 1598",
+            "PC 100% Clima Nv.25: 1998",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fuego (×1.6)",
+            "• Lucha (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Mega Gallade (Low Kick + Sacred Sword)",
+            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Cryogonal during Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-11-30/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
       "id": "pogo:twilight-wishes",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -331,6 +410,85 @@
       "published_at": "2026-11-24T00:23:32Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-24T00:23:32Z"
+    },
+    {
+      "id": "pogo:cryogonal-dynamax-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Criogonal durante Lunes Max",
+      "title_original": "Dynamax Cryogonal during Max Monday",
+      "summary": "Dynamax Cryogonal podrá aparecer en Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max a lo largo de esta temporada. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "date_range_label": "30 nov 2026 -> 30 nov 2026",
+      "status": "activo",
+      "tactical_summary": "Cryogonal (PC 100%: 1598 (Nv.20) • 1998 (Nv.25))",
+      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Cryogonal",
+          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo",
+            "PC 100% Nv.20: 1598",
+            "PC 100% Clima Nv.25: 1998",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fuego (×1.6)",
+            "• Lucha (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Mega Gallade (Low Kick + Sacred Sword)",
+            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Criogonal durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-11-30/"
+      ],
+      "published_at": "2026-11-30T00:23:41Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-30T00:23:41Z"
     },
     {
       "id": "pogo:and-attack-defense-deoxys-formes-in-normal-speed",
@@ -1538,7 +1696,7 @@
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1605,7 +1763,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1665,7 +1823,7 @@
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2218,7 +2376,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2755,7 +2913,7 @@
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3198,7 +3356,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3245,7 +3403,7 @@
         "Ultra Ball Rank 4 → Ultra Ball Rank 2"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia tomados del meta real de torneos para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "",
+      "search_aliases": "Evento de Emblemas Emblem Event Versus",
       "rewards": "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
       "highlights": [
         "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0",
@@ -3343,7 +3501,7 @@
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-29T23:23:15Z",
+      "decks_checked_at": "2026-11-30T05:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3354,7 +3512,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-30T00:23:41Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:2026-actualizacion-contenido-de-diciembre",
@@ -4842,164 +5000,6 @@
       "last_updated_at": "2026-11-25T18:23:25Z"
     },
     {
-      "id": "pogo:cryogonal-during-dynamax-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Cryogonal Dynamax durante Lunes Max",
-      "title_original": "Dynamax Cryogonal during Max Monday",
-      "summary": "Cryogonal Dynamax puede aparecer en los Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en los Combates Max durante toda esta temporada. Los Combates Max estarán disponibles los lunes de 6:00 a 21:00, hora local. Los Nodos Energéticos se actualizarán con más frecuencia. Los lunes habrá más Nodos Energéticos activos que el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_range_label": "30 nov 2026 -> 30 nov 2026",
-      "status": "proximo",
-      "tactical_summary": "Cryogonal: PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
-      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Cryogonal",
-          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo",
-            "PC 100% Nv.20: 1598",
-            "PC 100% Clima Nv.25: 1998",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Fuego (×1.6)",
-            "• Lucha (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
-            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "3. Mega Gallade (Low Kick + Sacred Sword)",
-            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
-            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
-            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Cryogonal during Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-11-30/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:cryogonal-dynamax-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Criogonal durante Lunes Max",
-      "title_original": "Dynamax Cryogonal during Max Monday",
-      "summary": "Dynamax Cryogonal podrá aparecer en Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max a lo largo de esta temporada. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_range_label": "30 nov 2026 -> 30 nov 2026",
-      "status": "proximo",
-      "tactical_summary": "Cryogonal (PC 100%: 1598 (Nv.20) • 1998 (Nv.25))",
-      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Cryogonal",
-          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo",
-            "PC 100% Nv.20: 1598",
-            "PC 100% Clima Nv.25: 1998",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Fuego (×1.6)",
-            "• Lucha (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
-            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "3. Mega Gallade (Low Kick + Sacred Sword)",
-            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
-            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
-            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Criogonal durante Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-11-30/"
-      ],
-      "published_at": "2026-11-30T00:23:41Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T00:23:41Z"
-    },
-    {
       "id": "pogo:hour-raid-regidrago",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -6002,7 +6002,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8504,7 +8504,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -9936,7 +9936,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11474,7 +11474,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12540,7 +12540,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13168,7 +13168,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:cup-edition-great-league-love-mega-ultra",
@@ -14496,7 +14496,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T04:23:18Z"
+      "last_updated_at": "2026-11-30T05:23:28Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
