@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-11-30T07:23:21Z",
-  "last_commit_heartbeat_utc": "2026-11-30T07:23:21Z",
+  "last_run_utc": "2026-11-30T18:23:47Z",
+  "last_commit_heartbeat_utc": "2026-11-30T18:23:47Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -149,7 +149,8 @@
     "scrapedduck:pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-11-25T23:23:33Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/winterholidaysthemedpromocardevent.shtml": "2026-11-26T00:23:53Z",
     "pogolive:/es_MX/news/gigantamax-inteleon-max-battle-day-2026": "2026-11-26T00:23:53Z",
-    "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-11-26T05:23:25Z"
+    "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-11-26T05:23:25Z",
+    "pogolive:/es_MX/news/clone-special-raid-day-2026": "2026-11-30T18:23:47Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -293,7 +294,8 @@
     "pogo:pokemon-champions-celebration-2026": "2026-11-25T23:23:33Z",
     "pogo:pokemon-champions-celebration-5-star-raid-battles": "2026-11-25T23:23:33Z",
     "pogo:pokemon-agente-tiene-una-gran-preparense-entrar-accion-dia-combates-max-inteleon": "2026-11-26T00:23:53Z",
-    "pogo:gigantamax-inteleon-max-battle-day": "2026-11-26T05:23:25Z"
+    "pogo:gigantamax-inteleon-max-battle-day": "2026-11-26T05:23:25Z",
+    "pogo:clones-pokemon-contraatacan-durante-dia-incursiones-especial-clones": "2026-11-30T18:23:47Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -342,7 +344,8 @@
     "tcgp:card-holidays-promo-themed-winter:2026-11-26": "2026-11-26T00:23:53Z",
     "pogo:accion-agente-entrar-gran-inteleon-max-preparense-tiene-una:nodate": "2026-11-26T00:23:53Z",
     "pogo:clefable-mega-raid-super:2026-11-28": "2026-11-28T00:23:43Z",
-    "pogo:cryogonal-dynamax-max-monday:2026-11-30": "2026-11-30T00:23:41Z"
+    "pogo:cryogonal-dynamax-max-monday:2026-11-30": "2026-11-30T00:23:41Z",
+    "pogo:clones-contraatacan-especial-raid:nodate": "2026-11-30T18:23:47Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
