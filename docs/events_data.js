@@ -1,14 +1,14 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-11-30 14:23 COT",
+  "generated_at": "2026-11-30 15:23 COT",
   "stats": {
-    "total": 200,
-    "pogo": 186,
+    "total": 201,
+    "pogo": 187,
     "tcgp": 14,
     "codes_active": 4,
     "active": 60,
-    "upcoming": 110,
+    "upcoming": 111,
     "ended": 30
   },
   "events": [
@@ -6073,7 +6073,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -7804,6 +7804,103 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-24T22:24:12Z"
     },
     {
+      "id": "pogo:geminids-minior-showers",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Lluvias Menores - Gemínidas",
+      "title_original": "Minior Showers - Geminids",
+      "summary": "Este evento es el tercero de los 6 eventos relacionados con la lluvia de meteoritos que introducen a Minior en el juego. Funciona desde las 17:00 hora local hasta las 23:59 hora local con apariciones mejoradas de 17:00 a 21:00 cada día. Este evento presenta diferentes Minior según el hemisferio.",
+      "action_guide": "De qué trata: Este evento es el tercero de los 6 eventos relacionados con la lluvia de meteoritos que introducen a Minior en el juego. Funciona desde las 17:00 hora local hasta las 23:59 hora local con apariciones mejoradas de 17:00 a 21:00... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🌿 Pokémon salvajes: Minior"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [
+        "Pokémon salvajes: Minior"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-16",
+      "date_range_label": "11 dic 2026 -> 16 dic 2026",
+      "status": "proximo",
+      "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Minior&4*,3*",
+      "guide_url": "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Minior (Core)",
+          "subtitle": "Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128",
+          "primary_type": "rock",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Minior (Core) (PC 100%)",
+            "• Salvaje máx Nv.30: 1965",
+            "• Clima máx Nv.35:  2128",
+            "• Misión / Huevo:   982 / 1310"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Minior (Core) #133 Súper 1500 (84.9) • IV 5/14/15",
+            "  -> Rollout / Acrobatics / Power Gem",
+            "PvE Raids (Roca): Rollout + Acrobatics"
+          ],
+          "explanation": "Familia Minior (Core): revisa 1965 (Nv.30) y 2128 (clima) para 100% IV; en competitivo Minior (Core) rinde #133 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Minior&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minior_core/",
+          "context_label": "Evento GO: Lluvias Menores - Gemínidas"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Wild spawns: Minior"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Lluvias Menores - Gemínidas: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Minior&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml",
+          "context_label": "Evento GO: Lluvias Menores - Gemínidas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml"
+      ],
+      "published_at": "2026-11-30T20:23:21Z",
+      "first_seen_at": "2026-11-30T20:23:21Z",
+      "last_updated_at": "2026-11-30T20:23:21Z"
+    },
+    {
       "id": "pogo:2026-geminids-minior-showers",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -8575,7 +8672,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -10007,7 +10104,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11545,7 +11642,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12611,7 +12708,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13239,7 +13336,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:cup-edition-great-league-love-mega-ultra",
@@ -14567,7 +14664,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-11-30T20:23:21Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
