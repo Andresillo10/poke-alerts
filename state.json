@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-11-28T00:23:43Z",
-  "last_commit_heartbeat_utc": "2026-11-28T00:23:43Z",
+  "last_run_utc": "2026-11-30T00:23:41Z",
+  "last_commit_heartbeat_utc": "2026-11-30T00:23:41Z",
   "last_weekly_meta_week": "2026-W48",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -61,7 +61,7 @@
     "pogolive:/es_MX/news/gowildarea-mexicocity-friday-update": "2026-11-17T18:05:14Z",
     "pogolive:/es_MX/news/clefable-super-mega-raid-day-2026": "2026-11-17T18:05:14Z",
     "pogolive:/es_MX/news/pokemon-go-at-laic2027": "2026-11-17T18:05:14Z",
-    "scrapedduck:max-mondays-2026-11-30": "2026-11-18T01:32:59Z",
+    "scrapedduck:max-mondays-2026-11-30": "2026-11-30T00:23:41Z",
     "scrapedduck:season-24-twilight-trails": "2026-11-18T01:32:59Z",
     "scrapedduck:go-pass-november-2026": "2026-11-18T01:32:59Z",
     "scrapedduck:gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition": "2026-11-24T00:23:32Z",
@@ -207,7 +207,7 @@
     "pogo:actualizacion-sobre-las-actividades-del-viernes-en-area": "2026-11-17T18:05:14Z",
     "pogo:bailen-la-luz-de-la-luna-durante-el": "2026-11-17T18:05:14Z",
     "pogo:celebremos-el-campeonato-internacional-pokemon-de-latinoamerica-2027": "2026-11-17T18:05:14Z",
-    "pogo:dynamax-cryogonal-during-max-monday": "2026-11-18T01:32:59Z",
+    "pogo:dynamax-cryogonal-during-max-monday": "2026-11-30T00:23:41Z",
     "pogo:twilight-trails": "2026-11-18T01:32:59Z",
     "pogo:go-pass-november": "2026-11-18T01:32:59Z",
     "pogo:master-league-and-mega-catch-cup-great-league": "2026-11-24T00:23:32Z",
@@ -331,7 +331,9 @@
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/winterholidaysthemedpromocardevent.shtml": "2026-11-26T00:23:53Z",
     "tcgp:winter-holidays-themed-promo-card": "2026-11-26T00:23:53Z",
     "scrapedduck:clefable-super-mega-raid-day-2026": "2026-11-28T00:23:43Z",
-    "pogo:clefable-super-mega-raid-day": "2026-11-28T00:23:43Z"
+    "pogo:clefable-super-mega-raid-day": "2026-11-28T00:23:43Z",
+    "scrapedduck:max-mondays-2026-11-30": "2026-11-30T00:23:41Z",
+    "pogo:dynamax-cryogonal-during-max-monday": "2026-11-30T00:23:41Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -339,7 +341,8 @@
     "pogo:noibat-spotlight:2026-11-26": "2026-11-26T00:23:53Z",
     "tcgp:card-holidays-promo-themed-winter:2026-11-26": "2026-11-26T00:23:53Z",
     "pogo:accion-agente-entrar-gran-inteleon-max-preparense-tiene-una:nodate": "2026-11-26T00:23:53Z",
-    "pogo:clefable-mega-raid-super:2026-11-28": "2026-11-28T00:23:43Z"
+    "pogo:clefable-mega-raid-super:2026-11-28": "2026-11-28T00:23:43Z",
+    "pogo:cryogonal-dynamax-max-monday:2026-11-30": "2026-11-30T00:23:41Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
