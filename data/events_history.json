@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 17:23 COT",
+  "generated_at": "2026-11-30 18:23 COT",
   "stats": {
-    "total": 201,
-    "pogo": 187,
+    "total": 202,
+    "pogo": 188,
     "tcgp": 14,
     "codes_active": 4,
     "active": 60,
-    "upcoming": 111,
+    "upcoming": 112,
     "ended": 30
   },
   "events": [
@@ -6072,7 +6072,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T22:23:20Z"
+      "last_updated_at": "2026-11-30T23:23:24Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8184,6 +8184,83 @@
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
+      "id": "pogo:clone-raid-special",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Clonar especial Día de Incursiones",
+      "title_original": "Clone Special Raid Day",
+      "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios"
+      ],
+      "milestones": [
+        "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
+        "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
+        "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
+        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
+      "highlights": [
+        "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_range_label": "19 dic 2026 -> 19 dic 2026",
+      "status": "proximo",
+      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "megaevolucion1-3,4*,3*",
+      "guide_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Deoxys (Normal): PC 100% 1806 / 2257",
+            "Deoxys (Defense): PC 100% 1299 / 1624",
+            "Deoxys (Attack): PC 100% 1474 / 1842",
+            "Deoxys (Speed): PC 100% 1645 / 2056"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "megaevolucion1-3,4*,3*",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+          "context_label": "Evento GO: Clonar especial Día de Incursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/clone-special-raid-day-2026/"
+      ],
+      "published_at": "2026-11-30T23:23:24Z",
+      "first_seen_at": "2026-11-30T23:23:24Z",
+      "last_updated_at": "2026-11-30T23:23:24Z"
+    },
+    {
       "id": "pogo:alolan-during-dynamax-max-monday-sandshrew",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -8671,7 +8748,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T22:23:20Z"
+      "last_updated_at": "2026-11-30T23:23:24Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -10103,7 +10180,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T22:23:20Z"
+      "last_updated_at": "2026-11-30T23:23:24Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11641,7 +11718,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T22:23:20Z"
+      "last_updated_at": "2026-11-30T23:23:24Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12707,7 +12784,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T22:23:20Z"
+      "last_updated_at": "2026-11-30T23:23:24Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14663,7 +14740,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T22:23:20Z"
+      "last_updated_at": "2026-11-30T23:23:24Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
