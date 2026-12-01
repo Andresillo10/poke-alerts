@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01 16:23 COT",
+  "generated_at": "2026-12-01 17:23 COT",
   "stats": {
-    "total": 202,
-    "pogo": 188,
+    "total": 203,
+    "pogo": 189,
     "tcgp": 14,
     "codes_active": 4,
-    "active": 55,
+    "active": 56,
     "upcoming": 109,
     "ended": 38
   },
@@ -1817,7 +1817,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-01T15:23:20Z",
+      "decks_checked_at": "2026-12-01T22:23:21Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3690,6 +3690,73 @@
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
+      "id": "pogo:alola-boletos-comprar-experiencia-go-justo-llega-renovada-tiempo-tour-una",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!",
+      "title_original": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!",
+      "summary": "Ahora comprar boletos para eventos presenciales de Pokémon GO es más fácil, más claro y está integrado directamente en pokemongo.com.",
+      "action_guide": "Ahora comprar boletos para eventos presenciales de Pokémon GO es más fácil, más claro y está integrado directamente en pokemongo.com.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "date_range_label": "01 dic 2026 -> 01 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Ahora comprar boletos para eventos presenciales de Pokémon GO",
+            "es más fácil, más claro y está integrado directamente en",
+            "pokemongo.com."
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026",
+          "context_label": "Noticia GO: Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026"
+      ],
+      "published_at": "2026-12-01T22:23:29Z",
+      "first_seen_at": "2026-12-01T22:23:29Z",
+      "last_updated_at": "2026-12-01T22:23:29Z"
+    },
+    {
       "id": "pogo:capturen-con-duolingo-go-idioma-nuevo-pokemon-un",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -5500,7 +5567,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T21:23:18Z"
+      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8176,7 +8243,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T21:23:18Z"
+      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -9608,7 +9675,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T21:23:18Z"
+      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11071,7 +11138,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T21:23:18Z"
+      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12137,7 +12204,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T21:23:18Z"
+      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14017,7 +14084,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T21:23:18Z"
+      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
