@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-11-30 18:23 COT",
+  "generated_at": "2026-11-30 19:24 COT",
   "stats": {
     "total": 202,
     "pogo": 188,
@@ -1697,7 +1697,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1764,7 +1764,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1824,7 +1824,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2377,7 +2377,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2914,7 +2914,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3357,7 +3357,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3404,7 +3404,7 @@ window.POKE_ALERTS_DB = {
         "Ultra Ball Rank 4 → Ultra Ball Rank 2"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia tomados del meta real de torneos para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "",
+      "search_aliases": "Evento de Emblemas Emblem Event Versus",
       "rewards": "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
       "highlights": [
         "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0",
@@ -3502,7 +3502,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-11-30T18:23:35Z",
+      "decks_checked_at": "2026-12-01T00:23:57Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3513,7 +3513,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-30T19:23:26Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:2026-actualizacion-contenido-de-diciembre",
@@ -5609,8 +5609,8 @@ window.POKE_ALERTS_DB = {
       "category": "Evento Pokémon GO",
       "title": "Paraíso Tropical",
       "title_original": "Tropical Paradise",
-      "summary": "Este evento es el primer evento de la temporada de Daydream Destinations y presenta la incorporación de Pyukumuku al juego.",
-      "action_guide": "De qué trata: Este evento es el primer evento de la temporada de Daydream Destinations y presenta la incorporación de Pyukumuku al juego. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "summary": "¡Pyukumuku hace su debut en Pokémon GO y Mega Slowbro puede alcanzar el mega nivel Super Max por primera vez! Disfrute de encuentros salvajes, incursiones y Investigación de Campo con temas de eventos, además de recompensas y Bonificaciones del evento GO Pass. Tropical Paradise se extiende desde el martes 1 de diciembre a las 10:00 a. m. hasta el lunes 7 de diciembre de 2026 a las 8:00 p. m. hora local.",
+      "action_guide": "De qué trata: ¡Pyukumuku hace su debut en Pokémon GO y Mega Slowbro puede alcanzar el mega nivel Super Max por primera vez! Disfrute de encuentros salvajes, incursiones y Investigación de Campo con temas de eventos, además de recompensas y... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -5619,14 +5619,17 @@ window.POKE_ALERTS_DB = {
       "milestones": [
         "🔥 Experiencia de incursión (*2 (Pase GO))",
         "🔥 Slowbro Megaenergía (*5 (Pase GO))",
-        "🌿 Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad"
+        "🌿 Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad",
+        "🔥 2× XP de incursión",
+        "🔥 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: Experiencia de incursión (*2 (Pase GO)); Slowbro Megaenergía (*5 (Pase GO))",
+      "rewards": "Bonificaciones: 2× XP de incursión; 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez",
       "highlights": [
         "Bonificaciones: Experiencia de incursión (*2 (Pase GO)); Slowbro Megaenergía (*5 (Pase GO))",
-        "Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad"
+        "Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad",
+        "Bonificaciones: 2× XP de incursión; 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -5674,9 +5677,9 @@ window.POKE_ALERTS_DB = {
         "https://leekduck.com/events/tropical-paradise-2026/",
         "https://www.serebii.net/pokemongo/events/tropicalparadise.shtml"
       ],
-      "published_at": "2026-11-24T21:25:16Z",
+      "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-25T19:23:18Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:in-mega-raids-slowbro",
@@ -6073,7 +6076,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8749,7 +8752,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -10181,7 +10184,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11174,13 +11177,15 @@ window.POKE_ALERTS_DB = {
         "🔥 XP aumentado al subir un nivel de amistad",
         "🔥 2× daño adicional de amistad en incursiones",
         "🔥 Abre hasta 40 regalos por día",
-        "🔥 Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio."
+        "🔥 Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "🔥 1,5 × XP al aumentar los niveles de amistad"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+      "rewards": "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
       "highlights": [
-        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio."
+        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio."
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -11200,7 +11205,7 @@ window.POKE_ALERTS_DB = {
           "badge_label": "GUÍA EVENTO GO",
           "left_heading": "CLAVES Y RECOMPENSAS",
           "left_rows": [
-            "Bonuses: Increased XP from going up a Friendship level; 2×",
+            "Bonuses: 1.5× XP from increasing Friendship levels; 2×",
             "Friendship bonus damage in raids; Open up to 40 Gifts per day;"
           ],
           "right_heading": "ACCIÓN RECOMENDADA",
@@ -11225,9 +11230,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/go-pass-december-2026/"
       ],
-      "published_at": "2026-11-25T00:51:28Z",
+      "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-25T00:51:28Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:dialga-in-raids-shadow",
@@ -11719,7 +11724,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12785,7 +12790,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14463,9 +14468,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/season-25-daydream-destinations/"
       ],
-      "published_at": "2026-11-25T01:23:59Z",
+      "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-25T01:23:59Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:edition-great-league-mega-ultra",
@@ -14739,9 +14744,9 @@ window.POKE_ALERTS_DB = {
         "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
         "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
