@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 23:23 COT",
+  "generated_at": "2026-12-01 00:23 COT",
   "stats": {
     "total": 202,
     "pogo": 188,
     "tcgp": 14,
     "codes_active": 4,
-    "active": 60,
-    "upcoming": 112,
-    "ended": 30
+    "active": 55,
+    "upcoming": 109,
+    "ended": 38
   },
   "events": [
     {
@@ -190,305 +190,6 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:cryogonal-during-dynamax-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Cryogonal Dynamax durante Lunes Max",
-      "title_original": "Dynamax Cryogonal during Max Monday",
-      "summary": "Cryogonal Dynamax puede aparecer en los Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en los Combates Max durante toda esta temporada. Los Combates Max estarán disponibles los lunes de 6:00 a 21:00, hora local. Los Nodos Energéticos se actualizarán con más frecuencia. Los lunes habrá más Nodos Energéticos activos que el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_range_label": "30 nov 2026 -> 30 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Cryogonal: PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
-      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Cryogonal",
-          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo",
-            "PC 100% Nv.20: 1598",
-            "PC 100% Clima Nv.25: 1998",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Fuego (×1.6)",
-            "• Lucha (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
-            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "3. Mega Gallade (Low Kick + Sacred Sword)",
-            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
-            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
-            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Cryogonal during Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-11-30/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:twilight-wishes",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Deseos crepusculares",
-      "title_original": "Twilight Wishes",
-      "summary": "¡Celebra los Deseos del Crepúsculo con Espeon con un pañuelo para el sol, Umbreon con un pañuelo para la luna y Rockruff! Disfrute de mayores posibilidades de encontrar Staryu Variocolor y Elgyem Variocolor, incursiones con temas de eventos y Investigación de Campo, y recompensas y Bonificaciones del evento GO Pass. Twilight Wishes se extiende desde el martes 24 de noviembre a las 10:00 a. m. hasta el lunes 30 de noviembre de 2026 a las 8:00 p. m. hora local.",
-      "action_guide": "Qué tienes que hacer: captura los Pokémon destacados del evento y realiza intercambios diarios con tus amigos para aprovechar el aumento de probabilidad de Amistad con Suerte e Intercambios con Suerte.",
-      "requires_battles": false,
-      "activities": [
-        "🤝 Intercambios con Suerte",
-        "🌿 Capturas destacadas"
-      ],
-      "milestones": [
-        "🔥 Mayor probabilidad de encontrar Staryu Variocolor y Elgyem Variocolor",
-        "🔥 Mayor probabilidad de conseguir Pokémon con Suerte al intercambiar",
-        "🔥 Mayor probabilidad de lograr Amistad con Suerte",
-        "🔥 2× Polvo Estelar al capturar Pokémon",
-        "🔥 probabilidad de Intercambio con Suerte (aumentada)",
-        "🔥 probabilidad de Amistad con Suerte (aumentada)",
-        "🌿 Pokémon salvajes: Clefairy, Staryu, Elgyem, Rockruff, Pikachu, Espeon",
-        "🔥 Mayor probabilidad de encontrar a Staryu Variocolor y Elgyem Variocolor",
-        "🔥 Mayor probabilidad de obtener Pokémon con Suerte en intercambios",
-        "🔥 Mayor probabilidad de convertirse en Amistad con Suerte"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Mayor probabilidad de encontrar a Staryu Variocolor y Elgyem Variocolor; Mayor probabilidad de obtener Pokémon con Suerte en intercambios; Mayor probabilidad de convertirse en Amistad con Suerte; 2× Polvo Estelar para capturar Pokémon",
-      "highlights": [
-        "Bonificaciones: Mayor probabilidad de encontrar Staryu Variocolor y Elgyem Variocolor; Mayor probabilidad de conseguir Pokémon con Suerte al intercambiar; Mayor probabilidad de lograr Amistad con Suerte; 2× Polvo Estelar al capturar Pokémon",
-        "Bonificaciones: probabilidad de Intercambio con Suerte (aumentada); probabilidad de Amistad con Suerte (aumentada)",
-        "Pokémon salvajes: Clefairy, Staryu, Elgyem, Rockruff, Pikachu, Espeon",
-        "Bonificaciones: Mayor probabilidad de encontrar a Staryu Variocolor y Elgyem Variocolor; Mayor probabilidad de obtener Pokémon con Suerte en intercambios; Mayor probabilidad de convertirse en Amistad con Suerte; 2× Polvo Estelar para capturar Pokémon"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-30",
-      "date_range_label": "24 nov 2026 -> 30 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "intercambiar&!favorito",
-      "guide_url": "https://leekduck.com/events/twilight-wishes-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Clefairy → Clefable",
-          "subtitle": "Tipos: Hada • Salvaje Hundo Nv.30/35: 990 / 1073",
-          "primary_type": "fairy",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Clefairy (PC 100%)",
-            "• Salvaje máx Nv.30: 990",
-            "• Clima máx Nv.35:  1073",
-            "• Misión / Huevo:   495 / 660",
-            "Final: Clefable",
-            "• PC 100% Nv.40/50: 2437 / 2755"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Clefable #36 Ultra 2500 (89.2) • IV 4/12/15",
-            "  -> Fairy Wind / Meteor Mash / Draining Kiss",
-            "PvE Raids (Hada): Charm + Meteor Mash"
-          ],
-          "explanation": "Familia Clefairy → Clefable: revisa 990 (Nv.30) y 1073 (clima) para 100% IV; en competitivo Clefable rinde #36 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Clefairy&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/clefable/",
-          "context_label": "Evento GO: Twilight Wishes"
-        },
-        {
-          "title": "Staryu → Starmie",
-          "subtitle": "Tipos: Agua/Psíquico • Salvaje Hundo Nv.30/35: 991 / 1074",
-          "primary_type": "water",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Staryu (PC 100%)",
-            "• Salvaje máx Nv.30: 991",
-            "• Clima máx Nv.35:  1074",
-            "• Misión / Huevo:   495 / 661",
-            "Final: Starmie",
-            "• PC 100% Nv.40/50: 2584 / 2922"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Starmie #231 Ultra 2500 (81.3) • IV 4/14/15",
-            "  -> Psywave / Aqua Jet / Power Gem",
-            "PvE Raids (Agua): Psywave + Surf"
-          ],
-          "explanation": "Familia Staryu → Starmie: revisa 991 (Nv.30) y 1074 (clima) para 100% IV; en competitivo Starmie rinde #231 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Staryu&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/starmie/",
-          "context_label": "Evento GO: Twilight Wishes"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Lucky Trade chance (Increased); Lucky Friend chance",
-            "(Increased)",
-            "Wild spawns: Clefairy, Staryu, Elgyem, Rockruff, Pikachu,",
-            "Espeon"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Aprovecha probabilidad aumentada de Intercambio con Suerte"
-          ],
-          "explanation": "Twilight Wishes: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Clefairy,Staryu,Elgyem,Rockruff,Pikachu,Espeon&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://www.serebii.net/pokemongo/events/twilightwishes.shtml",
-          "context_label": "Evento GO: Twilight Wishes"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON",
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://leekduck.com/events/twilight-wishes-2026/",
-        "https://www.serebii.net/pokemongo/events/twilightwishes.shtml"
-      ],
-      "published_at": "2026-11-24T00:23:32Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-24T00:23:32Z"
-    },
-    {
-      "id": "pogo:cryogonal-dynamax-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Criogonal durante Lunes Max",
-      "title_original": "Dynamax Cryogonal during Max Monday",
-      "summary": "Dynamax Cryogonal podrá aparecer en Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max a lo largo de esta temporada. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_range_label": "30 nov 2026 -> 30 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Cryogonal (PC 100%: 1598 (Nv.20) • 1998 (Nv.25))",
-      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Cryogonal",
-          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo",
-            "PC 100% Nv.20: 1598",
-            "PC 100% Clima Nv.25: 1998",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Fuego (×1.6)",
-            "• Lucha (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
-            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "3. Mega Gallade (Low Kick + Sacred Sword)",
-            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
-            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
-            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Criogonal durante Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-11-30/"
-      ],
-      "published_at": "2026-11-30T00:23:41Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-30T00:23:41Z"
     },
     {
       "id": "pogo:and-attack-defense-deoxys-formes-in-normal-speed",
@@ -1712,6 +1413,87 @@
       "last_updated_at": "2026-11-25T21:23:27Z"
     },
     {
+      "id": "pogo:paradise-tropical",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Paraíso Tropical",
+      "title_original": "Tropical Paradise",
+      "summary": "¡Pyukumuku hace su debut en Pokémon GO y Mega Slowbro puede alcanzar el mega nivel Super Max por primera vez! Disfrute de encuentros salvajes, incursiones y Investigación de Campo con temas de eventos, además de recompensas y Bonificaciones del evento GO Pass. Tropical Paradise se extiende desde el martes 1 de diciembre a las 10:00 a. m. hasta el lunes 7 de diciembre de 2026 a las 8:00 p. m. hora local.",
+      "action_guide": "De qué trata: ¡Pyukumuku hace su debut en Pokémon GO y Mega Slowbro puede alcanzar el mega nivel Super Max por primera vez! Disfrute de encuentros salvajes, incursiones y Investigación de Campo con temas de eventos, además de recompensas y... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Experiencia de incursión (*2 (Pase GO))",
+        "🔥 Slowbro Megaenergía (*5 (Pase GO))",
+        "🌿 Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad",
+        "🔥 2× XP de incursión",
+        "🔥 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 2× XP de incursión; 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez",
+      "highlights": [
+        "Bonificaciones: Experiencia de incursión (*2 (Pase GO)); Slowbro Megaenergía (*5 (Pase GO))",
+        "Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad",
+        "Bonificaciones: 2× XP de incursión; 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-07",
+      "date_range_label": "01 dic 2026 -> 07 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/tropical-paradise-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "The Tropical Paradise event will take place from December 1 to",
+            "December 7, 2026. Stay tuned for more details."
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Paraíso Tropical: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/tropical-paradise-2026/",
+          "context_label": "Evento GO: Paraíso Tropical"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON",
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://leekduck.com/events/tropical-paradise-2026/",
+        "https://www.serebii.net/pokemongo/events/tropicalparadise.shtml"
+      ],
+      "published_at": "2026-12-01T00:24:06Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-01T00:24:06Z"
+    },
+    {
       "id": "tcgp:anniversary-campaign-celebration-second",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -2189,6 +1971,83 @@
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
+      "id": "pogo:december-go-pass",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Pase GO: diciembre",
+      "title_original": "GO Pass: December",
+      "summary": "¡Encuentra a Kyurem y eclosiona huevos con la incubadora cronometrada en GO Pass: diciembre! El GO Pass y GO Pass Deluxe para diciembre estarán disponibles desde el 1 de diciembre de 2026 a las 10:00 a. m. hasta el 5 de enero de 2027 a las 10:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "requires_battles": false,
+      "activities": [
+        "🎟️ Subir niveles del Pase",
+        "🎯 Tareas diarias"
+      ],
+      "milestones": [
+        "🔥 XP aumentado al subir un nivel de amistad",
+        "🔥 2× daño adicional de amistad en incursiones",
+        "🔥 Abre hasta 40 regalos por día",
+        "🔥 Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "🔥 1,5 × XP al aumentar los niveles de amistad"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+      "highlights": [
+        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio."
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-05",
+      "date_range_label": "01 dic 2026 -> 05 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/go-pass-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: 1.5× XP from increasing Friendship levels; 2×",
+            "Friendship bonus damage in raids; Open up to 40 Gifts per day;"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones",
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "Pase GO: diciembre: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/go-pass-december-2026/",
+          "context_label": "Evento GO: Pase GO: diciembre"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/go-pass-december-2026/"
+      ],
+      "published_at": "2026-12-01T00:24:06Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-01T00:24:06Z"
+    },
+    {
       "id": "pogo:adidas-pokemon-research-timed",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2327,6 +2186,82 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:daydream-destinations",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Destinos de ensueño",
+      "title_original": "Daydream Destinations",
+      "summary": "¡Bienvenido a Pokémon GO: Destinos de ensueño! En Pokémon GO, las temporadas son períodos de tiempo que presentan nuevos eventos, debuts de Pokémon y sorpresas que siguen un tema determinado. A medida que cambian las estaciones, es posible que aparezcan diferentes Pokémon en tu área y eclosionen de huevos. ¡Asegúrate de explorar durante cada temporada del juego para recolectar y entrenar tantos Pokémon diferentes como puedas!",
+      "action_guide": "De qué trata: ¡Bienvenido a Pokémon GO: Destinos de ensueño! En Pokémon GO, las temporadas son períodos de tiempo que presentan nuevos eventos, debuts de Pokémon y sorpresas que siguen un tema determinado. A medida que cambian las... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 XP aumentado al subir un nivel de amistad",
+        "🔥 2× daño adicional de amistad en incursiones",
+        "🔥 Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios",
+        "🔥 2× Duración del Incienso de Aventura Diaria"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria",
+      "highlights": [
+        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-01",
+      "date_range_label": "01 dic 2026 -> 01 mar 2027",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/season-25-daydream-destinations/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Increased XP from going up a Friendship level; 2×",
+            "Friendship bonus damage in raids; Increased limits on opening"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones",
+            "Abre y envía regalos hasta el tope diario del Pase",
+            "Usa Incienso Aventura Diaria en movimiento para doble duración"
+          ],
+          "explanation": "Destinos de ensueño: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/season-25-daydream-destinations/",
+          "context_label": "Evento GO: Destinos de ensueño"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/season-25-daydream-destinations/"
+      ],
+      "published_at": "2026-12-01T00:24:06Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-01T00:24:06Z"
     },
     {
       "id": "tcgp:pika-pikachu",
@@ -2780,147 +2715,6 @@
       ],
       "urls": [
         "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "tcgp:dual-emblem-fusion",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combate TCG Pocket",
-      "title": "Fusión Dual Evento de Emblemas",
-      "title_original": "Dual Fusion Emblem Event",
-      "summary": "Players can head to the Battle > Versus > Event Match section of the game to select a deck and start. You gain Emblems based on the amount of wins you gain during the event period.",
-      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Hacer combates"
-      ],
-      "milestones": [
-        "1 win → Emblema del evento",
-        "3 wins → Emblema del evento",
-        "5 wins → Emblema del evento",
-        "9 wins → Emblema del evento",
-        "Participa en 1 combate Versus → 3 Reloj de Arena de Sobres",
-        "Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres",
-        "Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres",
-        "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres",
-        "Win 1 Combates Versus → 1000 Polvo Iris",
-        "Win 3 Combates Versus → 1500 Polvo Iris",
-        "Win 5 Combates Versus → 2500 Polvo Iris"
-      ],
-      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "Fusión Dual Dual Fusion C1 Evento de Emblemas Emblem Event Versus",
-      "rewards": "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris",
-      "highlights": [
-        "Misiones: 1 win | 3 wins | 5 wins | 9 wins",
-        "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-06",
-      "end_date": null,
-      "date_range_label": "Desde 06 nov 2026 (sin fecha fin publicada)",
-      "status": "activo",
-      "tactical_summary": "3 mazos QR: Mega Charizard Y ex Entei ex, Hoopa ex Mega Absol ex, Mega Altaria ex Espeon",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [
-        {
-          "title": "Opción 1: Mega Charizard Y ex Entei ex",
-          "mission_tag": "Campeón torneo (53.8% WR • #3/247p (8-2))",
-          "energy_label": "Fuego",
-          "strategy": "Atacante clave Mega Charizard Y ex (220 HP, hasta 250 daño) en energía Fuego con apoyo de Entei ex (Legendary Pulse), Charizard (Flame Aura). Motor: robo/búsqueda, aceleración.",
-          "cards": [
-            "2× Charmander",
-            "2× Charmeleon",
-            "2× Entei ex",
-            "1× Charizard",
-            "1× Mega Charizard Y ex",
-            "2× Flame Patch",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Blue's Provocation",
-            "1× May",
-            "1× Rainbow Cave",
-            "1× Repel",
-            "1× Serena's Choice",
-            "1× Wally"
-          ],
-          "qr_payload": "DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ+IAJ+IBAg==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ%2BIAJ%2BIBAg%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        },
-        {
-          "title": "Opción 2: Hoopa ex Mega Absol ex",
-          "mission_tag": "Campeón torneo (62.9% WR • #1/179p (11-1))",
-          "energy_label": "Oscuridad",
-          "strategy": "Atacante clave Mega Absol ex (170 HP, hasta 80 daño) en energía Oscuridad con apoyo de Hoopa ex, Darkrai ex (Nightmare Aura). Motor: robo/búsqueda, presión al rival.",
-          "cards": [
-            "2× Hoopa ex",
-            "1× Darkrai ex",
-            "1× Mega Absol ex",
-            "2× Cyrus",
-            "2× Deceptive Needle",
-            "2× Lucky Ice Pop",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Copycat",
-            "1× Field Blower",
-            "1× Mars",
-            "1× Pokémon Center Lady",
-            "1× Repel",
-            "1× X Speed"
-          ],
-          "qr_payload": "EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        },
-        {
-          "title": "Opción 3: Mega Altaria ex Espeon",
-          "mission_tag": "Campeón torneo (58.9% WR • #1/247p (10-1))",
-          "energy_label": "Psíquico",
-          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Darkrai (Bad Dreams), Espeon. Motor: robo/búsqueda, presión al rival.",
-          "cards": [
-            "2× Darkrai",
-            "2× Eevee",
-            "2× Espeon",
-            "2× Swablu",
-            "1× Igglybuff",
-            "1× Mega Altaria ex",
-            "2× Copycat",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Field Blower",
-            "1× Sabrina",
-            "1× Small Balloon",
-            "1× Training Area"
-          ],
-          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        }
-      ],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-01T00:23:57Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/dual-fusion-emblem-event/"
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
@@ -3896,156 +3690,6 @@
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
-      "id": "pogo:campeonato-consigue-de-del-internacional-pokemon-recompensas-siguelo",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
-      "title_original": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
-      "summary": "Del viernes 20 de noviembre de 2026 a las 4:00 a. m. PST al domingo 22 de noviembre de 2026 a las 3:00 p. m. PST.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-16",
-      "end_date": null,
-      "date_range_label": "16 nov 2026 -> 16 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (93.9) [4/10/14]",
-            "#2 Altaria (92.8) [4/12/13]",
-            "#3 Ninetales Oscuro (92.6) [4/15/14]",
-            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
-            "#5 Cramorant (91.6) [5/15/13]",
-            "#6 Altaria Oscuro (91.5) [4/12/13]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Dragon Breath • Moonblast • Flamethrower",
-            "#3 Ember • Weather Ball (Fire) • Energy Ball",
-            "#4 Shadow Claw • Shadow Sneak • Play Rough",
-            "#5 Peck • Surf • Fly",
-            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:2027-campeonato-consigue-internacional-latinoamerica-recompensas-siguelo",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
-      "title_original": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
-      "summary": "Del viernes 20 de noviembre de 2026 a las 4:00 a. m. PST al domingo 22 de noviembre de 2026 a las 3:00 p. m. PST.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-16",
-      "end_date": null,
-      "date_range_label": "16 nov 2026 -> 16 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke))",
-      "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
-      "guide_url": "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (93.9) [4/10/14]",
-            "#2 Altaria (92.8) [4/12/13]",
-            "#3 Ninetales Oscuro (92.6) [4/15/14]",
-            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
-            "#5 Cramorant (91.6) [5/15/13]",
-            "#6 Tinkaton (91.6) [4/15/14]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Dragon Breath • Moonblast • Flamethrower",
-            "#3 Ember • Weather Ball (Fire) • Energy Ball",
-            "#4 Shadow Claw • Shadow Sneak • Play Rough",
-            "#5 Peck • Surf • Fly",
-            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
-    },
-    {
       "id": "pogo:capturen-con-duolingo-go-idioma-nuevo-pokemon-un",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4720,144 +4364,6 @@
       ],
       "urls": [
         "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
-    },
-    {
-      "id": "pogo:articulos-avatar-de-el-go-llegan-para-pokemon",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
-      "title_original": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
-      "summary": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden canjear códigos de oferta para agregar estos estilos a su avatar dentro del juego.*",
-      "action_guide": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden...",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-16",
-      "end_date": null,
-      "date_range_label": "16 nov 2026 -> 16 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "¡Prepárense para lucir su estilo! Los artículos para el avatar",
-            "basados ​​en la colección Crocs inspiradas en Pokémon estarán",
-            "disponibles para Entrenadores de todo el mundo. A partir de"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
-          "context_label": "Noticia GO: ¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:articulos-avatar-coleccion-crocs-go-inspiradas-llegan",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
-      "title_original": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
-      "summary": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden canjear códigos de oferta para agregar estos estilos a su avatar dentro del juego.*",
-      "action_guide": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden...",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-16",
-      "end_date": null,
-      "date_range_label": "16 nov 2026 -> 16 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "¡Prepárense para lucir su estilo! Los artículos para el avatar",
-            "basados ​​en la colección Crocs inspiradas en Pokémon estarán",
-            "disponibles para Entrenadores de todo el mundo. A partir de"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
-          "context_label": "Noticia GO: ¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026"
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
@@ -5600,87 +5106,6 @@
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
-      "id": "pogo:paradise-tropical",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Paraíso Tropical",
-      "title_original": "Tropical Paradise",
-      "summary": "¡Pyukumuku hace su debut en Pokémon GO y Mega Slowbro puede alcanzar el mega nivel Super Max por primera vez! Disfrute de encuentros salvajes, incursiones y Investigación de Campo con temas de eventos, además de recompensas y Bonificaciones del evento GO Pass. Tropical Paradise se extiende desde el martes 1 de diciembre a las 10:00 a. m. hasta el lunes 7 de diciembre de 2026 a las 8:00 p. m. hora local.",
-      "action_guide": "De qué trata: ¡Pyukumuku hace su debut en Pokémon GO y Mega Slowbro puede alcanzar el mega nivel Super Max por primera vez! Disfrute de encuentros salvajes, incursiones y Investigación de Campo con temas de eventos, además de recompensas y... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Experiencia de incursión (*2 (Pase GO))",
-        "🔥 Slowbro Megaenergía (*5 (Pase GO))",
-        "🌿 Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad",
-        "🔥 2× XP de incursión",
-        "🔥 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: 2× XP de incursión; 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez",
-      "highlights": [
-        "Bonificaciones: Experiencia de incursión (*2 (Pase GO)); Slowbro Megaenergía (*5 (Pase GO))",
-        "Pokémon salvajes: Slowpoke, Shellder, Snorlax, Wingull, Slakoth, Exeggutor, Hoppip, Lotad",
-        "Bonificaciones: 2× XP de incursión; 5× Megaenergía por explorar con Slowpoke, Slowbro o Slowking como tu amigo después de Mega Evolucionar a Slowbro al menos una vez"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
-      "date_range_label": "01 dic 2026 -> 07 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/tropical-paradise-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "The Tropical Paradise event will take place from December 1 to",
-            "December 7, 2026. Stay tuned for more details."
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Paraíso Tropical: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/tropical-paradise-2026/",
-          "context_label": "Evento GO: Paraíso Tropical"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON",
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://leekduck.com/events/tropical-paradise-2026/",
-        "https://www.serebii.net/pokemongo/events/tropicalparadise.shtml"
-      ],
-      "published_at": "2026-12-01T00:24:06Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-01T00:24:06Z"
-    },
-    {
       "id": "pogo:in-mega-raids-slowbro",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -6075,7 +5500,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T04:23:20Z"
+      "last_updated_at": "2026-12-01T05:23:27Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8751,7 +8176,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T04:23:20Z"
+      "last_updated_at": "2026-12-01T05:23:27Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -10183,7 +9608,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T04:23:20Z"
+      "last_updated_at": "2026-12-01T05:23:27Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11157,83 +10582,6 @@
       "last_updated_at": "2026-11-25T15:23:15Z"
     },
     {
-      "id": "pogo:december-go-pass",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Pase GO: diciembre",
-      "title_original": "GO Pass: December",
-      "summary": "¡Encuentra a Kyurem y eclosiona huevos con la incubadora cronometrada en GO Pass: diciembre! El GO Pass y GO Pass Deluxe para diciembre estarán disponibles desde el 1 de diciembre de 2026 a las 10:00 a. m. hasta el 5 de enero de 2027 a las 10:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
-      "requires_battles": false,
-      "activities": [
-        "🎟️ Subir niveles del Pase",
-        "🎯 Tareas diarias"
-      ],
-      "milestones": [
-        "🔥 XP aumentado al subir un nivel de amistad",
-        "🔥 2× daño adicional de amistad en incursiones",
-        "🔥 Abre hasta 40 regalos por día",
-        "🔥 Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
-        "🔥 1,5 × XP al aumentar los niveles de amistad"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
-      "highlights": [
-        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
-        "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio."
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-01",
-      "end_date": "2027-01-05",
-      "date_range_label": "01 dic 2026 -> 05 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/go-pass-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: 1.5× XP from increasing Friendship levels; 2×",
-            "Friendship bonus damage in raids; Open up to 40 Gifts per day;"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones",
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "Pase GO: diciembre: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/go-pass-december-2026/",
-          "context_label": "Evento GO: Pase GO: diciembre"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/go-pass-december-2026/"
-      ],
-      "published_at": "2026-12-01T00:24:06Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-01T00:24:06Z"
-    },
-    {
       "id": "pogo:dialga-in-raids-shadow",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -11723,7 +11071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T04:23:20Z"
+      "last_updated_at": "2026-12-01T05:23:27Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12789,7 +12137,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T04:23:20Z"
+      "last_updated_at": "2026-12-01T05:23:27Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14396,82 +13744,6 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
-      "id": "pogo:daydream-destinations",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Destinos de ensueño",
-      "title_original": "Daydream Destinations",
-      "summary": "¡Bienvenido a Pokémon GO: Destinos de ensueño! En Pokémon GO, las temporadas son períodos de tiempo que presentan nuevos eventos, debuts de Pokémon y sorpresas que siguen un tema determinado. A medida que cambian las estaciones, es posible que aparezcan diferentes Pokémon en tu área y eclosionen de huevos. ¡Asegúrate de explorar durante cada temporada del juego para recolectar y entrenar tantos Pokémon diferentes como puedas!",
-      "action_guide": "De qué trata: ¡Bienvenido a Pokémon GO: Destinos de ensueño! En Pokémon GO, las temporadas son períodos de tiempo que presentan nuevos eventos, debuts de Pokémon y sorpresas que siguen un tema determinado. A medida que cambian las... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 XP aumentado al subir un nivel de amistad",
-        "🔥 2× daño adicional de amistad en incursiones",
-        "🔥 Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios",
-        "🔥 2× Duración del Incienso de Aventura Diaria"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria",
-      "highlights": [
-        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-01",
-      "end_date": "2027-03-01",
-      "date_range_label": "01 dic 2026 -> 01 mar 2027",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/season-25-daydream-destinations/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Increased XP from going up a Friendship level; 2×",
-            "Friendship bonus damage in raids; Increased limits on opening"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones",
-            "Abre y envía regalos hasta el tope diario del Pase",
-            "Usa Incienso Aventura Diaria en movimiento para doble duración"
-          ],
-          "explanation": "Destinos de ensueño: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/season-25-daydream-destinations/",
-          "context_label": "Evento GO: Destinos de ensueño"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/season-25-daydream-destinations/"
-      ],
-      "published_at": "2026-12-01T00:24:06Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-01T00:24:06Z"
-    },
-    {
       "id": "pogo:edition-great-league-mega-ultra",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -14745,7 +14017,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T04:23:20Z"
+      "last_updated_at": "2026-12-01T05:23:27Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16843,6 +16115,446 @@
       "last_updated_at": "2026-11-28T00:23:43Z"
     },
     {
+      "id": "pogo:cryogonal-during-dynamax-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Cryogonal Dynamax durante Lunes Max",
+      "title_original": "Dynamax Cryogonal during Max Monday",
+      "summary": "Cryogonal Dynamax puede aparecer en los Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en los Combates Max durante toda esta temporada. Los Combates Max estarán disponibles los lunes de 6:00 a 21:00, hora local. Los Nodos Energéticos se actualizarán con más frecuencia. Los lunes habrá más Nodos Energéticos activos que el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "date_range_label": "30 nov 2026 -> 30 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Cryogonal: PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
+      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Cryogonal",
+          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo",
+            "PC 100% Nv.20: 1598",
+            "PC 100% Clima Nv.25: 1998",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fuego (×1.6)",
+            "• Lucha (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Mega Gallade (Low Kick + Sacred Sword)",
+            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Cryogonal during Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-11-30/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:twilight-wishes",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Deseos crepusculares",
+      "title_original": "Twilight Wishes",
+      "summary": "¡Celebra los Deseos del Crepúsculo con Espeon con un pañuelo para el sol, Umbreon con un pañuelo para la luna y Rockruff! Disfrute de mayores posibilidades de encontrar Staryu Variocolor y Elgyem Variocolor, incursiones con temas de eventos y Investigación de Campo, y recompensas y Bonificaciones del evento GO Pass. Twilight Wishes se extiende desde el martes 24 de noviembre a las 10:00 a. m. hasta el lunes 30 de noviembre de 2026 a las 8:00 p. m. hora local.",
+      "action_guide": "Qué tienes que hacer: captura los Pokémon destacados del evento y realiza intercambios diarios con tus amigos para aprovechar el aumento de probabilidad de Amistad con Suerte e Intercambios con Suerte.",
+      "requires_battles": false,
+      "activities": [
+        "🤝 Intercambios con Suerte",
+        "🌿 Capturas destacadas"
+      ],
+      "milestones": [
+        "🔥 Mayor probabilidad de encontrar Staryu Variocolor y Elgyem Variocolor",
+        "🔥 Mayor probabilidad de conseguir Pokémon con Suerte al intercambiar",
+        "🔥 Mayor probabilidad de lograr Amistad con Suerte",
+        "🔥 2× Polvo Estelar al capturar Pokémon",
+        "🔥 probabilidad de Intercambio con Suerte (aumentada)",
+        "🔥 probabilidad de Amistad con Suerte (aumentada)",
+        "🌿 Pokémon salvajes: Clefairy, Staryu, Elgyem, Rockruff, Pikachu, Espeon",
+        "🔥 Mayor probabilidad de encontrar a Staryu Variocolor y Elgyem Variocolor",
+        "🔥 Mayor probabilidad de obtener Pokémon con Suerte en intercambios",
+        "🔥 Mayor probabilidad de convertirse en Amistad con Suerte"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Mayor probabilidad de encontrar a Staryu Variocolor y Elgyem Variocolor; Mayor probabilidad de obtener Pokémon con Suerte en intercambios; Mayor probabilidad de convertirse en Amistad con Suerte; 2× Polvo Estelar para capturar Pokémon",
+      "highlights": [
+        "Bonificaciones: Mayor probabilidad de encontrar Staryu Variocolor y Elgyem Variocolor; Mayor probabilidad de conseguir Pokémon con Suerte al intercambiar; Mayor probabilidad de lograr Amistad con Suerte; 2× Polvo Estelar al capturar Pokémon",
+        "Bonificaciones: probabilidad de Intercambio con Suerte (aumentada); probabilidad de Amistad con Suerte (aumentada)",
+        "Pokémon salvajes: Clefairy, Staryu, Elgyem, Rockruff, Pikachu, Espeon",
+        "Bonificaciones: Mayor probabilidad de encontrar a Staryu Variocolor y Elgyem Variocolor; Mayor probabilidad de obtener Pokémon con Suerte en intercambios; Mayor probabilidad de convertirse en Amistad con Suerte; 2× Polvo Estelar para capturar Pokémon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-24",
+      "end_date": "2026-11-30",
+      "date_range_label": "24 nov 2026 -> 30 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "intercambiar&!favorito",
+      "guide_url": "https://leekduck.com/events/twilight-wishes-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Clefairy → Clefable",
+          "subtitle": "Tipos: Hada • Salvaje Hundo Nv.30/35: 990 / 1073",
+          "primary_type": "fairy",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Clefairy (PC 100%)",
+            "• Salvaje máx Nv.30: 990",
+            "• Clima máx Nv.35:  1073",
+            "• Misión / Huevo:   495 / 660",
+            "Final: Clefable",
+            "• PC 100% Nv.40/50: 2437 / 2755"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Clefable #36 Ultra 2500 (89.2) • IV 4/12/15",
+            "  -> Fairy Wind / Meteor Mash / Draining Kiss",
+            "PvE Raids (Hada): Charm + Meteor Mash"
+          ],
+          "explanation": "Familia Clefairy → Clefable: revisa 990 (Nv.30) y 1073 (clima) para 100% IV; en competitivo Clefable rinde #36 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Clefairy&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/clefable/",
+          "context_label": "Evento GO: Twilight Wishes"
+        },
+        {
+          "title": "Staryu → Starmie",
+          "subtitle": "Tipos: Agua/Psíquico • Salvaje Hundo Nv.30/35: 991 / 1074",
+          "primary_type": "water",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Staryu (PC 100%)",
+            "• Salvaje máx Nv.30: 991",
+            "• Clima máx Nv.35:  1074",
+            "• Misión / Huevo:   495 / 661",
+            "Final: Starmie",
+            "• PC 100% Nv.40/50: 2584 / 2922"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Starmie #231 Ultra 2500 (81.3) • IV 4/14/15",
+            "  -> Psywave / Aqua Jet / Power Gem",
+            "PvE Raids (Agua): Psywave + Surf"
+          ],
+          "explanation": "Familia Staryu → Starmie: revisa 991 (Nv.30) y 1074 (clima) para 100% IV; en competitivo Starmie rinde #231 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Staryu&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/starmie/",
+          "context_label": "Evento GO: Twilight Wishes"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Lucky Trade chance (Increased); Lucky Friend chance",
+            "(Increased)",
+            "Wild spawns: Clefairy, Staryu, Elgyem, Rockruff, Pikachu,",
+            "Espeon"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Aprovecha probabilidad aumentada de Intercambio con Suerte"
+          ],
+          "explanation": "Twilight Wishes: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Clefairy,Staryu,Elgyem,Rockruff,Pikachu,Espeon&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/twilightwishes.shtml",
+          "context_label": "Evento GO: Twilight Wishes"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON",
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://leekduck.com/events/twilight-wishes-2026/",
+        "https://www.serebii.net/pokemongo/events/twilightwishes.shtml"
+      ],
+      "published_at": "2026-11-24T00:23:32Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-24T00:23:32Z"
+    },
+    {
+      "id": "pogo:cryogonal-dynamax-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Criogonal durante Lunes Max",
+      "title_original": "Dynamax Cryogonal during Max Monday",
+      "summary": "Dynamax Cryogonal podrá aparecer en Combates Max desde el 30 de noviembre de 2026 hasta el 6 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max a lo largo de esta temporada. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "date_range_label": "30 nov 2026 -> 30 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Cryogonal (PC 100%: 1598 (Nv.20) • 1998 (Nv.25))",
+      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-11-30/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Cryogonal",
+          "subtitle": "PC 100%: 1598 (Nv.20) • 1998 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo",
+            "PC 100% Nv.20: 1598",
+            "PC 100% Clima Nv.25: 1998",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fuego (×1.6)",
+            "• Lucha (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Mega Gallade (Low Kick + Sacred Sword)",
+            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "5. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "6. Tyrantrum Oscuro (Rock Throw + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1598 (normal) o 1998 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Criogonal durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-11-30/"
+      ],
+      "published_at": "2026-11-30T00:23:41Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-30T00:23:41Z"
+    },
+    {
+      "id": "tcgp:dual-emblem-fusion",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combate TCG Pocket",
+      "title": "Fusión Dual Evento de Emblemas",
+      "title_original": "Dual Fusion Emblem Event",
+      "summary": "Players can head to the Battle > Versus > Event Match section of the game to select a deck and start. You gain Emblems based on the amount of wins you gain during the event period.",
+      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Hacer combates"
+      ],
+      "milestones": [
+        "1 win → Emblema del evento",
+        "3 wins → Emblema del evento",
+        "5 wins → Emblema del evento",
+        "9 wins → Emblema del evento",
+        "Participa en 1 combate Versus → 3 Reloj de Arena de Sobres",
+        "Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres",
+        "Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres",
+        "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres",
+        "Win 1 Combates Versus → 1000 Polvo Iris",
+        "Win 3 Combates Versus → 1500 Polvo Iris",
+        "Win 5 Combates Versus → 2500 Polvo Iris"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "Fusión Dual Dual Fusion C1 Evento de Emblemas Emblem Event Versus",
+      "rewards": "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris",
+      "highlights": [
+        "Misiones: 1 win | 3 wins | 5 wins | 9 wins",
+        "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-06",
+      "end_date": null,
+      "date_range_label": "Desde 06 nov 2026 (sin fecha fin publicada)",
+      "status": "finalizado",
+      "tactical_summary": "3 mazos QR: Mega Charizard Y ex Entei ex, Hoopa ex Mega Absol ex, Mega Altaria ex Espeon",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Mega Charizard Y ex Entei ex",
+          "mission_tag": "Campeón torneo (53.8% WR • #3/247p (8-2))",
+          "energy_label": "Fuego",
+          "strategy": "Atacante clave Mega Charizard Y ex (220 HP, hasta 250 daño) en energía Fuego con apoyo de Entei ex (Legendary Pulse), Charizard (Flame Aura). Motor: robo/búsqueda, aceleración.",
+          "cards": [
+            "2× Charmander",
+            "2× Charmeleon",
+            "2× Entei ex",
+            "1× Charizard",
+            "1× Mega Charizard Y ex",
+            "2× Flame Patch",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Blue's Provocation",
+            "1× May",
+            "1× Rainbow Cave",
+            "1× Repel",
+            "1× Serena's Choice",
+            "1× Wally"
+          ],
+          "qr_payload": "DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ+IAJ+IBAg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ%2BIAJ%2BIBAg%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 2: Hoopa ex Mega Absol ex",
+          "mission_tag": "Campeón torneo (62.9% WR • #1/179p (11-1))",
+          "energy_label": "Oscuridad",
+          "strategy": "Atacante clave Mega Absol ex (170 HP, hasta 80 daño) en energía Oscuridad con apoyo de Hoopa ex, Darkrai ex (Nightmare Aura). Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Hoopa ex",
+            "1× Darkrai ex",
+            "1× Mega Absol ex",
+            "2× Cyrus",
+            "2× Deceptive Needle",
+            "2× Lucky Ice Pop",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Copycat",
+            "1× Field Blower",
+            "1× Mars",
+            "1× Pokémon Center Lady",
+            "1× Repel",
+            "1× X Speed"
+          ],
+          "qr_payload": "EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 3: Mega Altaria ex Espeon",
+          "mission_tag": "Campeón torneo (58.9% WR • #1/247p (10-1))",
+          "energy_label": "Psíquico",
+          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Darkrai (Bad Dreams), Espeon. Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Darkrai",
+            "2× Eevee",
+            "2× Espeon",
+            "2× Swablu",
+            "1× Igglybuff",
+            "1× Mega Altaria ex",
+            "2× Copycat",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Field Blower",
+            "1× Sabrina",
+            "1× Small Balloon",
+            "1× Training Area"
+          ],
+          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        }
+      ],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-01T00:23:57Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/dual-fusion-emblem-event/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
       "id": "tcgp:4-card-collection-deck-elite-gift-handy",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -17332,6 +17044,156 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
+      "id": "pogo:campeonato-consigue-de-del-internacional-pokemon-recompensas-siguelo",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
+      "title_original": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
+      "summary": "Del viernes 20 de noviembre de 2026 a las 4:00 a. m. PST al domingo 22 de noviembre de 2026 a las 3:00 p. m. PST.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-16",
+      "end_date": null,
+      "date_range_label": "16 nov 2026 -> 16 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (93.9) [4/10/14]",
+            "#2 Altaria (92.8) [4/12/13]",
+            "#3 Ninetales Oscuro (92.6) [4/15/14]",
+            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
+            "#5 Cramorant (91.6) [5/15/13]",
+            "#6 Altaria Oscuro (91.5) [4/12/13]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
+            "#2 Dragon Breath • Moonblast • Flamethrower",
+            "#3 Ember • Weather Ball (Fire) • Energy Ball",
+            "#4 Shadow Claw • Shadow Sneak • Play Rough",
+            "#5 Peck • Surf • Fly",
+            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:2027-campeonato-consigue-internacional-latinoamerica-recompensas-siguelo",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
+      "title_original": "Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027",
+      "summary": "Del viernes 20 de noviembre de 2026 a las 4:00 a. m. PST al domingo 22 de noviembre de 2026 a las 3:00 p. m. PST.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-16",
+      "end_date": null,
+      "date_range_label": "16 nov 2026 -> 16 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke))",
+      "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+      "guide_url": "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (93.9) [4/10/14]",
+            "#2 Altaria (92.8) [4/12/13]",
+            "#3 Ninetales Oscuro (92.6) [4/15/14]",
+            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
+            "#5 Cramorant (91.6) [5/15/13]",
+            "#6 Tinkaton (91.6) [4/15/14]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
+            "#2 Dragon Breath • Moonblast • Flamethrower",
+            "#3 Ember • Weather Ball (Fire) • Energy Ball",
+            "#4 Shadow Claw • Shadow Sneak • Play Rough",
+            "#5 Peck • Surf • Fly",
+            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Síguelo y consigue recompensas del Campeonato Internacional Pokémon de Latinoamérica 2027"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/latin-america-international-championships-2026"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
       "id": "pogo:area-durante-experiencia-go-inmersiva-pokemon-una-vive",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -17609,6 +17471,144 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:articulos-avatar-de-el-go-llegan-para-pokemon",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
+      "title_original": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
+      "summary": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden canjear códigos de oferta para agregar estos estilos a su avatar dentro del juego.*",
+      "action_guide": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden...",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-16",
+      "end_date": null,
+      "date_range_label": "16 nov 2026 -> 16 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¡Prepárense para lucir su estilo! Los artículos para el avatar",
+            "basados ​​en la colección Crocs inspiradas en Pokémon estarán",
+            "disponibles para Entrenadores de todo el mundo. A partir de"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
+          "context_label": "Noticia GO: ¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:articulos-avatar-coleccion-crocs-go-inspiradas-llegan",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
+      "title_original": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!",
+      "summary": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden canjear códigos de oferta para agregar estos estilos a su avatar dentro del juego.*",
+      "action_guide": "¡Prepárense para lucir su estilo! Los artículos para el avatar basados ​​en la colección Crocs inspiradas en Pokémon estarán disponibles para Entrenadores de todo el mundo. A partir de hoy, los Entrenadores pueden...",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-16",
+      "end_date": null,
+      "date_range_label": "16 nov 2026 -> 16 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¡Prepárense para lucir su estilo! Los artículos para el avatar",
+            "basados ​​en la colección Crocs inspiradas en Pokémon estarán",
+            "disponibles para Entrenadores de todo el mundo. A partir de"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026",
+          "context_label": "Noticia GO: ¡Llegan a Pokémon GO artículos para el avatar de la colección de Crocs inspiradas en Pokémon!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/pokemon-crocs-2026"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
       "id": "pogo:de-del-este-fin-inicien-semana-sesion-solo",
