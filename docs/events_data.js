@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-01 09:23 COT",
+  "generated_at": "2026-12-01 10:23 COT",
   "stats": {
     "total": 202,
     "pogo": 188,
@@ -1818,7 +1818,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-01T08:23:31Z",
+      "decks_checked_at": "2026-12-01T15:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -5501,7 +5501,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T14:23:18Z"
+      "last_updated_at": "2026-12-01T15:23:27Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8177,7 +8177,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T14:23:18Z"
+      "last_updated_at": "2026-12-01T15:23:27Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -9609,7 +9609,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T14:23:18Z"
+      "last_updated_at": "2026-12-01T15:23:27Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11072,7 +11072,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T14:23:18Z"
+      "last_updated_at": "2026-12-01T15:23:27Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12138,7 +12138,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T14:23:18Z"
+      "last_updated_at": "2026-12-01T15:23:27Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14018,7 +14018,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T14:23:18Z"
+      "last_updated_at": "2026-12-01T15:23:27Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
