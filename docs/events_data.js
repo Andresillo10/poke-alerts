@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-02 03:23 COT",
+  "generated_at": "2026-12-02 04:23 COT",
   "stats": {
     "total": 203,
     "pogo": 189,
@@ -1009,7 +1009,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T08:23:23Z"
+      "last_updated_at": "2026-12-02T09:23:17Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -7318,7 +7318,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T08:23:23Z"
+      "last_updated_at": "2026-12-02T09:23:17Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8750,7 +8750,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T08:23:23Z"
+      "last_updated_at": "2026-12-02T09:23:17Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10018,7 +10018,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T08:23:23Z"
+      "last_updated_at": "2026-12-02T09:23:17Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11084,7 +11084,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T08:23:23Z"
+      "last_updated_at": "2026-12-02T09:23:17Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12964,7 +12964,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T08:23:23Z"
+      "last_updated_at": "2026-12-02T09:23:17Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
