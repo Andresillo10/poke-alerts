@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-01 18:23 COT",
+  "generated_at": "2026-12-01 19:23 COT",
   "stats": {
     "total": 203,
     "pogo": 189,
@@ -5332,31 +5332,6 @@ window.POKE_ALERTS_DB = {
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
           "context_label": "Evento GO: Mega Slowbro en Megaincursiones"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Slowbro",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-          "context_label": "Evento GO: Mega Slowbro en Megaincursiones"
         }
       ],
       "decks_checked_at": "",
@@ -5368,9 +5343,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T15:23:15Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:5-battles-in-raid-regidrago-star",
@@ -5566,9 +5541,9 @@ window.POKE_ALERTS_DB = {
         "https://leekduck.com/events/raidhour20261202/",
         "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T23:23:16Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8244,7 +8219,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T23:23:16Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -9676,7 +9651,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T23:23:16Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10804,31 +10779,6 @@ window.POKE_ALERTS_DB = {
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
           "context_label": "Evento GO: Sombra Dialga en Incursiones Oscuras"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Dialga",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-          "context_label": "Evento GO: Sombra Dialga en Incursiones Oscuras"
         }
       ],
       "decks_checked_at": "",
@@ -10840,9 +10790,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T15:23:15Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:5-and-formes-in-landorus-therian-thundurus-tornadus",
@@ -11139,7 +11089,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T23:23:16Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12205,7 +12155,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T23:23:16Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14085,7 +14035,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-01T23:23:16Z"
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
