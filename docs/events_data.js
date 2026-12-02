@@ -1,13 +1,13 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-02 06:23 COT",
+  "generated_at": "2026-12-02 07:23 COT",
   "stats": {
-    "total": 203,
+    "total": 204,
     "pogo": 189,
-    "tcgp": 14,
+    "tcgp": 15,
     "codes_active": 4,
-    "active": 52,
+    "active": 53,
     "upcoming": 102,
     "ended": 49
   },
@@ -1009,7 +1009,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T11:23:25Z"
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -3240,6 +3240,51 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-26T00:23:52Z",
       "last_updated_at": "2026-11-26T00:23:52Z"
+    },
+    {
+      "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Leyenda del Silver Ocean C2 Expansión Lista de Cartas y Detalles del Set",
+      "title_original": "Legend of the Silver Ocean C2 Expansion Card List & Set Details",
+      "summary": "¡Lanzamiento del nuevo Legend of the Silver Ocean sobres de cartas el miércoles 16 de diciembre! ¡Colecciona cartas y vive una aventura a través del mar, varias islas y ruinas antiguas en busca del Pokémon legendario Lugia! ¡Esperamos que disfrutes de una experiencia de recolección aún más amplia junto con esta nueva configuración en Pokémon TCG Pocket!",
+      "action_guide": "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Novedad / Expansión",
+        "✅ Sin combates"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "date_range_label": "Desde 01 dic 2026 (sin fecha fin publicada)",
+      "status": "activo",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/c2/"
+      ],
+      "published_at": "2026-12-02T12:23:20Z",
+      "first_seen_at": "2026-12-02T12:23:20Z",
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "pogo:combates-de-destinos-go-liga-novedades-sobre",
@@ -7318,7 +7363,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T11:23:25Z"
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8750,7 +8795,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T11:23:25Z"
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10018,7 +10063,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T11:23:25Z"
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11084,7 +11129,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T11:23:25Z"
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12964,7 +13009,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T11:23:25Z"
+      "last_updated_at": "2026-12-02T12:23:20Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
