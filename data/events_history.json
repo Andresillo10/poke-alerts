@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02 13:23 COT",
+  "generated_at": "2026-12-02 14:23 COT",
   "stats": {
     "total": 205,
     "pogo": 190,
@@ -7430,7 +7430,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T18:23:30Z"
+      "last_updated_at": "2026-12-02T19:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8394,18 +8394,27 @@
       "category": "Evento Pokémon GO",
       "title": "Vacaciones de invierno 2026",
       "title_original": "Winter Holiday 2026",
-      "summary": "El evento Winter Holiday 2026 se llevará a cabo del 22 al 28 de diciembre de 2026. Estén atentos para más detalles.",
-      "action_guide": "De qué trata: El evento Winter Holiday 2026 se llevará a cabo del 22 al 28 de diciembre de 2026. Estén atentos para más detalles. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "summary": "Este evento es el evento navideño anual que presenta una variedad de engendros con atuendos navideños y agrega a Tangela y Paldean Wooper con los suyos.",
+      "action_guide": "De qué trata: Este evento es el evento navideño anual que presenta una variedad de engendros con atuendos navideños y agrega a Tangela y Paldean Wooper con los suyos. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
         "🌿 Capturas y bonus"
       ],
-      "milestones": [],
+      "milestones": [
+        "🔥 Distancia de la incubadora (50 % (Pase GO))",
+        "🔥 Regalo Polvo Estelar (*2 (GO Pass Deluxe))",
+        "🔥 Experiencia de incursión (+50 % (Pase GO))",
+        "🔥 Pase de incursión en gimnasios al día (+1 (GO Pass Deluxe))",
+        "🌿 Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly"
+      ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
+      "rewards": "Bonificaciones: Distancia de la incubadora (50 % (Pase GO)); Regalo Polvo Estelar (*2 (GO Pass Deluxe)); Experiencia de incursión (+50 % (Pase GO)); Pase de incursión en gimnasios al día (+1 (GO Pass Deluxe))",
+      "highlights": [
+        "Bonificaciones: Distancia de la incubadora (50 % (Pase GO)); Regalo Polvo Estelar (*2 (GO Pass Deluxe)); Experiencia de incursión (+50 % (Pase GO)); Pase de incursión en gimnasios al día (+1 (GO Pass Deluxe))",
+        "Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly"
+      ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-22",
@@ -8445,14 +8454,16 @@
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
-        "ScrapedDuck JSON"
+        "ScrapedDuck JSON",
+        "Serebii GO"
       ],
       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/",
+        "https://www.serebii.net/pokemongo/events/winterholiday2026.shtml"
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T23:24:34Z"
+      "last_updated_at": "2026-12-02T19:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-master-mega",
@@ -8862,7 +8873,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T18:23:30Z"
+      "last_updated_at": "2026-12-02T19:23:28Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10130,7 +10141,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T18:23:30Z"
+      "last_updated_at": "2026-12-02T19:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11196,7 +11207,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T18:23:30Z"
+      "last_updated_at": "2026-12-02T19:23:28Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13076,7 +13087,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T18:23:30Z"
+      "last_updated_at": "2026-12-02T19:23:28Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
