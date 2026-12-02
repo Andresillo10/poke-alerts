@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-02T00:23:47Z",
-  "last_commit_heartbeat_utc": "2026-12-02T00:23:47Z",
+  "last_run_utc": "2026-12-02T18:23:30Z",
+  "last_commit_heartbeat_utc": "2026-12-02T18:23:30Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -153,7 +153,8 @@
     "pogolive:/es_MX/news/clone-special-raid-day-2026": "2026-11-30T18:23:47Z",
     "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-11-30T20:23:21Z",
     "scrapedduck:clone-special-raid-day-2026": "2026-11-30T23:23:25Z",
-    "pogolive:/es_MX/news/live-events-ticketing-improvements-2026": "2026-12-01T22:23:29Z"
+    "pogolive:/es_MX/news/live-events-ticketing-improvements-2026": "2026-12-01T22:23:29Z",
+    "pogolive:/es_MX/news/winter-holiday-2026": "2026-12-02T18:23:30Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -304,7 +305,8 @@
     "pogo:great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition": "2026-12-01T00:24:07Z",
     "pogo:llega-una-experiencia-renovada-comprar-boletos-justo-tiempo-tour-pokemon-go-alola": "2026-12-01T22:23:29Z",
     "pogo:mega-slowbro-mega-raids": "2026-12-02T00:23:47Z",
-    "pogo:shadow-dialga-shadow-raids": "2026-12-02T00:23:47Z"
+    "pogo:shadow-dialga-shadow-raids": "2026-12-02T00:23:47Z",
+    "pogo:descubran-encuentros-festivos-durante-fiestas-invernales-pokemon-go": "2026-12-02T18:23:30Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -376,7 +378,8 @@
     "pogo:alola-boletos-comprar-experiencia-go-justo-llega-renovada-tiempo-tour-una:nodate": "2026-12-01T22:23:29Z",
     "pogo:raid-regidrago:2026-12-02": "2026-12-02T00:23:47Z",
     "pogo:mega-raid-slowbro:2026-12-02": "2026-12-02T00:23:47Z",
-    "pogo:dialga-raid-shadow:2026-12-02": "2026-12-02T00:23:47Z"
+    "pogo:dialga-raid-shadow:2026-12-02": "2026-12-02T00:23:47Z",
+    "pogo:descubran-encuentros-festivos-fiestas-go-invernales:nodate": "2026-12-02T18:23:30Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

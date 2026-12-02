@@ -1,13 +1,13 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-02 12:23 COT",
+  "generated_at": "2026-12-02 13:23 COT",
   "stats": {
-    "total": 204,
-    "pogo": 189,
+    "total": 205,
+    "pogo": 190,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 53,
+    "active": 54,
     "upcoming": 102,
     "ended": 49
   },
@@ -1009,7 +1009,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T17:23:16Z"
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -1335,7 +1335,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T11:23:18Z",
+      "decks_checked_at": "2026-12-02T18:23:23Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3760,6 +3760,74 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:descubran-encuentros-festivos-fiestas-go-invernales",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Descubran encuentros festivos durante el evento Fiestas invernales de Pokémon GO!",
+      "title_original": "¡Descubran encuentros festivos durante el evento Fiestas invernales de Pokémon GO!",
+      "summary": "Desde el martes 22 de diciembre a las 10:00 hasta el lunes 28 de diciembre de 2026 a las 20:00 (hora local)",
+      "action_guide": "Desde el martes 22 de diciembre a las 10:00 hasta el lunes 28 de diciembre de 2026 a las 20:00 (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": null,
+      "date_range_label": "02 dic 2026 -> 02 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/winter-holiday-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Desde el martes 22 de diciembre a las 10:00 hasta el lunes 28",
+            "de diciembre de 2026 a las 20:00 (hora local)"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Descubran encuentros festivos durante el evento Fiestas invernales de Pokémon GO!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/winter-holiday-2026",
+          "context_label": "Noticia GO: ¡Descubran encuentros festivos durante el evento Fiestas invernales de Pokémon GO!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/winter-holiday-2026"
+      ],
+      "published_at": "2026-12-02T18:23:30Z",
+      "first_seen_at": "2026-12-02T18:23:30Z",
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "pogo:con-de-diciembre-el-espera-go-los-pase",
@@ -7363,7 +7431,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T17:23:16Z"
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8795,7 +8863,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T17:23:16Z"
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10063,7 +10131,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T17:23:16Z"
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11129,7 +11197,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T17:23:16Z"
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13009,7 +13077,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T17:23:16Z"
+      "last_updated_at": "2026-12-02T18:23:30Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
