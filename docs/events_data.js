@@ -1,15 +1,15 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-01 23:37 COT",
+  "generated_at": "2026-12-02 00:23 COT",
   "stats": {
     "total": 203,
     "pogo": 189,
     "tcgp": 14,
     "codes_active": 4,
-    "active": 56,
-    "upcoming": 109,
-    "ended": 38
+    "active": 52,
+    "upcoming": 102,
+    "ended": 49
   },
   "events": [
     {
@@ -187,939 +187,6 @@ window.POKE_ALERTS_DB = {
       ],
       "urls": [
         "https://leekduck.com/promo-codes/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:and-attack-defense-deoxys-formes-in-normal-speed",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas",
-      "title_original": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-      "summary": "Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque) y Deoxys (Velocidad) estarán en incursiones de cinco estrellas desde el 25 de noviembre de 2026 hasta el 1 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Deoxys (formas normal, de defensa, de ataque y de velocidad) de 6:00 p.m. a 7:00 p.m. hora local el 25 de noviembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "✨ Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "⚔️ Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-      "highlights": [
-        "Pokémon destacados: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
-        "Variocolor disponibles: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
-        "Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
-        "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "date_range_label": "25 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Deoxys (Defense): PC 100%: 1299 (Nv.20) • 1624 (Nv.25) | Deoxys (Attack): PC 100%: 1474 (Nv.20) • 1842 (Nv.25)",
-      "search_filter": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
-      "guide_url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Deoxys (Defense)",
-          "subtitle": "PC 100%: 1299 (Nv.20) • 1624 (Nv.25)",
-          "primary_type": "psychic",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Psíquico",
-            "PC 100% Nv.20: 1299",
-            "PC 100% Clima Nv.25: 1624",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Siniestro (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
-            "3. Mega Heracross (Fury Cutter + Megahorn)",
-            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
-            "5. Darkrai Oscuro (Snarl + Foul Play)",
-            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
-          ],
-          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1299 (normal) o 1624 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Deoxys (Attack)",
-          "subtitle": "PC 100%: 1474 (Nv.20) • 1842 (Nv.25)",
-          "primary_type": "psychic",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Psíquico",
-            "PC 100% Nv.20: 1474",
-            "PC 100% Clima Nv.25: 1842",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Siniestro (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
-            "3. Mega Heracross (Fury Cutter + Megahorn)",
-            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
-            "5. Darkrai Oscuro (Snarl + Foul Play)",
-            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
-          ],
-          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1474 (normal) o 1842 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-      ],
-      "published_at": "2026-11-25T00:24:58Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-25T00:24:58Z"
-    },
-    {
-      "id": "pogo:deoxys-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas",
-      "title_original": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-      "summary": "Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque) y Deoxys (Velocidad) estarán en incursiones de cinco estrellas desde el 25 de noviembre de 2026 hasta el 1 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Deoxys (formas normal, de defensa, de ataque y de velocidad) de 6:00 p.m. a 7:00 p. m. hora local el 25 de noviembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "✨ Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "⚔️ Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-      "highlights": [
-        "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
-        "Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "date_range_label": "25 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Deoxys (PC 100%: 1806 (Nv.20) • 2257 (Nv.25))",
-      "search_filter": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
-      "guide_url": "https://leekduck.com/events/raidhour20261125/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Deoxys (Defense)",
-          "subtitle": "PC 100%: 1299 (Nv.20) • 1624 (Nv.25)",
-          "primary_type": "psychic",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Psíquico",
-            "PC 100% Nv.20: 1299",
-            "PC 100% Clima Nv.25: 1624",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Siniestro (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
-            "3. Mega Heracross (Fury Cutter + Megahorn)",
-            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
-            "5. Darkrai Oscuro (Snarl + Foul Play)",
-            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
-          ],
-          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1299 (normal) o 1624 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Deoxys (Attack)",
-          "subtitle": "PC 100%: 1474 (Nv.20) • 1842 (Nv.25)",
-          "primary_type": "psychic",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Psíquico",
-            "PC 100% Nv.20: 1474",
-            "PC 100% Clima Nv.25: 1842",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Siniestro (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
-            "3. Mega Heracross (Fury Cutter + Megahorn)",
-            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
-            "5. Darkrai Oscuro (Snarl + Foul Play)",
-            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
-          ],
-          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1474 (normal) o 1842 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Deoxys",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/raidhour20261125/",
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T18:23:25Z"
-    },
-    {
-      "id": "pogo:go-november-pass",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "GO Pass: November",
-      "title_original": "GO Pass: November",
-      "summary": "¡Consigue Pokémonedas y enfréntate a Groudon en el Pase de GO: noviembre! El Pase de GO y el Pase de GO Deluxe de noviembre estarán disponibles desde el 3 de noviembre de 2026 a las 10:00 hasta el 1 de diciembre de 2026 a las 10:00, hora local.",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
-      "requires_battles": false,
-      "activities": [
-        "🎟️ Subir niveles del Pase",
-        "🎯 Tareas diarias"
-      ],
-      "milestones": [
-        "🔥 +1 Caramelo extra al intercambiar",
-        "🔥 Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar",
-        "🔥 Abre hasta 40 regalos al día",
-        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
-      "highlights": [
-        "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-03",
-      "end_date": "2026-12-01",
-      "date_range_label": "03 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/go-pass-november-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: One additional Candy for trading Pokémon; Trainers",
-            "level 31 and above will receive one guaranteed Candy XL when"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "GO Pass: November: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/go-pass-november-2026/",
-          "context_label": "Evento GO: GO Pass: November"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/go-pass-november-2026/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:and-catch-cup-great-league-master-mega",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Liga Combates GO",
-      "title": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
-      "title_original": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
-      "summary": "The Liga Master and Mega Copa Captura: Liga Súper Edition will run from November 24, 2026, at 1:00 p.m. to December 1, 2026, at 1:00 p.m. PT. Trainers will also receive 4× Polvo Estelar from win rewards (this does not include end-of-set rewards). Liga Master All Pokémon are eligible. Mega Copa Captura: Liga Súper Edition Pokémon must be at or below 1,500 CP to enter. Mega-Evolved Pokémon are allowed.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": true,
-      "activities": [
-        "🏆 Combates PvP (Liga GO)"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-01",
-      "date_range_label": "24 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Liga Súper (1500 PC): #1 Actual: Melmetal • Score 93.9 (PvPoke) | Liga Master (Sin límite): #1 Actual: Palkia (Origin) • Score 98.3 (PvPoke)",
-      "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant",
-      "guide_url": "https://leekduck.com/events/gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (93.9) [4/10/14]",
-            "#2 Altaria (92.8) [4/12/13]",
-            "#3 Ninetales Oscuro (92.6) [4/15/14]",
-            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
-            "#5 Cramorant (91.6) [5/15/13]",
-            "#6 Tinkaton (91.6) [4/15/14]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Dragon Breath • Moonblast • Flamethrower",
-            "#3 Ember • Weather Ball (Fire) • Energy Ball",
-            "#4 Shadow Claw • Shadow Sneak • Play Rough",
-            "#5 Peck • Surf • Fly",
-            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Liga Master y Mega Copa Captura: Edición Liga Súper | Senderos Crepusculares"
-        },
-        {
-          "title": "Liga Master (Sin límite)",
-          "subtitle": "#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke)",
-          "primary_type": "water",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Palkia (Origin) (98.0)",
-            "#2 Zacian (Crowned Sword) (97.2)",
-            "#3 Kyurem (White) (93.8)",
-            "#4 Metagross (93.8)",
-            "#5 Kyogre (93.7)",
-            "#6 Dialga (Origin) (93.2)"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Dragon Breath • Aqua Tail • Spacial Rend",
-            "#2 Metal Claw • Close Combat • Behemoth Blade",
-            "#3 Dragon Breath • Fusion Flare • Ice Burn",
-            "#4 Shadow Claw • Meteor Mash • Earthquake",
-            "#5 Waterfall • Avalanche • Origin Pulse",
-            "Frenos al #1: Dialga (Origin), Xerneas, Lunala"
-          ],
-          "explanation": "Liga Master (Sin límite) liderada por Palkia (Origin) (Dragon Breath + Aqua Tail + Spacial Rend); vigila counters como Dialga (Origin), Xerneas, Lunala.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Palkia,Zacian,Kyurem,Metagross,Kyogre,Dialga",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/10000/overall/",
-          "context_label": "Evento GO: Liga Master y Mega Copa Captura: Edición Liga Súper | Senderos Crepusculares"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition/"
-      ],
-      "published_at": "2026-11-24T00:23:32Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-24T00:23:32Z"
-    },
-    {
-      "id": "pogo:in-mega-metagross-raids",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Metagross in Mega Raids",
-      "title_original": "Mega Metagross in Mega Raids",
-      "summary": "MegaMetagross estará en Megaincursiones desde el 25 de noviembre de 2026 a las 6:00 hasta el 1 de diciembre de 2026 a las 22:00, hora local. Los jefes de incursión cambian a las 6:00 h, hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
-        "✨ Variocolor disponibles: Metagross, Mega Metagross",
-        "⚔️ Jefes: Mega Metagross"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
-      "highlights": [
-        "Pokémon destacados: Mega Metagross",
-        "Variocolor disponibles: Metagross, Mega Metagross",
-        "Jefes: Mega Metagross"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "date_range_label": "25 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Mega Metagross: PC 100%: 2166 (Nv.20) • 2708 (Nv.25)",
-      "search_filter": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
-      "guide_url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Metagross",
-          "subtitle": "PC 100%: 2166 (Nv.20) • 2708 (Nv.25)",
-          "primary_type": "steel",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Acero/Psíquico",
-            "PC 100% Nv.20: 2166",
-            "PC 100% Clima Nv.25: 2708",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Fantasma (×1.6)",
-            "• Fuego (×1.6)",
-            "• Siniestro (×1.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "3. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "5. Ursaluna Oscuro (Rock Smash + High Horsepower)",
-            "6. Ho-Oh Oscuro (Incinerate + Sacred Fire)"
-          ],
-          "explanation": "Vulnerable a Fantasma, Fuego, Siniestro. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2166 (normal) o 2708 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: MegaMetagross en Megaincursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-      ],
-      "published_at": "2026-11-25T00:24:58Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-25T00:24:58Z"
-    },
-    {
-      "id": "pogo:mega-metagross-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "MegaMetagross en Megaincursiones",
-      "title_original": "Mega Metagross in Mega Raids",
-      "summary": "Mega Metagross será en Megaincursiones desde el 25 de noviembre de 2026 a las 6 a.m. hasta el 1 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
-        "✨ Variocolor disponibles: Metagross, Mega Metagross",
-        "⚔️ Jefes: Mega Metagross"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
-      "highlights": [
-        "Pokémon destacados: Mega Metagross",
-        "Variocolor disponibles: Metagross, Mega Metagross",
-        "Jefes: Mega Metagross"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "date_range_label": "25 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Mega Metagross (PC 100%: 2166 (Nv.20) • 2708 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
-      "guide_url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Metagross",
-          "subtitle": "PC 100%: 2166 (Nv.20) • 2708 (Nv.25)",
-          "primary_type": "steel",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Acero/Psíquico",
-            "PC 100% Nv.20: 2166",
-            "PC 100% Clima Nv.25: 2708",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Fantasma (×1.6)",
-            "• Fuego (×1.6)",
-            "• Siniestro (×1.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "3. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "5. Ursaluna Oscuro (Rock Smash + High Horsepower)",
-            "6. Ho-Oh Oscuro (Incinerate + Sacred Fire)"
-          ],
-          "explanation": "Vulnerable a Fantasma, Fuego, Siniestro. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2166 (normal) o 2708 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: MegaMetagross en Megaincursiones"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Metagross",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-          "context_label": "Evento GO: MegaMetagross en Megaincursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T15:23:15Z"
-    },
-    {
-      "id": "pogo:forme-in-incarnate-raids-shadow-tornadus",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-      "title_original": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-      "summary": "Shadow Tornadus (Forma Avatar) will appear in five-star Incursiones Oscuras every weekend from November 16, 2026 to December 1, 2026.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Tornadus (Incarnate)",
-        "⚔️ Jefes: Tornadus (Incarnate)"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Tornadus (Incarnate)",
-      "highlights": [
-        "Pokémon destacados: Tornadus (Incarnate)",
-        "Jefes: Tornadus (Incarnate)"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-16",
-      "end_date": "2026-12-01",
-      "date_range_label": "16 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Tornadus (Incarnate) • Raid Nivel 5: PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible",
-      "search_filter": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
-      "guide_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Tornadus (Incarnate) • Raid Nivel 5",
-          "subtitle": "PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible",
-          "primary_type": "flying",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Volador",
-            "PC 100% Nv.20: 1911",
-            "PC 100% Clima Nv.25: 2389",
-            "Clima: Viento",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Hielo (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "2. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "3. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
-            "4. Gigalith Oscuro (Smack Down + Meteor Beam)",
-            "5. Glimmora (Rock Throw + Meteor Beam)",
-            "6. Aggron Oscuro (Smack Down + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Hielo, Roca. Lidera tu equipo con Kyurem (Black) y verifica el 100% IV al capturar: 1911 (normal) o 2389 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Shadow Tornadus (Incarnate Forme) in Shadow Raids"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Banette: PC 100% 1313 / 1642",
-            "Shadow Tornadus (Incarnate): PC 100% 1911 / 2389"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Tornadus",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-          "context_label": "Evento GO: Shadow Tornadus (Incarnate Forme) in Shadow Raids"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:incarnate-raid-shadow-tornadus",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Tornado Sombrío (Forma Avatar) en Incursiones Oscuras",
-      "title_original": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-      "summary": "Shadow Tornadus (Forma Avatar) aparecerá en Incursiones Oscuras de cinco estrellas todos los fines de semana desde el 16 de noviembre de 2026 hasta el 1 de diciembre de 2026.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Tornadus (Encarnado)",
-        "⚔️ Jefes: Tornadus (Incarnate)"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Tornadus (Encarnado)",
-      "highlights": [
-        "Pokémon destacados: Tornadus (Encarnado)",
-        "Jefes: Tornadus (Incarnate)"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-16",
-      "end_date": "2026-12-01",
-      "date_range_label": "16 nov 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Tornadus (Incarnate) • Raid Nivel 5 (PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
-      "guide_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Tornadus (Incarnate) • Raid Nivel 5",
-          "subtitle": "PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible",
-          "primary_type": "flying",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Volador",
-            "PC 100% Nv.20: 1911",
-            "PC 100% Clima Nv.25: 2389",
-            "Clima: Viento",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Hielo (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "2. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "3. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
-            "4. Gigalith Oscuro (Smack Down + Meteor Beam)",
-            "5. Glimmora (Rock Throw + Meteor Beam)",
-            "6. Aggron Oscuro (Smack Down + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Hielo, Roca. Lidera tu equipo con Kyurem (Black) y verifica el 100% IV al capturar: 1911 (normal) o 2389 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Tornado Sombrío (Forma Avatar) en Incursiones Oscuras"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Tornadus",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-          "context_label": "Evento GO: Tornado Sombrío (Forma Avatar) en Incursiones Oscuras"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
-    },
-    {
-      "id": "pogo:trails-twilight",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Twilight Trails",
-      "title_original": "Twilight Trails",
-      "summary": "¡Te damos la bienvenida a Pokémon GO: Senderos Crepusculares! En Pokémon GO, las Temporadas son periodos de tiempo que incluyen nuevos eventos, Pokémon debutantes y sorpresas, todos ellos relacionados con una temática determinada. A medida que cambian las Temporadas, es posible que veas diferentes Pokémon aparecer en tu zona y eclosionar de Huevos. ¡Asegúrate de explorar durante cada Temporada del juego para capturar y entrenar tantos Pokémon diferentes como puedas!",
-      "action_guide": "De qué trata: ¡Te damos la bienvenida a Pokémon GO: Senderos Crepusculares! En Pokémon GO, las Temporadas son periodos de tiempo que incluyen nuevos eventos, Pokémon debutantes y sorpresas, todos ellos relacionados con una temática... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Un Caramelo XL garantizado al intercambiar Pokémon para Entrenadores de nivel 31 o superior",
-        "🔥 +1 Caramelo extra al intercambiar",
-        "🔥 Aumento de los límites para abrir Regalos, recibir Regalos de Poképaradas y Discos Fotográficos de Gimnasios, y almacenar Regalos",
-        "🔥 El doble de duración del Incienso de Aventura Diario"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Un Caramelo XL garantizado al intercambiar Pokémon para Entrenadores de nivel 31 o superior; +1 Caramelo extra al intercambiar; Aumento de los límites para abrir Regalos, recibir Regalos de Poképaradas y Discos Fotográficos de Gimnasios, y almacenar Regalos; El doble de duración del Incienso de Aventura Diario",
-      "highlights": [
-        "Bonificaciones: Un Caramelo XL garantizado al intercambiar Pokémon para Entrenadores de nivel 31 o superior; +1 Caramelo extra al intercambiar; Aumento de los límites para abrir Regalos, recibir Regalos de Poképaradas y Discos Fotográficos de Gimnasios, y almacenar Regalos; El doble de duración del Incienso de Aventura Diario"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-09-08",
-      "end_date": "2026-12-01",
-      "date_range_label": "08 sep 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/season-24-twilight-trails/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: One guaranteed Candy XL when trading Pokémon for",
-            "Trainers level 31 and above; One additional Candy for trading"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Abre y envía regalos hasta el tope diario del Pase",
-            "Usa Incienso Aventura Diaria en movimiento para doble duración"
-          ],
-          "explanation": "Twilight Trails: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/season-24-twilight-trails/",
-          "context_label": "Evento GO: Twilight Trails"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
@@ -1414,6 +481,84 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-25T21:23:27Z"
     },
     {
+      "id": "pogo:hour-raid-regidrago",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Regidrago Hora de Incursiones",
+      "title_original": "Regidrago Raid Hour",
+      "summary": "Un Hora de Incursiones con Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "⏰ 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_range_label": "02 dic 2026 -> 02 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+      "guide_url": "https://leekduck.com/events/raidhour20261202/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Regidrago",
+          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón",
+            "PC 100% Nv.20: 1699",
+            "PC 100% Clima Nv.25: 2124",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Dragón (×1.6)",
+            "• Hada (×1.6)",
+            "• Hielo (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Regidrago Hora de Incursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261202/"
+      ],
+      "published_at": "2026-11-24T21:25:16Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-24T21:25:16Z"
+    },
+    {
       "id": "pogo:paradise-tropical",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -1493,6 +638,378 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-01T00:24:06Z"
+    },
+    {
+      "id": "pogo:in-mega-raids-slowbro",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Slowbro en Megaincursiones",
+      "title_original": "Mega Slowbro in Mega Raids",
+      "summary": "Mega Slowbro será en Megaincursiones desde el 2 de diciembre de 2026 a las 6 a.m. hasta el 8 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
+        "✨ Variocolor disponibles: Slowbro, Mega Slowbro",
+        "⚔️ Jefes: Mega Slowbro"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
+      "highlights": [
+        "Pokémon destacados: Mega lento hermano",
+        "Variocolor disponibles: Slowbro, Mega Slowbro",
+        "Jefes: Mega Slowbro"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_range_label": "02 dic 2026 -> 08 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Mega Slowbro (PC 100%: 1454 (Nv.20) • 1817 (Nv.25))",
+      "search_filter": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
+      "guide_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Slowbro",
+          "subtitle": "PC 100%: 1454 (Nv.20) • 1817 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua/Psíquico",
+            "PC 100% Nv.20: 1454",
+            "PC 100% Clima Nv.25: 1817",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Eléctrico (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "2. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Kyurem (Black) (Shadow Claw + Fusion Bolt)",
+            "5. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "6. Regieleki (Volt Switch + Thunder Cage)"
+          ],
+          "explanation": "Vulnerable a Bicho, Eléctrico, Fantasma. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1454 (normal) o 1817 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Slowbro en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+      ],
+      "published_at": "2026-11-24T21:25:16Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-24T22:24:12Z"
+    },
+    {
+      "id": "pogo:mega-raid-slowbro",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Slowbro en Megaincursiones",
+      "title_original": "Mega Slowbro in Mega Raids",
+      "summary": "Mega Slowbro será en Megaincursiones desde el 2 de diciembre de 2026 a las 6 a.m. hasta el 8 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
+        "✨ Variocolor disponibles: Slowbro, Mega Slowbro",
+        "⚔️ Jefes: Mega Slowbro"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
+      "highlights": [
+        "Pokémon destacados: Mega lento hermano",
+        "Variocolor disponibles: Slowbro, Mega Slowbro",
+        "Jefes: Mega Slowbro"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_range_label": "02 dic 2026 -> 08 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Mega Slowbro (PC 100%: 1454 (Nv.20) • 1817 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
+      "guide_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Slowbro",
+          "subtitle": "PC 100%: 1454 (Nv.20) • 1817 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua/Psíquico",
+            "PC 100% Nv.20: 1454",
+            "PC 100% Clima Nv.25: 1817",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Eléctrico (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "2. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Kyurem (Black) (Shadow Claw + Fusion Bolt)",
+            "5. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "6. Regieleki (Volt Switch + Thunder Cage)"
+          ],
+          "explanation": "Vulnerable a Bicho, Eléctrico, Fantasma. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1454 (normal) o 1817 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Slowbro en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+      ],
+      "published_at": "2026-12-02T00:23:46Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-12-02T00:23:46Z"
+    },
+    {
+      "id": "pogo:5-battles-in-raid-regidrago-star",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Regidrago en Incursiones de 5 estrellas",
+      "title_original": "Regidrago in 5-star Raid Battles",
+      "summary": "Regidrago estará en batallas de incursiones de cinco estrellas desde el 2 de diciembre de 2026 hasta el 8 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horarios de incursiones También habrá un Hora de Incursiones con Regidrago desde las 6:00 p.m. a 7:00 p. m. hora local el 2 de diciembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
+        "✨ Variocolor disponibles: Regidrago",
+        "⚔️ Jefes: Regidrago"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
+      "highlights": [
+        "Pokémon destacados: Regidrago",
+        "Variocolor disponibles: Regidrago",
+        "Jefes: Regidrago"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_range_label": "02 dic 2026 -> 08 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+      "guide_url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Regidrago",
+          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón",
+            "PC 100% Nv.20: 1699",
+            "PC 100% Clima Nv.25: 2124",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Dragón (×1.6)",
+            "• Hada (×1.6)",
+            "• Hielo (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Regidrago en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+      ],
+      "published_at": "2026-11-24T21:25:16Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-24T22:24:12Z"
+    },
+    {
+      "id": "pogo:raid-regidrago",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Regidrago en Incursiones de 5 estrellas",
+      "title_original": "Regidrago Raid Hour",
+      "summary": "Regidrago estará en batallas de incursiones de cinco estrellas desde el 2 de diciembre de 2026 hasta el 8 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horarios de incursiones También habrá un Hora de Incursiones con Regidrago desde las 6:00 p.m. a 7:00 p. m. hora local el 2 de diciembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
+        "✨ Variocolor disponibles: Regidrago",
+        "⚔️ Jefes: Regidrago"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
+      "highlights": [
+        "Pokémon destacados: Regidrago",
+        "Variocolor disponibles: Regidrago",
+        "Jefes: Regidrago"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_range_label": "02 dic 2026 -> 08 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+      "guide_url": "https://leekduck.com/events/raidhour20261202/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Regidrago",
+          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón",
+            "PC 100% Nv.20: 1699",
+            "PC 100% Clima Nv.25: 2124",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Dragón (×1.6)",
+            "• Hada (×1.6)",
+            "• Hielo (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Regidrago en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633 / 2041",
+            "Darkrai: PC 100% 2136 / 2671",
+            "Mega Beedrill: PC 100% 1054 / 1318",
+            "Mega Houndoom: PC 100% 1505 / 1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Regidrago",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+          "context_label": "Evento GO: Regidrago en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261202/",
+        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+      ],
+      "published_at": "2026-12-02T00:23:46Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-12-02T05:23:15Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -2047,6 +1564,176 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-01T00:24:06Z"
+    },
+    {
+      "id": "pogo:dialga-in-raids-shadow",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Sombra Dialga en Incursiones Oscuras",
+      "title_original": "Shadow Dialga in Shadow Raids",
+      "summary": "Shadow Dialga aparecerá en Incursiones Oscuras de cinco estrellas del 2 de diciembre de 2026 al 5 de enero de 2027.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
+        "✨ Variocolor disponibles: Dialga",
+        "⚔️ Jefes: Dialga"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
+      "highlights": [
+        "Pokémon destacados: Dialga",
+        "Variocolor disponibles: Dialga",
+        "Jefes: Dialga"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2027-01-05",
+      "date_range_label": "02 dic 2026 -> 05 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Dialga (PC 100%: 2307 (Nv.20) • 2884 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
+      "guide_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Dialga",
+          "subtitle": "PC 100%: 2307 (Nv.20) • 2884 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Dragón",
+            "PC 100% Nv.20: 2307",
+            "PC 100% Clima Nv.25: 2884",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Lucha (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "4. Gallade Oscuro (Low Kick + Sacred Sword)",
+            "5. Keldeo (Resolute) (Low Kick + Secret Sword)",
+            "6. Terrakion (Double Kick + Sacred Sword)"
+          ],
+          "explanation": "Vulnerable a Lucha, Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2307 (normal) o 2884 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Sombra Dialga en Incursiones Oscuras"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+      ],
+      "published_at": "2026-11-25T00:51:28Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-25T00:51:28Z"
+    },
+    {
+      "id": "pogo:dialga-raid-shadow",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Sombra Dialga en Incursiones Oscuras",
+      "title_original": "Shadow Dialga in Shadow Raids",
+      "summary": "Shadow Dialga aparecerá en Incursiones Oscuras de cinco estrellas del 2 de diciembre de 2026 al 5 de enero de 2027.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
+        "✨ Variocolor disponibles: Dialga",
+        "⚔️ Jefes: Dialga"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
+      "highlights": [
+        "Pokémon destacados: Dialga",
+        "Variocolor disponibles: Dialga",
+        "Jefes: Dialga"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2027-01-05",
+      "date_range_label": "02 dic 2026 -> 05 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Dialga (PC 100%: 2307 (Nv.20) • 2884 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
+      "guide_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Dialga",
+          "subtitle": "PC 100%: 2307 (Nv.20) • 2884 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Dragón",
+            "PC 100% Nv.20: 2307",
+            "PC 100% Clima Nv.25: 2884",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Lucha (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "4. Gallade Oscuro (Low Kick + Sacred Sword)",
+            "5. Keldeo (Resolute) (Low Kick + Secret Sword)",
+            "6. Terrakion (Double Kick + Sacred Sword)"
+          ],
+          "explanation": "Vulnerable a Lucha, Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2307 (normal) o 2884 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Sombra Dialga en Incursiones Oscuras"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+      ],
+      "published_at": "2026-12-02T00:23:46Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-12-02T00:23:46Z"
     },
     {
       "id": "pogo:adidas-pokemon-research-timed",
@@ -3758,144 +3445,6 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
-      "id": "pogo:capturen-con-duolingo-go-idioma-nuevo-pokemon-un",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
-      "title_original": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
-      "summary": "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores de todo el mundo a través de la diversión de descubrir Pokémon y aprender idiomas! Para conmemorar esta colaboración, tanto los Entrenadores de Pokémon GO como los usuarios de Duolingo están invitados a participar actividades especiales en ambas aplicaciones.",
-      "action_guide": "Qué tienes que hacer: abre la app Duolingo y completa al menos 1 lección al día durante 7 días seguidos. Al cumplir la racha recibirás un código promocional para desbloquear esta Investigación Temporal y Pokémon temáticos en Pokémon GO.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-17",
-      "end_date": null,
-      "date_range_label": "17 nov 2026 -> 17 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores",
-            "de todo el mundo a través de la diversión de descubrir Pokémon",
-            "y aprender idiomas! Para conmemorar esta colaboración, tanto"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
-          "context_label": "Noticia GO: ¡Capturen un nuevo idioma con Pokémon GO y Duolingo!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/duolingo-2026"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:capturen-duolingo-go-idioma-nuevo-un",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
-      "title_original": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
-      "summary": "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores de todo el mundo a través de la diversión de descubrir Pokémon y aprender idiomas! Para conmemorar esta colaboración, tanto los Entrenadores de Pokémon GO como los usuarios de Duolingo están invitados a participar actividades especiales en ambas aplicaciones.",
-      "action_guide": "Qué tienes que hacer: abre la app Duolingo y completa al menos 1 lección al día durante 7 días seguidos. Al cumplir la racha recibirás un código promocional para desbloquear esta Investigación Temporal y Pokémon temáticos en Pokémon GO.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-17",
-      "end_date": null,
-      "date_range_label": "17 nov 2026 -> 17 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores",
-            "de todo el mundo a través de la diversión de descubrir Pokémon",
-            "y aprender idiomas! Para conmemorar esta colaboración, tanto"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
-          "context_label": "Noticia GO: ¡Capturen un nuevo idioma con Pokémon GO y Duolingo!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/duolingo-2026"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
-    },
-    {
       "id": "pogo:ano-celebren-con-de-el-los-pokemon-todos",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4644,84 +4193,6 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-25T18:23:25Z"
     },
     {
-      "id": "pogo:hour-raid-regidrago",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Regidrago Hora de Incursiones",
-      "title_original": "Regidrago Raid Hour",
-      "summary": "Un Hora de Incursiones con Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "⏰ 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_range_label": "02 dic 2026 -> 02 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-      "guide_url": "https://leekduck.com/events/raidhour20261202/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Regidrago",
-          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Dragón",
-            "PC 100% Nv.20: 1699",
-            "PC 100% Clima Nv.25: 2124",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Dragón (×1.6)",
-            "• Hada (×1.6)",
-            "• Hielo (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
-            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
-          ],
-          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Regidrago Hora de Incursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/raidhour20261202/"
-      ],
-      "published_at": "2026-11-24T21:25:16Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T21:25:16Z"
-    },
-    {
       "id": "pogo:hour-spotlight-wimpod",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -5172,378 +4643,6 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
-    },
-    {
-      "id": "pogo:in-mega-raids-slowbro",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Slowbro en Megaincursiones",
-      "title_original": "Mega Slowbro in Mega Raids",
-      "summary": "Mega Slowbro será en Megaincursiones desde el 2 de diciembre de 2026 a las 6 a.m. hasta el 8 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
-        "✨ Variocolor disponibles: Slowbro, Mega Slowbro",
-        "⚔️ Jefes: Mega Slowbro"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
-      "highlights": [
-        "Pokémon destacados: Mega lento hermano",
-        "Variocolor disponibles: Slowbro, Mega Slowbro",
-        "Jefes: Mega Slowbro"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-08",
-      "date_range_label": "02 dic 2026 -> 08 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Mega Slowbro (PC 100%: 1454 (Nv.20) • 1817 (Nv.25))",
-      "search_filter": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
-      "guide_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Slowbro",
-          "subtitle": "PC 100%: 1454 (Nv.20) • 1817 (Nv.25)",
-          "primary_type": "water",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Agua/Psíquico",
-            "PC 100% Nv.20: 1454",
-            "PC 100% Clima Nv.25: 1817",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Eléctrico (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Planta (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "2. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "3. Mega Heracross (Fury Cutter + Megahorn)",
-            "4. Kyurem (Black) (Shadow Claw + Fusion Bolt)",
-            "5. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
-            "6. Regieleki (Volt Switch + Thunder Cage)"
-          ],
-          "explanation": "Vulnerable a Bicho, Eléctrico, Fantasma. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1454 (normal) o 1817 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Mega Slowbro en Megaincursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-      ],
-      "published_at": "2026-11-24T21:25:16Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T22:24:12Z"
-    },
-    {
-      "id": "pogo:mega-raid-slowbro",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Slowbro en Megaincursiones",
-      "title_original": "Mega Slowbro in Mega Raids",
-      "summary": "Mega Slowbro será en Megaincursiones desde el 2 de diciembre de 2026 a las 6 a.m. hasta el 8 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
-        "✨ Variocolor disponibles: Slowbro, Mega Slowbro",
-        "⚔️ Jefes: Mega Slowbro"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega lento hermano | Variocolor disponibles: Slowbro, Mega Slowbro",
-      "highlights": [
-        "Pokémon destacados: Mega lento hermano",
-        "Variocolor disponibles: Slowbro, Mega Slowbro",
-        "Jefes: Mega Slowbro"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-08",
-      "date_range_label": "02 dic 2026 -> 08 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Mega Slowbro (PC 100%: 1454 (Nv.20) • 1817 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
-      "guide_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Slowbro",
-          "subtitle": "PC 100%: 1454 (Nv.20) • 1817 (Nv.25)",
-          "primary_type": "water",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Agua/Psíquico",
-            "PC 100% Nv.20: 1454",
-            "PC 100% Clima Nv.25: 1817",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Eléctrico (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Planta (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "2. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "3. Mega Heracross (Fury Cutter + Megahorn)",
-            "4. Kyurem (Black) (Shadow Claw + Fusion Bolt)",
-            "5. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
-            "6. Regieleki (Volt Switch + Thunder Cage)"
-          ],
-          "explanation": "Vulnerable a Bicho, Eléctrico, Fantasma. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1454 (normal) o 1817 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Mega Slowbro en Megaincursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-      ],
-      "published_at": "2026-12-02T00:23:46Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
-    },
-    {
-      "id": "pogo:5-battles-in-raid-regidrago-star",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Regidrago en Incursiones de 5 estrellas",
-      "title_original": "Regidrago in 5-star Raid Battles",
-      "summary": "Regidrago estará en batallas de incursiones de cinco estrellas desde el 2 de diciembre de 2026 hasta el 8 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horarios de incursiones También habrá un Hora de Incursiones con Regidrago desde las 6:00 p.m. a 7:00 p. m. hora local el 2 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
-        "✨ Variocolor disponibles: Regidrago",
-        "⚔️ Jefes: Regidrago"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
-      "highlights": [
-        "Pokémon destacados: Regidrago",
-        "Variocolor disponibles: Regidrago",
-        "Jefes: Regidrago"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-08",
-      "date_range_label": "02 dic 2026 -> 08 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-      "guide_url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Regidrago",
-          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Dragón",
-            "PC 100% Nv.20: 1699",
-            "PC 100% Clima Nv.25: 2124",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Dragón (×1.6)",
-            "• Hada (×1.6)",
-            "• Hielo (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
-            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
-          ],
-          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Regidrago en Incursiones de 5 estrellas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-      ],
-      "published_at": "2026-11-24T21:25:16Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T22:24:12Z"
-    },
-    {
-      "id": "pogo:raid-regidrago",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Regidrago en Incursiones de 5 estrellas",
-      "title_original": "Regidrago Raid Hour",
-      "summary": "Regidrago estará en batallas de incursiones de cinco estrellas desde el 2 de diciembre de 2026 hasta el 8 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horarios de incursiones También habrá un Hora de Incursiones con Regidrago desde las 6:00 p.m. a 7:00 p. m. hora local el 2 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
-        "✨ Variocolor disponibles: Regidrago",
-        "⚔️ Jefes: Regidrago"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Regidrago | Variocolor disponibles: Regidrago",
-      "highlights": [
-        "Pokémon destacados: Regidrago",
-        "Variocolor disponibles: Regidrago",
-        "Jefes: Regidrago"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-08",
-      "date_range_label": "02 dic 2026 -> 08 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-      "guide_url": "https://leekduck.com/events/raidhour20261202/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Regidrago",
-          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Dragón",
-            "PC 100% Nv.20: 1699",
-            "PC 100% Clima Nv.25: 2124",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Dragón (×1.6)",
-            "• Hada (×1.6)",
-            "• Hielo (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
-            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
-          ],
-          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Regidrago en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Regidrago",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-          "context_label": "Evento GO: Regidrago en Incursiones de 5 estrellas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/raidhour20261202/",
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-      ],
-      "published_at": "2026-12-02T00:23:46Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T04:37:01Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8219,7 +7318,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T04:37:01Z"
+      "last_updated_at": "2026-12-02T05:23:15Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -9651,7 +8750,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T04:37:01Z"
+      "last_updated_at": "2026-12-02T05:23:15Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10625,176 +9724,6 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-25T15:23:15Z"
     },
     {
-      "id": "pogo:dialga-in-raids-shadow",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Sombra Dialga en Incursiones Oscuras",
-      "title_original": "Shadow Dialga in Shadow Raids",
-      "summary": "Shadow Dialga aparecerá en Incursiones Oscuras de cinco estrellas del 2 de diciembre de 2026 al 5 de enero de 2027.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
-        "✨ Variocolor disponibles: Dialga",
-        "⚔️ Jefes: Dialga"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
-      "highlights": [
-        "Pokémon destacados: Dialga",
-        "Variocolor disponibles: Dialga",
-        "Jefes: Dialga"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2027-01-05",
-      "date_range_label": "02 dic 2026 -> 05 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Dialga (PC 100%: 2307 (Nv.20) • 2884 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
-      "guide_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Dialga",
-          "subtitle": "PC 100%: 2307 (Nv.20) • 2884 (Nv.25)",
-          "primary_type": "steel",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Acero/Dragón",
-            "PC 100% Nv.20: 2307",
-            "PC 100% Clima Nv.25: 2884",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Lucha (×1.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
-            "4. Gallade Oscuro (Low Kick + Sacred Sword)",
-            "5. Keldeo (Resolute) (Low Kick + Secret Sword)",
-            "6. Terrakion (Double Kick + Sacred Sword)"
-          ],
-          "explanation": "Vulnerable a Lucha, Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2307 (normal) o 2884 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Sombra Dialga en Incursiones Oscuras"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
-      ],
-      "published_at": "2026-11-25T00:51:28Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-25T00:51:28Z"
-    },
-    {
-      "id": "pogo:dialga-raid-shadow",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Sombra Dialga en Incursiones Oscuras",
-      "title_original": "Shadow Dialga in Shadow Raids",
-      "summary": "Shadow Dialga aparecerá en Incursiones Oscuras de cinco estrellas del 2 de diciembre de 2026 al 5 de enero de 2027.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
-        "✨ Variocolor disponibles: Dialga",
-        "⚔️ Jefes: Dialga"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Dialga | Variocolor disponibles: Dialga",
-      "highlights": [
-        "Pokémon destacados: Dialga",
-        "Variocolor disponibles: Dialga",
-        "Jefes: Dialga"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2027-01-05",
-      "date_range_label": "02 dic 2026 -> 05 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Dialga (PC 100%: 2307 (Nv.20) • 2884 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
-      "guide_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Dialga",
-          "subtitle": "PC 100%: 2307 (Nv.20) • 2884 (Nv.25)",
-          "primary_type": "steel",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Acero/Dragón",
-            "PC 100% Nv.20: 2307",
-            "PC 100% Clima Nv.25: 2884",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Lucha (×1.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
-            "4. Gallade Oscuro (Low Kick + Sacred Sword)",
-            "5. Keldeo (Resolute) (Low Kick + Secret Sword)",
-            "6. Terrakion (Double Kick + Sacred Sword)"
-          ],
-          "explanation": "Vulnerable a Lucha, Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2307 (normal) o 2884 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Sombra Dialga en Incursiones Oscuras"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
-      ],
-      "published_at": "2026-12-02T00:23:46Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
-    },
-    {
       "id": "pogo:5-and-formes-in-landorus-therian-thundurus-tornadus",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -11089,7 +10018,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T04:37:01Z"
+      "last_updated_at": "2026-12-02T05:23:15Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12155,7 +11084,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T04:37:01Z"
+      "last_updated_at": "2026-12-02T05:23:15Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14035,7 +12964,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T04:37:01Z"
+      "last_updated_at": "2026-12-02T05:23:15Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16432,6 +15361,939 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-30T00:23:41Z"
     },
     {
+      "id": "pogo:and-attack-defense-deoxys-formes-in-normal-speed",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas",
+      "title_original": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+      "summary": "Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque) y Deoxys (Velocidad) estarán en incursiones de cinco estrellas desde el 25 de noviembre de 2026 hasta el 1 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Deoxys (formas normal, de defensa, de ataque y de velocidad) de 6:00 p.m. a 7:00 p.m. hora local el 25 de noviembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "✨ Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "⚔️ Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+      "highlights": [
+        "Pokémon destacados: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
+        "Variocolor disponibles: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
+        "Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
+        "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-01",
+      "date_range_label": "25 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Deoxys (Defense): PC 100%: 1299 (Nv.20) • 1624 (Nv.25) | Deoxys (Attack): PC 100%: 1474 (Nv.20) • 1842 (Nv.25)",
+      "search_filter": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
+      "guide_url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Deoxys (Defense)",
+          "subtitle": "PC 100%: 1299 (Nv.20) • 1624 (Nv.25)",
+          "primary_type": "psychic",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Psíquico",
+            "PC 100% Nv.20: 1299",
+            "PC 100% Clima Nv.25: 1624",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Siniestro (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "5. Darkrai Oscuro (Snarl + Foul Play)",
+            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
+          ],
+          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1299 (normal) o 1624 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Deoxys (Attack)",
+          "subtitle": "PC 100%: 1474 (Nv.20) • 1842 (Nv.25)",
+          "primary_type": "psychic",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Psíquico",
+            "PC 100% Nv.20: 1474",
+            "PC 100% Clima Nv.25: 1842",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Siniestro (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "5. Darkrai Oscuro (Snarl + Foul Play)",
+            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
+          ],
+          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1474 (normal) o 1842 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+      ],
+      "published_at": "2026-11-25T00:24:58Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-25T00:24:58Z"
+    },
+    {
+      "id": "pogo:deoxys-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas",
+      "title_original": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
+      "summary": "Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque) y Deoxys (Velocidad) estarán en incursiones de cinco estrellas desde el 25 de noviembre de 2026 hasta el 1 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Deoxys (formas normal, de defensa, de ataque y de velocidad) de 6:00 p.m. a 7:00 p. m. hora local el 25 de noviembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "✨ Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "⚔️ Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad) | Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+      "highlights": [
+        "Pokémon destacados: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "Variocolor disponibles: Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque), Deoxys (Velocidad)",
+        "Jefes: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-01",
+      "date_range_label": "25 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Deoxys (PC 100%: 1806 (Nv.20) • 2257 (Nv.25))",
+      "search_filter": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
+      "guide_url": "https://leekduck.com/events/raidhour20261125/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Deoxys (Defense)",
+          "subtitle": "PC 100%: 1299 (Nv.20) • 1624 (Nv.25)",
+          "primary_type": "psychic",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Psíquico",
+            "PC 100% Nv.20: 1299",
+            "PC 100% Clima Nv.25: 1624",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Siniestro (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "5. Darkrai Oscuro (Snarl + Foul Play)",
+            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
+          ],
+          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1299 (normal) o 1624 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Deoxys (Attack)",
+          "subtitle": "PC 100%: 1474 (Nv.20) • 1842 (Nv.25)",
+          "primary_type": "psychic",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Psíquico",
+            "PC 100% Nv.20: 1474",
+            "PC 100% Clima Nv.25: 1842",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Siniestro (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "2. Kyurem (Black) (Shadow Claw + Freeze Shock)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "5. Darkrai Oscuro (Snarl + Foul Play)",
+            "6. Escavalier Oscuro (Bug Bite + Megahorn)"
+          ],
+          "explanation": "Vulnerable a Bicho, Fantasma, Siniestro. Lidera tu equipo con Necrozma Alas del Alba y verifica el 100% IV al capturar: 1474 (normal) o 1842 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Necrozma,Kyurem,Heracross,Giratina,Darkrai,Escavalier",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633 / 2041",
+            "Darkrai: PC 100% 2136 / 2671",
+            "Mega Beedrill: PC 100% 1054 / 1318",
+            "Mega Houndoom: PC 100% 1505 / 1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Deoxys",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
+          "context_label": "Evento GO: Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261125/",
+        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T18:23:25Z"
+    },
+    {
+      "id": "pogo:go-november-pass",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "GO Pass: November",
+      "title_original": "GO Pass: November",
+      "summary": "¡Consigue Pokémonedas y enfréntate a Groudon en el Pase de GO: noviembre! El Pase de GO y el Pase de GO Deluxe de noviembre estarán disponibles desde el 3 de noviembre de 2026 a las 10:00 hasta el 1 de diciembre de 2026 a las 10:00, hora local.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "requires_battles": false,
+      "activities": [
+        "🎟️ Subir niveles del Pase",
+        "🎯 Tareas diarias"
+      ],
+      "milestones": [
+        "🔥 +1 Caramelo extra al intercambiar",
+        "🔥 Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar",
+        "🔥 Abre hasta 40 regalos al día",
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+      "highlights": [
+        "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-03",
+      "end_date": "2026-12-01",
+      "date_range_label": "03 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/go-pass-november-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: One additional Candy for trading Pokémon; Trainers",
+            "level 31 and above will receive one guaranteed Candy XL when"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "GO Pass: November: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/go-pass-november-2026/",
+          "context_label": "Evento GO: GO Pass: November"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:and-catch-cup-great-league-master-mega",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Liga Combates GO",
+      "title": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
+      "title_original": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
+      "summary": "The Liga Master and Mega Copa Captura: Liga Súper Edition will run from November 24, 2026, at 1:00 p.m. to December 1, 2026, at 1:00 p.m. PT. Trainers will also receive 4× Polvo Estelar from win rewards (this does not include end-of-set rewards). Liga Master All Pokémon are eligible. Mega Copa Captura: Liga Súper Edition Pokémon must be at or below 1,500 CP to enter. Mega-Evolved Pokémon are allowed.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": true,
+      "activities": [
+        "🏆 Combates PvP (Liga GO)"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-01",
+      "date_range_label": "24 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Liga Súper (1500 PC): #1 Actual: Melmetal • Score 93.9 (PvPoke) | Liga Master (Sin límite): #1 Actual: Palkia (Origin) • Score 98.3 (PvPoke)",
+      "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant",
+      "guide_url": "https://leekduck.com/events/gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (93.9) [4/10/14]",
+            "#2 Altaria (92.8) [4/12/13]",
+            "#3 Ninetales Oscuro (92.6) [4/15/14]",
+            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
+            "#5 Cramorant (91.6) [5/15/13]",
+            "#6 Tinkaton (91.6) [4/15/14]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
+            "#2 Dragon Breath • Moonblast • Flamethrower",
+            "#3 Ember • Weather Ball (Fire) • Energy Ball",
+            "#4 Shadow Claw • Shadow Sneak • Play Rough",
+            "#5 Peck • Surf • Fly",
+            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Liga Master y Mega Copa Captura: Edición Liga Súper | Senderos Crepusculares"
+        },
+        {
+          "title": "Liga Master (Sin límite)",
+          "subtitle": "#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke)",
+          "primary_type": "water",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Palkia (Origin) (98.0)",
+            "#2 Zacian (Crowned Sword) (97.2)",
+            "#3 Kyurem (White) (93.8)",
+            "#4 Metagross (93.8)",
+            "#5 Kyogre (93.7)",
+            "#6 Dialga (Origin) (93.2)"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Dragon Breath • Aqua Tail • Spacial Rend",
+            "#2 Metal Claw • Close Combat • Behemoth Blade",
+            "#3 Dragon Breath • Fusion Flare • Ice Burn",
+            "#4 Shadow Claw • Meteor Mash • Earthquake",
+            "#5 Waterfall • Avalanche • Origin Pulse",
+            "Frenos al #1: Dialga (Origin), Xerneas, Lunala"
+          ],
+          "explanation": "Liga Master (Sin límite) liderada por Palkia (Origin) (Dragon Breath + Aqua Tail + Spacial Rend); vigila counters como Dialga (Origin), Xerneas, Lunala.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Palkia,Zacian,Kyurem,Metagross,Kyogre,Dialga",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/10000/overall/",
+          "context_label": "Evento GO: Liga Master y Mega Copa Captura: Edición Liga Súper | Senderos Crepusculares"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition/"
+      ],
+      "published_at": "2026-11-24T00:23:32Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-24T00:23:32Z"
+    },
+    {
+      "id": "pogo:in-mega-metagross-raids",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Metagross in Mega Raids",
+      "title_original": "Mega Metagross in Mega Raids",
+      "summary": "MegaMetagross estará en Megaincursiones desde el 25 de noviembre de 2026 a las 6:00 hasta el 1 de diciembre de 2026 a las 22:00, hora local. Los jefes de incursión cambian a las 6:00 h, hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
+        "✨ Variocolor disponibles: Metagross, Mega Metagross",
+        "⚔️ Jefes: Mega Metagross"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
+      "highlights": [
+        "Pokémon destacados: Mega Metagross",
+        "Variocolor disponibles: Metagross, Mega Metagross",
+        "Jefes: Mega Metagross"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-01",
+      "date_range_label": "25 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Mega Metagross: PC 100%: 2166 (Nv.20) • 2708 (Nv.25)",
+      "search_filter": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
+      "guide_url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Metagross",
+          "subtitle": "PC 100%: 2166 (Nv.20) • 2708 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Psíquico",
+            "PC 100% Nv.20: 2166",
+            "PC 100% Clima Nv.25: 2708",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Fantasma (×1.6)",
+            "• Fuego (×1.6)",
+            "• Siniestro (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "5. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "6. Ho-Oh Oscuro (Incinerate + Sacred Fire)"
+          ],
+          "explanation": "Vulnerable a Fantasma, Fuego, Siniestro. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2166 (normal) o 2708 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: MegaMetagross en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+      ],
+      "published_at": "2026-11-25T00:24:58Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-25T00:24:58Z"
+    },
+    {
+      "id": "pogo:mega-metagross-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "MegaMetagross en Megaincursiones",
+      "title_original": "Mega Metagross in Mega Raids",
+      "summary": "Mega Metagross será en Megaincursiones desde el 25 de noviembre de 2026 a las 6 a.m. hasta el 1 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
+        "✨ Variocolor disponibles: Metagross, Mega Metagross",
+        "⚔️ Jefes: Mega Metagross"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Metagross | Variocolor disponibles: Metagross, Mega Metagross",
+      "highlights": [
+        "Pokémon destacados: Mega Metagross",
+        "Variocolor disponibles: Metagross, Mega Metagross",
+        "Jefes: Mega Metagross"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-01",
+      "date_range_label": "25 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Mega Metagross (PC 100%: 2166 (Nv.20) • 2708 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
+      "guide_url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Metagross",
+          "subtitle": "PC 100%: 2166 (Nv.20) • 2708 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Psíquico",
+            "PC 100% Nv.20: 2166",
+            "PC 100% Clima Nv.25: 2708",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Fantasma (×1.6)",
+            "• Fuego (×1.6)",
+            "• Siniestro (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "5. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "6. Ho-Oh Oscuro (Incinerate + Sacred Fire)"
+          ],
+          "explanation": "Vulnerable a Fantasma, Fuego, Siniestro. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2166 (normal) o 2708 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Reshiram,Necrozma,Mamoswine,Ursaluna,Ho-Oh",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: MegaMetagross en Megaincursiones"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633 / 2041",
+            "Darkrai: PC 100% 2136 / 2671",
+            "Mega Beedrill: PC 100% 1054 / 1318",
+            "Mega Houndoom: PC 100% 1505 / 1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Metagross",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
+          "context_label": "Evento GO: MegaMetagross en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T15:23:15Z"
+    },
+    {
+      "id": "pogo:forme-in-incarnate-raids-shadow-tornadus",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+      "title_original": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+      "summary": "Shadow Tornadus (Forma Avatar) will appear in five-star Incursiones Oscuras every weekend from November 16, 2026 to December 1, 2026.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Tornadus (Incarnate)",
+        "⚔️ Jefes: Tornadus (Incarnate)"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Tornadus (Incarnate)",
+      "highlights": [
+        "Pokémon destacados: Tornadus (Incarnate)",
+        "Jefes: Tornadus (Incarnate)"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-16",
+      "end_date": "2026-12-01",
+      "date_range_label": "16 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Tornadus (Incarnate) • Raid Nivel 5: PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible",
+      "search_filter": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
+      "guide_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Tornadus (Incarnate) • Raid Nivel 5",
+          "subtitle": "PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible",
+          "primary_type": "flying",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Volador",
+            "PC 100% Nv.20: 1911",
+            "PC 100% Clima Nv.25: 2389",
+            "Clima: Viento",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Hielo (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "2. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "3. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
+            "4. Gigalith Oscuro (Smack Down + Meteor Beam)",
+            "5. Glimmora (Rock Throw + Meteor Beam)",
+            "6. Aggron Oscuro (Smack Down + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Hielo, Roca. Lidera tu equipo con Kyurem (Black) y verifica el 100% IV al capturar: 1911 (normal) o 2389 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Shadow Tornadus (Incarnate Forme) in Shadow Raids"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633 / 2041",
+            "Darkrai: PC 100% 2136 / 2671",
+            "Mega Banette: PC 100% 1313 / 1642",
+            "Shadow Tornadus (Incarnate): PC 100% 1911 / 2389"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Tornadus",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
+          "context_label": "Evento GO: Shadow Tornadus (Incarnate Forme) in Shadow Raids"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:incarnate-raid-shadow-tornadus",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Tornado Sombrío (Forma Avatar) en Incursiones Oscuras",
+      "title_original": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+      "summary": "Shadow Tornadus (Forma Avatar) aparecerá en Incursiones Oscuras de cinco estrellas todos los fines de semana desde el 16 de noviembre de 2026 hasta el 1 de diciembre de 2026.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Tornadus (Encarnado)",
+        "⚔️ Jefes: Tornadus (Incarnate)"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Tornadus (Encarnado)",
+      "highlights": [
+        "Pokémon destacados: Tornadus (Encarnado)",
+        "Jefes: Tornadus (Incarnate)"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-16",
+      "end_date": "2026-12-01",
+      "date_range_label": "16 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Tornadus (Incarnate) • Raid Nivel 5 (PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
+      "guide_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Tornadus (Incarnate) • Raid Nivel 5",
+          "subtitle": "PC 100%: 1911 (Nv.20) • 2389 (Nv.25) • Variocolor disponible",
+          "primary_type": "flying",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Volador",
+            "PC 100% Nv.20: 1911",
+            "PC 100% Clima Nv.25: 2389",
+            "Clima: Viento",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Hielo (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "2. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "3. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
+            "4. Gigalith Oscuro (Smack Down + Meteor Beam)",
+            "5. Glimmora (Rock Throw + Meteor Beam)",
+            "6. Aggron Oscuro (Smack Down + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Hielo, Roca. Lidera tu equipo con Kyurem (Black) y verifica el 100% IV al capturar: 1911 (normal) o 2389 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Tornado Sombrío (Forma Avatar) en Incursiones Oscuras"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633 / 2041",
+            "Darkrai: PC 100% 2136 / 2671",
+            "Mega Beedrill: PC 100% 1054 / 1318",
+            "Mega Houndoom: PC 100% 1505 / 1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Tornadus",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
+          "context_label": "Evento GO: Tornado Sombrío (Forma Avatar) en Incursiones Oscuras"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:trails-twilight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Twilight Trails",
+      "title_original": "Twilight Trails",
+      "summary": "¡Te damos la bienvenida a Pokémon GO: Senderos Crepusculares! En Pokémon GO, las Temporadas son periodos de tiempo que incluyen nuevos eventos, Pokémon debutantes y sorpresas, todos ellos relacionados con una temática determinada. A medida que cambian las Temporadas, es posible que veas diferentes Pokémon aparecer en tu zona y eclosionar de Huevos. ¡Asegúrate de explorar durante cada Temporada del juego para capturar y entrenar tantos Pokémon diferentes como puedas!",
+      "action_guide": "De qué trata: ¡Te damos la bienvenida a Pokémon GO: Senderos Crepusculares! En Pokémon GO, las Temporadas son periodos de tiempo que incluyen nuevos eventos, Pokémon debutantes y sorpresas, todos ellos relacionados con una temática... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Un Caramelo XL garantizado al intercambiar Pokémon para Entrenadores de nivel 31 o superior",
+        "🔥 +1 Caramelo extra al intercambiar",
+        "🔥 Aumento de los límites para abrir Regalos, recibir Regalos de Poképaradas y Discos Fotográficos de Gimnasios, y almacenar Regalos",
+        "🔥 El doble de duración del Incienso de Aventura Diario"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Un Caramelo XL garantizado al intercambiar Pokémon para Entrenadores de nivel 31 o superior; +1 Caramelo extra al intercambiar; Aumento de los límites para abrir Regalos, recibir Regalos de Poképaradas y Discos Fotográficos de Gimnasios, y almacenar Regalos; El doble de duración del Incienso de Aventura Diario",
+      "highlights": [
+        "Bonificaciones: Un Caramelo XL garantizado al intercambiar Pokémon para Entrenadores de nivel 31 o superior; +1 Caramelo extra al intercambiar; Aumento de los límites para abrir Regalos, recibir Regalos de Poképaradas y Discos Fotográficos de Gimnasios, y almacenar Regalos; El doble de duración del Incienso de Aventura Diario"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-09-08",
+      "end_date": "2026-12-01",
+      "date_range_label": "08 sep 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/season-24-twilight-trails/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: One guaranteed Candy XL when trading Pokémon for",
+            "Trainers level 31 and above; One additional Candy for trading"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Abre y envía regalos hasta el tope diario del Pase",
+            "Usa Incienso Aventura Diaria en movimiento para doble duración"
+          ],
+          "explanation": "Twilight Trails: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/season-24-twilight-trails/",
+          "context_label": "Evento GO: Twilight Trails"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/season-24-twilight-trails/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
       "id": "tcgp:dual-emblem-fusion",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -17489,6 +17351,144 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:capturen-con-duolingo-go-idioma-nuevo-pokemon-un",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
+      "title_original": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
+      "summary": "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores de todo el mundo a través de la diversión de descubrir Pokémon y aprender idiomas! Para conmemorar esta colaboración, tanto los Entrenadores de Pokémon GO como los usuarios de Duolingo están invitados a participar actividades especiales en ambas aplicaciones.",
+      "action_guide": "Qué tienes que hacer: abre la app Duolingo y completa al menos 1 lección al día durante 7 días seguidos. Al cumplir la racha recibirás un código promocional para desbloquear esta Investigación Temporal y Pokémon temáticos en Pokémon GO.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-17",
+      "end_date": null,
+      "date_range_label": "17 nov 2026 -> 17 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores",
+            "de todo el mundo a través de la diversión de descubrir Pokémon",
+            "y aprender idiomas! Para conmemorar esta colaboración, tanto"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
+          "context_label": "Noticia GO: ¡Capturen un nuevo idioma con Pokémon GO y Duolingo!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/duolingo-2026"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:capturen-duolingo-go-idioma-nuevo-un",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
+      "title_original": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!",
+      "summary": "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores de todo el mundo a través de la diversión de descubrir Pokémon y aprender idiomas! Para conmemorar esta colaboración, tanto los Entrenadores de Pokémon GO como los usuarios de Duolingo están invitados a participar actividades especiales en ambas aplicaciones.",
+      "action_guide": "Qué tienes que hacer: abre la app Duolingo y completa al menos 1 lección al día durante 7 días seguidos. Al cumplir la racha recibirás un código promocional para desbloquear esta Investigación Temporal y Pokémon temáticos en Pokémon GO.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-17",
+      "end_date": null,
+      "date_range_label": "17 nov 2026 -> 17 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¡Pokémon GO y Duolingo unen fuerzas para reunir a Entrenadores",
+            "de todo el mundo a través de la diversión de descubrir Pokémon",
+            "y aprender idiomas! Para conmemorar esta colaboración, tanto"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Capturen un nuevo idioma con Pokémon GO y Duolingo!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/duolingo-2026",
+          "context_label": "Noticia GO: ¡Capturen un nuevo idioma con Pokémon GO y Duolingo!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/duolingo-2026"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
       "id": "pogo:articulos-avatar-de-el-go-llegan-para-pokemon",
