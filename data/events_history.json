@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01 19:23 COT",
+  "generated_at": "2026-12-01 20:23 COT",
   "stats": {
     "total": 203,
     "pogo": 189,
@@ -5542,7 +5542,7 @@
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
+      "last_updated_at": "2026-12-02T01:23:27Z"
     },
     {
       "id": "pogo:hour-raid-unannounced",
@@ -8218,7 +8218,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
+      "last_updated_at": "2026-12-02T01:23:27Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -9650,7 +9650,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
+      "last_updated_at": "2026-12-02T01:23:27Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -11088,7 +11088,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
+      "last_updated_at": "2026-12-02T01:23:27Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -12154,7 +12154,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
+      "last_updated_at": "2026-12-02T01:23:27Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -14034,7 +14034,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T00:23:46Z"
+      "last_updated_at": "2026-12-02T01:23:27Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
