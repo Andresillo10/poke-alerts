@@ -1,14 +1,14 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-03 05:23 COT",
+  "generated_at": "2026-12-03 06:23 COT",
   "stats": {
-    "total": 206,
-    "pogo": 191,
+    "total": 208,
+    "pogo": 193,
     "tcgp": 15,
     "codes_active": 4,
     "active": 51,
-    "upcoming": 101,
+    "upcoming": 103,
     "ended": 54
   },
   "events": [
@@ -861,7 +861,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-03T05:10:11Z",
+      "decks_checked_at": "2026-12-03T11:23:28Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -921,7 +921,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-03T05:10:11Z",
+      "decks_checked_at": "2026-12-03T11:23:28Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1797,7 +1797,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-03T05:10:11Z",
+      "decks_checked_at": "2026-12-03T11:23:28Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -6831,7 +6831,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T10:23:18Z"
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8274,7 +8274,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T10:23:18Z"
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9542,7 +9542,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T10:23:18Z"
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10608,7 +10608,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T10:23:18Z"
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -11677,9 +11677,9 @@ window.POKE_ALERTS_DB = {
       "highlights": [],
       "promo_code": null,
       "redeem_url": null,
-      "start_date": "2027-02-18",
+      "start_date": "2027-02-19",
       "end_date": "2027-02-21",
-      "date_range_label": "18 feb 2027 -> 21 feb 2027",
+      "date_range_label": "19 feb 2027 -> 21 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -11722,7 +11722,79 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
+      "last_updated_at": "2026-12-03T11:23:42Z"
+    },
+    {
+      "id": "pogo:2027-alola-go-kaohsiung-night-tour-ultra",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Tour Ultra Noche en Pokémon GO: Alola - Kaohsiung 2027",
+      "title_original": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "summary": "¡Vuelve el evento nocturno del Pokémon GO Tour! Ultra Night es un evento nocturno con entrada que se lleva a cabo después del recorrido diurno Pokémon GO: experiencia Alola – Kaohsiung, con jugabilidad especial, entretenimiento y oportunidades para tomar fotografías. Fechas: 19 al 21 de febrero de 2027 Ubicación: Love River Bay y Pier-2 Art Center, Kaohsiung, Taiwán Hora: 5:00 p.m. – 19:00 h.",
+      "action_guide": "De qué trata: ¡Vuelve el evento nocturno del Pokémon GO Tour! Ultra Night es un evento nocturno con entrada que se lleva a cabo después del recorrido diurno Pokémon GO: experiencia Alola – Kaohsiung, con jugabilidad especial,... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 5000 XP adicionales por incursiones completadas",
+        "🔥 2× Caramelos por atrapar Pokémon"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 5000 XP adicionales por incursiones completadas; 2× Caramelos por atrapar Pokémon",
+      "highlights": [
+        "Bonificaciones: 5000 XP adicionales por incursiones completadas; 2× Caramelos por atrapar Pokémon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-21",
+      "date_range_label": "19 feb 2027 -> 21 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Additional 5,000 XP from completed raids; 2× Candy",
+            "for catching Pokémon"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Tour Ultra Noche en Pokémon GO: Alola - Kaohsiung 2027: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+          "context_label": "Evento GO: Tour Ultra Noche en Pokémon GO: Alola - Kaohsiung 2027"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+      ],
+      "published_at": "2026-12-03T11:23:42Z",
+      "first_seen_at": "2026-12-03T11:23:42Z",
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-tour",
@@ -11863,6 +11935,78 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:2027-alola-angeles-go-night-tour-ultra",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Tour Ultra Night en Pokémon GO: Alola - Los Ángeles 2027",
+      "title_original": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+      "summary": "¡Vuelve el evento nocturno del Pokémon GO Tour! Ultra Night es un evento nocturno con entrada que se lleva a cabo después del Pokémon GO Tour diurno: experiencia Alola – Los Ángeles, con jugabilidad especial, entretenimiento y oportunidades para tomar fotografías. Fechas: 19 al 21 de febrero de 2027 Ubicación: Estadio Rose Bowl y campo de golf Brookside, Los Ángeles, California Hora: 6:00 p.m. – 8:00 p.m.",
+      "action_guide": "De qué trata: ¡Vuelve el evento nocturno del Pokémon GO Tour! Ultra Night es un evento nocturno con entrada que se lleva a cabo después del Pokémon GO Tour diurno: experiencia Alola – Los Ángeles, con jugabilidad especial, entretenimiento y... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 5000 XP adicionales por incursiones completadas",
+        "🔥 2× Caramelos por atrapar Pokémon"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 5000 XP adicionales por incursiones completadas; 2× Caramelos por atrapar Pokémon",
+      "highlights": [
+        "Bonificaciones: 5000 XP adicionales por incursiones completadas; 2× Caramelos por atrapar Pokémon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-22",
+      "date_range_label": "20 feb 2027 -> 22 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Additional 5,000 XP from completed raids; 2× Candy",
+            "for catching Pokémon"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Tour Ultra Night en Pokémon GO: Alola - Los Ángeles 2027: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+          "context_label": "Evento GO: Tour Ultra Night en Pokémon GO: Alola - Los Ángeles 2027"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+      ],
+      "published_at": "2026-12-03T11:23:42Z",
+      "first_seen_at": "2026-12-03T11:23:42Z",
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:catch-cup-edition-great-league-master-mega",
@@ -12620,7 +12764,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T10:23:18Z"
+      "last_updated_at": "2026-12-03T11:23:42Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
