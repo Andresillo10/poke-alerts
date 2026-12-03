@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-02T18:23:30Z",
-  "last_commit_heartbeat_utc": "2026-12-02T18:23:30Z",
+  "last_run_utc": "2026-12-03T00:23:34Z",
+  "last_commit_heartbeat_utc": "2026-12-03T00:23:34Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -96,7 +96,7 @@
     "pogolive:/es_MX/news/go-battle-league-daydream-destinations": "2026-11-24T14:23:19Z",
     "pogolive:/es_MX/news/monthly-content-update-dec2026": "2026-11-24T18:23:43Z",
     "scrapedduck:raidhour20261202": "2026-12-02T00:23:47Z",
-    "scrapedduck:pokemonspotlighthour2026-12-03": "2026-11-24T21:25:16Z",
+    "scrapedduck:pokemonspotlighthour2026-12-03": "2026-12-03T00:23:34Z",
     "scrapedduck:tropical-paradise-2026": "2026-12-01T00:24:07Z",
     "scrapedduck:max-mondays-2026-12-07": "2026-11-24T21:25:16Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1": "2026-12-01T00:24:07Z",
@@ -246,7 +246,7 @@
     "pogo:liga-de-combates-go-novedades-sobre-destinos-de": "2026-11-24T14:23:19Z",
     "pogo:actualizacion-de-contenido-de-diciembre-de-2026": "2026-11-24T18:23:43Z",
     "pogo:regidrago-raid-hour": "2026-12-02T00:23:47Z",
-    "pogo:wimpod-spotlight-hour": "2026-11-24T21:25:16Z",
+    "pogo:wimpod-spotlight-hour": "2026-12-03T00:23:34Z",
     "pogo:tropical-paradise": "2026-12-01T00:24:07Z",
     "pogo:dynamax-deino-during-max-monday": "2026-11-24T21:25:16Z",
     "pogo:great-league-mega-edition-ultra-league-mega-edition": "2026-11-24T21:25:16Z",
@@ -360,7 +360,9 @@
     "scrapedduck:mega-slowbro-in-mega-raids-december-2026": "2026-12-02T00:23:47Z",
     "pogo:mega-slowbro-mega-raids": "2026-12-02T00:23:47Z",
     "scrapedduck:shadow-dialga-in-shadow-raids-december-2026": "2026-12-02T00:23:47Z",
-    "pogo:shadow-dialga-shadow-raids": "2026-12-02T00:23:47Z"
+    "pogo:shadow-dialga-shadow-raids": "2026-12-02T00:23:47Z",
+    "scrapedduck:pokemonspotlighthour2026-12-03": "2026-12-03T00:23:34Z",
+    "pogo:wimpod-spotlight-hour": "2026-12-03T00:23:34Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -379,7 +381,8 @@
     "pogo:raid-regidrago:2026-12-02": "2026-12-02T00:23:47Z",
     "pogo:mega-raid-slowbro:2026-12-02": "2026-12-02T00:23:47Z",
     "pogo:dialga-raid-shadow:2026-12-02": "2026-12-02T00:23:47Z",
-    "pogo:descubran-encuentros-festivos-fiestas-go-invernales:nodate": "2026-12-02T18:23:30Z"
+    "pogo:descubran-encuentros-festivos-fiestas-go-invernales:nodate": "2026-12-02T18:23:30Z",
+    "pogo:spotlight-wimpod:2026-12-03": "2026-12-03T00:23:34Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

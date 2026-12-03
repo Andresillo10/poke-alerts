@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02 18:23 COT",
+  "generated_at": "2026-12-02 19:23 COT",
   "stats": {
     "total": 205,
     "pogo": 190,
@@ -1334,7 +1334,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T18:23:23Z",
+      "decks_checked_at": "2026-12-03T00:23:26Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -4443,39 +4443,15 @@
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "Golisopod #70 Ultra 2500 (87.3) • IV 5/13/15",
+            "Golisopod #84 Ultra 2500 (87.0) • IV 5/13/15",
             "  -> Fury Cutter / X-Scissor / Aqua Jet",
             "PvE Raids (Bicho): Fury Cutter + Razor Shell"
           ],
-          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #70 en Ultra 2500.",
+          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #84 en Ultra 2500.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Wimpod&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
-          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: 2× Transfer Candy",
-            "Featured Pokémon: Wimpod",
-            "Shinies available: Wimpod"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Wimpod Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Wimpod&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
           "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
         }
       ],
@@ -4488,9 +4464,9 @@
       "urls": [
         "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-03T00:23:34Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:gigantamax-inteleon-max",
@@ -7430,7 +7406,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T23:23:24Z"
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8873,7 +8849,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T23:23:24Z"
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10141,7 +10117,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T23:23:24Z"
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11207,7 +11183,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T23:23:24Z"
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13087,7 +13063,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-02T23:23:24Z"
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
