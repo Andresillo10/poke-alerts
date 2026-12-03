@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02 23:23 COT",
+  "generated_at": "2026-12-03 00:10 COT",
   "stats": {
     "total": 205,
     "pogo": 190,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 54,
-    "upcoming": 102,
-    "ended": 49
+    "active": 51,
+    "upcoming": 100,
+    "ended": 54
   },
   "events": [
     {
@@ -192,356 +192,72 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
-      "id": "tcgp:battles-dual-fusion-limited",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combate TCG Pocket",
-      "title": "Fusión Dual Partidas limitadas",
-      "title_original": "Dual Fusion Limited Battles",
-      "summary": "This event is the first Partida limitada event. It provides Misiones diarias to get sobres de cartas promo, as well as a variety of cosmetic items. It is themed around Mega Mewtwo Y ex. You can only use cards from Fusión Dual, and a handful of Cartas Promo, in this event",
-      "action_guide": "SÍ toca hacer combates (con restricción). Entra a Partidas ➔ Versus ➔ Encuentro de evento usando solo cartas de Fusión Dual (C1) y Promo-C Vol. 1: toca ganar 9 batallas para llevarte todos los premios, además de iniciar sesión, abrir sobres con energía, hacer Elecciones Mágicas. Abajo te propongo 3 mazos con sinergia listos para importar por QR.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Combates Versus (regla limitada)",
-        "📦 Abrir sobres",
-        "✨ Elección Mágica",
-        "📅 Iniciar sesión"
-      ],
-      "milestones": [
-        "Gana 1 batalla → 1× Mega Mewtwo X (Moneda)",
-        "Gana 3 batallas → 1× Sobre Promo Serie C vol. 1",
-        "Gana 5 batallas → 1× Mega Mewtwo X (Fundas)",
-        "Gana 9 batallas → 1× Mega Mewtwo X (Tapete)",
-        "Inicia sesión → Cupón de evento",
-        "Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1",
-        "Abre 2 sobres con energía → Cupón de evento",
-        "Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1",
-        "Participa en 2 batallas → Cupón de evento",
-        "Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1",
-        "Haz 2 Elecciones Mágicas → Cupón de evento",
-        "Completa 2 misiones → 2× Reloj de Arena Mágico",
-        "Completa 3 misiones → 3× Reloj de Arena de Sobres",
-        "Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
-        "🃏 Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog"
-      ],
-      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "Fusión Dual Dual Fusion C1 Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
-      "rewards": "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1) | Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog",
-      "highlights": [
-        "Misiones: Inicia sesión | Abre 1 sobre con energía → Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía",
-        "Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay",
-        "Misiones: Gana 1 partida(s) → 1 | Gana 3 partida(s) → 1× Sobre Promo | Gana 5 partida(s) → 1 | Gana 9 partida(s) → 1",
-        "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
-        "Misiones: Gana 1 batalla → 1× Moneda del evento | Gana 3 batallas → 1× Sobre Promo | Gana 5 batallas → 1× Fundas del evento | Gana 9 batallas → 1× Tapete del evento",
-        "Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-02",
-      "date_range_label": "18 nov 2026 -> 02 dic 2026",
-      "status": "activo",
-      "tactical_summary": "3 mazos QR: Raboot Lopunny, Paldean Clodsire, Umbreon Pidgeot",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [
-        {
-          "title": "Opción 1: Raboot Lopunny",
-          "mission_tag": "Meta Evento (C1)",
-          "energy_label": "Psíquico",
-          "strategy": "Combo Rabbit Jumping en energía Psíquico: Raboot en banca suma +3 monedas por copia para disparar el daño de Azumarill y Lopunny.",
-          "cards": [
-            "2× Azumarill",
-            "2× Buneary",
-            "2× Lopunny",
-            "2× Marill",
-            "2× Raboot",
-            "2× Scorbunny",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "2× Serena's Choice",
-            "2× X Speed"
-          ],
-          "qr_payload": "CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ%3D%3D",
-          "champion_url": "",
-          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
-          "badge": "META EVENTO PTCGPOCKET"
-        },
-        {
-          "title": "Opción 2: Paldean Clodsire",
-          "mission_tag": "Meta Evento (C1)",
-          "energy_label": "Lucha",
-          "strategy": "Aceleración con Rika en energía Lucha: carga 2 energías Lucha directo a Paldean Clodsire (130 daño) o Whiscash para atacar rápido.",
-          "cards": [
-            "2× Paldean Clodsire",
-            "2× Paldean Wooper",
-            "1× Barboach",
-            "1× Whiscash",
-            "2× Poké Ball",
-            "2× Potion",
-            "2× Professor's Research",
-            "2× Rika",
-            "2× Serena's Choice",
-            "2× X Speed",
-            "1× Eviolite",
-            "1× Sweet Honey"
-          ],
-          "qr_payload": "Dpic/JidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV+QAV+QAV+4AV+4AWAwAWBYBBg==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=Dpic%2FJidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV%2BQAV%2BQAV%2B4AV%2B4AWAwAWBYBBg%3D%3D",
-          "champion_url": "",
-          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
-          "badge": "META EVENTO PTCGPOCKET"
-        },
-        {
-          "title": "Opción 3: Umbreon Pidgeot",
-          "mission_tag": "Meta Evento (C1)",
-          "energy_label": "Oscuridad",
-          "strategy": "Control en energía Oscuridad: Pidgeot habilita Blue's Provocation para arrastrar amenazas de la banca rival junto a Umbreon.",
-          "cards": [
-            "2× Eevee",
-            "2× Pidgeot",
-            "2× Pidgeotto",
-            "2× Pidgey",
-            "2× Umbreon",
-            "2× Blue's Provocation",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "2× Serena's Choice",
-            "2× X Speed"
-          ],
-          "qr_payload": "CpidQpidQpidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAoAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoAWTgAWTgBBw==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidQpidQpidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAoAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoAWTgAWTgBBw%3D%3D",
-          "champion_url": "",
-          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
-          "badge": "META EVENTO PTCGPOCKET"
-        }
-      ],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-11-25T13:23:23Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii TCGP",
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://www.serebii.net/tcgpocket/events/dualfusionlimitedbattles.shtml",
-        "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/"
-      ],
-      "published_at": "2026-11-19T01:23:52Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T22:23:29Z"
-    },
-    {
-      "id": "tcgp:dual-fusion-limited",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combate TCG Pocket",
-      "title": "Fusión Dual Partidas limitadas",
-      "title_original": "Dual Fusion Limited Battles",
-      "summary": "Este evento es el primer evento Partida limitada. Proporciona Misiones diarias para obtener sobres de cartas promo, así como una variedad de artículos cosméticos. Tiene como tema Mega Mewtwo y ex. En este caso, solo puedes usar tarjetas de Fusión Dual y un puñado de Cartas Promo.",
-      "action_guide": "SÍ toca hacer combates (con restricción). Entra a Partidas ➔ Versus ➔ Encuentro de evento usando solo cartas de Fusión Dual (C1) y Promo-C Vol. 1: toca ganar 9 batallas para llevarte todos los premios, además de iniciar sesión, abrir sobres con energía, hacer Elecciones Mágicas. Abajo te propongo 3 mazos con sinergia listos para importar por QR.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Combates Versus (regla limitada)",
-        "📦 Abrir sobres",
-        "✨ Elección Mágica",
-        "📅 Iniciar sesión"
-      ],
-      "milestones": [
-        "Gana 1 batalla → 1× Mega Mewtwo X (Moneda)",
-        "Gana 3 batallas → 1× Sobre Promo Serie C vol. 1",
-        "Gana 5 batallas → 1× Mega Mewtwo X (Fundas)",
-        "Gana 9 batallas → 1× Mega Mewtwo X (Tapete)",
-        "Inicia sesión → Cupón de evento",
-        "Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1",
-        "Abre 2 sobres con energía → Cupón de evento",
-        "Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1",
-        "Participa en 2 batallas → Cupón de evento",
-        "Elección Mágica 1 vez → 1× Sobre Promo Serie C vol. 1",
-        "Elección Mágica 2 veces → Cupón de evento",
-        "Completa 2 Misiones → 2× Reloj de Arena Mágico",
-        "Completa 3 Misiones → 3× Reloj de Arena de Sobres",
-        "Completa 4 Misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
-        "Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1",
-        "Haz 2 Elecciones Mágicas → Cupón de evento"
-      ],
-      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "Fusión Dual Dual Fusion C1 Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
-      "rewards": "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1) | Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog",
-      "highlights": [
-        "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Elección Mágica 1 vez → 1× Sobre Promo Serie C vol. 1 | Elección Mágica 2 veces → Cupón de evento | Completa 2 Misiones → 2× Reloj de Arena Mágico | Completa 3 Misiones → 3× Reloj de Arena de Sobres | Completa 4 Misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
-        "Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog",
-        "Misiones: Gana 1 batalla → 1× Moneda del evento | Gana 3 batallas → 1× Sobre Promo | Gana 5 batallas → 1× Fundas del evento | Gana 9 batallas → 1× Tapete del evento",
-        "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-02",
-      "date_range_label": "18 nov 2026 -> 02 dic 2026",
-      "status": "activo",
-      "tactical_summary": "3 mazos QR: Raboot Lopunny, Paldean Clodsire, Mew ex Mega Mewtwo ex",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [
-        {
-          "title": "Opción 1: Raboot Lopunny",
-          "mission_tag": "Meta Evento (C1)",
-          "energy_label": "Psíquico",
-          "strategy": "Combo Rabbit Jumping en energía Psíquico: Raboot en banca suma +3 monedas por copia para disparar el daño de Azumarill y Lopunny.",
-          "cards": [
-            "2× Azumarill",
-            "2× Buneary",
-            "2× Lopunny",
-            "2× Marill",
-            "2× Raboot",
-            "2× Scorbunny",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "2× Serena's Choice",
-            "2× X Speed"
-          ],
-          "qr_payload": "CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ%3D%3D",
-          "champion_url": "",
-          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
-          "badge": "META EVENTO PTCGPOCKET"
-        },
-        {
-          "title": "Opción 2: Paldean Clodsire",
-          "mission_tag": "Meta Evento (C1)",
-          "energy_label": "Lucha",
-          "strategy": "Aceleración con Rika en energía Lucha: carga 2 energías Lucha directo a Paldean Clodsire (130 daño) o Whiscash para atacar rápido.",
-          "cards": [
-            "2× Paldean Clodsire",
-            "2× Paldean Wooper",
-            "1× Barboach",
-            "1× Whiscash",
-            "2× Poké Ball",
-            "2× Potion",
-            "2× Professor's Research",
-            "2× Rika",
-            "2× Serena's Choice",
-            "2× X Speed",
-            "1× Eviolite",
-            "1× Sweet Honey"
-          ],
-          "qr_payload": "Dpic/JidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV+QAV+QAV+4AV+4AWAwAWBYBBg==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=Dpic%2FJidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV%2BQAV%2BQAV%2B4AV%2B4AWAwAWBYBBg%3D%3D",
-          "champion_url": "",
-          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
-          "badge": "META EVENTO PTCGPOCKET"
-        },
-        {
-          "title": "Opción 3: Mew ex Mega Mewtwo ex",
-          "mission_tag": "Meta Evento (C1)",
-          "energy_label": "Psíquico",
-          "strategy": "Motor Psíquico en energía Psíquico: Mew ex acelera energías hacia Mega Mewtwo desde el inicio y Abandoned Station aporta +40 de daño y robo.",
-          "cards": [
-            "2× Mega Mewtwo X ex",
-            "2× Mew ex",
-            "1× Mimikyu",
-            "2× Abandoned Station",
-            "2× Eviolite",
-            "2× Poké Ball",
-            "2× Potion",
-            "2× Professor's Research",
-            "2× Serena's Choice",
-            "2× X Speed",
-            "1× Sweet Honey"
-          ],
-          "qr_payload": "D5ic/JidJJidJJidTJidTJiddJiddJiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAUAVzoAVzoAV0QAV0QAV4ABBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=D5ic%2FJidJJidJJidTJidTJiddJiddJiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAUAVzoAVzoAV0QAV0QAV4ABBQ%3D%3D",
-          "champion_url": "",
-          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
-          "badge": "META EVENTO PTCGPOCKET"
-        }
-      ],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T22:23:26Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii TCGP",
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://www.serebii.net/tcgpocket/events/dualfusionlimitedbattles.shtml",
-        "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-11-25T21:23:27Z"
-    },
-    {
-      "id": "pogo:hour-raid-regidrago",
+      "id": "pogo:hour-spotlight-wimpod",
       "game": "pogo",
       "game_label": "Pokémon GO",
       "kind": "event",
       "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Regidrago Hora de Incursiones",
-      "title_original": "Regidrago Raid Hour",
-      "summary": "Un Hora de Incursiones con Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
+      "category": "Hora Destacada",
+      "title": "Wimpod Hora del Pokémon Destacado",
+      "title_original": "Wimpod Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
       "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "⏰ 6:00–7:00 p. m."
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
       ],
-      "milestones": [],
+      "milestones": [
+        "🔥 2× Transferencia de caramelos",
+        "🌿 Pokémon destacados: Wimpod",
+        "✨ Variocolor disponibles: Wimpod",
+        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
+      ],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
+      "highlights": [
+        "Bonificaciones: 2× Transferencia de caramelos",
+        "Pokémon destacados: Wimpod",
+        "Variocolor disponibles: Wimpod"
+      ],
       "promo_code": null,
       "redeem_url": null,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_range_label": "02 dic 2026 -> 02 dic 2026",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_range_label": "03 dic 2026 -> 03 dic 2026",
       "status": "activo",
-      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-      "guide_url": "https://leekduck.com/events/raidhour20261202/",
+      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466)",
+      "search_filter": "+Wimpod&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
       "recommended_decks": [],
       "tactical_cards": [
         {
-          "title": "Regidrago",
-          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
+          "title": "Wimpod → Golisopod",
+          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
+          "primary_type": "bug",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
           "left_rows": [
-            "Tipos: Dragón",
-            "PC 100% Nv.20: 1699",
-            "PC 100% Clima Nv.25: 2124",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Dragón (×1.6)",
-            "• Hada (×1.6)",
-            "• Hielo (×1.6)"
+            "Base: Wimpod (PC 100%)",
+            "• Salvaje máx Nv.30: 430",
+            "• Clima máx Nv.35:  466",
+            "• Misión / Huevo:   215 / 286",
+            "Final: Golisopod",
+            "• PC 100% Nv.40/50: 3162 / 3575"
           ],
-          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
-            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
+            "Golisopod #70 Ultra 2500 (87.3) • IV 5/13/15",
+            "  -> Fury Cutter / X-Scissor / Aqua Jet",
+            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
           ],
-          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Regidrago Hora de Incursiones"
+          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #70 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Wimpod&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
+          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
         }
       ],
       "decks_checked_at": "",
@@ -551,11 +267,93 @@
         "ScrapedDuck JSON"
       ],
       "urls": [
-        "https://leekduck.com/events/raidhour20261202/"
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
       ],
       "published_at": "2026-11-24T21:25:16Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-11-24T21:25:16Z"
+    },
+    {
+      "id": "pogo:spotlight-wimpod",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Wimpod Hora del Pokémon Destacado",
+      "title_original": "Wimpod Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× Transferencia de caramelos",
+        "🌿 Pokémon destacados: Wimpod",
+        "✨ Variocolor disponibles: Wimpod",
+        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
+      "highlights": [
+        "Bonificaciones: 2× Transferencia de caramelos",
+        "Pokémon destacados: Wimpod",
+        "Variocolor disponibles: Wimpod"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_range_label": "03 dic 2026 -> 03 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Wimpod&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Wimpod → Golisopod",
+          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
+          "primary_type": "bug",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Wimpod (PC 100%)",
+            "• Salvaje máx Nv.30: 430",
+            "• Clima máx Nv.35:  466",
+            "• Misión / Huevo:   215 / 286",
+            "Final: Golisopod",
+            "• PC 100% Nv.40/50: 3162 / 3575"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Golisopod #84 Ultra 2500 (87.0) • IV 5/13/15",
+            "  -> Fury Cutter / X-Scissor / Aqua Jet",
+            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
+          ],
+          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #84 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Wimpod&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
+          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
+      ],
+      "published_at": "2026-12-03T00:23:34Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:paradise-tropical",
@@ -1062,7 +860,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T22:23:26Z",
+      "decks_checked_at": "2026-12-03T05:10:11Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1122,7 +920,7 @@
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T22:23:26Z",
+      "decks_checked_at": "2026-12-03T05:10:11Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1998,7 +1796,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T22:23:26Z",
+      "decks_checked_at": "2026-12-03T05:10:11Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2784,216 +2582,6 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-11-25T15:23:15Z"
-    },
-    {
-      "id": "tcgp:community-week",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Misiones de Semana de la Comunidad",
-      "title_original": "Community Week Missions",
-      "summary": "Weekly Misiones — A new set of 12 Misiones refreshes every week. Complete them to earn exclusive rewards:",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias en Inicio ➔ Misiones para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Misiones en juego",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Set wishlisted cards on your profile",
-        "Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo",
-        "Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo",
-        "Share 5 times → 12",
-        "Share 7 times → 12",
-        "Share 10 times → 36",
-        "Trade 1 time → 12",
-        "Trade 2 times → 12× Sobre Promo",
-        "Trade 3 times",
-        "Trade 4 times",
-        "Trade 5 times",
-        "Send 1 thanks → 24",
-        "Send 3 thanks",
-        "Register 1 friend",
-        "Register 2 friends",
-        "Finished 1 mission from above table → 12"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12 | Share 7 times → 12 | Share 10 times → 36 | Trade 1 time → 12 | Trade 2 times → 12× Sobre Promo | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Finished 1 mission from above table → 12",
-      "highlights": [
-        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12",
-        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12 | Share 7 times → 12 | Share 10 times → 36 | Trade 1 time → 12 | Trade 2 times → 12× Sobre Promo | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Finished 1 mission from above table → 12"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-11",
-      "end_date": null,
-      "date_range_label": "Desde 11 nov 2026 (sin fecha fin publicada)",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T22:23:26Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/community-week-missions-7/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "tcgp:match-ranked-season",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento TCG Pocket",
-      "title": "Temporada de Combates Clasificatorios C1 – Guía de Rango y Recompensas",
-      "title_original": "Ranked Match Season C1 – Ranking Guide & All Rewards",
-      "summary": "In the Temporada de Combates Clasificatorios of Pokémon TCG Pocket, trainers can battle against players of similar skill levels from around the world, and receive an emblem based on their end-of-season rank for display on their player profile.",
-      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
-      "requires_battles": true,
-      "activities": [
-        "🏆 Combates Clasificatorios"
-      ],
-      "milestones": [
-        "Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
-        "Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
-        "Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
-        "Ultra Ball → 10 0 0",
-        "Master Ball → 10 -10 0",
-        "Rank Season End → Rank New Season",
-        "Beginner Rank 1-4 → No change",
-        "Poke Ball Rank 1-4 → No change",
-        "Great Ball Rank 1 → No change",
-        "Great Ball Rank 2 → Great Ball Rank 1",
-        "Great Ball Rank 3 → Great Ball Rank 2",
-        "Great Ball Rank 4 → Great Ball Rank 2",
-        "Ultra Ball Rank 1 → Great Ball Rank 3",
-        "Ultra Ball Rank 2 → Great Ball Rank 4",
-        "Ultra Ball Rank 3 → Ultra Ball Rank 1",
-        "Ultra Ball Rank 4 → Ultra Ball Rank 2"
-      ],
-      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia tomados del meta real de torneos para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "",
-      "rewards": "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
-      "highlights": [
-        "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0",
-        "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-11",
-      "end_date": null,
-      "date_range_label": "Desde 11 nov 2026 (sin fecha fin publicada)",
-      "status": "activo",
-      "tactical_summary": "3 mazos QR: Mega Charizard Y ex Entei ex, Hoopa ex Mega Absol ex, Mega Altaria ex Espeon",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [
-        {
-          "title": "Opción 1: Mega Charizard Y ex Entei ex",
-          "mission_tag": "Campeón torneo (53.8% WR • #3/247p (8-2))",
-          "energy_label": "Fuego",
-          "strategy": "Atacante clave Mega Charizard Y ex (220 HP, hasta 250 daño) en energía Fuego con apoyo de Entei ex (Legendary Pulse), Charizard (Flame Aura). Motor: robo/búsqueda, aceleración.",
-          "cards": [
-            "2× Charmander",
-            "2× Charmeleon",
-            "2× Entei ex",
-            "1× Charizard",
-            "1× Mega Charizard Y ex",
-            "2× Flame Patch",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Blue's Provocation",
-            "1× May",
-            "1× Rainbow Cave",
-            "1× Repel",
-            "1× Serena's Choice",
-            "1× Wally"
-          ],
-          "qr_payload": "DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ+IAJ+IBAg==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ%2BIAJ%2BIBAg%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        },
-        {
-          "title": "Opción 2: Hoopa ex Mega Absol ex",
-          "mission_tag": "Campeón torneo (62.9% WR • #1/179p (11-1))",
-          "energy_label": "Oscuridad",
-          "strategy": "Atacante clave Mega Absol ex (170 HP, hasta 80 daño) en energía Oscuridad con apoyo de Hoopa ex, Darkrai ex (Nightmare Aura). Motor: robo/búsqueda, presión al rival.",
-          "cards": [
-            "2× Hoopa ex",
-            "1× Darkrai ex",
-            "1× Mega Absol ex",
-            "2× Cyrus",
-            "2× Deceptive Needle",
-            "2× Lucky Ice Pop",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Copycat",
-            "1× Field Blower",
-            "1× Mars",
-            "1× Pokémon Center Lady",
-            "1× Repel",
-            "1× X Speed"
-          ],
-          "qr_payload": "EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        },
-        {
-          "title": "Opción 3: Mega Altaria ex Espeon",
-          "mission_tag": "Campeón torneo (58.9% WR • #1/247p (10-1))",
-          "energy_label": "Psíquico",
-          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Darkrai (Bad Dreams), Espeon. Motor: robo/búsqueda, presión al rival.",
-          "cards": [
-            "2× Darkrai",
-            "2× Eevee",
-            "2× Espeon",
-            "2× Swablu",
-            "1× Igglybuff",
-            "1× Mega Altaria ex",
-            "2× Copycat",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Field Blower",
-            "1× Sabrina",
-            "1× Small Balloon",
-            "1× Training Area"
-          ],
-          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        }
-      ],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-02T22:23:26Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/ranked-match-season-c1-ranking-guide-all-rewards/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-02T23:23:24Z"
     },
     {
       "id": "pogo:2026-actualizacion-contenido-de-diciembre",
@@ -4303,170 +3891,6 @@
       "published_at": "2026-11-25T18:23:25Z",
       "first_seen_at": "2026-11-25T18:23:25Z",
       "last_updated_at": "2026-11-25T18:23:25Z"
-    },
-    {
-      "id": "pogo:hour-spotlight-wimpod",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Wimpod Hora del Pokémon Destacado",
-      "title_original": "Wimpod Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× Transferencia de caramelos",
-        "🌿 Pokémon destacados: Wimpod",
-        "✨ Variocolor disponibles: Wimpod",
-        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
-      "highlights": [
-        "Bonificaciones: 2× Transferencia de caramelos",
-        "Pokémon destacados: Wimpod",
-        "Variocolor disponibles: Wimpod"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_range_label": "03 dic 2026 -> 03 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466)",
-      "search_filter": "+Wimpod&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Wimpod → Golisopod",
-          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
-          "primary_type": "bug",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Wimpod (PC 100%)",
-            "• Salvaje máx Nv.30: 430",
-            "• Clima máx Nv.35:  466",
-            "• Misión / Huevo:   215 / 286",
-            "Final: Golisopod",
-            "• PC 100% Nv.40/50: 3162 / 3575"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Golisopod #70 Ultra 2500 (87.3) • IV 5/13/15",
-            "  -> Fury Cutter / X-Scissor / Aqua Jet",
-            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
-          ],
-          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #70 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Wimpod&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
-          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-      ],
-      "published_at": "2026-11-24T21:25:16Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T21:25:16Z"
-    },
-    {
-      "id": "pogo:spotlight-wimpod",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Wimpod Hora del Pokémon Destacado",
-      "title_original": "Wimpod Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× Transferencia de caramelos",
-        "🌿 Pokémon destacados: Wimpod",
-        "✨ Variocolor disponibles: Wimpod",
-        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
-      "highlights": [
-        "Bonificaciones: 2× Transferencia de caramelos",
-        "Pokémon destacados: Wimpod",
-        "Variocolor disponibles: Wimpod"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_range_label": "03 dic 2026 -> 03 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Wimpod&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Wimpod → Golisopod",
-          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
-          "primary_type": "bug",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Wimpod (PC 100%)",
-            "• Salvaje máx Nv.30: 430",
-            "• Clima máx Nv.35:  466",
-            "• Misión / Huevo:   215 / 286",
-            "Final: Golisopod",
-            "• PC 100% Nv.40/50: 3162 / 3575"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Golisopod #84 Ultra 2500 (87.0) • IV 5/13/15",
-            "  -> Fury Cutter / X-Scissor / Aqua Jet",
-            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
-          ],
-          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #84 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Wimpod&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
-          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-      ],
-      "published_at": "2026-12-03T00:23:34Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:gigantamax-inteleon-max",
@@ -7406,7 +6830,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T04:23:19Z"
+      "last_updated_at": "2026-12-03T05:10:24Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8849,7 +8273,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T04:23:19Z"
+      "last_updated_at": "2026-12-03T05:10:24Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10117,7 +9541,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T04:23:19Z"
+      "last_updated_at": "2026-12-03T05:10:24Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11183,7 +10607,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T04:23:19Z"
+      "last_updated_at": "2026-12-03T05:10:24Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13063,7 +12487,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T04:23:19Z"
+      "last_updated_at": "2026-12-03T05:10:24Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16393,6 +15817,372 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
+      "id": "tcgp:battles-dual-fusion-limited",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combate TCG Pocket",
+      "title": "Fusión Dual Partidas limitadas",
+      "title_original": "Dual Fusion Limited Battles",
+      "summary": "This event is the first Partida limitada event. It provides Misiones diarias to get sobres de cartas promo, as well as a variety of cosmetic items. It is themed around Mega Mewtwo Y ex. You can only use cards from Fusión Dual, and a handful of Cartas Promo, in this event",
+      "action_guide": "SÍ toca hacer combates (con restricción). Entra a Partidas ➔ Versus ➔ Encuentro de evento usando solo cartas de Fusión Dual (C1) y Promo-C Vol. 1: toca ganar 9 batallas para llevarte todos los premios, además de iniciar sesión, abrir sobres con energía, hacer Elecciones Mágicas. Abajo te propongo 3 mazos con sinergia listos para importar por QR.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Combates Versus (regla limitada)",
+        "📦 Abrir sobres",
+        "✨ Elección Mágica",
+        "📅 Iniciar sesión"
+      ],
+      "milestones": [
+        "Gana 1 batalla → 1× Mega Mewtwo X (Moneda)",
+        "Gana 3 batallas → 1× Sobre Promo Serie C vol. 1",
+        "Gana 5 batallas → 1× Mega Mewtwo X (Fundas)",
+        "Gana 9 batallas → 1× Mega Mewtwo X (Tapete)",
+        "Inicia sesión → Cupón de evento",
+        "Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1",
+        "Abre 2 sobres con energía → Cupón de evento",
+        "Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1",
+        "Participa en 2 batallas → Cupón de evento",
+        "Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1",
+        "Haz 2 Elecciones Mágicas → Cupón de evento",
+        "Completa 2 misiones → 2× Reloj de Arena Mágico",
+        "Completa 3 misiones → 3× Reloj de Arena de Sobres",
+        "Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
+        "🃏 Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "Fusión Dual Dual Fusion C1 Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
+      "rewards": "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1) | Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog",
+      "highlights": [
+        "Misiones: Inicia sesión | Abre 1 sobre con energía → Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía",
+        "Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay",
+        "Misiones: Gana 1 partida(s) → 1 | Gana 3 partida(s) → 1× Sobre Promo | Gana 5 partida(s) → 1 | Gana 9 partida(s) → 1",
+        "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
+        "Misiones: Gana 1 batalla → 1× Moneda del evento | Gana 3 batallas → 1× Sobre Promo | Gana 5 batallas → 1× Fundas del evento | Gana 9 batallas → 1× Tapete del evento",
+        "Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-02",
+      "date_range_label": "18 nov 2026 -> 02 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "3 mazos QR: Raboot Lopunny, Paldean Clodsire, Umbreon Pidgeot",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Raboot Lopunny",
+          "mission_tag": "Meta Evento (C1)",
+          "energy_label": "Psíquico",
+          "strategy": "Combo Rabbit Jumping en energía Psíquico: Raboot en banca suma +3 monedas por copia para disparar el daño de Azumarill y Lopunny.",
+          "cards": [
+            "2× Azumarill",
+            "2× Buneary",
+            "2× Lopunny",
+            "2× Marill",
+            "2× Raboot",
+            "2× Scorbunny",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "2× X Speed"
+          ],
+          "qr_payload": "CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
+          "badge": "META EVENTO PTCGPOCKET"
+        },
+        {
+          "title": "Opción 2: Paldean Clodsire",
+          "mission_tag": "Meta Evento (C1)",
+          "energy_label": "Lucha",
+          "strategy": "Aceleración con Rika en energía Lucha: carga 2 energías Lucha directo a Paldean Clodsire (130 daño) o Whiscash para atacar rápido.",
+          "cards": [
+            "2× Paldean Clodsire",
+            "2× Paldean Wooper",
+            "1× Barboach",
+            "1× Whiscash",
+            "2× Poké Ball",
+            "2× Potion",
+            "2× Professor's Research",
+            "2× Rika",
+            "2× Serena's Choice",
+            "2× X Speed",
+            "1× Eviolite",
+            "1× Sweet Honey"
+          ],
+          "qr_payload": "Dpic/JidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV+QAV+QAV+4AV+4AWAwAWBYBBg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=Dpic%2FJidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV%2BQAV%2BQAV%2B4AV%2B4AWAwAWBYBBg%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
+          "badge": "META EVENTO PTCGPOCKET"
+        },
+        {
+          "title": "Opción 3: Umbreon Pidgeot",
+          "mission_tag": "Meta Evento (C1)",
+          "energy_label": "Oscuridad",
+          "strategy": "Control en energía Oscuridad: Pidgeot habilita Blue's Provocation para arrastrar amenazas de la banca rival junto a Umbreon.",
+          "cards": [
+            "2× Eevee",
+            "2× Pidgeot",
+            "2× Pidgeotto",
+            "2× Pidgey",
+            "2× Umbreon",
+            "2× Blue's Provocation",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "2× X Speed"
+          ],
+          "qr_payload": "CpidQpidQpidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAoAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoAWTgAWTgBBw==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidQpidQpidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAoAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoAWTgAWTgBBw%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
+          "badge": "META EVENTO PTCGPOCKET"
+        }
+      ],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-11-25T13:23:23Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP",
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/dualfusionlimitedbattles.shtml",
+        "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/"
+      ],
+      "published_at": "2026-11-19T01:23:52Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T22:23:29Z"
+    },
+    {
+      "id": "tcgp:dual-fusion-limited",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combate TCG Pocket",
+      "title": "Fusión Dual Partidas limitadas",
+      "title_original": "Dual Fusion Limited Battles",
+      "summary": "Este evento es el primer evento Partida limitada. Proporciona Misiones diarias para obtener sobres de cartas promo, así como una variedad de artículos cosméticos. Tiene como tema Mega Mewtwo y ex. En este caso, solo puedes usar tarjetas de Fusión Dual y un puñado de Cartas Promo.",
+      "action_guide": "SÍ toca hacer combates (con restricción). Entra a Partidas ➔ Versus ➔ Encuentro de evento usando solo cartas de Fusión Dual (C1) y Promo-C Vol. 1: toca ganar 9 batallas para llevarte todos los premios, además de iniciar sesión, abrir sobres con energía, hacer Elecciones Mágicas. Abajo te propongo 3 mazos con sinergia listos para importar por QR.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Combates Versus (regla limitada)",
+        "📦 Abrir sobres",
+        "✨ Elección Mágica",
+        "📅 Iniciar sesión"
+      ],
+      "milestones": [
+        "Gana 1 batalla → 1× Mega Mewtwo X (Moneda)",
+        "Gana 3 batallas → 1× Sobre Promo Serie C vol. 1",
+        "Gana 5 batallas → 1× Mega Mewtwo X (Fundas)",
+        "Gana 9 batallas → 1× Mega Mewtwo X (Tapete)",
+        "Inicia sesión → Cupón de evento",
+        "Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1",
+        "Abre 2 sobres con energía → Cupón de evento",
+        "Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1",
+        "Participa en 2 batallas → Cupón de evento",
+        "Elección Mágica 1 vez → 1× Sobre Promo Serie C vol. 1",
+        "Elección Mágica 2 veces → Cupón de evento",
+        "Completa 2 Misiones → 2× Reloj de Arena Mágico",
+        "Completa 3 Misiones → 3× Reloj de Arena de Sobres",
+        "Completa 4 Misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
+        "Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1",
+        "Haz 2 Elecciones Mágicas → Cupón de evento"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "Fusión Dual Dual Fusion C1 Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
+      "rewards": "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1) | Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog",
+      "highlights": [
+        "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Elección Mágica 1 vez → 1× Sobre Promo Serie C vol. 1 | Elección Mágica 2 veces → Cupón de evento | Completa 2 Misiones → 2× Reloj de Arena Mágico | Completa 3 Misiones → 3× Reloj de Arena de Sobres | Completa 4 Misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)",
+        "Cartas y sobres destacados: Mega Mewtwo ex, Sobre Promo Serie C vol. 1, Deoxys, Inkay, Malamar, Cosmog",
+        "Misiones: Gana 1 batalla → 1× Moneda del evento | Gana 3 batallas → 1× Sobre Promo | Gana 5 batallas → 1× Fundas del evento | Gana 9 batallas → 1× Tapete del evento",
+        "Misiones: Gana 1 batalla → 1× Mega Mewtwo X (Moneda) | Gana 3 batallas → 1× Sobre Promo Serie C vol. 1 | Gana 5 batallas → 1× Mega Mewtwo X (Fundas) | Gana 9 batallas → 1× Mega Mewtwo X (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo Serie C vol. 1 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo Serie C vol. 1 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo Serie C vol. 1 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo Serie C vol. 1)"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-02",
+      "date_range_label": "18 nov 2026 -> 02 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "3 mazos QR: Raboot Lopunny, Paldean Clodsire, Mew ex Mega Mewtwo ex",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Raboot Lopunny",
+          "mission_tag": "Meta Evento (C1)",
+          "energy_label": "Psíquico",
+          "strategy": "Combo Rabbit Jumping en energía Psíquico: Raboot en banca suma +3 monedas por copia para disparar el daño de Azumarill y Lopunny.",
+          "cards": [
+            "2× Azumarill",
+            "2× Buneary",
+            "2× Lopunny",
+            "2× Marill",
+            "2× Raboot",
+            "2× Scorbunny",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "2× X Speed"
+          ],
+          "qr_payload": "CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJidTJidTJiWlJiWlJiWnpiWnpiWqJiWqAwAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gAWYgAWYgAWZIAWZIBBQ%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
+          "badge": "META EVENTO PTCGPOCKET"
+        },
+        {
+          "title": "Opción 2: Paldean Clodsire",
+          "mission_tag": "Meta Evento (C1)",
+          "energy_label": "Lucha",
+          "strategy": "Aceleración con Rika en energía Lucha: carga 2 energías Lucha directo a Paldean Clodsire (130 daño) o Whiscash para atacar rápido.",
+          "cards": [
+            "2× Paldean Clodsire",
+            "2× Paldean Wooper",
+            "1× Barboach",
+            "1× Whiscash",
+            "2× Poké Ball",
+            "2× Potion",
+            "2× Professor's Research",
+            "2× Rika",
+            "2× Serena's Choice",
+            "2× X Speed",
+            "1× Eviolite",
+            "1× Sweet Honey"
+          ],
+          "qr_payload": "Dpic/JidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV+QAV+QAV+4AV+4AWAwAWBYBBg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=Dpic%2FJidJJidTJidTJidVpidVpiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAYAV%2BQAV%2BQAV%2B4AV%2B4AWAwAWBYBBg%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
+          "badge": "META EVENTO PTCGPOCKET"
+        },
+        {
+          "title": "Opción 3: Mew ex Mega Mewtwo ex",
+          "mission_tag": "Meta Evento (C1)",
+          "energy_label": "Psíquico",
+          "strategy": "Motor Psíquico en energía Psíquico: Mew ex acelera energías hacia Mega Mewtwo desde el inicio y Abandoned Station aporta +40 de daño y robo.",
+          "cards": [
+            "2× Mega Mewtwo X ex",
+            "2× Mew ex",
+            "1× Mimikyu",
+            "2× Abandoned Station",
+            "2× Eviolite",
+            "2× Poké Ball",
+            "2× Potion",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "2× X Speed",
+            "1× Sweet Honey"
+          ],
+          "qr_payload": "D5ic/JidJJidJJidTJidTJiddJiddJiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAUAVzoAVzoAV0QAV0QAV4ABBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=D5ic%2FJidJJidJJidTJidTJiddJiddJiWipiWipiWlJiWlJiWnpiWnpiWqJiWqAUAVzoAVzoAV0QAV0QAV4ABBQ%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/",
+          "badge": "META EVENTO PTCGPOCKET"
+        }
+      ],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-03T05:10:11Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP",
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/dualfusionlimitedbattles.shtml",
+        "https://ptcgpocket.gg/dual-fusion-c1-limited-battles/"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-11-25T21:23:27Z"
+    },
+    {
+      "id": "pogo:hour-raid-regidrago",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Regidrago Hora de Incursiones",
+      "title_original": "Regidrago Raid Hour",
+      "summary": "Un Hora de Incursiones con Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "⏰ 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_range_label": "02 dic 2026 -> 02 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Regidrago (PC 100%: 1699 (Nv.20) • 2124 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+      "guide_url": "https://leekduck.com/events/raidhour20261202/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Regidrago",
+          "subtitle": "PC 100%: 1699 (Nv.20) • 2124 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón",
+            "PC 100% Nv.20: 1699",
+            "PC 100% Clima Nv.25: 2124",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Dragón (×1.6)",
+            "• Hada (×1.6)",
+            "• Hielo (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Dragón, Hada, Hielo. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 1699 (normal) o 2124 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Regidrago Hora de Incursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261202/"
+      ],
+      "published_at": "2026-11-24T21:25:16Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-24T21:25:16Z"
+    },
+    {
       "id": "tcgp:dual-emblem-fusion",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -16586,6 +16376,71 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
+      "id": "tcgp:community-week",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Misiones de Semana de la Comunidad",
+      "title_original": "Community Week Missions",
+      "summary": "Weekly Misiones — A new set of 12 Misiones refreshes every week. Complete them to earn exclusive rewards:",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias en Inicio ➔ Misiones para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Misiones en juego",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Set wishlisted cards on your profile",
+        "Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo",
+        "Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo",
+        "Share 5 times → 12",
+        "Share 7 times → 12",
+        "Share 10 times → 36",
+        "Trade 1 time → 12",
+        "Trade 2 times → 12× Sobre Promo",
+        "Trade 3 times",
+        "Trade 4 times",
+        "Trade 5 times",
+        "Send 1 thanks → 24",
+        "Send 3 thanks",
+        "Register 1 friend",
+        "Register 2 friends",
+        "Finished 1 mission from above table → 12"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12 | Share 7 times → 12 | Share 10 times → 36 | Trade 1 time → 12 | Trade 2 times → 12× Sobre Promo | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Finished 1 mission from above table → 12",
+      "highlights": [
+        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12",
+        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12 | Share 7 times → 12 | Share 10 times → 36 | Trade 1 time → 12 | Trade 2 times → 12× Sobre Promo | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Finished 1 mission from above table → 12"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-11",
+      "end_date": null,
+      "date_range_label": "Desde 11 nov 2026 (sin fecha fin publicada)",
+      "status": "finalizado",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-03T05:10:11Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/community-week-missions-7/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
       "id": "tcgp:2026-drop-promo-reissue",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -16769,6 +16624,151 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:42:32Z"
+    },
+    {
+      "id": "tcgp:match-ranked-season",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento TCG Pocket",
+      "title": "Temporada de Combates Clasificatorios C1 – Guía de Rango y Recompensas",
+      "title_original": "Ranked Match Season C1 – Ranking Guide & All Rewards",
+      "summary": "In the Temporada de Combates Clasificatorios of Pokémon TCG Pocket, trainers can battle against players of similar skill levels from around the world, and receive an emblem based on their end-of-season rank for display on their player profile.",
+      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
+      "requires_battles": true,
+      "activities": [
+        "🏆 Combates Clasificatorios"
+      ],
+      "milestones": [
+        "Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
+        "Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
+        "Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
+        "Ultra Ball → 10 0 0",
+        "Master Ball → 10 -10 0",
+        "Rank Season End → Rank New Season",
+        "Beginner Rank 1-4 → No change",
+        "Poke Ball Rank 1-4 → No change",
+        "Great Ball Rank 1 → No change",
+        "Great Ball Rank 2 → Great Ball Rank 1",
+        "Great Ball Rank 3 → Great Ball Rank 2",
+        "Great Ball Rank 4 → Great Ball Rank 2",
+        "Ultra Ball Rank 1 → Great Ball Rank 3",
+        "Ultra Ball Rank 2 → Great Ball Rank 4",
+        "Ultra Ball Rank 3 → Ultra Ball Rank 1",
+        "Ultra Ball Rank 4 → Ultra Ball Rank 2"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia tomados del meta real de torneos para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "Evento de Emblemas Emblem Event Versus",
+      "rewards": "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
+      "highlights": [
+        "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0",
+        "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-11",
+      "end_date": null,
+      "date_range_label": "Desde 11 nov 2026 (sin fecha fin publicada)",
+      "status": "finalizado",
+      "tactical_summary": "3 mazos QR: Mega Charizard Y ex Entei ex, Hoopa ex Mega Absol ex, Mega Altaria ex Espeon",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Mega Charizard Y ex Entei ex",
+          "mission_tag": "Campeón torneo (53.8% WR • #3/247p (8-2))",
+          "energy_label": "Fuego",
+          "strategy": "Atacante clave Mega Charizard Y ex (220 HP, hasta 250 daño) en energía Fuego con apoyo de Entei ex (Legendary Pulse), Charizard (Flame Aura). Motor: robo/búsqueda, aceleración.",
+          "cards": [
+            "2× Charmander",
+            "2× Charmeleon",
+            "2× Entei ex",
+            "1× Charizard",
+            "1× Mega Charizard Y ex",
+            "2× Flame Patch",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Blue's Provocation",
+            "1× May",
+            "1× Rainbow Cave",
+            "1× Repel",
+            "1× Serena's Choice",
+            "1× Wally"
+          ],
+          "qr_payload": "DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ+IAJ+IBAg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJiWqJiWqJicopidTJidQpiaSpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAM4YAVb4AJ%2BIAJ%2BIBAg%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/akuma_nkz6/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 2: Hoopa ex Mega Absol ex",
+          "mission_tag": "Campeón torneo (62.9% WR • #1/179p (11-1))",
+          "energy_label": "Oscuridad",
+          "strategy": "Atacante clave Mega Absol ex (170 HP, hasta 80 daño) en energía Oscuridad con apoyo de Hoopa ex, Darkrai ex (Nightmare Aura). Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Hoopa ex",
+            "1× Darkrai ex",
+            "1× Mega Absol ex",
+            "2× Cyrus",
+            "2× Deceptive Needle",
+            "2× Lucky Ice Pop",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Copycat",
+            "1× Field Blower",
+            "1× Mars",
+            "1× Pokémon Center Lady",
+            "1× Repel",
+            "1× X Speed"
+          ],
+          "qr_payload": "EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=EJiWqJiWqJiXwJiXwJiaXpiX8piYLpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 3: Mega Altaria ex Espeon",
+          "mission_tag": "Campeón torneo (58.9% WR • #1/247p (10-1))",
+          "energy_label": "Psíquico",
+          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Darkrai (Bad Dreams), Espeon. Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Darkrai",
+            "2× Eevee",
+            "2× Espeon",
+            "2× Swablu",
+            "1× Igglybuff",
+            "1× Mega Altaria ex",
+            "2× Copycat",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Field Blower",
+            "1× Sabrina",
+            "1× Small Balloon",
+            "1× Training Area"
+          ],
+          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6ae60598ae67092a4073fd96/player/klq_mm93/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        }
+      ],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-03T05:10:11Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/ranked-match-season-c1-ranking-guide-all-rewards/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-03T05:10:24Z"
     },
     {
       "id": "pogo:actividades-actualizacion-area-del-en-las-sobre-viernes",
