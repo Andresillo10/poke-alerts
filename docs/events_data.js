@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-02 21:23 COT",
+  "generated_at": "2026-12-02 22:23 COT",
   "stats": {
     "total": 205,
     "pogo": 190,
@@ -7407,7 +7407,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T02:23:22Z"
+      "last_updated_at": "2026-12-03T03:23:15Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8850,7 +8850,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T02:23:22Z"
+      "last_updated_at": "2026-12-03T03:23:15Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -10118,7 +10118,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T02:23:22Z"
+      "last_updated_at": "2026-12-03T03:23:15Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -11184,7 +11184,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T02:23:22Z"
+      "last_updated_at": "2026-12-03T03:23:15Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -13064,7 +13064,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T02:23:22Z"
+      "last_updated_at": "2026-12-03T03:23:15Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
