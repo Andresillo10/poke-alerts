@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03 03:23 COT",
+  "generated_at": "2026-12-03 04:23 COT",
   "stats": {
-    "total": 205,
-    "pogo": 190,
+    "total": 206,
+    "pogo": 191,
     "tcgp": 15,
     "codes_active": 4,
     "active": 51,
-    "upcoming": 100,
+    "upcoming": 101,
     "ended": 54
   },
   "events": [
@@ -6830,7 +6830,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T08:23:20Z"
+      "last_updated_at": "2026-12-03T09:23:33Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8273,7 +8273,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T08:23:20Z"
+      "last_updated_at": "2026-12-03T09:23:33Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9541,7 +9541,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T08:23:20Z"
+      "last_updated_at": "2026-12-03T09:23:33Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10607,7 +10607,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T08:23:20Z"
+      "last_updated_at": "2026-12-03T09:23:33Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12214,6 +12214,138 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
+      "id": "pogo:alola-global-go-tour",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Visita GO Alola Global",
+      "title_original": "GO Tour Alola Global",
+      "summary": "Este evento es el Tour Pokémon GO anual que se centra en Kalos y sus Pokémon con apariciones especiales en hábitats cada hora durante todo el evento. Introduce muchos Pokémon Shiny en el juego.",
+      "action_guide": "De qué trata: Este evento es el Tour Pokémon GO anual que se centra en Kalos y sus Pokémon con apariciones especiales en hábitats cada hora durante todo el evento. Introduce muchos Pokémon Shiny en el juego. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Operaciones especiales por día (6)",
+        "🔥 Costo comercial Polvo Estelar (50%)",
+        "🔥 Buddy Hearts de juego, instantáneas, nuevos lugares y rutas (3)",
+        "🔥 Oportunidad brillante (aumentada (boleto))",
+        "🔥 Duración del Incienso (*2 (Boleto))",
+        "🌿 Pokémon salvajes: Sandshrew, Vulpix, Diglett, Meowth, Geodude, Grimer, Exeggcute, Cubone"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Operaciones especiales por día (6); Costo comercial Polvo Estelar (50%); Buddy Hearts de juego, instantáneas, nuevos lugares y rutas (3); Oportunidad brillante (aumentada (boleto)); Duración del Incienso (*2 (Boleto))",
+      "highlights": [
+        "Bonificaciones: Operaciones especiales por día (6); Costo comercial Polvo Estelar (50%); Buddy Hearts de juego, instantáneas, nuevos lugares y rutas (3); Oportunidad brillante (aumentada (boleto)); Duración del Incienso (*2 (Boleto))",
+        "Pokémon salvajes: Sandshrew, Vulpix, Diglett, Meowth, Geodude, Grimer, Exeggcute, Cubone"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "date_range_label": "27 feb 2027 -> 28 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Sandshrew → Sandslash (Tipos: Tierra • Salvaje Hundo Nv.30/35: 1081 / 1171) • Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820)",
+      "search_filter": "+Sandshrew&4*,3*",
+      "guide_url": "https://www.serebii.net/pokemongo/events/gotouralolaglobal.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Sandshrew → Sandslash",
+          "subtitle": "Tipos: Tierra • Salvaje Hundo Nv.30/35: 1081 / 1171",
+          "primary_type": "ground",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Sandshrew (PC 100%)",
+            "• Salvaje máx Nv.30: 1081",
+            "• Clima máx Nv.35:  1171",
+            "• Misión / Huevo:   540 / 720",
+            "Final: Sandslash",
+            "• PC 100% Nv.40/50: 2374 / 2684"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Tierra): Sand Attack + Earthquake"
+          ],
+          "explanation": "Familia Sandshrew → Sandslash: revisa 1081 (Nv.30) y 1171 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Sand Attack + Earthquake.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Sandshrew&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sandslash/",
+          "context_label": "Evento GO: Visita GO Alola Global"
+        },
+        {
+          "title": "Vulpix → Ninetales",
+          "subtitle": "Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820",
+          "primary_type": "fire",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Vulpix (PC 100%)",
+            "• Salvaje máx Nv.30: 757",
+            "• Clima máx Nv.35:  820",
+            "• Misión / Huevo:   378 / 504",
+            "Final: Ninetales",
+            "• PC 100% Nv.40/50: 2279 / 2577"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Ninetales #36 Súper 1500 (90.2) • IV 4/15/14",
+            "  -> Ember / Weather Ball (Fire) / Energy Ball",
+            "PvE Raids (Fuego): Fire Spin + Weather Ball (Fire)"
+          ],
+          "explanation": "Familia Vulpix → Ninetales: revisa 757 (Nv.30) y 820 (clima) para 100% IV; en competitivo Ninetales rinde #36 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Vulpix&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/ninetales/",
+          "context_label": "Evento GO: Visita GO Alola Global"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Special Trades a Day (6); Trade Stardust Cost (50%);",
+            "Buddy Hearts from playing, snapshots, new places and routes",
+            "Wild spawns: Sandshrew, Vulpix, Diglett, Meowth, Geodude,",
+            "Grimer, Exeggcute, Cubone"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Trozo Estrella en sesiones de captura/recompensas",
+            "Usa Incienso Aventura Diaria en movimiento para doble duración"
+          ],
+          "explanation": "Visita GO Alola Global: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Sandshrew,Vulpix,Diglett,Meowth,Geodude,Grimer,Exeggcute,Cubone&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/gotouralolaglobal.shtml",
+          "context_label": "Evento GO: Visita GO Alola Global"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/gotouralolaglobal.shtml"
+      ],
+      "published_at": "2026-12-03T09:23:33Z",
+      "first_seen_at": "2026-12-03T09:23:33Z",
+      "last_updated_at": "2026-12-03T09:23:33Z"
+    },
+    {
       "id": "pogo:edition-great-league-mega-ultra",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -12487,7 +12619,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T08:23:20Z"
+      "last_updated_at": "2026-12-03T09:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
