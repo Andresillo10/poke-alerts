@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-04T07:23:33Z",
-  "last_commit_heartbeat_utc": "2026-12-04T07:23:33Z",
+  "last_run_utc": "2026-12-04T14:58:43Z",
+  "last_commit_heartbeat_utc": "2026-12-04T14:58:43Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -158,7 +158,8 @@
     "serebii-go:https://www.serebii.net/pokemongo/events/gotouralolaglobal.shtml": "2026-12-03T09:23:33Z",
     "scrapedduck:ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2026-12-03T11:23:42Z",
     "scrapedduck:ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2026-12-03T11:23:42Z",
-    "scrapedduck:chingling-hatch-day-2026": "2026-12-04T07:23:33Z"
+    "scrapedduck:chingling-hatch-day-2026": "2026-12-04T07:23:33Z",
+    "pogolive:/es_MX/news/pokemon-go-summer-splash-2026": "2026-12-04T14:58:43Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -314,7 +315,8 @@
     "pogo:go-tour-alola-global": "2026-12-03T09:23:33Z",
     "pogo:ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2026-12-03T11:23:42Z",
     "pogo:ultra-night-pokemon-go-tour-alola-angeles-2027": "2026-12-03T11:23:42Z",
-    "pogo:chingling-hatch-day": "2026-12-04T07:23:33Z"
+    "pogo:chingling-hatch-day": "2026-12-04T07:23:33Z",
+    "pogo:disfruten-verano-hemisferio-sur-pokemon-tipo-agua": "2026-12-04T14:58:43Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -390,7 +392,8 @@
     "pogo:mega-raid-slowbro:2026-12-02": "2026-12-02T00:23:47Z",
     "pogo:dialga-raid-shadow:2026-12-02": "2026-12-02T00:23:47Z",
     "pogo:descubran-encuentros-festivos-fiestas-go-invernales:nodate": "2026-12-02T18:23:30Z",
-    "pogo:spotlight-wimpod:2026-12-03": "2026-12-03T00:23:34Z"
+    "pogo:spotlight-wimpod:2026-12-03": "2026-12-03T00:23:34Z",
+    "pogo:agua-disfruten-hemisferio-sur-tipo-verano:nodate": "2026-12-04T14:58:43Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

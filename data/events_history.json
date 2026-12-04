@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04 09:23 COT",
+  "generated_at": "2026-12-04 09:58 COT",
   "stats": {
-    "total": 209,
-    "pogo": 194,
+    "total": 210,
+    "pogo": 195,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 49,
+    "active": 50,
     "upcoming": 104,
     "ended": 56
   },
@@ -3251,6 +3251,75 @@
       "published_at": "2026-12-02T18:23:30Z",
       "first_seen_at": "2026-12-02T18:23:30Z",
       "last_updated_at": "2026-12-02T18:23:30Z"
+    },
+    {
+      "id": "pogo:agua-disfruten-hemisferio-sur-tipo-verano",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!",
+      "title_original": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!",
+      "summary": "¿Sabían que, mientras en el hemisferio norte hace frío y es invierno, en el hemisferio sur se disfruta de un verano cálido y soleado? En Australia, Nueva Zelanda y gran parte de Sudamérica, las vacaciones de fin de año coinciden con la época más calurosa del año.",
+      "action_guide": "¿Sabían que, mientras en el hemisferio norte hace frío y es invierno, en el hemisferio sur se disfruta de un verano cálido y soleado? En Australia, Nueva Zelanda y gran parte de Sudamérica, las vacaciones de fin de...",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-04",
+      "end_date": null,
+      "date_range_label": "04 dic 2026 -> 04 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¿Sabían que, mientras en el hemisferio norte hace frío y es",
+            "invierno, en el hemisferio sur se disfruta de un verano cálido",
+            "y soleado? En Australia, Nueva Zelanda y gran parte de"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026",
+          "context_label": "Noticia GO: ¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026"
+      ],
+      "published_at": "2026-12-04T14:58:42Z",
+      "first_seen_at": "2026-12-04T14:58:42Z",
+      "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
       "id": "pogo:con-de-diciembre-el-espera-go-los-pase",
@@ -6666,7 +6735,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T14:23:17Z"
+      "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8210,7 +8279,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T14:23:17Z"
+      "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9478,7 +9547,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T14:23:17Z"
+      "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10544,7 +10613,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T14:23:17Z"
+      "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12700,7 +12769,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T14:23:17Z"
+      "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
