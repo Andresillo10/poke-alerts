@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03 23:23 COT",
+  "generated_at": "2026-12-04 01:01 COT",
   "stats": {
     "total": 208,
     "pogo": 193,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 51,
+    "active": 49,
     "upcoming": 103,
-    "ended": 54
+    "ended": 56
   },
   "events": [
     {
@@ -190,170 +190,6 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:hour-spotlight-wimpod",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Wimpod Hora del Pokémon Destacado",
-      "title_original": "Wimpod Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× Transferencia de caramelos",
-        "🌿 Pokémon destacados: Wimpod",
-        "✨ Variocolor disponibles: Wimpod",
-        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
-      "highlights": [
-        "Bonificaciones: 2× Transferencia de caramelos",
-        "Pokémon destacados: Wimpod",
-        "Variocolor disponibles: Wimpod"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_range_label": "03 dic 2026 -> 03 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466)",
-      "search_filter": "+Wimpod&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Wimpod → Golisopod",
-          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
-          "primary_type": "bug",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Wimpod (PC 100%)",
-            "• Salvaje máx Nv.30: 430",
-            "• Clima máx Nv.35:  466",
-            "• Misión / Huevo:   215 / 286",
-            "Final: Golisopod",
-            "• PC 100% Nv.40/50: 3162 / 3575"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Golisopod #70 Ultra 2500 (87.3) • IV 5/13/15",
-            "  -> Fury Cutter / X-Scissor / Aqua Jet",
-            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
-          ],
-          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #70 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Wimpod&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
-          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-      ],
-      "published_at": "2026-11-24T21:25:16Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T21:25:16Z"
-    },
-    {
-      "id": "pogo:spotlight-wimpod",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Wimpod Hora del Pokémon Destacado",
-      "title_original": "Wimpod Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× Transferencia de caramelos",
-        "🌿 Pokémon destacados: Wimpod",
-        "✨ Variocolor disponibles: Wimpod",
-        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
-      "highlights": [
-        "Bonificaciones: 2× Transferencia de caramelos",
-        "Pokémon destacados: Wimpod",
-        "Variocolor disponibles: Wimpod"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_range_label": "03 dic 2026 -> 03 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Wimpod&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Wimpod → Golisopod",
-          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
-          "primary_type": "bug",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Wimpod (PC 100%)",
-            "• Salvaje máx Nv.30: 430",
-            "• Clima máx Nv.35:  466",
-            "• Misión / Huevo:   215 / 286",
-            "Final: Golisopod",
-            "• PC 100% Nv.40/50: 3162 / 3575"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Golisopod #84 Ultra 2500 (87.0) • IV 5/13/15",
-            "  -> Fury Cutter / X-Scissor / Aqua Jet",
-            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
-          ],
-          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #84 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Wimpod&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
-          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-      ],
-      "published_at": "2026-12-03T00:23:34Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "pogo:paradise-tropical",
@@ -6830,7 +6666,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T04:23:18Z"
+      "last_updated_at": "2026-12-04T06:01:40Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8273,7 +8109,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T04:23:18Z"
+      "last_updated_at": "2026-12-04T06:01:40Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9541,7 +9377,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T04:23:18Z"
+      "last_updated_at": "2026-12-04T06:01:40Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10607,7 +10443,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T04:23:18Z"
+      "last_updated_at": "2026-12-04T06:01:40Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12763,7 +12599,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T04:23:18Z"
+      "last_updated_at": "2026-12-04T06:01:40Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16457,6 +16293,170 @@
       "published_at": "2026-11-24T21:25:16Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-11-24T21:25:16Z"
+    },
+    {
+      "id": "pogo:hour-spotlight-wimpod",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Wimpod Hora del Pokémon Destacado",
+      "title_original": "Wimpod Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× Transferencia de caramelos",
+        "🌿 Pokémon destacados: Wimpod",
+        "✨ Variocolor disponibles: Wimpod",
+        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
+      "highlights": [
+        "Bonificaciones: 2× Transferencia de caramelos",
+        "Pokémon destacados: Wimpod",
+        "Variocolor disponibles: Wimpod"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_range_label": "03 dic 2026 -> 03 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466)",
+      "search_filter": "+Wimpod&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Wimpod → Golisopod",
+          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
+          "primary_type": "bug",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Wimpod (PC 100%)",
+            "• Salvaje máx Nv.30: 430",
+            "• Clima máx Nv.35:  466",
+            "• Misión / Huevo:   215 / 286",
+            "Final: Golisopod",
+            "• PC 100% Nv.40/50: 3162 / 3575"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Golisopod #70 Ultra 2500 (87.3) • IV 5/13/15",
+            "  -> Fury Cutter / X-Scissor / Aqua Jet",
+            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
+          ],
+          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #70 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Wimpod&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
+          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
+      ],
+      "published_at": "2026-11-24T21:25:16Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-24T21:25:16Z"
+    },
+    {
+      "id": "pogo:spotlight-wimpod",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Wimpod Hora del Pokémon Destacado",
+      "title_original": "Wimpod Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 3 de diciembre: El Pokémon destacados es Wimpod y el bono especial es 2× Transfer Candy.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× Transferencia de caramelos",
+        "🌿 Pokémon destacados: Wimpod",
+        "✨ Variocolor disponibles: Wimpod",
+        "🔥 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Wimpod | Variocolor disponibles: Wimpod",
+      "highlights": [
+        "Bonificaciones: 2× Transferencia de caramelos",
+        "Pokémon destacados: Wimpod",
+        "Variocolor disponibles: Wimpod"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_range_label": "03 dic 2026 -> 03 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Wimpod → Golisopod (Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Wimpod&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Wimpod → Golisopod",
+          "subtitle": "Tipos: Bicho/Agua • Salvaje Hundo Nv.30/35: 430 / 466",
+          "primary_type": "bug",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Wimpod (PC 100%)",
+            "• Salvaje máx Nv.30: 430",
+            "• Clima máx Nv.35:  466",
+            "• Misión / Huevo:   215 / 286",
+            "Final: Golisopod",
+            "• PC 100% Nv.40/50: 3162 / 3575"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Golisopod #84 Ultra 2500 (87.0) • IV 5/13/15",
+            "  -> Fury Cutter / X-Scissor / Aqua Jet",
+            "PvE Raids (Bicho): Fury Cutter + Razor Shell"
+          ],
+          "explanation": "Familia Wimpod → Golisopod: revisa 430 (Nv.30) y 466 (clima) para 100% IV; en competitivo Golisopod rinde #84 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Wimpod&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/golisopod/",
+          "context_label": "Evento GO: Wimpod Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
+      ],
+      "published_at": "2026-12-03T00:23:34Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-12-03T00:23:34Z"
     },
     {
       "id": "tcgp:dual-emblem-fusion",
