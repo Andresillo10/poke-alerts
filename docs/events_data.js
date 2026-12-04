@@ -1,14 +1,14 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-04 01:23 COT",
+  "generated_at": "2026-12-04 02:23 COT",
   "stats": {
-    "total": 208,
-    "pogo": 193,
+    "total": 209,
+    "pogo": 194,
     "tcgp": 15,
     "codes_active": 4,
     "active": 49,
-    "upcoming": 103,
+    "upcoming": 104,
     "ended": 56
   },
   "events": [
@@ -697,7 +697,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-04T00:23:24Z",
+      "decks_checked_at": "2026-12-04T07:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -757,7 +757,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-04T00:23:24Z",
+      "decks_checked_at": "2026-12-04T07:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1633,7 +1633,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-04T00:23:24Z",
+      "decks_checked_at": "2026-12-04T07:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -6667,7 +6667,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T06:23:16Z"
+      "last_updated_at": "2026-12-04T07:23:32Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -7331,6 +7331,107 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:chingling-hatch",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Chingling Día de Eclosiones",
+      "title_original": "Chingling Hatch Day",
+      "summary": "Chingling Día de Eclosiones presenta más Chingling que eclosionan a partir de huevos de 2 km y una mayor probabilidad de que eclosione Chingling Variocolor. El evento Chingling Día de Eclosiones se llevará a cabo el 26 de diciembre de 2026 de 11 am a 5 pm hora local.",
+      "action_guide": "Qué tienes que hacer: vacía tus huevos antiguos antes de que inicie el evento, gira Poképaradas para llenar huevos del evento mientras esté activa la reducción de distancia y activa un Trozo Estrella justo antes de abrir varios a la vez.",
+      "requires_battles": false,
+      "activities": [
+        "🥚 Eclosionar Huevos"
+      ],
+      "milestones": [
+        "🔥 2× Dulces de huevos para incubar*",
+        "🔥 1/2 distancia para eclosionar Huevos*",
+        "🔥 Mayor probabilidad de que eclosione Chingling Variocolor",
+        "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de que eclosione Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
+      "highlights": [
+        "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de que eclosione Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_range_label": "26 dic 2026 -> 26 dic 2026",
+      "status": "proximo",
+      "tactical_summary": "Chingling → Chimecho (Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934) • Plan Día de Eclosiones (Optimización de incubadoras, huevos 2km y Polvo)",
+      "search_filter": "+Chingling&4*,3*",
+      "guide_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Chingling → Chimecho",
+          "subtitle": "Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934",
+          "primary_type": "psychic",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Chingling (PC 100%)",
+            "• Salvaje máx Nv.30: 862",
+            "• Clima máx Nv.35:  934",
+            "• Misión / Huevo:   431 / 574",
+            "Final: Chimecho",
+            "• PC 100% Nv.40/50: 2259 / 2554"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Psíquico): Extrasensory + Psyshock"
+          ],
+          "explanation": "Familia Chingling → Chimecho: revisa 862 (Nv.30) y 934 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Extrasensory + Psyshock.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Chingling&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/chimecho/",
+          "context_label": "Evento GO: Chingling Día de Eclosiones"
+        },
+        {
+          "title": "Plan Día de Eclosiones",
+          "subtitle": "Optimización de incubadoras, huevos 2km y Polvo",
+          "primary_type": "fairy",
+          "badge_label": "ECLOSIONES GO",
+          "left_heading": "MECÁNICA DEL EVENTO",
+          "left_rows": [
+            "Huevos de evento (generalmente 2 km) con bonus shiny",
+            "Posible 1/2 o 1/4 distancia al incubar en la ventana",
+            "Bonuses: 2× Candy from hatching Eggs*; 1/2 Egg Hatch Distance*; Increased chance of hatching Shiny Chingling; Increased chance of receiving 2 km Eggs from spinning PokéStops"
+          ],
+          "right_heading": "ESTRATEGIA DE INCUBACIÓN",
+          "right_rows": [
+            "Vacía huevos antiguos justo antes de la hora de inicio",
+            "Usa Superincubadoras solo con el bonus ya activo",
+            "Enciende Trozo Estrella antes de abrir lote de 9 huevos"
+          ],
+          "explanation": "No pongas huevos en incubadora infinita antes de que comience el horario oficial; aprovecha los tramos reducidos para rotar el máximo de tandas.",
+          "search_label": "Filtro para revisar recién eclosionados:",
+          "search_string": "eclosionado&3*,4*,shiny",
+          "info_label": "📘 Ver detalle del evento",
+          "info_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+          "context_label": "Evento GO: Chingling Día de Eclosiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+      ],
+      "published_at": "2026-12-04T07:23:32Z",
+      "first_seen_at": "2026-12-04T07:23:32Z",
+      "last_updated_at": "2026-12-04T07:23:32Z"
     },
     {
       "id": "pogo:day-hatch",
@@ -8110,7 +8211,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T06:23:16Z"
+      "last_updated_at": "2026-12-04T07:23:32Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9378,7 +9479,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T06:23:16Z"
+      "last_updated_at": "2026-12-04T07:23:32Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10444,7 +10545,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T06:23:16Z"
+      "last_updated_at": "2026-12-04T07:23:32Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12600,7 +12701,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T06:23:16Z"
+      "last_updated_at": "2026-12-04T07:23:32Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

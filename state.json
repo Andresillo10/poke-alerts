@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-03T11:23:42Z",
-  "last_commit_heartbeat_utc": "2026-12-03T11:23:42Z",
+  "last_run_utc": "2026-12-04T07:23:33Z",
+  "last_commit_heartbeat_utc": "2026-12-04T07:23:33Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -157,7 +157,8 @@
     "pogolive:/es_MX/news/winter-holiday-2026": "2026-12-02T18:23:30Z",
     "serebii-go:https://www.serebii.net/pokemongo/events/gotouralolaglobal.shtml": "2026-12-03T09:23:33Z",
     "scrapedduck:ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2026-12-03T11:23:42Z",
-    "scrapedduck:ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2026-12-03T11:23:42Z"
+    "scrapedduck:ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2026-12-03T11:23:42Z",
+    "scrapedduck:chingling-hatch-day-2026": "2026-12-04T07:23:33Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -312,7 +313,8 @@
     "pogo:descubran-encuentros-festivos-durante-fiestas-invernales-pokemon-go": "2026-12-02T18:23:30Z",
     "pogo:go-tour-alola-global": "2026-12-03T09:23:33Z",
     "pogo:ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2026-12-03T11:23:42Z",
-    "pogo:ultra-night-pokemon-go-tour-alola-angeles-2027": "2026-12-03T11:23:42Z"
+    "pogo:ultra-night-pokemon-go-tour-alola-angeles-2027": "2026-12-03T11:23:42Z",
+    "pogo:chingling-hatch-day": "2026-12-04T07:23:33Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
