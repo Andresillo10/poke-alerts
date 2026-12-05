@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-04 18:23 COT",
+  "generated_at": "2026-12-04 19:23 COT",
   "stats": {
     "total": 210,
     "pogo": 195,
@@ -3817,13 +3817,17 @@ window.POKE_ALERTS_DB = {
         "🔥 El límite máximo de recogida de Partículas se ha aumentado a 1600",
         "🔥 Todos los Nodos Energéticos albergarán Batallas Gigamax",
         "🔥 Nodos Energéticos se actualizará con más frecuencia",
-        "🔥 Habrá Nodos Energéticos adicionales activos"
+        "🔥 Habrá Nodos Energéticos adicionales activos",
+        "🔥 el límite máximo de recolección de partículas aumentó a 1600",
+        "🔥 Todos los Nodos Energéticos albergarán batallas Gigantamax",
+        "🔥 Nodos Energéticos adicional estará activo"
       ],
       "deck_intro": "",
       "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
       "rewards": "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos",
       "highlights": [
-        "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos"
+        "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos",
+        "Bonificaciones: el límite máximo de recolección de partículas aumentó a 1600; Todos los Nodos Energéticos albergarán batallas Gigantamax; Nodos Energéticos se actualizará con más frecuencia; Nodos Energéticos adicional estará activo"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -3865,30 +3869,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
-          "context_label": "Evento GO: Inteleon Gigamax Día de Combates Max"
-        },
-        {
-          "title": "Estrategia Combates Max",
-          "subtitle": "Gestión de Partículas Max y Nodos Energéticos",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA MAX GO",
-          "left_heading": "BONUS Y OBJETIVOS DEL EVENTO",
-          "left_rows": [
-            "Bonuses: Max Particle collection limit increased to 1,600; All",
-            "Power Spots will host Gigantamax Battles; Power Spots will"
-          ],
-          "right_heading": "RUTA ÓPTIMA EN NODOS",
-          "right_rows": [
-            "Recarga límite diario de Partículas Max en Nodos",
-            "Prioriza subir Ataque Max antes que Espíritu/Barrera",
-            "Usa equipo con ventaja directa frente al jefe del Nodo"
-          ],
-          "explanation": "Llega con reserva completa de Partículas Max, cobra las de Nodos Energéticos en cada fase y filtra tus Dinamax/Gigamax antes de entrar.",
-          "search_label": "Filtro Dinamax / Gigamax en caja:",
-          "search_string": "Inteleon&3*,4*",
-          "info_label": "📘 Ver detalle oficial",
-          "info_url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-          "context_label": "Evento GO: Inteleon Gigamax Día de Combates Max"
+          "context_label": "Evento GO: Gigantamax Inteleon Día de Combates Max"
         }
       ],
       "decks_checked_at": "",
@@ -3900,9 +3881,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
       ],
-      "published_at": "2026-11-26T05:23:25Z",
+      "published_at": "2026-12-05T00:23:26Z",
       "first_seen_at": "2026-11-26T05:23:25Z",
-      "last_updated_at": "2026-11-26T05:23:25Z"
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:deino-during-dynamax-max-monday",
@@ -6736,7 +6717,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T23:23:16Z"
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8280,7 +8261,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T23:23:16Z"
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9548,7 +9529,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T23:23:16Z"
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10614,7 +10595,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T23:23:16Z"
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12770,7 +12751,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-04T23:23:16Z"
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

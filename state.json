@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-04T14:58:43Z",
-  "last_commit_heartbeat_utc": "2026-12-04T14:58:43Z",
+  "last_run_utc": "2026-12-05T00:23:26Z",
+  "last_commit_heartbeat_utc": "2026-12-05T00:23:26Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -149,7 +149,7 @@
     "scrapedduck:pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-11-25T23:23:33Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/winterholidaysthemedpromocardevent.shtml": "2026-11-26T00:23:53Z",
     "pogolive:/es_MX/news/gigantamax-inteleon-max-battle-day-2026": "2026-11-26T00:23:53Z",
-    "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-11-26T05:23:25Z",
+    "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-12-05T00:23:26Z",
     "pogolive:/es_MX/news/clone-special-raid-day-2026": "2026-11-30T18:23:47Z",
     "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-11-30T20:23:21Z",
     "scrapedduck:clone-special-raid-day-2026": "2026-11-30T23:23:25Z",
@@ -303,7 +303,7 @@
     "pogo:pokemon-champions-celebration-2026": "2026-11-25T23:23:33Z",
     "pogo:pokemon-champions-celebration-5-star-raid-battles": "2026-11-25T23:23:33Z",
     "pogo:pokemon-agente-tiene-una-gran-preparense-entrar-accion-dia-combates-max-inteleon": "2026-11-26T00:23:53Z",
-    "pogo:gigantamax-inteleon-max-battle-day": "2026-11-26T05:23:25Z",
+    "pogo:gigantamax-inteleon-max-battle-day": "2026-12-05T00:23:26Z",
     "pogo:clones-pokemon-contraatacan-durante-dia-incursiones-especial-clones": "2026-11-30T18:23:47Z",
     "pogo:minior-showers-geminids": "2026-11-30T20:23:21Z",
     "pogo:clone-special-raid-day": "2026-11-30T23:23:25Z",
@@ -372,7 +372,9 @@
     "scrapedduck:shadow-dialga-in-shadow-raids-december-2026": "2026-12-02T00:23:47Z",
     "pogo:shadow-dialga-shadow-raids": "2026-12-02T00:23:47Z",
     "scrapedduck:pokemonspotlighthour2026-12-03": "2026-12-03T00:23:34Z",
-    "pogo:wimpod-spotlight-hour": "2026-12-03T00:23:34Z"
+    "pogo:wimpod-spotlight-hour": "2026-12-03T00:23:34Z",
+    "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-12-05T00:23:26Z",
+    "pogo:gigantamax-inteleon-max-battle-day": "2026-12-05T00:23:26Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -393,7 +395,8 @@
     "pogo:dialga-raid-shadow:2026-12-02": "2026-12-02T00:23:47Z",
     "pogo:descubran-encuentros-festivos-fiestas-go-invernales:nodate": "2026-12-02T18:23:30Z",
     "pogo:spotlight-wimpod:2026-12-03": "2026-12-03T00:23:34Z",
-    "pogo:agua-disfruten-hemisferio-sur-tipo-verano:nodate": "2026-12-04T14:58:43Z"
+    "pogo:agua-disfruten-hemisferio-sur-tipo-verano:nodate": "2026-12-04T14:58:43Z",
+    "pogo:gigantamax-inteleon-max:2026-12-05": "2026-12-05T00:23:26Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
