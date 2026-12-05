@@ -1,14 +1,14 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-05 13:23 COT",
+  "generated_at": "2026-12-05 14:23 COT",
   "stats": {
-    "total": 210,
+    "total": 211,
     "pogo": 195,
-    "tcgp": 15,
+    "tcgp": 16,
     "codes_active": 4,
     "active": 49,
-    "upcoming": 103,
+    "upcoming": 104,
     "ended": 58
   },
   "events": [
@@ -4568,6 +4568,70 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
+      "id": "tcgp:2026-community-december-week",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Misiones de Semana de la Comunidad diciembre de 2026",
+      "title_original": "Community Week Missions December 2026",
+      "summary": "Este evento es una colección de Misiones especial para obtener una variedad de elementos a lo largo del juego al completar Misiones.",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias en Inicio ➔ Misiones para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Misiones en juego",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres",
+        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres",
+        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres",
+        "Compartir 5 veces → 12× Reloj de Arena Mágico",
+        "Compartir 7 veces → 12× Reloj de Arena Mágico",
+        "Compartir 10 veces → 36× Reloj de Arena Mágico",
+        "Intercambia 1 vez → 24× Intercambia reloj de arena",
+        "Opere 2 veces → 12× Reloj de Arena de Sobres",
+        "Opere 3 veces",
+        "Opere 4 veces",
+        "Opere 5 veces",
+        "Enviar 1 agradecimiento → 24× Reloj de arena comercial",
+        "Enviar 3 gracias",
+        "Registrar 1 amigo",
+        "Registrar 2 amigos",
+        "Completa 1 Misiones → 10× Reloj de arena comercial"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
+      "highlights": [
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-13",
+      "date_range_label": "06 dic 2026 -> 13 dic 2026",
+      "status": "proximo",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-05T19:23:18Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml"
+      ],
+      "published_at": "2026-12-05T19:23:28Z",
+      "first_seen_at": "2026-12-05T19:23:28Z",
+      "last_updated_at": "2026-12-05T19:23:28Z"
+    },
+    {
       "id": "pogo:during-dynamax-eevee-max-monday",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -6579,7 +6643,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-05T18:23:29Z"
+      "last_updated_at": "2026-12-05T19:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8123,7 +8187,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-05T18:23:29Z"
+      "last_updated_at": "2026-12-05T19:23:28Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9391,7 +9455,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-05T18:23:29Z"
+      "last_updated_at": "2026-12-05T19:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10457,7 +10521,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-05T18:23:29Z"
+      "last_updated_at": "2026-12-05T19:23:28Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12613,7 +12677,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-05T18:23:29Z"
+      "last_updated_at": "2026-12-05T19:23:28Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
