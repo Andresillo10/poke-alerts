@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05 23:23 COT",
+  "generated_at": "2026-12-06 00:23 COT",
   "stats": {
     "total": 211,
     "pogo": 195,
     "tcgp": 16,
     "codes_active": 4,
     "active": 49,
-    "upcoming": 104,
-    "ended": 58
+    "upcoming": 103,
+    "ended": 59
   },
   "events": [
     {
@@ -190,93 +190,6 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:gigantamax-inteleon-max",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Inteleon Gigamax Día de Combates Max",
-      "title_original": "Gigantamax Inteleon Max Battle Day",
-      "summary": "El evento Inteleon Gigantamax Día de Combates Max tendrá lugar el 5 de diciembre de 2026, de 14:00 a 17:00, hora local.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos"
-      ],
-      "milestones": [
-        "🔥 El límite máximo de recogida de Partículas se ha aumentado a 1600",
-        "🔥 Todos los Nodos Energéticos albergarán Batallas Gigamax",
-        "🔥 Nodos Energéticos se actualizará con más frecuencia",
-        "🔥 Habrá Nodos Energéticos adicionales activos",
-        "🔥 el límite máximo de recolección de partículas aumentó a 1600",
-        "🔥 Todos los Nodos Energéticos albergarán batallas Gigantamax",
-        "🔥 Nodos Energéticos adicional estará activo"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos",
-      "highlights": [
-        "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos",
-        "Bonificaciones: el límite máximo de recolección de partículas aumentó a 1600; Todos los Nodos Energéticos albergarán batallas Gigantamax; Nodos Energéticos se actualizará con más frecuencia; Nodos Energéticos adicional estará activo"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_range_label": "05 dic 2026 -> 05 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Inteleon (PC 100%: 1693 (Nv.20) • 2117 (Nv.25)) • Estrategia Combates Max (Gestión de Partículas Max y Nodos Energéticos)",
-      "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
-      "guide_url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Inteleon",
-          "subtitle": "PC 100%: 1693 (Nv.20) • 2117 (Nv.25)",
-          "primary_type": "water",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Agua",
-            "PC 100% Nv.20: 1693",
-            "PC 100% Clima Nv.25: 2117",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Planta (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "2. Kyurem (Black) (Dragon Tail + Fusion Bolt)",
-            "3. Regieleki (Volt Switch + Thunder Cage)",
-            "4. Mega Sceptile (Bullet Seed + Frenzy Plant)",
-            "5. Xurkitree (Thunder Shock + Thunder)",
-            "6. Thundurus (Incarnate) Oscuro (Thunder Shock + Thunder)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1693 (normal) o 2117 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Gigantamax Inteleon Día de Combates Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-      ],
-      "published_at": "2026-12-05T00:23:26Z",
-      "first_seen_at": "2026-11-26T05:23:25Z",
-      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "pogo:paradise-tropical",
@@ -730,6 +643,71 @@
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-12-02T18:23:30Z"
+    },
+    {
+      "id": "tcgp:2026-community-december-week",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Misiones de Semana de la Comunidad diciembre de 2026",
+      "title_original": "Community Week Missions December 2026",
+      "summary": "Este evento es una colección de Misiones especial para obtener una variedad de elementos a lo largo del juego al completar Misiones.",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias en Inicio ➔ Misiones para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Misiones en juego",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres",
+        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres",
+        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres",
+        "Compartir 5 veces → 12× Reloj de Arena Mágico",
+        "Compartir 7 veces → 12× Reloj de Arena Mágico",
+        "Compartir 10 veces → 36× Reloj de Arena Mágico",
+        "Intercambia 1 vez → 24× Intercambia reloj de arena",
+        "Opere 2 veces → 12× Reloj de Arena de Sobres",
+        "Opere 3 veces",
+        "Opere 4 veces",
+        "Opere 5 veces",
+        "Enviar 1 agradecimiento → 24× Reloj de arena comercial",
+        "Enviar 3 gracias",
+        "Registrar 1 amigo",
+        "Registrar 2 amigos",
+        "Completa 1 Misiones → 12 × Reloj de arena comercial"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
+      "highlights": [
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-13",
+      "date_range_label": "06 dic 2026 -> 13 dic 2026",
+      "status": "activo",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-05T19:23:18Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml"
+      ],
+      "published_at": "2026-12-06T00:23:39Z",
+      "first_seen_at": "2026-12-05T19:23:28Z",
+      "last_updated_at": "2026-12-06T00:23:39Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -4567,71 +4545,6 @@
       "last_updated_at": "2026-11-25T14:26:18Z"
     },
     {
-      "id": "tcgp:2026-community-december-week",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Misiones de Semana de la Comunidad diciembre de 2026",
-      "title_original": "Community Week Missions December 2026",
-      "summary": "Este evento es una colección de Misiones especial para obtener una variedad de elementos a lo largo del juego al completar Misiones.",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias en Inicio ➔ Misiones para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Misiones en juego",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres",
-        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres",
-        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres",
-        "Compartir 5 veces → 12× Reloj de Arena Mágico",
-        "Compartir 7 veces → 12× Reloj de Arena Mágico",
-        "Compartir 10 veces → 36× Reloj de Arena Mágico",
-        "Intercambia 1 vez → 24× Intercambia reloj de arena",
-        "Opere 2 veces → 12× Reloj de Arena de Sobres",
-        "Opere 3 veces",
-        "Opere 4 veces",
-        "Opere 5 veces",
-        "Enviar 1 agradecimiento → 24× Reloj de arena comercial",
-        "Enviar 3 gracias",
-        "Registrar 1 amigo",
-        "Registrar 2 amigos",
-        "Completa 1 Misiones → 12 × Reloj de arena comercial"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
-      "highlights": [
-        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
-        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-13",
-      "date_range_label": "06 dic 2026 -> 13 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-05T19:23:18Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml"
-      ],
-      "published_at": "2026-12-06T00:23:39Z",
-      "first_seen_at": "2026-12-05T19:23:28Z",
-      "last_updated_at": "2026-12-06T00:23:39Z"
-    },
-    {
       "id": "pogo:during-dynamax-eevee-max-monday",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -6643,7 +6556,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T04:23:17Z"
+      "last_updated_at": "2026-12-06T05:23:16Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8187,7 +8100,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T04:23:17Z"
+      "last_updated_at": "2026-12-06T05:23:16Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9455,7 +9368,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T04:23:17Z"
+      "last_updated_at": "2026-12-06T05:23:16Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10521,7 +10434,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T04:23:17Z"
+      "last_updated_at": "2026-12-06T05:23:16Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12677,7 +12590,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T04:23:17Z"
+      "last_updated_at": "2026-12-06T05:23:16Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16535,6 +16448,93 @@
       "published_at": "2026-12-03T00:23:34Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
       "last_updated_at": "2026-12-03T00:23:34Z"
+    },
+    {
+      "id": "pogo:gigantamax-inteleon-max",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Inteleon Gigamax Día de Combates Max",
+      "title_original": "Gigantamax Inteleon Max Battle Day",
+      "summary": "El evento Inteleon Gigantamax Día de Combates Max tendrá lugar el 5 de diciembre de 2026, de 14:00 a 17:00, hora local.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos"
+      ],
+      "milestones": [
+        "🔥 El límite máximo de recogida de Partículas se ha aumentado a 1600",
+        "🔥 Todos los Nodos Energéticos albergarán Batallas Gigamax",
+        "🔥 Nodos Energéticos se actualizará con más frecuencia",
+        "🔥 Habrá Nodos Energéticos adicionales activos",
+        "🔥 el límite máximo de recolección de partículas aumentó a 1600",
+        "🔥 Todos los Nodos Energéticos albergarán batallas Gigantamax",
+        "🔥 Nodos Energéticos adicional estará activo"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos",
+      "highlights": [
+        "Bonificaciones: El límite máximo de recogida de Partículas se ha aumentado a 1600; Todos los Nodos Energéticos albergarán Batallas Gigamax; Nodos Energéticos se actualizará con más frecuencia; Habrá Nodos Energéticos adicionales activos",
+        "Bonificaciones: el límite máximo de recolección de partículas aumentó a 1600; Todos los Nodos Energéticos albergarán batallas Gigantamax; Nodos Energéticos se actualizará con más frecuencia; Nodos Energéticos adicional estará activo"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_range_label": "05 dic 2026 -> 05 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Inteleon (PC 100%: 1693 (Nv.20) • 2117 (Nv.25)) • Estrategia Combates Max (Gestión de Partículas Max y Nodos Energéticos)",
+      "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+      "guide_url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Inteleon",
+          "subtitle": "PC 100%: 1693 (Nv.20) • 2117 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua",
+            "PC 100% Nv.20: 1693",
+            "PC 100% Clima Nv.25: 2117",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "2. Kyurem (Black) (Dragon Tail + Fusion Bolt)",
+            "3. Regieleki (Volt Switch + Thunder Cage)",
+            "4. Mega Sceptile (Bullet Seed + Frenzy Plant)",
+            "5. Xurkitree (Thunder Shock + Thunder)",
+            "6. Thundurus (Incarnate) Oscuro (Thunder Shock + Thunder)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1693 (normal) o 2117 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Gigantamax Inteleon Día de Combates Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      ],
+      "published_at": "2026-12-05T00:23:26Z",
+      "first_seen_at": "2026-11-26T05:23:25Z",
+      "last_updated_at": "2026-12-05T00:23:26Z"
     },
     {
       "id": "tcgp:dual-emblem-fusion",
