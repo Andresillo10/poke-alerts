@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-06 00:23 COT",
+  "generated_at": "2026-12-06 01:23 COT",
   "stats": {
     "total": 211,
     "pogo": 195,
@@ -684,7 +684,8 @@ window.POKE_ALERTS_DB = {
       "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
       "highlights": [
         "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
-        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial"
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
+        "Misiones: Set wishlisted cards on your profile → 20× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 1 times → 12× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 3 times → 12× Reloj de Arena de Sobres | Share 5 times → 12× Reloj de Arena Mágico | Share 7 times → 12× Reloj de Arena Mágico | Share 10 times → 36× Reloj de Arena Mágico | Trade 1 time → 24× Trade Hourglass | Trade 2 times → 12× Reloj de Arena de Sobres | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24× Trade Hourglass | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misión → 12× Trade Hourglass"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -697,7 +698,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-05T19:23:18Z",
+      "decks_checked_at": "2026-12-06T06:23:17Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -708,7 +709,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-06T00:23:39Z",
       "first_seen_at": "2026-12-05T19:23:28Z",
-      "last_updated_at": "2026-12-06T00:23:39Z"
+      "last_updated_at": "2026-12-06T06:23:24Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -762,7 +763,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-05T23:23:17Z",
+      "decks_checked_at": "2026-12-06T06:23:17Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -822,7 +823,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-05T23:23:17Z",
+      "decks_checked_at": "2026-12-06T06:23:17Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1698,7 +1699,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-05T23:23:17Z",
+      "decks_checked_at": "2026-12-06T06:23:17Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -6557,7 +6558,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T05:23:16Z"
+      "last_updated_at": "2026-12-06T06:23:24Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8101,7 +8102,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T05:23:16Z"
+      "last_updated_at": "2026-12-06T06:23:24Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9369,7 +9370,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T05:23:16Z"
+      "last_updated_at": "2026-12-06T06:23:24Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10435,7 +10436,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T05:23:16Z"
+      "last_updated_at": "2026-12-06T06:23:24Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12591,7 +12592,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-06T05:23:16Z"
+      "last_updated_at": "2026-12-06T06:23:24Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
