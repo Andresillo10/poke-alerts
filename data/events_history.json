@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 12:23 COT",
+  "generated_at": "2026-12-07 13:23 COT",
   "stats": {
-    "total": 211,
-    "pogo": 195,
+    "total": 212,
+    "pogo": 196,
     "tcgp": 16,
     "codes_active": 4,
-    "active": 51,
+    "active": 52,
     "upcoming": 101,
     "ended": 59
   },
@@ -3135,6 +3135,74 @@
       "published_at": "2026-12-01T22:23:29Z",
       "first_seen_at": "2026-12-01T22:23:29Z",
       "last_updated_at": "2026-12-01T22:23:29Z"
+    },
+    {
+      "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!",
+      "title_original": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!",
+      "summary": "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta el lunes 4 de enero de 2027 a las 8 p. m., hora local",
+      "action_guide": "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta el lunes 4 de enero de 2027 a las 8 p. m., hora local",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-07",
+      "end_date": null,
+      "date_range_label": "07 dic 2026 -> 07 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/new-years-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta",
+            "el lunes 4 de enero de 2027 a las 8 p. m., hora local"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/new-years-2027",
+          "context_label": "Noticia GO: ¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/new-years-2027"
+      ],
+      "published_at": "2026-12-07T18:23:28Z",
+      "first_seen_at": "2026-12-07T18:23:28Z",
+      "last_updated_at": "2026-12-07T18:23:28Z"
     },
     {
       "id": "pogo:alegria-compartan-con-de-la-los-pago-regalos",
@@ -6557,7 +6625,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T17:23:18Z"
+      "last_updated_at": "2026-12-07T18:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8101,7 +8169,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T17:23:18Z"
+      "last_updated_at": "2026-12-07T18:23:28Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9369,7 +9437,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T17:23:18Z"
+      "last_updated_at": "2026-12-07T18:23:28Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10435,7 +10503,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T17:23:18Z"
+      "last_updated_at": "2026-12-07T18:23:28Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12591,7 +12659,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T17:23:18Z"
+      "last_updated_at": "2026-12-07T18:23:28Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

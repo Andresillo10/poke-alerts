@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-07T07:23:31Z",
-  "last_commit_heartbeat_utc": "2026-12-07T07:23:31Z",
+  "last_run_utc": "2026-12-07T18:23:28Z",
+  "last_commit_heartbeat_utc": "2026-12-07T18:23:28Z",
   "last_weekly_meta_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -160,7 +160,8 @@
     "scrapedduck:ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2026-12-03T11:23:42Z",
     "scrapedduck:chingling-hatch-day-2026": "2026-12-04T07:23:33Z",
     "pogolive:/es_MX/news/pokemon-go-summer-splash-2026": "2026-12-04T14:58:43Z",
-    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml": "2026-12-06T00:23:39Z"
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml": "2026-12-06T00:23:39Z",
+    "pogolive:/es_MX/news/new-years-2027": "2026-12-07T18:23:28Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -318,7 +319,8 @@
     "pogo:ultra-night-pokemon-go-tour-alola-angeles-2027": "2026-12-03T11:23:42Z",
     "pogo:chingling-hatch-day": "2026-12-04T07:23:33Z",
     "pogo:disfruten-verano-hemisferio-sur-pokemon-tipo-agua": "2026-12-04T14:58:43Z",
-    "tcgp:community-week-december-2026": "2026-12-06T00:23:39Z"
+    "tcgp:community-week-december-2026": "2026-12-06T00:23:39Z",
+    "pogo:celebren-inicio-2027-ano-nuevo-pokemon-go": "2026-12-07T18:23:28Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -404,7 +406,8 @@
     "pogo:agua-disfruten-hemisferio-sur-tipo-verano:nodate": "2026-12-04T14:58:43Z",
     "pogo:gigantamax-inteleon-max:2026-12-05": "2026-12-05T00:23:26Z",
     "tcgp:2026-community-december-week:2026-12-06": "2026-12-06T00:23:39Z",
-    "pogo:deino-dynamax-max-monday:2026-12-07": "2026-12-07T00:23:29Z"
+    "pogo:deino-dynamax-max-monday:2026-12-07": "2026-12-07T00:23:29Z",
+    "pogo:2027-ano-celebren-go-inicio-nuevo:nodate": "2026-12-07T18:23:28Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
