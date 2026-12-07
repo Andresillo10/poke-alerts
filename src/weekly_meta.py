@@ -63,7 +63,7 @@ class WeeklyArchetypeSummary:
 
 @dataclass(frozen=True)
 class WeeklyMetaReport:
-    """Reporte semanal completo listo para renderizar y publicar los lunes."""
+    """Reporte semanal completo listo para renderizar y publicar los domingos."""
 
     window_label: str
     analyzed_tournaments: int

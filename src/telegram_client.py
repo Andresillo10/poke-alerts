@@ -431,7 +431,7 @@ def send_telegram_weekly_codes(
     card_path: Path,
     week_label: str,
 ) -> None:
-    """Envía la tarjeta consolidada de códigos semanales de los lunes a las 02:00 AM."""
+    """Envía la tarjeta consolidada de códigos semanales de los domingos a las 08:23 PM COT."""
     caption = build_weekly_codes_caption(entries, week_label=week_label)
     keyboard = build_weekly_codes_keyboard(entries)
     _post_photo_to_telegram(

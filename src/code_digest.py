@@ -1,4 +1,4 @@
-"""Consolidado semanal de códigos promocionales activos (lunes 02:00 AM COT)."""
+"""Consolidado semanal de códigos promocionales activos (domingos 08:23 PM COT)."""
 
 from __future__ import annotations
 
@@ -156,7 +156,7 @@ def render_weekly_codes_card(
     row_font = _load_font("regular", 17)
 
     draw.rounded_rectangle((24, 20, _CARD_W - 24, 140), radius=20, fill="#1E163F", outline="#FACC15", width=3)
-    badge_l = "CONSOLIDADO LUNES"
+    badge_l = "CONSOLIDADO DOMINGO"
     lw = int(draw.textlength(badge_l, font=badge_font)) + 26
     draw.rounded_rectangle((44, 34, 44 + lw, 62), radius=12, fill="#FACC15")
     draw.text((57, 39), badge_l, font=badge_font, fill="#422006")

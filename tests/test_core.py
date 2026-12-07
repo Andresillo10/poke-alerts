@@ -719,17 +719,17 @@ class CorePipelineTests(unittest.TestCase):
         self.assertEqual(len(picked_cards), 20)
         self.assertTrue(any(c.name == "Pikachu" for c in picked_cards))
 
-        # Ventana de envío solo los lunes >=01:00 COT y máximo 1 vez por semana ISO
+        # Ventana de envío solo los domingos >=19:00 COT y máximo 1 vez por semana ISO
         st = default_state()
         wed_dt = datetime(2026, 11, 18, 13, 23, tzinfo=timezone.utc)
-        mon_early = datetime(2026, 11, 23, 5, 23, tzinfo=timezone.utc)   # 00:23 COT
-        mon_ok = datetime(2026, 11, 23, 6, 23, tzinfo=timezone.utc)      # 01:23 COT
+        sun_early = datetime(2026, 11, 22, 23, 23, tzinfo=timezone.utc)   # Domingo 18:23 COT
+        sun_ok = datetime(2026, 11, 23, 0, 23, tzinfo=timezone.utc)       # Domingo 19:23 COT
         self.assertFalse(should_send_weekly_meta(st, now_utc=wed_dt)[0])
-        self.assertFalse(should_send_weekly_meta(st, now_utc=mon_early)[0])
-        fire_mon, wkey = should_send_weekly_meta(st, now_utc=mon_ok)
-        self.assertTrue(fire_mon)
+        self.assertFalse(should_send_weekly_meta(st, now_utc=sun_early)[0])
+        fire_sun, wkey = should_send_weekly_meta(st, now_utc=sun_ok)
+        self.assertTrue(fire_sun)
         st["last_weekly_meta_week"] = wkey
-        self.assertFalse(should_send_weekly_meta(st, now_utc=mon_ok)[0])
+        self.assertFalse(should_send_weekly_meta(st, now_utc=sun_ok)[0])
 
         decks = build_three_decks_for_event(
             event_title="Ranked",
@@ -1056,15 +1056,15 @@ class CorePipelineTests(unittest.TestCase):
         self.assertEqual(kb["inline_keyboard"][0][0]["url"], "https://leekduck.com/boss/")
 
     def test_v6_weekly_codes_digest_and_unified_catalog(self) -> None:
-        # 1. Ventana horaria de consolidado de códigos: Lunes >= 02:00 AM COT
+        # 1. Ventana horaria de consolidado de códigos: Domingos >= 20:00 COT (08:23 PM COT)
         st = default_state()
-        mon_0123_cot = datetime(2026, 11, 23, 6, 23, tzinfo=timezone.utc)  # Lunes 01:23 AM COT
-        mon_0223_cot = datetime(2026, 11, 23, 7, 23, tzinfo=timezone.utc)  # Lunes 02:23 AM COT
-        self.assertFalse(should_send_weekly_codes(st, now_utc=mon_0123_cot)[0])
-        due, wkey = should_send_weekly_codes(st, now_utc=mon_0223_cot)
+        sun_1923_cot = datetime(2026, 11, 23, 0, 23, tzinfo=timezone.utc)  # Domingo 19:23 COT
+        sun_2023_cot = datetime(2026, 11, 23, 1, 23, tzinfo=timezone.utc)  # Domingo 20:23 COT
+        self.assertFalse(should_send_weekly_codes(st, now_utc=sun_1923_cot)[0])
+        due, wkey = should_send_weekly_codes(st, now_utc=sun_2023_cot)
         self.assertTrue(due)
         st["last_weekly_codes_week"] = wkey
-        self.assertFalse(should_send_weekly_codes(st, now_utc=mon_0223_cot)[0])
+        self.assertFalse(should_send_weekly_codes(st, now_utc=sun_2023_cot)[0])
 
         # 2. Parser de códigos TCG Pocket descarta expirados y conserva vigentes
         tcgp_codes_html = """
@@ -1808,29 +1808,46 @@ class CorePipelineTests(unittest.TestCase):
         from src.pogo_intel import CD_DEC_2026_EVO_FILTER
         from src.state import should_send_weekly_filters
 
-        # 1. Ventana dominical >=18:00 COT (weekday=6) sin afectar Meta/Códigos de los lunes
+        # 1. Ventanas dominicales escalonadas COT (weekday=6):
+        #    18:23 Filtros GO -> 19:23 Top 3 Meta -> 20:23 Códigos
         st = default_state()
         sat_night = datetime(2026, 12, 12, 23, 23, tzinfo=timezone.utc)       # Sáb 18:23 COT
         sun_early = datetime(2026, 12, 13, 22, 23, tzinfo=timezone.utc)       # Dom 17:23 COT
-        sun_slot = datetime(2026, 12, 13, 23, 23, tzinfo=timezone.utc)        # Dom 18:23 COT
-        sun_later = datetime(2026, 12, 14, 1, 23, tzinfo=timezone.utc)        # Dom 20:23 COT
+        sun_1823 = datetime(2026, 12, 13, 23, 23, tzinfo=timezone.utc)        # Dom 18:23 COT
+        sun_1923 = datetime(2026, 12, 14, 0, 23, tzinfo=timezone.utc)         # Dom 19:23 COT
+        sun_2023 = datetime(2026, 12, 14, 1, 23, tzinfo=timezone.utc)         # Dom 20:23 COT
         mon_slot = datetime(2026, 12, 14, 6, 23, tzinfo=timezone.utc)         # Lun 01:23 COT
         next_sun = datetime(2026, 12, 20, 23, 23, tzinfo=timezone.utc)        # Dom siguiente 18:23 COT
 
         self.assertFalse(should_send_weekly_filters(st, now_utc=sat_night)[0])
         self.assertFalse(should_send_weekly_filters(st, now_utc=sun_early)[0])
-        ok_sun, wk_sun = should_send_weekly_filters(st, now_utc=sun_slot)
+
+        # Dom 18:23 COT -> solo Filtros
+        ok_sun, wk_sun = should_send_weekly_filters(st, now_utc=sun_1823)
         self.assertTrue(ok_sun)
         self.assertEqual(wk_sun, "2026-W50")
-        # En domingo 18:23 COT NO deben dispararse Meta ni Códigos (son de lunes)
-        self.assertFalse(should_send_weekly_meta(st, now_utc=sun_slot)[0])
-        self.assertFalse(should_send_weekly_codes(st, now_utc=sun_slot)[0])
-
-        # Al marcar enviado no repite más ese domingo ni el lunes, y vuelve a disparar el domingo siguiente
+        self.assertFalse(should_send_weekly_meta(st, now_utc=sun_1823)[0])
+        self.assertFalse(should_send_weekly_codes(st, now_utc=sun_1823)[0])
         st["last_weekly_filters_week"] = wk_sun
-        self.assertFalse(should_send_weekly_filters(st, now_utc=sun_later)[0])
+
+        # Dom 19:23 COT -> Meta (Filtros ya enviado, Códigos aún espera a las 20:00)
+        self.assertFalse(should_send_weekly_filters(st, now_utc=sun_1923)[0])
+        ok_meta, wk_meta = should_send_weekly_meta(st, now_utc=sun_1923)
+        self.assertTrue(ok_meta)
+        self.assertEqual(wk_meta, "2026-W50")
+        self.assertFalse(should_send_weekly_codes(st, now_utc=sun_1923)[0])
+        st["last_weekly_meta_week"] = wk_meta
+
+        # Dom 20:23 COT -> Códigos (Filtros y Meta ya enviados)
+        ok_codes, wk_codes = should_send_weekly_codes(st, now_utc=sun_2023)
+        self.assertTrue(ok_codes)
+        self.assertEqual(wk_codes, "2026-W50")
+        st["last_weekly_codes_week"] = wk_codes
+
+        # En lunes 01:23 COT ya NO dispara ningún semanal; el domingo siguiente arranca W51
         self.assertFalse(should_send_weekly_filters(st, now_utc=mon_slot)[0])
-        self.assertTrue(should_send_weekly_meta(st, now_utc=mon_slot)[0])
+        self.assertFalse(should_send_weekly_meta(st, now_utc=mon_slot)[0])
+        self.assertFalse(should_send_weekly_codes(st, now_utc=mon_slot)[0])
         ok_next, wk_next = should_send_weekly_filters(st, now_utc=next_sun)
         self.assertTrue(ok_next)
         self.assertEqual(wk_next, "2026-W51")

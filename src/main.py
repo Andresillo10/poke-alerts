@@ -612,7 +612,7 @@ def _maybe_run_weekly_codes(
     bot_token: str,
     chat_id: str,
 ) -> bool:
-    """Genera y envía el consolidado semanal de códigos activos (lunes >=02:00 AM COT)."""
+    """Genera y envía el consolidado semanal de códigos activos (domingos >=20:00 COT)."""
     try:
         _ensure_events_cache(session, events_cache)
         entries = build_active_code_entries(

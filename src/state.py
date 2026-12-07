@@ -367,12 +367,12 @@ def should_send_weekly_meta(
     now_utc: datetime | None = None,
     force: bool = False,
 ) -> tuple[bool, str]:
-    """Determina si corresponde enviar el Top 3 semanal de torneos (lunes >=01:00 COT)."""
+    """Determina si corresponde enviar el Top 3 semanal de torneos (domingos >=19:00 COT)."""
     return _should_send_weekly_job(
         state,
         state_key="last_weekly_meta_week",
-        min_hour_cot=1,
-        target_weekday=0,
+        min_hour_cot=19,
+        target_weekday=6,
         now_utc=now_utc,
         force=force,
     )
@@ -384,12 +384,12 @@ def should_send_weekly_codes(
     now_utc: datetime | None = None,
     force: bool = False,
 ) -> tuple[bool, str]:
-    """Determina si corresponde enviar el consolidado semanal de códigos (lunes >=02:00 COT)."""
+    """Determina si corresponde enviar el consolidado semanal de códigos (domingos >=20:00 COT)."""
     return _should_send_weekly_job(
         state,
         state_key="last_weekly_codes_week",
-        min_hour_cot=2,
-        target_weekday=0,
+        min_hour_cot=20,
+        target_weekday=6,
         now_utc=now_utc,
         force=force,
     )
