@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-06T00:23:39Z",
-  "last_commit_heartbeat_utc": "2026-12-06T00:23:39Z",
+  "last_run_utc": "2026-12-07T00:23:29Z",
+  "last_commit_heartbeat_utc": "2026-12-07T00:23:29Z",
   "last_weekly_meta_week": "2026-W49",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -98,7 +98,7 @@
     "scrapedduck:raidhour20261202": "2026-12-02T00:23:47Z",
     "scrapedduck:pokemonspotlighthour2026-12-03": "2026-12-03T00:23:34Z",
     "scrapedduck:tropical-paradise-2026": "2026-12-01T00:24:07Z",
-    "scrapedduck:max-mondays-2026-12-07": "2026-11-24T21:25:16Z",
+    "scrapedduck:max-mondays-2026-12-07": "2026-12-07T00:23:29Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1": "2026-12-01T00:24:07Z",
     "scrapedduck:mega-slowbro-in-mega-raids-december-2026": "2026-12-02T00:23:47Z",
     "scrapedduck:regidrago-in-5-star-raid-battles-december-2026": "2026-11-24T21:25:16Z",
@@ -254,7 +254,7 @@
     "pogo:regidrago-raid-hour": "2026-12-02T00:23:47Z",
     "pogo:wimpod-spotlight-hour": "2026-12-03T00:23:34Z",
     "pogo:tropical-paradise": "2026-12-01T00:24:07Z",
-    "pogo:dynamax-deino-during-max-monday": "2026-11-24T21:25:16Z",
+    "pogo:dynamax-deino-during-max-monday": "2026-12-07T00:23:29Z",
     "pogo:great-league-mega-edition-ultra-league-mega-edition": "2026-11-24T21:25:16Z",
     "pogo:mega-slowbro-in-mega-raids": "2026-11-24T21:25:16Z",
     "pogo:regidrago-in-5-star-raid-battles": "2026-11-24T21:25:16Z",
@@ -378,7 +378,9 @@
     "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-12-05T00:23:26Z",
     "pogo:gigantamax-inteleon-max-battle-day": "2026-12-05T00:23:26Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml": "2026-12-06T00:23:39Z",
-    "tcgp:community-week-december-2026": "2026-12-06T00:23:39Z"
+    "tcgp:community-week-december-2026": "2026-12-06T00:23:39Z",
+    "scrapedduck:max-mondays-2026-12-07": "2026-12-07T00:23:29Z",
+    "pogo:dynamax-deino-during-max-monday": "2026-12-07T00:23:29Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -401,7 +403,8 @@
     "pogo:spotlight-wimpod:2026-12-03": "2026-12-03T00:23:34Z",
     "pogo:agua-disfruten-hemisferio-sur-tipo-verano:nodate": "2026-12-04T14:58:43Z",
     "pogo:gigantamax-inteleon-max:2026-12-05": "2026-12-05T00:23:26Z",
-    "tcgp:2026-community-december-week:2026-12-06": "2026-12-06T00:23:39Z"
+    "tcgp:2026-community-december-week:2026-12-06": "2026-12-06T00:23:39Z",
+    "pogo:deino-dynamax-max-monday:2026-12-07": "2026-12-07T00:23:29Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
