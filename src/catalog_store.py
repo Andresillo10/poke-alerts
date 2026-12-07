@@ -428,7 +428,7 @@ def sync_events_catalog(
             final_tactical = tactical_summary
         else:
             final_tactical = prev_tactical or tactical_summary
-        final_search = str(prev.get("search_filter") or search_filter or raw_item.promo_code or "")
+        final_search = str(search_filter or prev.get("search_filter") or raw_item.promo_code or "")
         final_guide = str(prev.get("guide_url") or loc_item.deck_guide_url or raw_item.url)
         if force_replace_decks and raw_rec_decks is not None:
             final_rec_decks = list(raw_rec_decks)

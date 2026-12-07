@@ -1435,7 +1435,7 @@ def build_pogo_event_cards(
             break
 
     # 4. Para el Dashboard (include_playbook=True): garantiza guía/checklist accionable en cualquier evento restante
-    if include_playbook and (
+    if include_playbook and not is_december_2026_community_day(item) and (
         not cards
         or (len(cards) < 3 and (item.guide_bullets or (item.rewards and "Consultar" not in item.rewards)))
     ):

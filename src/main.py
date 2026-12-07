@@ -787,7 +787,8 @@ def _sync_unified_catalog(
         is_dec_cd = item.game == "pogo" and is_december_2026_community_day(item)
         has_dec_cd_card = bool(
             prev
-            and any(c.get("badge_label") == "RECAP CD 2026" for c in (prev.get("tactical_cards") or []))
+            and sum(1 for c in (prev.get("tactical_cards") or []) if c.get("badge_label") == "RECAP CD 2026") == 1
+            and prev.get("search_filter") == CD_DEC_2026_EVO_FILTER
         )
         needs_pogo = item.game == "pogo" and item.kind != "code" and (
             not prev or not prev.get("tactical_cards") or (is_dec_cd and not has_dec_cd_card)
