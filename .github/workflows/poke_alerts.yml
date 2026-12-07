@@ -20,6 +20,11 @@ on:
         required: false
         type: boolean
         default: false
+      weekly_filters:
+        description: "Enviar manualmente el listado semanal de filtros copiables de Pokémon GO"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -70,6 +75,9 @@ jobs:
           fi
           if [ "${{ inputs.weekly_codes }}" = "true" ]; then
             EXTRA_ARGS="$EXTRA_ARGS --weekly-codes"
+          fi
+          if [ "${{ inputs.weekly_filters }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --weekly-filters"
           fi
           python -m src.main $EXTRA_ARGS
 

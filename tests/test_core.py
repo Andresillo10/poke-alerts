@@ -1802,6 +1802,75 @@ class CorePipelineTests(unittest.TestCase):
         for token in ("CD_2026_EVOLUTIONS", "FILTER_MANUAL_CARDS", "openGuideModal", "cdSpotlight", "Bisharp", "0-1ataque&3-4defensa&3-4ps"):
             self.assertIn(token, dash_html)
 
+    def test_v15_weekly_filters_digest_sunday_schedule_and_tool_page(self) -> None:
+        from src.config import DASHBOARD_FILTERS_URL
+        from src.filters_digest import build_weekly_filters_message
+        from src.pogo_intel import CD_DEC_2026_EVO_FILTER
+        from src.state import should_send_weekly_filters
+
+        # 1. Ventana dominical >=18:00 COT (weekday=6) sin afectar Meta/Códigos de los lunes
+        st = default_state()
+        sat_night = datetime(2026, 12, 12, 23, 23, tzinfo=timezone.utc)       # Sáb 18:23 COT
+        sun_early = datetime(2026, 12, 13, 22, 23, tzinfo=timezone.utc)       # Dom 17:23 COT
+        sun_slot = datetime(2026, 12, 13, 23, 23, tzinfo=timezone.utc)        # Dom 18:23 COT
+        sun_later = datetime(2026, 12, 14, 1, 23, tzinfo=timezone.utc)        # Dom 20:23 COT
+        mon_slot = datetime(2026, 12, 14, 6, 23, tzinfo=timezone.utc)         # Lun 01:23 COT
+        next_sun = datetime(2026, 12, 20, 23, 23, tzinfo=timezone.utc)        # Dom siguiente 18:23 COT
+
+        self.assertFalse(should_send_weekly_filters(st, now_utc=sat_night)[0])
+        self.assertFalse(should_send_weekly_filters(st, now_utc=sun_early)[0])
+        ok_sun, wk_sun = should_send_weekly_filters(st, now_utc=sun_slot)
+        self.assertTrue(ok_sun)
+        self.assertEqual(wk_sun, "2026-W50")
+        # En domingo 18:23 COT NO deben dispararse Meta ni Códigos (son de lunes)
+        self.assertFalse(should_send_weekly_meta(st, now_utc=sun_slot)[0])
+        self.assertFalse(should_send_weekly_codes(st, now_utc=sun_slot)[0])
+
+        # Al marcar enviado no repite más ese domingo ni el lunes, y vuelve a disparar el domingo siguiente
+        st["last_weekly_filters_week"] = wk_sun
+        self.assertFalse(should_send_weekly_filters(st, now_utc=sun_later)[0])
+        self.assertFalse(should_send_weekly_filters(st, now_utc=mon_slot)[0])
+        self.assertTrue(should_send_weekly_meta(st, now_utc=mon_slot)[0])
+        ok_next, wk_next = should_send_weekly_filters(st, now_utc=next_sun)
+        self.assertTrue(ok_next)
+        self.assertEqual(wk_next, "2026-W51")
+        # Force=True permite disparo manual en cualquier día
+        self.assertTrue(should_send_weekly_filters(st, now_utc=mon_slot, force=True)[0])
+
+        # 2. Mensaje corto, copiable con <code> y bloque CD Dic 2026 dinámico
+        msg_cd, kb_cd = build_weekly_filters_message(week_label="2026-W50", today_cot=date(2026, 12, 13))
+        self.assertLessEqual(len(msg_cd), 1200)
+        self.assertIn("<code>0-1ataque&amp;3-4defensa&amp;3-4ps</code>", msg_cd)
+        self.assertIn("CD Dic 2026", msg_cd)
+        self.assertIn(CD_DEC_2026_EVO_FILTER.replace("&", "&amp;"), msg_cd)
+        self.assertEqual(kb_cd["inline_keyboard"][0][0]["url"], DASHBOARD_FILTERS_URL)
+        self.assertIn("#cd2026", kb_cd["inline_keyboard"][1][0]["url"])
+
+        msg_post, kb_post = build_weekly_filters_message(week_label="2026-W51", today_cot=date(2026, 12, 20))
+        self.assertLessEqual(len(msg_post), 1000)
+        self.assertNotIn("CD Dic 2026", msg_post)
+        self.assertIn("<code>evolucionar</code>", msg_post)
+        self.assertIn("<code>dinamax,gigamax</code>", msg_post)
+        self.assertEqual(kb_post["inline_keyboard"][0][0]["url"], DASHBOARD_FILTERS_URL)
+
+        # 3. Página dedicada docs/filtros.html y enlace desde docs/index.html
+        docs_dir = Path(__file__).resolve().parent.parent / "docs"
+        tool_html = (docs_dir / "filtros.html").read_text(encoding="utf-8")
+        dash_html = (docs_dir / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(tool_html.count("`") % 2, 0)
+        cd_base = CD_DEC_2026_EVO_FILTER.removesuffix("&!@frustración")
+        for token in (
+            "FILTERS_CATALOG",
+            "BUILDER_GROUPS",
+            "downloadCheatSheet",
+            "localStorage",
+            "0-1ataque&3-4defensa&3-4ps",
+            cd_base,
+            "`${CD_2026_BASE}&!@frustración`",
+        ):
+            self.assertIn(token, tool_html)
+        self.assertIn("./filtros.html", dash_html)
+
 
 if __name__ == "__main__":
     unittest.main()

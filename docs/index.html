@@ -851,7 +851,7 @@
         <span id="syncStatus" class="pill live">🟢 Cargando...</span>
         <span id="updatedAt" class="pill">⏱️ —</span>
         <button class="btn btn-primary btn-sm" onclick="openGuideModal('cd2026')">✨ CD Dic 2026</button>
-        <button class="btn btn-sm" onclick="openGuideModal('filters')">📘 Manual de Filtros GO</button>
+        <a class="btn btn-sm" href="./filtros.html">🔍 Herramienta de Filtros GO</a>
         <button class="btn btn-secondary btn-sm" id="btnRefresh">🔄 Actualizar</button>
       </div>
     </header>
@@ -862,7 +862,7 @@
         <h2 class="cd-spot-title">✨ Recordatorio • Día de la Comunidad Dic 2026 (Sáb 12 y Dom 13)</h2>
         <div style="display:flex;gap:7px;flex-wrap:wrap;">
           <button class="btn btn-primary btn-sm" onclick="openGuideModal('cd2026')">📋 Ver 14 evoluciones y tips</button>
-          <button class="btn btn-secondary btn-sm" onclick="openGuideModal('filters')">📘 Manual de Filtros GO</button>
+          <a class="btn btn-secondary btn-sm" href="./filtros.html">🔍 Abrir Herramienta de Filtros GO</a>
         </div>
       </div>
       <div class="cd-spot-alerts">
@@ -2475,8 +2475,9 @@
       `;
 
       const filtersBody = `
-        <div class="guide-box" style="border-left-color:var(--success);">
-          <strong>📘 Cómo usar estos filtros en Pokémon GO:</strong> abre tu bolsa de Pokémon, toca la lupa 🔍 arriba a la derecha y pega cualquiera de las cadenas de abajo. <strong>Truco de oro:</strong> después de buscar un filtro, toca la barra otra vez, mantén presionado el filtro en <em>Recientes</em> y guárdalo como <strong>Favorito</strong> con nombre propio (ej. <em>"CD 2026"</em> o <em>"Limpiar"</em>).
+        <div class="guide-box" style="border-left-color:var(--success);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+          <span><strong>📘 Cómo usar estos filtros en Pokémon GO:</strong> abre tu bolsa, toca la lupa 🔍 y pega cualquiera de abajo. <em>Truco:</em> mantén presionado en <em>Recientes</em> para guardarlo en Favoritos.</span>
+          <a class="btn btn-primary btn-sm" href="./filtros.html">🛠️ Abrir página dedicada de filtros ↗</a>
         </div>
 
         <section>

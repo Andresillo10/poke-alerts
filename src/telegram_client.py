@@ -12,6 +12,7 @@ import requests
 
 from src.ai_helper import polish_short_tip_es
 from src.config import (
+    DASHBOARD_FILTERS_URL,
     DASHBOARD_PUBLIC_URL,
     REQUEST_TIMEOUT_SEC,
     TELEGRAM_CAPTION_LIMIT,
@@ -322,6 +323,7 @@ def build_dec_cd_2026_reminder_message(evo_filter: str) -> tuple[str, dict[str, 
     keyboard = {
         "inline_keyboard": [
             [{"text": "✨ Ver 14 evoluciones y Manual de Filtros", "url": f"{DASHBOARD_PUBLIC_URL}#cd2026"}],
+            [{"text": "🛠️ Abrir Herramienta de Filtros Copiables", "url": DASHBOARD_FILTERS_URL}],
         ]
     }
     return text, keyboard

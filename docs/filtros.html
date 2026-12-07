@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estado CK10 • Herramienta de Filtros Pokémon GO (Copiar y Pegar)</title>
+  <style>
+    :root {
+      --base:      #1E1E2E;
+      --surface:   #181825;
+      --dark:      #11111B;
+      --card:      #1E3A5F;
+      --selection: #313244;
+      --overlay:   #45475A;
+
+      --blue:      #89B4FA;
+      --text:      #CDD6F4;
+      --muted:     #A6ADC8;
+      --subtle:    #6C7086;
+
+      --success:   #A6E3A1;
+      --warning:   #F9E2AF;
+      --error:     #F38BA8;
+      --info:      #CBA6F7;
+      --pink:      #F5C2E7;
+
+      --btn-ok:        #2ECC71;
+      --btn-ok-hover:  #27AE60;
+      --btn-sec:       #3B82F6;
+      --btn-sec-hover: #2563EB;
+      --btn-err:       #E74C3C;
+      --btn-err-hover: #C0392B;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; max-width: 100%; overflow-x: hidden;
+      background: var(--base); color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+    }
+    .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 16px 14px 44px; }
+    @media (max-width: 600px) { .wrap { padding: 10px 9px 36px; } }
+
+    .ck-panel {
+      background: var(--card); border: 2px solid var(--blue);
+      border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; min-width: 0;
+    }
+    header.ck-panel {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .brand-title { margin: 0; font-size: clamp(19px, 3vw, 26px); font-weight: 800; color: var(--blue); line-height: 1.2; }
+    .brand-sub { margin-top: 4px; font-size: 13px; color: var(--muted); line-height: 1.4; }
+    .head-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    .btn {
+      cursor: pointer; border: none; border-radius: 8px; padding: 9px 13px;
+      font-family: "Segoe UI", sans-serif; font-size: 13px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: background 0.14s ease, transform 0.1s ease;
+      background: var(--selection); color: var(--text); white-space: nowrap;
+    }
+    .btn:hover { background: var(--overlay); transform: translateY(-1px); }
+    .btn-primary { background: var(--btn-ok); color: #fff; }
+    .btn-primary:hover { background: var(--btn-ok-hover); }
+    .btn-secondary { background: var(--btn-sec); color: #fff; }
+    .btn-secondary:hover { background: var(--btn-sec-hover); }
+    .btn-danger { background: var(--btn-err); color: #fff; }
+    .btn-danger:hover { background: var(--btn-err-hover); }
+    .btn-sm { padding: 6px 10px; font-size: 12px; }
+
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 9px; border-radius: 8px; font-size: 11.5px; font-weight: 700;
+      background: var(--dark); border: 1px solid var(--selection); color: var(--muted);
+    }
+    .pill.ok { color: var(--success); border-color: var(--success); }
+    .pill.warn { color: var(--warning); border-color: var(--warning); }
+    .pill.err { color: var(--error); border-color: var(--error); }
+    .pill.blue { color: var(--blue); border-color: var(--blue); }
+
+    .howto-strip {
+      background: var(--surface); border: 1px solid var(--selection); border-left: 4px solid var(--success);
+      border-radius: 10px; padding: 11px 14px; margin-bottom: 14px;
+      font-size: 13px; line-height: 1.48; color: var(--text);
+    }
+    .howto-strip strong { color: var(--success); }
+
+    .builder-panel {
+      background: var(--surface); border: 2px solid var(--blue);
+      border-radius: 12px; padding: 14px 16px; margin-bottom: 14px;
+    }
+    .sec-title {
+      margin: 0 0 8px 0; font-size: clamp(15px, 2.2vw, 18px); font-weight: 800; color: var(--blue);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .builder-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-bottom: 10px; }
+    @media (max-width: 600px) { .builder-row { grid-template-columns: 1fr; } }
+
+    input[type="text"], input[type="search"] {
+      width: 100%; height: 40px; background: var(--dark); color: var(--text);
+      border: 1px solid var(--blue); border-radius: 8px; padding: 0 12px;
+      font-family: "Segoe UI", sans-serif; font-size: 13px; outline: none;
+    }
+    input::placeholder { color: var(--subtle); }
+    input:focus { box-shadow: 0 0 0 2px rgba(137, 180, 250, 0.25); }
+
+    .chip-group-label {
+      font-size: 11px; text-transform: uppercase; font-weight: 800; color: var(--warning);
+      letter-spacing: 0.04em; margin: 9px 0 5px;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      cursor: pointer; background: var(--dark); color: var(--text);
+      border: 1px solid var(--overlay); border-radius: 8px; padding: 6px 10px;
+      font-size: 12px; font-weight: 600; transition: all 0.12s ease; user-select: none;
+    }
+    .chip:hover { border-color: var(--blue); }
+    .chip.on { background: var(--btn-sec); border-color: var(--blue); color: #fff; }
+
+    .output-box {
+      margin-top: 12px; background: var(--dark); border: 1.5px solid var(--success);
+      border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px;
+    }
+    .code-line {
+      font-family: "Consolas", "Courier New", monospace; font-size: 12.5px;
+      color: var(--success); word-break: break-all; line-height: 1.4;
+    }
+    .output-desc { font-size: 12px; color: var(--muted); }
+    .output-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .search-bar {
+      background: var(--surface); border: 1px solid var(--selection);
+      border-radius: 12px; padding: 12px; margin-bottom: 12px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .cat-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cat-tab {
+      cursor: pointer; background: var(--dark); color: var(--muted);
+      border: 1px solid var(--selection); border-radius: 8px; padding: 7px 11px;
+      font-size: 12.5px; font-weight: 700; transition: all 0.13s ease;
+    }
+    .cat-tab:hover { color: var(--text); border-color: var(--blue); }
+    .cat-tab.active { background: var(--btn-sec); color: #fff; border-color: var(--blue); }
+
+    .cards-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+      gap: 11px; margin-bottom: 16px;
+    }
+    .f-card {
+      background: var(--surface); border: 1px solid var(--selection);
+      border-radius: 12px; padding: 13px 14px; display: flex; flex-direction: column; gap: 8px;
+      transition: border-color 0.14s ease;
+    }
+    .f-card:hover { border-color: var(--blue); }
+    .f-card.highlight { border: 2px solid var(--warning); background: linear-gradient(150deg, #1E3A5F 0%, #181825 100%); }
+    .f-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .f-title { margin: 0; font-size: 14.5px; font-weight: 800; color: var(--blue); line-height: 1.25; }
+    .f-desc { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+    .f-tip { font-size: 12px; color: var(--warning); line-height: 1.38; }
+    .f-code {
+      background: var(--dark); border: 1px solid var(--overlay); border-radius: 8px;
+      padding: 8px 10px; font-family: "Consolas", "Courier New", monospace;
+      font-size: 11.5px; color: var(--success); word-break: break-all; line-height: 1.38;
+    }
+    .f-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
+
+    .symbols-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: 8px;
+    }
+    .sym-card {
+      background: var(--dark); border: 1px solid var(--selection); border-radius: 9px; padding: 9px 11px;
+    }
+    .sym-key { font-family: "Consolas", monospace; font-size: 14px; font-weight: 800; color: var(--warning); }
+    .sym-txt { font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.35; }
+
+    .saved-list { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+    .saved-row {
+      background: var(--dark); border: 1px solid var(--selection); border-radius: 9px;
+      padding: 8px 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    }
+
+    .toast {
+      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%) translateY(20px);
+      background: var(--btn-ok); color: #fff; font-weight: 800; font-size: 13px;
+      padding: 10px 18px; border-radius: 10px; box-shadow: 0 10px 28px rgba(0,0,0,0.5);
+      opacity: 0; pointer-events: none; transition: all 0.2s ease; z-index: 9999; text-align: center;
+      max-width: 92vw;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .ck-footer {
+      margin-top: 24px; text-align: center; font-size: 12px; color: var(--subtle);
+      border-top: 1px solid var(--selection); padding-top: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="ck-panel">
+      <div>
+        <h1 class="brand-title">🔍 Herramienta de Filtros Pokémon GO</h1>
+        <div class="brand-sub">Toca <strong>Copiar</strong> en cualquier filtro y pégalo directo en la lupa de tu bolsa de Pokémon, o arma tu propio filtro en segundos.</div>
+      </div>
+      <div class="head-actions">
+        <a class="btn btn-secondary btn-sm" href="./index.html">← Monitor de Eventos</a>
+        <a class="btn btn-primary btn-sm" href="./index.html#cd2026">✨ Guía CD Dic 2026</a>
+        <button class="btn btn-sm" onclick="downloadCheatSheet()">📄 Descargar Guía (.txt)</button>
+      </div>
+    </header>
+
+    <div class="howto-strip">
+      <strong>📲 Cómo usarlo en 3 pasos:</strong>
+      (1) Toca <strong>📋 Copiar</strong> en el filtro que necesites aquí abajo →
+      (2) Abre Pokémon GO, ve a tu bolsa de Pokémon y toca la <strong>lupa 🔍</strong> →
+      (3) <strong>Pega</strong>. <em>Truco:</em> mantén presionado el filtro en «Recientes» dentro del juego para guardarlo en tus <strong>Favoritos</strong> con nombre propio.
+    </div>
+
+    <!-- Constructor Interactivo: Arma tu propio filtro y pégalo -->
+    <section class="builder-panel" aria-label="Constructor interactivo de filtros">
+      <h2 class="sec-title">
+        <span>🛠️ Arma tu propio filtro personalizado (y pégalo en Pokémon GO)</span>
+        <button class="btn btn-sm" onclick="clearBuilder()">🧹 Reiniciar</button>
+      </h2>
+
+      <div class="builder-row">
+        <input type="text" id="customSpecies" placeholder="Opcional: escribe un Pokémon, familia o etiqueta (ej: +gible  o  pikachu,eevee  o  #CD2026)" oninput="renderBuilder()" />
+        <button class="btn btn-secondary" onclick="document.getElementById('customSpecies').value=''; renderBuilder();">✕ Borrar texto</button>
+      </div>
+
+      <div class="chip-group-label">1. Calidad / IVs</div>
+      <div class="chips" id="grpIvs"></div>
+
+      <div class="chip-group-label">2. Protecciones y Estado (para limpiar sin borrar valiosos o filtrar oscuros)</div>
+      <div class="chips" id="grpState"></div>
+
+      <div class="chip-group-label">3. Tiempo, Intercambios y Eventos</div>
+      <div class="chips" id="grpEvent"></div>
+
+      <div class="output-box">
+        <div class="code-line" id="builderCode">Selecciona botones arriba o escribe un Pokémon para generar tu filtro…</div>
+        <div class="output-desc" id="builderExplain">Puedes combinar varias opciones; el sistema une todo automáticamente con «&amp;».</div>
+        <div class="output-actions">
+          <button class="btn btn-primary" onclick="copyBuilder(this)">📋 Copiar mi filtro</button>
+          <button class="btn btn-secondary" onclick="saveCurrentFilter()">💾 Guardar en Mis Filtros</button>
+        </div>
+      </div>
+
+      <div id="savedWrap" style="margin-top:12px;display:none;">
+        <div class="chip-group-label" style="color:var(--success);">⭐ Mis filtros guardados en este dispositivo</div>
+        <div class="saved-list" id="savedList"></div>
+      </div>
+    </section>
+
+    <!-- Buscador y Categorías del Recetario Listo para Copiar -->
+    <section class="search-bar" aria-label="Buscador de filtros listos">
+      <input type="search" id="searchFilter" placeholder="🔎 Busca qué quieres hacer: limpiar, pvp, hundo, oscuro, frustración, evolucionar, bisharp, xl, shiny..." oninput="renderCatalog()" />
+      <div class="cat-tabs" id="catTabs"></div>
+    </section>
+
+    <main id="catalogGrid" class="cards-grid"></main>
+
+    <!-- Mini Referencia de los 6 Símbolos -->
+    <section class="ck-panel" style="background:var(--surface);border-color:var(--selection);">
+      <h2 class="sec-title"><span>🧩 Los 6 símbolos mágicos de Pokémon GO (por si quieres editar a mano)</span></h2>
+      <div class="symbols-grid">
+        <div class="sym-card"><div class="sym-key">, (Coma)</div><div class="sym-txt">Significa <strong>«O»</strong>. Ej: <code>gible,deino</code> muestra ambos.</div></div>
+        <div class="sym-card"><div class="sym-key">&amp; (Y)</div><div class="sym-txt">Debe cumplir <strong>ambas</strong> reglas. Ej: <code>variocolor&amp;3*</code>.</div></div>
+        <div class="sym-card"><div class="sym-key">! (NO)</div><div class="sym-txt"><strong>Excluye</strong> lo que no quieres tocar. Ej: <code>!favorito</code>.</div></div>
+        <div class="sym-card"><div class="sym-key">- (Rango)</div><div class="sym-txt">Rango numérico o de días. Ej: <code>pc1000-1500</code> o <code>antigüedad0-7</code>.</div></div>
+        <div class="sym-card"><div class="sym-key">+ (Familia)</div><div class="sym-txt">Toda la línea evolutiva. Ej: <code>+gible</code> incluye Gabite y Garchomp.</div></div>
+        <div class="sym-card"><div class="sym-key">@ (Ataque)</div><div class="sym-txt">Busca por movimiento o tipo. Ej: <code>@frustración</code> o <code>@hielo</code>.</div></div>
+      </div>
+    </section>
+
+    <footer class="ck-footer">
+      Herramienta de Filtros Pokémon GO • Diseñado y Desarrollado por Andres Camelo 3165364723 — Estado CK10
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">✅ ¡Filtro copiado! Pégalo en la lupa 🔍 de Pokémon GO</div>
+
+  <script>
+    const CD_2026_BASE = "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui";
+    const SAVED_KEY = "poke_alerts_ck10_saved_filters_v1";
+
+    const FILTERS_CATALOG = [
+      {
+        id: "cd2026-clean",
+        cat: "cd",
+        highlight: true,
+        badge: "⭐ CD DIC 2026",
+        title: "Evoluciones Community Day Dic 2026 (Solo 2026, sin Frustración)",
+        desc: "Identifica en 1 segundo TODOS tus Pokémon válidos para el Recap del 12–13 dic. 2026 (excluye Zorua de Hisui y oscuros con Frustración).",
+        tip: "🚫 NO aplica 2025 • ⚠️ Bisharp ➔ Kingambit pide 1 incursión Siniestro/Acero de compañero (sáb 9 a. m.–dom 9 p. m.).",
+        code: `${CD_2026_BASE}&!@frustración`,
+        tags: "community day diciembre 2026 evolucionar bisharp kingambit baxcalibur garchomp hydreigon"
+      },
+      {
+        id: "cd2026-raids",
+        cat: "cd",
+        highlight: true,
+        badge: "⚔️ CD RAIDS",
+        title: "CD Dic 2026 — Mejores para Raids y Máster (3★ y 4★)",
+        desc: "Solo candidatos 2026 con IVs altos listos para Raids o Liga Máster (Baxcalibur, Garchomp, Hydreigon, Kingambit, Rillaboom, Cinderace, Inteleon).",
+        tip: "💡 Espera al domingo 5:00–8:30 p. m. para evolucionar con GPS firme.",
+        code: `${CD_2026_BASE}&3*,4*&!@frustración`,
+        tags: "community day raids master 3* 4* 2026"
+      },
+      {
+        id: "cd2026-pvp",
+        cat: "cd",
+        highlight: true,
+        badge: "🥊 CD PvP",
+        title: "CD Dic 2026 — Candidatos PvP (Liga Súper / Ultra)",
+        desc: "Busca los de 2026 con Ataque bajo y Defensa/PS altos (ideal para Ninetales de Alola, Tinkaton, Empoleon y Thievul).",
+        tip: "💡 Revisa el PC proyectado antes de evolucionar para no pasar de 1500 o 2500.",
+        code: `${CD_2026_BASE}&0-1ataque&3-4defensa&3-4ps&!@frustración`,
+        tags: "community day pvp liga super ultra ninetales tinkaton empoleon"
+      },
+      {
+        id: "cd2026-ready",
+        cat: "cd",
+        highlight: false,
+        badge: "⚡ DOMINGO",
+        title: "CD Dic 2026 — Ya listos para evolucionar (tienen caramelos)",
+        desc: "Úsalo el domingo en la tarde para ver únicamente los que ya cumplen caramelos y requisitos de evolución.",
+        tip: "⚠️ Si tu Bisharp no aparece aquí, recuerda vencer 1 incursión Siniestro/Acero con él de compañero.",
+        code: `${CD_2026_BASE}&evolucionar&!@frustración`,
+        tags: "community day evolucionar domingo bisharp"
+      },
+      {
+        id: "clean-safe",
+        cat: "clean",
+        highlight: false,
+        badge: "🛡️ SEGURO",
+        title: "Limpieza segura total de bolsa (descarte masivo)",
+        desc: "Muestra 0★, 1★ y 2★ descartables protegiendo automáticamente Favoritos, Brillantes, Oscuros, 4★, Legendarios, Míticos, Ultraentes, Suerte, Eventos y Dinamax/Gigamax.",
+        tip: "💡 Si juegas PvP, revisa primero tus candidatos PvP antes de transferir.",
+        code: "0*,1*,2*&!variocolor&!oscuro&!favorito&!4*&!legendario&!mítico&!ultrabeast&!suerte&!evento&!dinamax&!gigamax",
+        tags: "limpiar basura transferir descarte espacio bolsa seguro"
+      },
+      {
+        id: "clean-today",
+        cat: "clean",
+        highlight: false,
+        badge: "📅 HOY",
+        title: "Limpiar capturas de HOY (tras caminar o usar Go Plus)",
+        desc: "Filtra solo lo que atrapaste en las últimas 24 horas que sea 0–2★ y no sea valioso, ideal después de usar tu Pokémon GO Plus automática.",
+        tip: "💡 Cambia antigüedad0 por antigüedad0-7 para limpiar toda la última semana.",
+        code: "antigüedad0&0*,1*,2*&!variocolor&!favorito&!oscuro&!4*&!legendario&!suerte&!dinamax&!gigamax",
+        tags: "hoy limpiar go plus autocatch descarte 24 horas"
+      },
+      {
+        id: "hundos",
+        cat: "ivs",
+        highlight: false,
+        badge: "🏆 100%",
+        title: "Perfectos 100 % IV (Hundos)",
+        desc: "Muestra únicamente Pokémon con estadísticas 15/15/15 perfectas.",
+        tip: "💡 Combínalo con &antigüedad0 después de un evento para revisar si atrapaste un 100 %.",
+        code: "4*",
+        tags: "hundo perfecto 100 iv cuatro estrellas"
+      },
+      {
+        id: "raids-34",
+        cat: "ivs",
+        highlight: false,
+        badge: "⚔️ RAIDS",
+        title: "Buenos para Incursiones y Liga Máster (3★ y 4★)",
+        desc: "Filtra tus mejores Pokémon de ataque/IVs altos para subir de nivel.",
+        tip: "💡 Si quieres solo ataque 15 perfecto, usa 4ataque&3-4defensa&3-4ps.",
+        code: "3*,4*",
+        tags: "raids incursiones master ivs altos tres cuatro estrellas"
+      },
+      {
+        id: "pvp-general",
+        cat: "ivs",
+        highlight: false,
+        badge: "🥊 PvP",
+        title: "Candidatos PvP (Liga Súper 1500 / Ultra 2500)",
+        desc: "Ataque bajo (0–5) con Defensa alta (11–15) y PS altos (11–15), la combinación que más aguanta en ligas con límite de PC.",
+        tip: "💡 Agrega &antigüedad0 al final para revisar solo tus capturas de hoy.",
+        code: "0-1ataque&3-4defensa&3-4ps",
+        tags: "pvp liga super ultra ataque bajo defensa ps"
+      },
+      {
+        id: "nundo",
+        cat: "ivs",
+        highlight: false,
+        badge: "💎 COLECCIÓN",
+        title: "Cero perfecto 0/0/0 (Nundos ultra raros)",
+        desc: "Encuentra Pokémon 0% IV (estadísticamente más raros que un 100 %).",
+        tip: "💡 Revisa antes de hacer transferencia masiva si coleccionas 0%.",
+        code: "0ataque&0defensa&0ps",
+        tags: "nundo cero 0% coleccion raros"
+      },
+      {
+        id: "shadow-frust",
+        cat: "shadow",
+        highlight: false,
+        badge: "😈 ROCKET",
+        title: "Oscuros que AÚN tienen Frustración",
+        desc: "Úsalo durante eventos del Team GO Rocket para quitarles Frustración en lote con MT de Ataque Cargado.",
+        tip: "⚠️ Nunca evoluciones un oscuro con Frustración en Community Day si su ataque legado es Cargado.",
+        code: "oscuro&@frustración",
+        tags: "oscuro shadow frustracion rocket mt cargada"
+      },
+      {
+        id: "shadow-ready",
+        cat: "shadow",
+        highlight: false,
+        badge: "✅ LISTOS",
+        title: "Oscuros buenos YA limpios (sin Frustración)",
+        desc: "Muestra tus oscuros 3★/4★ a los que ya les quitaste Frustración y sí pueden aprender ataques exclusivos.",
+        tip: "💡 Los oscuros hacen +20 % de daño en Raids (son los mejores atacantes PvE).",
+        code: "oscuro&!@frustración&3*,4*",
+        tags: "oscuro shadow sin frustracion buenos raids"
+      },
+      {
+        id: "evo-ready",
+        cat: "evo",
+        highlight: false,
+        badge: "⚡ EVOLUCIÓN",
+        title: "Todos los que ya pueden evolucionar (Huevo Suerte)",
+        desc: "Muestra todos los Pokémon que ya tienen suficientes caramelos para evolucionar (ideal para eventos de 2× PX al evolucionar).",
+        tip: "💡 Añade &!4*&!variocolor si solo quieres evolucionar descartables por PX.",
+        code: "evolucionar",
+        tags: "evolucionar huevo suerte xp experiencia caramelos"
+      },
+      {
+        id: "evo-free-trade",
+        cat: "trade",
+        highlight: false,
+        badge: "🤝 GRATIS",
+        title: "Evolución gratis por intercambio (0 caramelos)",
+        desc: "Pokémon como Machoke, Haunter, Kadabra, Graveler, Phantump o Karrablast que evolucionan con 0 caramelos tras intercambiarlos.",
+        tip: "💡 Úsalo con un amigo para ahorrar cientos de caramelos.",
+        code: "intercambiar&evolucionar",
+        tags: "intercambio evolucion gratis 0 caramelos trade"
+      },
+      {
+        id: "trade-xl",
+        cat: "trade",
+        highlight: false,
+        badge: "✈️ XL SEGURO",
+        title: "Lejanos (+100 km) para Caramelo XL garantizado",
+        desc: "Pokémon atrapados o eclosionados a más de 100 km de distancia: al intercambiarlos por Pokémon locales dan +3 caramelos y 1 Caramelo XL seguro.",
+        tip: "💡 Ideal para intercambiar tus Frigibax, Gible o Legendarios locales y farmear XL.",
+        code: "distancia100-&!favorito&!variocolor",
+        tags: "distancia 100 km intercambio caramelo xl huevos amigos"
+      },
+      {
+        id: "trade-old-lucky",
+        cat: "trade",
+        highlight: false,
+        badge: "🍀 SUERTE",
+        title: "Antiguos (+1 año) con mayor probabilidad de Suerte",
+        desc: "Pokémon atrapados hace más de 365 días (aumentan la probabilidad de salir con Suerte al intercambiar).",
+        tip: "💡 Si tienes de 2016–2019, consérvalos para intercambios importantes.",
+        code: "antigüedad365-&!favorito",
+        tags: "antiguos suerte lucky trade viejos 365"
+      },
+      {
+        id: "max-team",
+        cat: "max",
+        highlight: false,
+        badge: "🌀 MAX",
+        title: "Tus Pokémon Dinamax y Gigamax",
+        desc: "Encuentra al instante tus Pokémon habilitados para Combates Max en Nodos Energéticos.",
+        tip: "💡 Agrega &3*,4* para ver solo los mejores para invertir Partículas Max.",
+        code: "dinamax,gigamax",
+        tags: "dinamax gigamax combates max nodos particulas"
+      },
+      {
+        id: "megas-lv",
+        cat: "max",
+        highlight: false,
+        badge: "🧬 MEGAS",
+        title: "Megas listas para subir nivel o activar (+XL)",
+        desc: "Muestra tus Pokémon que ya megaevolucionaste al menos una vez (niveles 1 a 3) para rotar gratis y ganar más Caramelos XL.",
+        tip: "💡 Usa megaevolución3 para ver solo tus Megas al nivel máximo.",
+        code: "megaevolución1-3",
+        tags: "mega evolucion nivel xl caramelos bonus"
+      },
+      {
+        id: "shiny-lucky",
+        cat: "ivs",
+        highlight: false,
+        badge: "✨ BRILLANTES",
+        title: "Todos tus Brillantes (Variocolor) y Con Suerte",
+        desc: "Vista rápida de colección especial. Cambia la coma por & si quieres solo Brillantes Con Suerte.",
+        tip: "💡 Usa variocolor&antigüedad0 para presumir los Shinies atrapados hoy.",
+        code: "variocolor,suerte",
+        tags: "shiny variocolor brillante suerte lucky"
+      },
+      {
+        id: "tag-custom",
+        cat: "evo",
+        highlight: false,
+        badge: "🏷️ ETIQUETA",
+        title: "Buscar por tu propia etiqueta (#)",
+        desc: "Muestra solo los Pokémon que guardaste bajo una etiqueta propia (cambia CD2026 por el nombre de tu etiqueta).",
+        tip: "💡 Usa !# para ver Pokémon que aún NO tienen ninguna etiqueta.",
+        code: "#CD2026",
+        tags: "etiqueta tag organizar carpeta"
+      }
+    ];
+
+    const CATEGORIES = [
+      { id: "all", label: "🔥 Todos" },
+      { id: "cd", label: "✨ CD Dic 2026" },
+      { id: "clean", label: "🧹 Limpieza" },
+      { id: "ivs", label: "⚔️ IVs y PvP" },
+      { id: "shadow", label: "😈 Oscuros" },
+      { id: "evo", label: "⚡ Evoluciones" },
+      { id: "trade", label: "🤝 Intercambios y XL" },
+      { id: "max", label: "🌀 Dinamax y Megas" },
+    ];
+
+    const BUILDER_GROUPS = {
+      ivs: [
+        { id: "4*", label: "🏆 4* (100%)", token: "4*", desc: "100% perfectos" },
+        { id: "34*", label: "⚔️ 3*,4* (Raids)", token: "3*,4*", desc: "IVs altos (3★ y 4★)" },
+        { id: "pvp", label: "🥊 PvP (0-1atq & 3-4def/ps)", token: "0-1ataque&3-4defensa&3-4ps", desc: "IVs ideales PvP" },
+        { id: "012*", label: "🧹 0*,1*,2* (Descarte)", token: "0*,1*,2*", desc: "IVs bajos (0–2★)" },
+      ],
+      state: [
+        { id: "evo", label: "⚡ evolucionar", token: "evolucionar", desc: "listos para evolucionar" },
+        { id: "shiny", label: "✨ variocolor", token: "variocolor", desc: "solo brillantes" },
+        { id: "noshiny", label: "🛡️ !variocolor", token: "!variocolor", desc: "proteger brillantes" },
+        { id: "nofav", label: "🔒 !favorito", token: "!favorito", desc: "proteger favoritos" },
+        { id: "noshadow", label: "🛡️ !oscuro", token: "!oscuro", desc: "excluir oscuros" },
+        { id: "shadow", label: "😈 oscuro", token: "oscuro", desc: "solo oscuros" },
+        { id: "frust", label: "💢 @frustración", token: "@frustración", desc: "tienen Frustración" },
+        { id: "nofrust", label: "✅ !@frustración", token: "!@frustración", desc: "sin Frustración" },
+        { id: "noleg", label: "🛡️ !legendario/mítico/UB", token: "!legendario&!mítico&!ultrabeast", desc: "proteger raros" },
+      ],
+      event: [
+        { id: "cd26", label: "✨ Solo CD Dic 2026", token: CD_2026_BASE, desc: "14 evoluciones 2026 (sin Hisui)" },
+        { id: "today", label: "📅 antigüedad0 (Hoy)", token: "antigüedad0", desc: "atrapados hoy" },
+        { id: "week", label: "📆 antigüedad0-7 (Semana)", token: "antigüedad0-7", desc: "últimos 7 días" },
+        { id: "dist", label: "✈️ distancia100- (+100 km)", token: "distancia100-", desc: "más de 100 km para XL" },
+        { id: "max", label: "🌀 dinamax,gigamax", token: "dinamax,gigamax", desc: "Dinamax o Gigamax" },
+        { id: "mega", label: "🧬 megaevolución1-3", token: "megaevolución1-3", desc: "Megas desbloqueadas" },
+      ]
+    };
+
+    const MUTUAL_EXCLUSIONS = {
+      "shiny": ["noshiny"],
+      "noshiny": ["shiny"],
+      "shadow": ["noshadow"],
+      "noshadow": ["shadow"],
+      "frust": ["nofrust"],
+      "nofrust": ["frust"],
+      "012*": ["4*", "34*"],
+      "4*": ["012*", "34*"],
+      "34*": ["012*", "4*"],
+      "today": ["week"],
+      "week": ["today"],
+    };
+
+    const isCdDec2026Window = Date.now() <= Date.parse("2026-12-14T05:00:00Z");
+    let activeCat = "all";
+    let selectedChips = new Set(
+      isCdDec2026Window ? ["cd26", "nofrust"] : ["012*", "noshiny", "nofav", "noshadow"]
+    );
+    let savedFilters = loadSaved();
+
+    function loadSaved() {
+      try { return JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"); } catch { return []; }
+    }
+    function persistSaved() {
+      localStorage.setItem(SAVED_KEY, JSON.stringify(savedFilters));
+    }
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+    }
+    function norm(s) {
+      return String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2000);
+    }
+
+    function copyText(txt, btn) {
+      if (!txt) { showToast("⚠️ Primero arma o selecciona un filtro"); return; }
+      const done = () => {
+        showToast("✅ ¡Copiado! Pégalo en la lupa 🔍 de Pokémon GO");
+        if (btn) {
+          const old = btn.textContent;
+          btn.textContent = "✅ Copiado";
+          setTimeout(() => { btn.textContent = old; }, 1200);
+        }
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(txt).then(done).catch(() => fallbackCopy(txt, done));
+        return;
+      }
+      fallbackCopy(txt, done);
+    }
+
+    function fallbackCopy(txt, done) {
+      const ta = document.createElement("textarea");
+      ta.value = txt;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { if (document.execCommand("copy")) done(); } catch {}
+      document.body.removeChild(ta);
+    }
+
+    function allBuilderItems() {
+      return [...BUILDER_GROUPS.ivs, ...BUILDER_GROUPS.state, ...BUILDER_GROUPS.event];
+    }
+
+    function getBuiltCode() {
+      const parts = [];
+      const custom = (document.getElementById("customSpecies").value || "").trim();
+      if (custom) parts.push(custom);
+      for (const item of allBuilderItems()) {
+        if (selectedChips.has(item.id)) parts.push(item.token);
+      }
+      return parts.join("&");
+    }
+
+    function toggleChip(id) {
+      if (selectedChips.has(id)) {
+        selectedChips.delete(id);
+      } else {
+        for (const conflict of (MUTUAL_EXCLUSIONS[id] || [])) {
+          selectedChips.delete(conflict);
+        }
+        selectedChips.add(id);
+      }
+      renderBuilder();
+    }
+
+    function clearBuilder() {
+      selectedChips.clear();
+      document.getElementById("customSpecies").value = "";
+      renderBuilder();
+    }
+
+    function loadIntoBuilder(code) {
+      selectedChips.clear();
+      document.getElementById("customSpecies").value = code;
+      renderBuilder();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      showToast("🛠️ Cargado al Constructor: ahora puedes sumarle más botones arriba");
+    }
+
+    function copyBuilder(btn) {
+      copyText(getBuiltCode(), btn);
+    }
+
+    function saveCurrentFilter() {
+      const code = getBuiltCode();
+      if (!code) { showToast("⚠️ Arma primero un filtro antes de guardarlo"); return; }
+      const name = prompt("Nombre corto para guardar este filtro (ej: Mi limpieza diaria):", "Mi filtro GO");
+      if (!name || !name.trim()) return;
+      savedFilters.unshift({ name: name.trim().slice(0, 48), code });
+      savedFilters = savedFilters.slice(0, 20);
+      persistSaved();
+      renderSaved();
+      showToast("💾 Guardado en «Mis filtros» de este dispositivo");
+    }
+
+    function deleteSaved(idx) {
+      savedFilters.splice(idx, 1);
+      persistSaved();
+      renderSaved();
+    }
+
+    function renderSaved() {
+      const wrap = document.getElementById("savedWrap");
+      const list = document.getElementById("savedList");
+      if (!savedFilters.length) {
+        wrap.style.display = "none";
+        return;
+      }
+      wrap.style.display = "block";
+      list.innerHTML = savedFilters.map((f, i) => `
+        <div class="saved-row">
+          <div style="min-width:0;flex:1;">
+            <div style="font-size:13px;font-weight:700;color:var(--blue);">${esc(f.name)}</div>
+            <div class="code-line" style="font-size:11.5px;">${esc(f.code)}</div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" onclick="copyText(savedFilters[${i}].code, this)">📋 Copiar</button>
+            <button class="btn btn-danger btn-sm" onclick="deleteSaved(${i})">✕</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderBuilder() {
+      for (const [grpKey, domId] of [["ivs", "grpIvs"], ["state", "grpState"], ["event", "grpEvent"]]) {
+        document.getElementById(domId).innerHTML = BUILDER_GROUPS[grpKey].map(item => `
+          <button type="button" class="chip ${selectedChips.has(item.id) ? "on" : ""}" onclick="toggleChip('${item.id}')">${esc(item.label)}</button>
+        `).join("");
+      }
+      const code = getBuiltCode();
+      const descs = [];
+      const custom = (document.getElementById("customSpecies").value || "").trim();
+      if (custom) descs.push(`texto «${custom}»`);
+      for (const item of allBuilderItems()) {
+        if (selectedChips.has(item.id)) descs.push(item.desc);
+      }
+      document.getElementById("builderCode").textContent = code || "Selecciona botones arriba o escribe un Pokémon para generar tu filtro…";
+      document.getElementById("builderExplain").textContent = descs.length
+        ? `Busca Pokémon que cumplan: ${descs.join(" + ")}.`
+        : "Puedes combinar varias opciones; el sistema une todo automáticamente con «&».";
+      renderSaved();
+    }
+
+    function selectCat(catId) {
+      activeCat = catId;
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      document.getElementById("catTabs").innerHTML = CATEGORIES.map(c => `
+        <button type="button" class="cat-tab ${activeCat === c.id ? "active" : ""}" onclick="selectCat('${c.id}')">${esc(c.label)}</button>
+      `).join("");
+
+      const q = norm(document.getElementById("searchFilter").value.trim());
+      const list = FILTERS_CATALOG.filter(item => {
+        if (activeCat !== "all" && item.cat !== activeCat) return false;
+        if (!q) return true;
+        const hay = norm(`${item.title} ${item.desc} ${item.tip} ${item.code} ${item.tags}`);
+        return q.split(/\s+/).every(tok => hay.includes(tok));
+      });
+
+      const grid = document.getElementById("catalogGrid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="ck-panel" style="grid-column:1/-1;text-align:center;">No encontré filtros con «${esc(document.getElementById("searchFilter").value)}». Prueba limpiando el buscador o ármalo arriba en el Constructor.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(item => {
+        const realIdx = FILTERS_CATALOG.indexOf(item);
+        return `
+          <article class="f-card ${item.highlight ? "highlight" : ""}">
+            <div class="f-top">
+              <h3 class="f-title">${esc(item.title)}</h3>
+              <span class="pill ${item.highlight ? "warn" : "blue"}">${esc(item.badge)}</span>
+            </div>
+            <div class="f-desc">${esc(item.desc)}</div>
+            ${item.tip ? `<div class="f-tip">${esc(item.tip)}</div>` : ""}
+            <div class="f-code">${esc(item.code)}</div>
+            <div class="f-actions">
+              <button class="btn btn-primary btn-sm" onclick="copyText(FILTERS_CATALOG[${realIdx}].code, this)">📋 Copiar filtro</button>
+              <button class="btn btn-sm" onclick="loadIntoBuilder(FILTERS_CATALOG[${realIdx}].code)">➕ Personalizar arriba</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function downloadCheatSheet() {
+      const lines = [
+        "==============================================================",
+        "  GUIA RAPIDA DE FILTROS POKEMON GO (COPIAR Y PEGAR) — CK10",
+        "  Web interactiva: https://andresillo10.github.io/poke-alerts/filtros.html",
+        "==============================================================",
+        "",
+        "SIMBOLOS CLAVE:  , (O)   & (Y)   ! (Excluir)   - (Rango)   + (Familia)   @ (Ataque)",
+        "",
+      ];
+      for (const item of FILTERS_CATALOG) {
+        lines.push(`[${item.badge}] ${item.title}`);
+        lines.push(`  Para que sirve: ${item.desc}`);
+        if (item.tip) lines.push(`  Tip: ${item.tip}`);
+        lines.push(`  COPIAR: ${item.code}`);
+        lines.push("");
+      }
+      const blobUrl = URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/plain;charset=utf-8" }));
+      const a = document.createElement("a");
+      a.href = blobUrl;
+      a.download = "Filtros_Pokemon_GO_CK10.txt";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 1500);
+      showToast("📄 Guía .txt descargada");
+    }
+
+    renderBuilder();
+    renderCatalog();
+  </script>
+</body>
+</html>

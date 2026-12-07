@@ -46,6 +46,7 @@ from src.deck_qr import (
 from src.deck_sheet_renderer import render_single_deck_card
 from src.enricher import enrich_alert_item
 from src.event_guide import classify_event_activities, extract_event_milestones
+from src.filters_digest import build_weekly_filters_message
 from src.models import AlertItem
 from src.pogo_intel import (
     CD_DEC_2026_EVO_FILTER,
@@ -67,6 +68,7 @@ from src.state import (
     should_send_one_time_ping,
     should_send_scheduled_deck_update,
     should_send_weekly_codes,
+    should_send_weekly_filters,
     should_send_weekly_meta,
     update_source_health_and_heartbeat,
 )
@@ -145,6 +147,11 @@ def parse_args() -> argparse.Namespace:
         "--weekly-codes",
         action="store_true",
         help="Fuerza el consolidado semanal de códigos promocionales activos.",
+    )
+    parser.add_argument(
+        "--weekly-filters",
+        action="store_true",
+        help="Fuerza el listado semanal corto de filtros copiables de Pokémon GO (domingos).",
     )
     parser.add_argument(
         "--sync-catalog-only",
@@ -991,6 +998,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
         to_seed_only = []
         need_weekly, week_key = False, ""
         need_codes, codes_week_key = False, ""
+        need_filters, filters_week_key = False, ""
         need_ping, ping_tag = False, ""
         need_deck_update, deck_update_tag = False, ""
         need_cd_rem, cd_rem_tag = False, ""
@@ -1000,6 +1008,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
         LOGGER.info("Modo preview-sample activo: enviando %d tarjetas de muestra.", len(to_notify))
         need_weekly, week_key = should_send_weekly_meta(state, force=args.weekly_meta)
         need_codes, codes_week_key = should_send_weekly_codes(state, force=args.weekly_codes)
+        need_filters, filters_week_key = should_send_weekly_filters(state, force=args.weekly_filters)
         need_ping, ping_tag = False, ""
         need_deck_update, deck_update_tag = False, ""
         need_cd_rem, cd_rem_tag = False, ""
@@ -1012,12 +1021,14 @@ def run_pipeline(args: argparse.Namespace) -> int:
         )
         need_weekly, week_key = should_send_weekly_meta(state, force=args.weekly_meta)
         need_codes, codes_week_key = should_send_weekly_codes(state, force=args.weekly_codes)
+        need_filters, filters_week_key = should_send_weekly_filters(state, force=args.weekly_filters)
         need_ping, ping_tag = should_send_one_time_ping(state)
         need_deck_update, deck_update_tag = should_send_scheduled_deck_update(state)
         need_cd_rem, cd_rem_tag = should_send_dec_cd_reminder(state)
         if args.bootstrap_silent:
             need_weekly = args.weekly_meta
             need_codes = args.weekly_codes
+            need_filters = args.weekly_filters
             need_ping = False
             need_deck_update = False
             need_cd_rem = False
@@ -1045,7 +1056,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
     if (
         not args.dry_run
         and not args.sync_catalog_only
-        and (to_notify or need_weekly or need_codes or need_ping or need_cd_rem)
+        and (to_notify or need_weekly or need_codes or need_filters or need_ping or need_cd_rem)
         and (not bot_token or not chat_id)
     ):
         raise SystemExit(
@@ -1248,6 +1259,20 @@ def run_pipeline(args: argparse.Namespace) -> int:
             send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=cd_text, reply_markup=cd_kb)
             cd_rem_sent = True
 
+    filters_sent = False
+    if need_filters:
+        flt_text, flt_kb = build_weekly_filters_message(week_label=filters_week_key)
+        if args.dry_run:
+            LOGGER.info("[DRY-RUN] WEEKLY FILTERS (%s, len=%d):", filters_week_key, len(flt_text))
+            print("--- WEEKLY FILTERS TELEGRAM ---")
+            print(flt_text)
+            print("-------------------------------")
+        else:
+            if to_notify or weekly_sent or codes_sent or ping_sent or cd_rem_sent:
+                time.sleep(TELEGRAM_SEND_DELAY_SEC)
+            send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=flt_text, reply_markup=flt_kb)
+            filters_sent = True
+
     if args.sync_catalog_only:
         _sync_unified_catalog(
             session=session,
@@ -1288,6 +1313,8 @@ def run_pipeline(args: argparse.Namespace) -> int:
         state["last_weekly_meta_week"] = week_key
     if codes_sent:
         state["last_weekly_codes_week"] = codes_week_key
+    if filters_sent:
+        state["last_weekly_filters_week"] = filters_week_key
     if ping_sent:
         state["one_time_ping_sent"] = ping_tag
     if cd_rem_sent:
@@ -1301,7 +1328,16 @@ def run_pipeline(args: argparse.Namespace) -> int:
     changed = update_source_health_and_heartbeat(
         state,
         source_statuses,
-        had_state_change=bool(processed or weekly_sent or codes_sent or ping_sent or cd_rem_sent or deck_update_done or deck_upgrade_notified),
+        had_state_change=bool(
+            processed
+            or weekly_sent
+            or codes_sent
+            or filters_sent
+            or ping_sent
+            or cd_rem_sent
+            or deck_update_done
+            or deck_upgrade_notified
+        ),
     )
     if changed or processed:
         save_state(state, STATE_FILE)

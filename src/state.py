@@ -27,6 +27,7 @@ def default_state() -> dict[str, Any]:
         "last_run_utc": None,
         "last_commit_heartbeat_utc": None,
         "last_weekly_meta_week": None,
+        "last_weekly_filters_week": None,
         "one_time_ping_sent": None,
         "deck_update_sent": None,
         "cd_dec_2026_reminder_sent": None,
@@ -344,19 +345,20 @@ def _should_send_weekly_job(
     *,
     state_key: str,
     min_hour_cot: int,
+    target_weekday: int = 0,
     now_utc: datetime | None = None,
     force: bool = False,
 ) -> tuple[bool, str]:
-    """Evalúa ventanas semanales de lunes en hora Colombia (COT) sin repeticiones."""
+    """Evalúa ventanas semanales en hora Colombia (COT) sin repeticiones (0=lun .. 6=dom)."""
     ref = now_utc or datetime.now(timezone.utc)
     col_dt = ref.astimezone(timezone(timedelta(hours=-5)))
     iso_year, iso_week, _ = col_dt.isocalendar()
     week_key = f"{iso_year}-W{iso_week:02d}"
     if force:
         return True, week_key
-    is_monday_slot = col_dt.weekday() == 0 and col_dt.hour >= min_hour_cot
+    in_slot = col_dt.weekday() == target_weekday and col_dt.hour >= min_hour_cot
     already_sent = state.get(state_key) == week_key
-    return (is_monday_slot and not already_sent), week_key
+    return (in_slot and not already_sent), week_key
 
 
 def should_send_weekly_meta(
@@ -370,6 +372,7 @@ def should_send_weekly_meta(
         state,
         state_key="last_weekly_meta_week",
         min_hour_cot=1,
+        target_weekday=0,
         now_utc=now_utc,
         force=force,
     )
@@ -386,6 +389,24 @@ def should_send_weekly_codes(
         state,
         state_key="last_weekly_codes_week",
         min_hour_cot=2,
+        target_weekday=0,
+        now_utc=now_utc,
+        force=force,
+    )
+
+
+def should_send_weekly_filters(
+    state: dict[str, Any],
+    *,
+    now_utc: datetime | None = None,
+    force: bool = False,
+) -> tuple[bool, str]:
+    """Determina si corresponde enviar el listado semanal de filtros GO (domingos >=18:00 COT)."""
+    return _should_send_weekly_job(
+        state,
+        state_key="last_weekly_filters_week",
+        min_hour_cot=18,
+        target_weekday=6,
         now_utc=now_utc,
         force=force,
     )
