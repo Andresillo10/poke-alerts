@@ -10,11 +10,15 @@ from pathlib import Path
 
 import requests
 
+from src.ai_helper import polish_short_tip_es
 from src.config import (
+    DASHBOARD_PUBLIC_URL,
     REQUEST_TIMEOUT_SEC,
     TELEGRAM_CAPTION_LIMIT,
     TELEGRAM_GAME_NAMES,
     TELEGRAM_KIND_HEADERS,
+    TELEGRAM_MAX_MILESTONES,
+    TELEGRAM_SHORT_CAPTION_TARGET,
 )
 from src.code_digest import (
     ActiveCodeEntry,
@@ -54,8 +58,16 @@ def _format_bullet(bullet: str) -> str:
     return f"• {html.escape(bullet)}"
 
 
+def _shorten_line(text: str, max_len: int = 92) -> str:
+    """Acorta una viñeta larga sin cortar palabras a la mitad."""
+    clean = " ".join(text.split())
+    if len(clean) <= max_len:
+        return clean
+    return clean[: max_len - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def build_telegram_caption(item: AlertItem) -> str:
-    """Construye un mensaje HTML claro con qué hacer, premios paso a paso y mazos si aplica."""
+    """Construye un mensaje HTML corto, escaneable y accionable para Telegram."""
     game_name = html.escape(TELEGRAM_GAME_NAMES[item.game])
     raw_header = (
         "🚀 ¡YA DISPONIBLE HOY!"
@@ -74,10 +86,10 @@ def build_telegram_caption(item: AlertItem) -> str:
         f"✨ <b>{title}</b>",
     ]
     if activities:
-        lines.append(" • ".join(html.escape(a) for a in activities[:3]))
+        lines.append(" • ".join(html.escape(a) for a in activities[:2]))
 
     if item.rewards and item.kind == "code":
-        lines.append(f"🎁 <b>Recompensa:</b> {html.escape(item.rewards)}")
+        lines.append(f"🎁 <b>Premio:</b> {html.escape(_shorten_line(item.rewards, 110))}")
     pretty_dates = format_item_dates_es(item.starts_on, item.expires_at)
     if pretty_dates:
         date_label = "Válido hasta" if item.kind == "code" else "Fechas"
@@ -85,56 +97,54 @@ def build_telegram_caption(item: AlertItem) -> str:
 
     if item.promo_code:
         lines.append("")
-        lines.append("📋 <b>Toca para copiar:</b>")
-        lines.append(f"<code>{html.escape(item.promo_code)}</code>")
+        lines.append(f"📋 <b>Código (toca para copiar):</b> <code>{html.escape(item.promo_code)}</code>")
     else:
-        action_txt = build_event_action_guide(
+        raw_action = build_event_action_guide(
             item,
             milestones=milestones,
             requires_battles=requires_battles,
             compact=True,
         )
+        action_txt = polish_short_tip_es(
+            game_label=TELEGRAM_GAME_NAMES[item.game],
+            title=item.title,
+            base_tip=raw_action,
+            highlights=milestones[:3],
+            max_chars=165,
+        )
         if action_txt:
-            lines.append("")
             lines.append(f"🧭 <b>Qué tienes que hacer:</b> {html.escape(action_txt)}")
 
     if milestones and item.kind != "code":
-        lines.append("")
-        lines.append("🎁 <b>Premios / Detalles paso a paso:</b>")
-        for ms in milestones[:6]:
-            prefix = "" if ms[:1] in ("🔥", "✨", "🌿", "🃏", "⚔️") else "• "
-            lines.append(f"{prefix}{html.escape(ms)}")
-        if len(milestones) > 6:
-            lines.append(f"<i>…y {len(milestones) - 6} hitos más en el Dashboard.</i>")
-    elif item.guide_bullets:
-        lines.append("")
-        for bullet in item.guide_bullets[:4]:
-            lines.append(_format_bullet(bullet))
+        lines.append("🎁 <b>Claves:</b>")
+        for ms in milestones[:TELEGRAM_MAX_MILESTONES]:
+            short_ms = _shorten_line(ms, 88)
+            prefix = "" if short_ms[:1] in ("🔥", "✨", "🌿", "🃏", "⚔️") else "• "
+            lines.append(f"{prefix}{html.escape(short_ms)}")
+        if len(milestones) > TELEGRAM_MAX_MILESTONES:
+            lines.append(f"<i>+{len(milestones) - TELEGRAM_MAX_MILESTONES} detalles más en el Panel Web.</i>")
+    elif item.guide_bullets and item.kind != "code":
+        for bullet in item.guide_bullets[:2]:
+            lines.append(_format_bullet(_shorten_line(bullet, 92)))
     elif not (item.kind == "code" and item.rewards) and item.kind == "code":
-        short_sum = summary if len(summary) <= 140 else summary[:137].rsplit(" ", 1)[0] + "..."
+        short_sum = _shorten_line(summary, 110)
         if short_sum:
-            lines.append("")
             lines.append(f"💬 {short_sum}")
 
     if item.game == "tcgp" and requires_battles:
-        lines.append("")
-        lines.append("⚔️ <i>Abajo te propongo 3 mazos optimizados por sinergia para cumplir este evento (seguiré revisando si sale uno mejor).</i>")
-        if item.deck_guide_title:
-            lines.append(f"📘 <b>Guía / Mazos:</b> {html.escape(item.deck_guide_title)}")
+        lines.append("⚔️ <i>Abajo van 3 mazos optimizados con QR.</i>")
     elif item.deck_guide_title and item.game != "tcgp":
-        lines.append(f"📘 <b>Guía / Mazos:</b> {html.escape(item.deck_guide_title)}")
-
-    lines.append(f"📡 <i>{html.escape(item.source_name)}</i>")
+        lines.append(f"📘 <b>Guía:</b> {html.escape(_shorten_line(item.deck_guide_title, 70))}")
 
     caption = "\n".join(lines)
-    if len(caption) <= TELEGRAM_CAPTION_LIMIT:
-        return caption
-
-    while len(caption) > TELEGRAM_CAPTION_LIMIT and len(lines) > 6:
-        lines.pop(len(lines) - 2)
+    target_cap = min(TELEGRAM_CAPTION_LIMIT, TELEGRAM_SHORT_CAPTION_TARGET)
+    while len(caption) > target_cap and len(lines) > 5:
+        lines.pop(len(lines) - 1)
         caption = "\n".join(lines)
 
-    return caption[:TELEGRAM_CAPTION_LIMIT]
+    if len(caption) > TELEGRAM_CAPTION_LIMIT:
+        return caption[:TELEGRAM_CAPTION_LIMIT]
+    return caption
 
 
 def build_single_deck_caption(
@@ -172,15 +182,23 @@ def build_single_deck_keyboard(
 
 
 def build_inline_keyboard(item: AlertItem) -> dict[str, list[list[dict[str, str]]]]:
-    """Crea botones URL directos para canje, detalle oficial y guías de mazos."""
-    buttons: list[dict[str, str]] = []
+    """Crea botones URL directos para canje, panel web CK10 y detalle oficial."""
+    row1: list[dict[str, str]] = []
     if item.redeem_url:
-        buttons.append({"text": "🎁 Canjear código", "url": item.redeem_url})
+        row1.append({"text": "🎁 Canjear código", "url": item.redeem_url})
     if item.url:
-        buttons.append({"text": "🔎 Ver detalles", "url": item.url})
+        row1.append({"text": "🔎 Ver detalle", "url": item.url})
     if item.deck_guide_url:
-        buttons.append({"text": "🃏 Mazos recomendados", "url": item.deck_guide_url})
-    return {"inline_keyboard": [buttons]} if buttons else {"inline_keyboard": []}
+        row1.append({"text": "🃏 Mazos recomendados", "url": item.deck_guide_url})
+    rows: list[list[dict[str, str]]] = [row1] if row1 else []
+    if DASHBOARD_PUBLIC_URL:
+        dash_url = (
+            f"{DASHBOARD_PUBLIC_URL}#cd2026"
+            if (item.game == "pogo" and "comunidad" in item.title.lower() and "diciembre" in item.title.lower())
+            else DASHBOARD_PUBLIC_URL
+        )
+        rows.append([{"text": "🌐 Abrir Panel Web y Filtros", "url": dash_url}])
+    return {"inline_keyboard": rows}
 
 
 def _post_telegram_api(
@@ -270,13 +288,43 @@ def _post_photo_to_telegram(
     )
 
 
-def send_telegram_text(*, bot_token: str, chat_id: str, text: str) -> None:
-    """Envía un mensaje HTML corto de estado a Telegram."""
+def send_telegram_text(
+    *,
+    bot_token: str,
+    chat_id: str,
+    text: str,
+    reply_markup: dict[str, list[list[dict[str, str]]]] | None = None,
+) -> None:
+    """Envía un mensaje HTML corto a Telegram con botones opcionales."""
+    data: dict[str, str] = {"chat_id": chat_id, "text": text, "parse_mode": "HTML"}
+    if reply_markup:
+        data["reply_markup"] = json.dumps(reply_markup, ensure_ascii=False)
     _post_telegram_api(
         bot_token=bot_token,
         method="sendMessage",
-        data={"chat_id": chat_id, "text": text, "parse_mode": "HTML"},
+        data=data,
     )
+
+
+def build_dec_cd_2026_reminder_message(evo_filter: str) -> tuple[str, dict[str, list[list[dict[str, str]]]]]:
+    """Construye el recordatorio corto del Community Day Diciembre 2026 con filtro y condiciones."""
+    text = (
+        "✨ <b>Recordatorio • Community Day Dic 2026 (12–13 dic.)</b>\n"
+        "⏳ <b>Evolución Legacy:</b> sáb 9:00 a. m. a dom 9:00 p. m. (spawns 2–5 p. m.)\n"
+        "🚫 <b>SOLO 2026 (NO 2025):</b> no evoluciones Pokémon de 2025.\n"
+        "⚠️ <b>Condiciones:</b>\n"
+        "• <b>Bisharp ➔ Kingambit:</b> ponlo de compañero y vence <b>1 incursión Siniestro/Acero</b>.\n"
+        "• <b>Zorua:</b> solo normal (NO Hisui) • <b>Oscuros:</b> solo si ya olvidaron Frustración.\n"
+        "📋 <b>Filtro evolución 2026 (toca para copiar):</b>\n"
+        f"<code>{html.escape(evo_filter)}</code>\n"
+        "💡 <i>Tip: farmea sáb/dom y evoluciona el dom 5–8:30 p. m. con GPS firme.</i>"
+    )
+    keyboard = {
+        "inline_keyboard": [
+            [{"text": "✨ Ver 14 evoluciones y Manual de Filtros", "url": f"{DASHBOARD_PUBLIC_URL}#cd2026"}],
+        ]
+    }
+    return text, keyboard
 
 
 def send_telegram_photo(

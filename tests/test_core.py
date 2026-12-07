@@ -1664,6 +1664,144 @@ class CorePipelineTests(unittest.TestCase):
         dup_es, _ = select_pending_alerts(st2, [pass_es], now_utc=datetime(2026, 11, 24, 22, 23, tzinfo=timezone.utc))
         self.assertEqual(dup_es, [])
 
+    def test_v14_catalog_dedup_short_captions_ai_fallback_and_cd_dec_2026(self) -> None:
+        import json
+        import os
+        from unittest.mock import MagicMock, patch
+        from src.ai_helper import call_gemini_text, polish_short_tip_es, reset_gemini_model_cache
+        from src.catalog_store import catalog_has_real_changes, sync_events_catalog
+        from src.event_guide import build_event_action_guide, extract_event_milestones
+        from src.pogo_intel import CD_DEC_2026_EVO_FILTER, PogoCatalog, build_pogo_event_cards
+        from src.state import should_send_dec_cd_reminder
+        from src.telegram_client import build_dec_cd_2026_reminder_message, build_inline_keyboard
+
+        # 1. Deduplicación histórica + purga de placeholders + 0 commits vacíos en 2a pasada
+        with tempfile.TemporaryDirectory() as tmp:
+            hist_path = Path(tmp) / "events_history.json"
+            js_path = Path(tmp) / "events_data.js"
+            seed = {
+                "schema_version": 1,
+                "generated_at": "2026-12-07 11:23 COT",
+                "stats": {},
+                "events": [
+                    {
+                        "id": "pogo:deino-during-dynamax-max-monday",
+                        "game": "pogo", "kind": "event", "title": "Dynamax Deino durante Lunes Max",
+                        "title_original": "Dynamax Deino during Max Monday",
+                        "summary": "Lunes Max", "rewards": "Bonificaciones: 2x PX", "highlights": [],
+                        "start_date": "2026-12-07", "end_date": "2026-12-07",
+                        "sources": ["ScrapedDuck JSON"], "urls": ["https://ld/1"],
+                        "first_seen_at": "2026-11-24T21:25:16Z", "last_updated_at": "2026-12-07T16:23:31Z",
+                    },
+                    {
+                        "id": "pogo:deino-dynamax-max-monday",
+                        "game": "pogo", "kind": "event", "title": "Dynamax Deino durante Lunes Max",
+                        "title_original": "Dynamax Deino during Max Monday",
+                        "summary": "Lunes Max", "rewards": "Bonificaciones: 2x PX", "highlights": [],
+                        "start_date": "2026-12-07", "end_date": "2026-12-07",
+                        "sources": ["ScrapedDuck JSON"], "urls": ["https://ld/1"],
+                        "first_seen_at": "2026-12-07T00:23:28Z", "last_updated_at": "2026-12-07T16:23:31Z",
+                    },
+                    {
+                        "id": "pogo:unannounced",
+                        "game": "pogo", "kind": "event", "title": "Evento no anunciado",
+                        "title_original": "Unannounced Event",
+                        "summary": "", "rewards": "", "highlights": [],
+                        "start_date": "2026-12-08", "end_date": "2026-12-14",
+                        "sources": ["ScrapedDuck JSON"], "urls": ["https://ld/2"],
+                        "first_seen_at": "2026-11-24T22:24:12Z", "last_updated_at": "2026-12-07T16:23:31Z",
+                    },
+                ],
+            }
+            hist_path.write_text(json.dumps(seed), encoding="utf-8")
+            doc1, changed1 = sync_events_catalog(
+                history_path=hist_path,
+                dashboard_js_path=js_path,
+                records_input=[],
+                now_utc=datetime(2026, 12, 7, 18, 23, tzinfo=timezone.utc),
+            )
+            self.assertTrue(changed1)
+            self.assertEqual(len(doc1["events"]), 1)
+            self.assertEqual(doc1["events"][0]["id"], "pogo:deino-dynamax-max-monday")
+
+            # Segunda ejecución 1 hora después sin cambios reales -> changed2 debe ser False
+            doc2, changed2 = sync_events_catalog(
+                history_path=hist_path,
+                dashboard_js_path=js_path,
+                records_input=[],
+                now_utc=datetime(2026, 12, 7, 19, 23, tzinfo=timezone.utc),
+            )
+            self.assertFalse(changed2)
+            self.assertFalse(catalog_has_real_changes(doc1, doc2))
+
+        # 2. Milestones sin viñeta gigante concatenada con ' | ' y guía exacta de CD Diciembre 2026
+        cd_item = AlertItem(
+            uid="scrapedduck:dec-cd-2026",
+            game="pogo",
+            kind="event",
+            title="December Día de la Comunidad 2026",
+            summary="Regresan los Pokémon de 2026.",
+            url="https://leekduck.com/events/dec-cd-2026",
+            source_name="ScrapedDuck JSON",
+            starts_on="2026-12-12",
+            expires_at="2026-12-12 al 2026-12-13",
+            rewards="Bonificaciones: 2x Polvo Estelar | Pokémon destacados: Vulpix, Grookey | Variocolor disponibles: Vulpix",
+            guide_bullets=("Bonificaciones: 2x Polvo Estelar", "Pokémon destacados: Vulpix, Grookey"),
+            language="es",
+        )
+        ms = extract_event_milestones(cd_item)
+        self.assertFalse(any(" | " in m for m in ms))
+        guide_full = build_event_action_guide(cd_item, compact=False)
+        self.assertIn("NO evoluciones los de 2025", guide_full)
+        self.assertIn("Bisharp", guide_full)
+        self.assertIn("Frustración", guide_full)
+
+        # Tarjeta táctica dedicada CD Dic 2026 y recordatorio corto Telegram
+        pogo_cards = build_pogo_event_cards(cd_item, None, PogoCatalog([], []), context_title="Día de la Comunidad de Diciembre 2026", include_playbook=True)
+        self.assertEqual(pogo_cards[0].badge_label, "RECAP CD 2026")
+        self.assertEqual(pogo_cards[0].search_string, CD_DEC_2026_EVO_FILTER)
+
+        cap = build_telegram_caption(cd_item)
+        self.assertLessEqual(len(cap), 680)
+        kb = build_inline_keyboard(cd_item)
+        self.assertTrue(any("poke-alerts" in b["url"] for row in kb["inline_keyboard"] for b in row))
+
+        rem_txt, rem_kb = build_dec_cd_2026_reminder_message(CD_DEC_2026_EVO_FILTER)
+        self.assertIn("SOLO 2026", rem_txt)
+        self.assertIn("Bisharp", rem_txt)
+        self.assertIn("!hisui", rem_txt)
+        self.assertIn("#cd2026", rem_kb["inline_keyboard"][0][0]["url"])
+
+        # Ventana exacta de disparo del recordatorio CD (vie 11 >=17:00 COT)
+        st_cd = default_state()
+        ok_early, _ = should_send_dec_cd_reminder(st_cd, now_utc=datetime(2026, 12, 11, 20, 0, tzinfo=timezone.utc))  # 15:00 COT
+        ok_slot, tag = should_send_dec_cd_reminder(st_cd, now_utc=datetime(2026, 12, 11, 22, 23, tzinfo=timezone.utc))  # 17:23 COT
+        self.assertFalse(ok_early)
+        self.assertTrue(ok_slot)
+        st_cd["cd_dec_2026_reminder_sent"] = tag
+        self.assertFalse(should_send_dec_cd_reminder(st_cd, now_utc=datetime(2026, 12, 12, 14, 23, tzinfo=timezone.utc))[0])
+
+        # 3. Rotación automática de modelos Gemini ante 404 y protección de advertencias críticas
+        reset_gemini_model_cache()
+        resp_404 = MagicMock(status_code=404, ok=False, text="deprecated")
+        resp_200 = MagicMock(status_code=200, ok=True)
+        resp_200.json.return_value = {"candidates": [{"content": {"parts": [{"text": "Solo 2026 (NO 2025): pon a Bisharp de compañero para 1 incursión."}]}}]}
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "fake-key"}, clear=False):
+            with patch("src.ai_helper.requests.post", side_effect=[resp_404, resp_200]) as mock_post:
+                out = call_gemini_text("Hola")
+                self.assertIn("Bisharp", out or "")
+                self.assertEqual(mock_post.call_count, 2)
+        reset_gemini_model_cache()
+        # Sin clave -> fallback determinista inmediato
+        with patch.dict(os.environ, {"GEMINI_API_KEY": ""}, clear=False):
+            tip = polish_short_tip_es(game_label="Pokémon GO", title="CD", base_tip="Solo 2026 (NO 2025): evoluciona con GPS firme.")
+            self.assertIn("NO 2025", tip)
+
+        # 4. Dashboard web incluye Manual de Filtros GO + Panel Community Day Dic 2026
+        dash_html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text(encoding="utf-8")
+        for token in ("CD_2026_EVOLUTIONS", "FILTER_MANUAL_CARDS", "openGuideModal", "cdSpotlight", "Bisharp", "0-1ataque&3-4defensa&3-4ps"):
+            self.assertIn(token, dash_html)
+
 
 if __name__ == "__main__":
     unittest.main()

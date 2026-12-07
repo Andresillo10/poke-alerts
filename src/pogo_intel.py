@@ -1060,6 +1060,53 @@ def _wrap_bullet_lines(text: str, *, limit: int = 58) -> list[str]:
     return out
 
 
+CD_DEC_2026_EVO_FILTER = (
+    "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración"
+)
+
+
+def is_december_2026_community_day(item: AlertItem) -> bool:
+    """Detecta el evento Recap Día de la Comunidad de Diciembre 2026 (12–13 dic.)."""
+    hay = f"{item.title} {item.summary}".lower()
+    is_cd = "community day" in hay or "día de la comunidad" in hay or "días de la comunidad" in hay
+    is_dec = "december" in hay or "diciembre" in hay
+    is_2026 = "2026" in hay or str(item.starts_on or "").startswith("2026-12")
+    return is_cd and is_dec and is_2026
+
+
+def build_dec_2026_cd_card(item: AlertItem, *, context_title: str) -> PogoTacticalCard:
+    """Tarjeta táctica dedicada al Recap Community Day Diciembre 2026 con filtro y condiciones exactas."""
+    return PogoTacticalCard(
+        title="Community Day Dic 2026 (Solo 2026)",
+        subtitle="Evoluciones Legacy sáb 9 a. m. – dom 9 p. m. • NO 2025",
+        primary_type="dragon",
+        badge_label="RECAP CD 2026",
+        left_heading="REGLAS Y CONDICIONES CLAVE",
+        left_rows=(
+            "SOLO 14 evoluciones de 2026 (NO aplica 2025)",
+            "Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero",
+            "Zorua: solo normal (NO Hisui) • NO oscuros con Frustración",
+            "Spawns 2–5 p. m. • Evolución Legacy sáb 9 a. m. a dom 9 p. m.",
+        ),
+        right_heading="DÍAS Y TIPS DE APROVECHAMIENTO",
+        right_rows=(
+            "Sáb 12: Vulpix/Alola, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup",
+            "Dom 13: Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino",
+            "Evoluciona el dom 5:00–8:30 p. m. con GPS estable",
+            "2× Polvo/PX/Caramelos • 2 intercambios esp. (50% menos Polvo)",
+        ),
+        explanation=(
+            "Copia el filtro inferior para ver todos tus candidatos de 2026 (sin Zorua de Hisui ni Frustración). "
+            "Prioriza Baxcalibur, Garchomp, Hydreigon, iniciales de Galar y Kingambit (haz 1 incursión con Bisharp)."
+        ),
+        search_label="Filtro evoluciones CD 2026 (sin Hisui ni Frustración):",
+        search_string=CD_DEC_2026_EVO_FILTER,
+        info_label="📘 Ver Manual de Filtros y 14 evoluciones",
+        info_url="https://andresillo10.github.io/poke-alerts/#cd2026",
+        context_label=f"Evento GO: {context_title}",
+    )
+
+
 def build_event_playbook_card(
     item: AlertItem,
     extra_ev: dict[str, Any] | None,
@@ -1145,7 +1192,10 @@ def build_event_playbook_card(
             context_label=f"Evento GO: {context_title}",
         )
 
-    # 3. Día de la Comunidad futuro aún sin especie anunciada
+    # 3. Día de la Comunidad (caso especial Diciembre 2026 o futuro genérico)
+    if is_december_2026_community_day(item):
+        return build_dec_2026_cd_card(item, context_title=context_title)
+
     if ev_type == "community-day" or "día de la comunidad" in lower_title or "días de la comunidad" in lower_title or "community day" in lower_title:
         left_rows = [
             "Ventana principal de capturas (3 horas locales)",
@@ -1291,6 +1341,12 @@ def build_pogo_event_cards(
     lower_title = item.title.lower()
 
     cards: list[PogoTacticalCard] = []
+
+    # 0. Caso prioritario: Recap Día de la Comunidad Diciembre 2026 (tarjeta exacta va primero)
+    if is_december_2026_community_day(item):
+        cards.append(build_dec_2026_cd_card(item, context_title=context_title))
+        if not include_playbook:
+            return cards[:1]
 
     # 1. Eventos de Liga Combates GO (GBL) o noticias de campeonatos PvP
     if ev_type == "go-battle-league" or any(

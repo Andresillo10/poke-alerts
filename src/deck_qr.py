@@ -15,6 +15,7 @@ from typing import Any
 import requests
 from bs4 import BeautifulSoup
 
+from src.ai_helper import call_gemini_text
 from src.config import REQUEST_TIMEOUT_SEC
 
 LOGGER = logging.getLogger(__name__)
@@ -1514,20 +1515,15 @@ def _try_gemini_decks(
         f"(list of exact card names summing to 20, max 2 per name)."
     )
     try:
-        model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        resp = requests.post(
-            url,
-            params={"key": api_key},
-            json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json"},
-            },
+        raw_txt = call_gemini_text(
+            prompt,
+            response_mime_type="application/json",
+            temperature=0.2,
+            max_output_tokens=1024,
             timeout=20,
         )
-        if not resp.ok:
+        if not raw_txt:
             return None
-        raw_txt = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
         specs = json.loads(raw_txt)
         allowed_map = {c.name.lower(): c for c in pokemon_pool + trainer_pool}
         built: list[BuiltDeck] = []

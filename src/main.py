@@ -45,12 +45,15 @@ from src.deck_qr import (
 )
 from src.deck_sheet_renderer import render_single_deck_card
 from src.enricher import enrich_alert_item
+from src.event_guide import classify_event_activities, extract_event_milestones
 from src.models import AlertItem
 from src.pogo_intel import (
+    CD_DEC_2026_EVO_FILTER,
     PogoCatalog,
     PogoTacticalCard,
     build_pogo_event_cards,
     build_pogo_weekly_meta_report,
+    is_december_2026_community_day,
     load_pogo_catalog,
 )
 from src.pogo_sheet_renderer import render_pogo_tactical_card
@@ -60,6 +63,7 @@ from src.state import (
     mark_items_processed,
     save_state,
     select_pending_alerts,
+    should_send_dec_cd_reminder,
     should_send_one_time_ping,
     should_send_scheduled_deck_update,
     should_send_weekly_codes,
@@ -67,6 +71,7 @@ from src.state import (
     update_source_health_and_heartbeat,
 )
 from src.telegram_client import (
+    build_dec_cd_2026_reminder_message,
     build_pogo_tactical_caption,
     build_single_deck_caption,
     build_telegram_caption,
@@ -294,6 +299,13 @@ def _resolve_tcgp_decks(
 ) -> list[tuple[BuiltDeck, str | None]]:
     """Calcula en memoria hasta 3 barajas válidas (curadas PTCGPocket/Limitless + sinergia)."""
     if raw_item.game != "tcgp" or raw_item.kind != "event":
+        return []
+    req_battles, _ = classify_event_activities(
+        localized_item,
+        milestones=extract_event_milestones(localized_item),
+        decks_count=0,
+    )
+    if not req_battles:
         return []
     try:
         if not catalog_holder:
@@ -772,7 +784,14 @@ def _sync_unified_catalog(
             or "recommended_decks" not in prev
             or _should_recheck_active_decks(prev, now_utc)
         )
-        needs_pogo = item.game == "pogo" and item.kind != "code" and (not prev or not prev.get("tactical_cards"))
+        is_dec_cd = item.game == "pogo" and is_december_2026_community_day(item)
+        has_dec_cd_card = bool(
+            prev
+            and any(c.get("badge_label") == "RECAP CD 2026" for c in (prev.get("tactical_cards") or []))
+        )
+        needs_pogo = item.game == "pogo" and item.kind != "code" and (
+            not prev or not prev.get("tactical_cards") or (is_dec_cd and not has_dec_cd_card)
+        )
 
         force_replace_decks = False
         decks_checked_at = str(prev.get("decks_checked_at") or "") if prev else ""
@@ -973,6 +992,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
         need_codes, codes_week_key = False, ""
         need_ping, ping_tag = False, ""
         need_deck_update, deck_update_tag = False, ""
+        need_cd_rem, cd_rem_tag = False, ""
     elif args.preview_sample:
         to_notify = _select_preview_sample(collected)
         to_seed_only: list[AlertItem] = []
@@ -981,6 +1001,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
         need_codes, codes_week_key = should_send_weekly_codes(state, force=args.weekly_codes)
         need_ping, ping_tag = False, ""
         need_deck_update, deck_update_tag = False, ""
+        need_cd_rem, cd_rem_tag = False, ""
     else:
         to_notify, to_seed_only = select_pending_alerts(
             state,
@@ -992,11 +1013,13 @@ def run_pipeline(args: argparse.Namespace) -> int:
         need_codes, codes_week_key = should_send_weekly_codes(state, force=args.weekly_codes)
         need_ping, ping_tag = should_send_one_time_ping(state)
         need_deck_update, deck_update_tag = should_send_scheduled_deck_update(state)
+        need_cd_rem, cd_rem_tag = should_send_dec_cd_reminder(state)
         if args.bootstrap_silent:
             need_weekly = args.weekly_meta
             need_codes = args.weekly_codes
             need_ping = False
             need_deck_update = False
+            need_cd_rem = False
         if need_deck_update:
             df_item = next(
                 (
@@ -1021,7 +1044,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
     if (
         not args.dry_run
         and not args.sync_catalog_only
-        and (to_notify or need_weekly or need_codes or need_ping)
+        and (to_notify or need_weekly or need_codes or need_ping or need_cd_rem)
         and (not bot_token or not chat_id)
     ):
         raise SystemExit(
@@ -1213,6 +1236,17 @@ def run_pipeline(args: argparse.Namespace) -> int:
             send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=ping_text)
             ping_sent = True
 
+    cd_rem_sent = False
+    if need_cd_rem:
+        cd_text, cd_kb = build_dec_cd_2026_reminder_message(CD_DEC_2026_EVO_FILTER)
+        if args.dry_run:
+            LOGGER.info("[DRY-RUN] CD DIC 2026 REMINDER:\n%s", cd_text)
+        else:
+            if to_notify or weekly_sent or codes_sent or ping_sent:
+                time.sleep(TELEGRAM_SEND_DELAY_SEC)
+            send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=cd_text, reply_markup=cd_kb)
+            cd_rem_sent = True
+
     if args.sync_catalog_only:
         _sync_unified_catalog(
             session=session,
@@ -1255,6 +1289,8 @@ def run_pipeline(args: argparse.Namespace) -> int:
         state["last_weekly_codes_week"] = codes_week_key
     if ping_sent:
         state["one_time_ping_sent"] = ping_tag
+    if cd_rem_sent:
+        state["cd_dec_2026_reminder_sent"] = cd_rem_tag
 
     deck_update_done = False
     if need_deck_update and any(_canon_event_id(x) == "tcgp:battles-dual-fusion-limited" for x in sent_items):
@@ -1264,7 +1300,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
     changed = update_source_health_and_heartbeat(
         state,
         source_statuses,
-        had_state_change=bool(processed or weekly_sent or codes_sent or ping_sent or deck_update_done or deck_upgrade_notified),
+        had_state_change=bool(processed or weekly_sent or codes_sent or ping_sent or cd_rem_sent or deck_update_done or deck_upgrade_notified),
     )
     if changed or processed:
         save_state(state, STATE_FILE)

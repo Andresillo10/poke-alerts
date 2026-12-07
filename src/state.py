@@ -29,6 +29,7 @@ def default_state() -> dict[str, Any]:
         "last_weekly_meta_week": None,
         "one_time_ping_sent": None,
         "deck_update_sent": None,
+        "cd_dec_2026_reminder_sent": None,
         "seen_uids": {},
         "seen_topics": {},
         "started_notified": {},
@@ -418,3 +419,21 @@ def should_send_scheduled_deck_update(
     tag = f"{target_date.isoformat()}-{target_hour:02d}"
     in_window = col_dt.date() == target_date and col_dt.hour >= target_hour
     return (in_window and state.get("deck_update_sent") != tag), tag
+
+
+def should_send_dec_cd_reminder(
+    state: dict[str, Any],
+    *,
+    now_utc: datetime | None = None,
+) -> tuple[bool, str]:
+    """Envía 1 recordatorio corto previo al Community Day Dic 2026 (vie 11 >=17:00 COT o sáb 12 <14:00 COT)."""
+    ref = now_utc or datetime.now(timezone.utc)
+    col_dt = ref.astimezone(timezone(timedelta(hours=-5)))
+    tag = "2026-12-cd-reminder"
+    if state.get("cd_dec_2026_reminder_sent") == tag:
+        return False, tag
+    in_window = (
+        (col_dt.date() == date(2026, 12, 11) and col_dt.hour >= 17)
+        or (col_dt.date() == date(2026, 12, 12) and col_dt.hour < 14)
+    )
+    return in_window, tag

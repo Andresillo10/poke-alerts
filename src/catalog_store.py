@@ -190,11 +190,79 @@ def load_events_history(path: Path) -> dict[str, Any]:
 def catalog_has_real_changes(old_doc: dict[str, Any], new_doc: dict[str, Any]) -> bool:
     """Compara dos versiones del catálogo ignorando timestamps de chequeo rutinario."""
     def _strip(ev: dict[str, Any]) -> dict[str, Any]:
-        return {k: v for k, v in ev.items() if k not in ("decks_checked_at",)}
+        return {k: v for k, v in ev.items() if k not in ("decks_checked_at", "last_updated_at")}
 
     old_evs = [_strip(e) for e in (old_doc.get("events") or []) if isinstance(e, dict)]
     new_evs = [_strip(e) for e in (new_doc.get("events") or []) if isinstance(e, dict)]
     return old_evs != new_evs or old_doc.get("stats") != new_doc.get("stats")
+
+
+def _is_unannounced_row(row: dict[str, Any]) -> bool:
+    """Identifica marcadores vacíos ('Unannounced', 'Evento no anunciado') que solo ensucian el panel."""
+    hay = f"{row.get('title') or ''} {row.get('title_original') or ''}".lower()
+    return any(k in hay for k in ("unannounced", "no anunciado", "sin anunciar", "to be announced"))
+
+
+def _recompute_row_canon_id(row: dict[str, Any]) -> str:
+    """Re-canonicaliza un registro histórico usando las reglas vigentes de deduplicación."""
+    orig = str(row.get("title_original") or row.get("title") or "")
+    pseudo = AlertItem(
+        uid=str(row.get("id") or ""),
+        game=row.get("game", "pogo"),
+        kind=row.get("kind", "event"),
+        title=orig,
+        summary="",
+        url="",
+        source_name="",
+        promo_code=row.get("promo_code"),
+    )
+    cid = _canon_event_id(pseudo)
+    # Unifica 'pogo:community-december' con 'pogo:2026-community-december' si la fecha confirma el año
+    s_date = str(row.get("start_date") or "")
+    if cid == "pogo:community-december" and s_date.startswith("2026-12"):
+        return "pogo:2026-community-december"
+    return cid
+
+
+def _merge_existing_rows(a: dict[str, Any], b: dict[str, Any], canon_id: str) -> dict[str, Any]:
+    """Fusiona dos registros históricos duplicados conservando los datos más completos."""
+    def _score(r: dict[str, Any]) -> tuple[int, int, int, int, int]:
+        return (
+            1 if r.get("start_date") else 0,
+            len(r.get("tactical_cards") or []),
+            len(r.get("recommended_decks") or []),
+            0 if "Consultar detalle" in str(r.get("rewards") or "") else len(str(r.get("rewards") or "")),
+            len(str(r.get("summary") or "")),
+        )
+
+    primary, secondary = (a, b) if _score(a) >= _score(b) else (b, a)
+    merged = dict(primary)
+    merged["id"] = canon_id
+    merged["sources"] = list(dict.fromkeys([*(primary.get("sources") or []), *(secondary.get("sources") or [])]))
+    merged["urls"] = list(dict.fromkeys([*(primary.get("urls") or []), *(secondary.get("urls") or [])]))
+    merged["highlights"] = list(dict.fromkeys([*(primary.get("highlights") or []), *(secondary.get("highlights") or [])]))[:8]
+    if not merged.get("start_date") and secondary.get("start_date"):
+        merged["start_date"] = secondary["start_date"]
+    if not merged.get("end_date") and secondary.get("end_date"):
+        merged["end_date"] = secondary["end_date"]
+    if not merged.get("tactical_cards") and secondary.get("tactical_cards"):
+        merged["tactical_cards"] = list(secondary["tactical_cards"])
+    if not merged.get("recommended_decks") and secondary.get("recommended_decks"):
+        merged["recommended_decks"] = list(secondary["recommended_decks"])
+    if not merged.get("tactical_summary") and secondary.get("tactical_summary"):
+        merged["tactical_summary"] = secondary["tactical_summary"]
+    if not merged.get("search_filter") and secondary.get("search_filter"):
+        merged["search_filter"] = secondary["search_filter"]
+    fs_vals = [x for x in (primary.get("first_seen_at"), secondary.get("first_seen_at")) if x]
+    if fs_vals:
+        merged["first_seen_at"] = min(fs_vals)
+    pub_vals = [x for x in (primary.get("published_at"), secondary.get("published_at")) if x]
+    if pub_vals:
+        merged["published_at"] = max(pub_vals)
+    upd_vals = [x for x in (primary.get("last_updated_at"), secondary.get("last_updated_at")) if x]
+    if upd_vals:
+        merged["last_updated_at"] = max(upd_vals)
+    return merged
 
 
 def sync_events_catalog(
@@ -211,71 +279,82 @@ def sync_events_catalog(
     today_cot = now_cot.date()
 
     existing_doc = load_events_history(history_path)
+    original_disk_by_id: dict[str, dict[str, Any]] = {}
     by_id: dict[str, dict[str, Any]] = {}
     for row in existing_doc.get("events") or []:
-        if isinstance(row, dict) and row.get("id"):
-            copied = dict(row)
-            for k in ("title", "summary", "rewards", "tactical_summary"):
-                if isinstance(copied.get(k), str):
-                    copied[k] = html.unescape(copied[k]).replace("Pok&émon", "Pokémon")
-            if isinstance(copied.get("highlights"), list):
-                copied["highlights"] = [html.unescape(str(h)).replace("Pok&émon", "Pokémon") for h in copied["highlights"]]
-            copied["status"] = _compute_status(
-                kind=str(copied.get("kind") or "event"),
-                start_date=copied.get("start_date"),
-                end_date=copied.get("end_date"),
-                today_cot=today_cot,
-                first_seen_at=copied.get("first_seen_at"),
-            )
-            copied["published_at"] = _infer_published_at(copied, now_iso)
-            # Refresca campos pedagógicos estructurados en registros históricos existentes
-            pseudo = AlertItem(
-                uid=str(copied["id"]),
-                game=copied.get("game", "pogo"),
-                kind=copied.get("kind", "event"),
-                title=str(copied.get("title") or ""),
-                summary=str(copied.get("summary") or ""),
-                url=((copied.get("urls") or [""])[0]),
-                source_name=((copied.get("sources") or [""])[0]),
-                promo_code=copied.get("promo_code"),
-                redeem_url=copied.get("redeem_url"),
-                rewards=copied.get("rewards"),
-                guide_bullets=tuple(copied.get("highlights") or ()),
-                starts_on=copied.get("start_date"),
-            )
-            ms_old = extract_event_milestones(pseudo, highlights=list(copied.get("highlights") or []))
-            existing_decks = list(copied.get("recommended_decks") or [])
-            req_b, acts_old = classify_event_activities(
-                pseudo,
-                milestones=ms_old,
-                decks_count=0 if pseudo.game == "tcgp" else len(existing_decks),
-            )
-            if pseudo.game == "tcgp" and not req_b:
-                existing_decks = []
-                copied["recommended_decks"] = []
-                if str(copied.get("tactical_summary") or "").startswith(("3 mazos QR:", "2 mazos QR:", "1 mazos QR:")):
-                    copied["tactical_summary"] = ""
-            copied["milestones"] = ms_old
-            copied["requires_battles"] = req_b
-            copied["activities"] = acts_old
-            copied["action_guide"] = build_event_action_guide(
-                pseudo,
-                decks_count=len(existing_decks),
-                pogo_cards_count=len(copied.get("tactical_cards") or []),
-                milestones=ms_old,
-                requires_battles=req_b,
-                compact=False,
-            )
-            copied["deck_intro"] = build_deck_proposal_intro(
-                pseudo,
-                decks_count=len(existing_decks),
-                decks_updated_label=str(copied.get("decks_updated_label") or ""),
-            )
-            by_id[str(copied["id"])] = copied
+        if not (isinstance(row, dict) and row.get("id")):
+            continue
+        if _is_unannounced_row(row):
+            continue
+        canon_id = _recompute_row_canon_id(row)
+        original_disk_by_id.setdefault(canon_id, dict(row))
+        copied = dict(row)
+        copied["id"] = canon_id
+        for k in ("title", "summary", "rewards", "tactical_summary"):
+            if isinstance(copied.get(k), str):
+                copied[k] = apply_post_translation_fixes(copied[k])
+        if isinstance(copied.get("highlights"), list):
+            copied["highlights"] = [apply_post_translation_fixes(str(h)) for h in copied["highlights"]]
+        if canon_id in by_id:
+            copied = _merge_existing_rows(by_id[canon_id], copied, canon_id)
+        copied["status"] = _compute_status(
+            kind=str(copied.get("kind") or "event"),
+            start_date=copied.get("start_date"),
+            end_date=copied.get("end_date"),
+            today_cot=today_cot,
+            first_seen_at=copied.get("first_seen_at"),
+        )
+        copied["published_at"] = _infer_published_at(copied, now_iso)
+        # Refresca campos pedagógicos estructurados en registros históricos existentes
+        pseudo = AlertItem(
+            uid=str(copied["id"]),
+            game=copied.get("game", "pogo"),
+            kind=copied.get("kind", "event"),
+            title=str(copied.get("title") or ""),
+            summary=str(copied.get("summary") or ""),
+            url=((copied.get("urls") or [""])[0]),
+            source_name=((copied.get("sources") or [""])[0]),
+            promo_code=copied.get("promo_code"),
+            redeem_url=copied.get("redeem_url"),
+            rewards=copied.get("rewards"),
+            guide_bullets=tuple(copied.get("highlights") or ()),
+            starts_on=copied.get("start_date"),
+        )
+        ms_old = extract_event_milestones(pseudo, highlights=list(copied.get("highlights") or []))
+        existing_decks = list(copied.get("recommended_decks") or [])
+        req_b, acts_old = classify_event_activities(
+            pseudo,
+            milestones=ms_old,
+            decks_count=0 if pseudo.game == "tcgp" else len(existing_decks),
+        )
+        if pseudo.game == "tcgp" and not req_b:
+            existing_decks = []
+            copied["recommended_decks"] = []
+            if str(copied.get("tactical_summary") or "").startswith(("3 mazos QR:", "2 mazos QR:", "1 mazos QR:")):
+                copied["tactical_summary"] = ""
+        copied["milestones"] = ms_old
+        copied["requires_battles"] = req_b
+        copied["activities"] = acts_old
+        copied["action_guide"] = build_event_action_guide(
+            pseudo,
+            decks_count=len(existing_decks),
+            pogo_cards_count=len(copied.get("tactical_cards") or []),
+            milestones=ms_old,
+            requires_battles=req_b,
+            compact=False,
+        )
+        copied["deck_intro"] = build_deck_proposal_intro(
+            pseudo,
+            decks_count=len(existing_decks),
+            decks_updated_label=str(copied.get("decks_updated_label") or ""),
+        )
+        by_id[canon_id] = copied
 
     for rec in records_input:
         raw_item: AlertItem = rec["raw"]
         loc_item: AlertItem = rec["localized"]
+        if _is_unannounced_row({"title": loc_item.title, "title_original": raw_item.title}):
+            continue
         extra_ev: dict[str, Any] | None = rec.get("extra_ev")
         events_cache: dict[str, dict[str, Any]] = rec.get("events_cache") or {}
         tactical_summary: str = rec.get("tactical_summary") or ""
@@ -284,6 +363,8 @@ def sync_events_catalog(
         raw_tactical_cards = rec.get("tactical_cards")
 
         cid = _canon_event_id(raw_item)
+        if cid == "pogo:community-december" and (raw_item.starts_on or "").startswith("2026-12"):
+            cid = "pogo:2026-community-december"
         start_iso, end_iso = _extract_dates_for_item(raw_item, extra_ev, events_cache)
         rewards_str, highlights = _extract_rewards_text(loc_item, extra_ev)
 
@@ -443,8 +524,9 @@ def sync_events_catalog(
             "last_updated_at": prev.get("last_updated_at") or now_iso,
         }
 
-        # Solo refresca last_updated_at cuando hay cambio real en campos de contenido
-        comparable_prev = {k: v for k, v in prev.items() if k not in ("last_updated_at", "decks_checked_at")}
+        # Solo refresca last_updated_at cuando hay cambio real frente al registro guardado en disco
+        disk_prev = original_disk_by_id.get(cid, prev)
+        comparable_prev = {k: v for k, v in disk_prev.items() if k not in ("last_updated_at", "decks_checked_at")}
         comparable_new = {k: v for k, v in new_entry.items() if k not in ("last_updated_at", "decks_checked_at")}
         if comparable_prev != comparable_new:
             new_entry["last_updated_at"] = now_iso

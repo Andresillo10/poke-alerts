@@ -75,43 +75,48 @@ def extract_event_milestones(
     extra_bullets: list[str] = []
 
     for entry in raw_lines:
-        txt = apply_post_translation_fixes(entry)
-        low = txt.lower()
-        if low.startswith(("misiones:", "missions:")):
-            body = txt.split(":", 1)[1].strip()
-            for part in body.split(" | "):
-                cleaned = apply_post_translation_fixes(part).strip()
-                if not cleaned:
-                    continue
-                # Si la línea mezcla "Cartas y sobres destacados:" al final (caso viejo de rewards)
-                if cleaned.lower().startswith(("cartas y sobres destacados:", "featured cards")):
-                    extra_bullets.append(f"🃏 {cleaned}")
-                    continue
-                tkey = _norm_milestone_task(cleaned)
-                rew_part = cleaned.split("→", 1)[1].strip() if "→" in cleaned else ""
-                if tkey not in mission_by_task:
-                    mission_by_task[tkey] = cleaned
-                    mission_order.append(tkey)
-                else:
-                    prev_val = mission_by_task[tkey]
-                    prev_rew = prev_val.split("→", 1)[1].strip() if "→" in prev_val else ""
-                    # Conserva la versión con nombre de premio más específico (ej. 'Sobre Arboleda de Eevee' vs 'Sobre Promo')
-                    if _reward_richness(rew_part) > _reward_richness(prev_rew):
+        # Divide recompensas compuestas ('Bonificaciones: ... | Pokémon destacados: ... | Variocolor...')
+        sub_entries = [entry]
+        if " | " in entry and not entry.lower().startswith(("misiones:", "missions:")):
+            sub_entries = [seg.strip() for seg in entry.split(" | ") if seg.strip()]
+        for sub_entry in sub_entries:
+            txt = apply_post_translation_fixes(sub_entry)
+            low = txt.lower()
+            if low.startswith(("misiones:", "missions:")):
+                body = txt.split(":", 1)[1].strip()
+                for part in body.split(" | "):
+                    cleaned = apply_post_translation_fixes(part).strip()
+                    if not cleaned:
+                        continue
+                    # Si la línea mezcla "Cartas y sobres destacados:" al final (caso viejo de rewards)
+                    if cleaned.lower().startswith(("cartas y sobres destacados:", "featured cards")):
+                        extra_bullets.append(f"🃏 {cleaned}")
+                        continue
+                    tkey = _norm_milestone_task(cleaned)
+                    rew_part = cleaned.split("→", 1)[1].strip() if "→" in cleaned else ""
+                    if tkey not in mission_by_task:
                         mission_by_task[tkey] = cleaned
-        elif low.startswith(("bonificaciones:", "bonuses:")):
-            body = txt.split(":", 1)[1].strip()
-            for b in re.split(r";\s*", body):
-                b_clean = apply_post_translation_fixes(b).strip()
-                if b_clean and len(b_clean) > 3:
-                    extra_bullets.append(f"🔥 {b_clean}")
-        elif low.startswith(("variocolor disponibles:", "shinies available:")):
-            extra_bullets.append(f"✨ {txt}")
-        elif low.startswith(("pokémon salvajes:", "pokémon destacados:", "wild spawns:", "featured pokémon:")):
-            extra_bullets.append(f"🌿 {txt}")
-        elif low.startswith(("cartas y sobres destacados:", "featured cards")):
-            extra_bullets.append(f"🃏 {txt}")
-        elif low.startswith("jefes:"):
-            extra_bullets.append(f"⚔️ {txt}")
+                        mission_order.append(tkey)
+                    else:
+                        prev_val = mission_by_task[tkey]
+                        prev_rew = prev_val.split("→", 1)[1].strip() if "→" in prev_val else ""
+                        # Conserva la versión con nombre de premio más específico (ej. 'Sobre Arboleda de Eevee' vs 'Sobre Promo')
+                        if _reward_richness(rew_part) > _reward_richness(prev_rew):
+                            mission_by_task[tkey] = cleaned
+            elif low.startswith(("bonificaciones:", "bonuses:")):
+                body = txt.split(":", 1)[1].strip()
+                for b in re.split(r";\s*", body):
+                    b_clean = apply_post_translation_fixes(b).strip()
+                    if b_clean and len(b_clean) > 3:
+                        extra_bullets.append(f"🔥 {b_clean}")
+            elif low.startswith(("variocolor disponibles:", "shinies available:")):
+                extra_bullets.append(f"✨ {txt}")
+            elif low.startswith(("pokémon salvajes:", "pokémon destacados:", "wild spawns:", "featured pokémon:")):
+                extra_bullets.append(f"🌿 {txt}")
+            elif low.startswith(("cartas y sobres destacados:", "featured cards")):
+                extra_bullets.append(f"🃏 {txt}")
+            elif low.startswith("jefes:"):
+                extra_bullets.append(f"⚔️ {txt}")
 
     # Ordena primero hitos de victoria ("Gana 1 batalla", "Gana 3 batallas"...) y luego el resto
     missions = [mission_by_task[k] for k in mission_order]
@@ -360,7 +365,7 @@ def build_event_action_guide(
                 tasks_es.append("abrir sobres con tu energía gratis")
             if _WONDER_TASK_RE.search(ms_text):
                 tasks_es.append("hacer Elecciones Mágicas")
-            todo_txt = " y ".join(tasks_es) if tasks_es else "reclamar las tareas diarias en Inicio ➔ Misiones"
+            todo_txt = " y ".join(tasks_es) if tasks_es else "reclamar las tareas diarias"
             if compact:
                 return f"NO toca combatir: solo debes {todo_txt} en Inicio ➔ Misiones para reclamar gratis todos los sobres/premios."
             return (
@@ -410,8 +415,25 @@ def build_event_action_guide(
         )
 
     if ev_type == "community-day" or "día de la comunidad" in title_l or "días de la comunidad" in title_l or "community day" in title_l:
+        is_dec_2026 = (
+            ("diciembre" in hay or "december" in hay)
+            and ("2026" in hay or (item.starts_on or "").startswith("2026-12"))
+        )
+        if is_dec_2026:
+            if compact:
+                return (
+                    "Solo Pokémon de 2026 (NO 2025): evoluciona de sáb 12 (9 a. m.) a dom 13 (9 p. m.). "
+                    "Ojo: Bisharp pide 1 incursión Siniestro/Acero de compañero; excluye Zorua de Hisui y oscuros con Frustración."
+                )
+            return (
+                "Qué tienes que hacer (Recap Diciembre 2026 — 12 y 13 dic.): solo aplican los 14 Pokémon de Community Days 2026 "
+                "(NO evoluciones los de 2025). Ventana de evolución con ataque exclusivo: sábado 9:00 a. m. a domingo 9:00 p. m. "
+                "(spawns fuertes 2:00–5:00 p. m. con 2× Polvo/PX/Caramelos y 2 intercambios especiales a mitad de Polvo). "
+                "Condiciones clave: 1) Bisharp ➔ Kingambit exige derrotar 1 jefe de incursión Siniestro o Acero como compañero durante el evento; "
+                "2) Zorua solo forma normal (NO Hisui); 3) no evoluciones oscuros que aún tengan Frustración. Usa el filtro de caja de abajo y evoluciona el domingo 5:00–8:30 p. m."
+            )
         if compact:
-            return "Sal a capturar en la franja de 3 h con Mega Nv.3 (+Caramelos XL) y evoluciona hasta 5 h después para el Ataque Legacy."
+            return "Captura en las 3 h con Mega Nv.3 (+Caramelos XL) y evoluciona hasta 5 h después para el Ataque Legacy."
         return (
             "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa "
             "para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy)."

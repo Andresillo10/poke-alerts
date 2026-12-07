@@ -672,6 +672,171 @@
       .modal-card { max-height: 95vh; border-radius: 12px; }
       .modal-head, .modal-body { padding: 12px 13px; }
     }
+
+    /* Banner destacado Community Day Dic 2026 + Guías de Ayuda */
+    .cd-spotlight {
+      background: linear-gradient(135deg, #1E3A5F 0%, #262347 100%);
+      border: 2px solid var(--warning);
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .cd-spot-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .cd-spot-title {
+      font-size: clamp(15px, 2.2vw, 18px);
+      font-weight: 800;
+      color: var(--warning);
+      margin: 0;
+    }
+    .cd-spot-alerts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .cd-alert-chip {
+      background: var(--dark);
+      border: 1px solid var(--overlay);
+      border-radius: 8px;
+      padding: 5px 9px;
+      color: var(--text);
+    }
+    .cd-alert-chip.danger { border-color: var(--error); color: var(--error); font-weight: 700; }
+    .cd-alert-chip.warn   { border-color: var(--warning); color: var(--warning); font-weight: 600; }
+    .cd-alert-chip.ok     { border-color: var(--success); color: var(--success); font-weight: 600; }
+
+    .guide-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 18px 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--selection);
+    }
+    .guide-tab-btn {
+      cursor: pointer;
+      background: var(--dark);
+      color: var(--muted);
+      border: 1px solid var(--selection);
+      border-bottom: none;
+      border-radius: 9px 9px 0 0;
+      padding: 9px 14px;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.14s ease;
+    }
+    .guide-tab-btn:hover { color: var(--text); border-color: var(--blue); }
+    .guide-tab-btn.active {
+      background: var(--card);
+      color: var(--blue);
+      border-color: var(--blue);
+    }
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 10px;
+    }
+    .filter-item {
+      background: var(--dark);
+      border: 1px solid var(--selection);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .filter-item-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+    }
+    .filter-item-desc {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .filter-code-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--overlay);
+      border-radius: 7px;
+      padding: 6px 8px;
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 11.5px;
+      color: var(--success);
+      word-break: break-all;
+    }
+    .builder-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0;
+    }
+    .b-chip {
+      cursor: pointer;
+      background: var(--dark);
+      border: 1px solid var(--overlay);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      user-select: none;
+      transition: all 0.12s ease;
+    }
+    .b-chip.on {
+      background: var(--btn-sec);
+      border-color: var(--blue);
+      color: #ffffff;
+    }
+    .cd-table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--selection);
+      border-radius: 10px;
+    }
+    .cd-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      min-width: 620px;
+    }
+    .cd-table th, .cd-table td {
+      padding: 8px 9px;
+      border-bottom: 1px solid var(--selection);
+      text-align: left;
+      vertical-align: top;
+    }
+    .cd-table th {
+      background: var(--card);
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .cd-table tr:nth-child(even) td { background: rgba(17, 17, 27, 0.45); }
+    .tip-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text);
+    }
   </style>
 </head>
 <body>
@@ -685,9 +850,32 @@
       <div class="sync-row">
         <span id="syncStatus" class="pill live">🟢 Cargando...</span>
         <span id="updatedAt" class="pill">⏱️ —</span>
+        <button class="btn btn-primary btn-sm" onclick="openGuideModal('cd2026')">✨ CD Dic 2026</button>
+        <button class="btn btn-sm" onclick="openGuideModal('filters')">📘 Manual de Filtros GO</button>
         <button class="btn btn-secondary btn-sm" id="btnRefresh">🔄 Actualizar</button>
       </div>
     </header>
+
+    <!-- Recordatorio Destacado Community Day Diciembre 2026 (visible hasta el 13 dic 2026) -->
+    <section class="cd-spotlight" id="cdSpotlight" style="display:none;" aria-label="Recordatorio Community Day Diciembre 2026">
+      <div class="cd-spot-top">
+        <h2 class="cd-spot-title">✨ Recordatorio • Día de la Comunidad Dic 2026 (Sáb 12 y Dom 13)</h2>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <button class="btn btn-primary btn-sm" onclick="openGuideModal('cd2026')">📋 Ver 14 evoluciones y tips</button>
+          <button class="btn btn-secondary btn-sm" onclick="openGuideModal('filters')">📘 Manual de Filtros GO</button>
+        </div>
+      </div>
+      <div class="cd-spot-alerts">
+        <span class="cd-alert-chip danger">🚫 SOLO 2026 (NO evoluciones 2025)</span>
+        <span class="cd-alert-chip warn">⏳ Evolución Legacy: sáb 9 a. m. → dom 9 p. m.</span>
+        <span class="cd-alert-chip warn">⚠️ Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero</span>
+        <span class="cd-alert-chip ok">💡 Excluye Zorua de Hisui y oscuros con Frustración</span>
+      </div>
+      <div class="filter-code-row">
+        <span>🔍 <strong>Filtro evolución 2026:</strong> 37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&amp;!hisui&amp;!@frustración</span>
+        <button class="btn btn-primary btn-sm" onclick="copyTxt(this, CD_2026_FILTERS.clean)">📋 Copiar filtro</button>
+      </div>
+    </section>
 
     <!-- Selector principal de Juego (Default: Vista Unificada = Todo) -->
     <section class="game-switcher" aria-label="Selector de juego">
@@ -842,6 +1030,11 @@
   <!-- Ventana Modal Detalle del Evento (Explicación + Posibles Mazos / Táctica GO) -->
   <div id="evModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if (event.target === this) closeEventModal()">
     <div class="modal-card" id="evModalContent"></div>
+  </div>
+
+  <!-- Ventana Modal de Guías de Ayuda: Recordatorio Community Day Dic 2026 + Manual de Filtros GO -->
+  <div id="guideModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle" onclick="if (event.target === this) closeGuideModal()">
+    <div class="modal-card" id="guideModalCard"></div>
   </div>
 
   <!-- Respaldo local automático + recarga viva desde GitHub -->
@@ -2071,6 +2264,295 @@
         } catch { alert("Archivo de marcas inválido."); }
       });
     };
+
+    // =========================================================================
+    // GUÍAS DE AYUDA: COMMUNITY DAY DIC 2026 + MANUAL DE FILTROS POKÉMON GO
+    // =========================================================================
+    const CD_2026_BASE = "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui";
+    const CD_2026_FILTERS = {
+      all: CD_2026_BASE,
+      clean: `${CD_2026_BASE}&!@frustración`,
+      raids: `${CD_2026_BASE}&3*,4*&!@frustración`,
+      pvp: `${CD_2026_BASE}&0-1ataque&3-4defensa&3-4ps&!@frustración`,
+      ready: `${CD_2026_BASE}&evolucionar&!@frustración`,
+    };
+
+    const CD_2026_EVOLUTIONS = [
+      { day: "Sáb 12 (2–5 p. m.)", dex: "#37", pre: "Vulpix (Kanto)", evo: "Ninetales", move: "Bola de Energía (Cargado)", cond: "Sin condición especial (solo 50 caramelos)", role: "PvP Súper/Ultra" },
+      { day: "Sáb 12 (2–5 p. m.)", dex: "#37", pre: "Vulpix de Alola", evo: "Ninetales de Alola", move: "Agua Fría (Cargado)", cond: "Sin condición especial (solo 50 caramelos)", role: "⭐ Top PvP Súper/Ultra" },
+      { day: "Sáb 12 (2–5 p. m.)", dex: "#810–811", pre: "Grookey / Thwackey", evo: "Rillaboom", move: "Planta Feroz (Cargado)", cond: "125 caramelos totales (revisa Dinamax)", role: "⭐ Top Raids Planta" },
+      { day: "Sáb 12 (2–5 p. m.)", dex: "#813–814", pre: "Scorbunny / Raboot", evo: "Cinderace", move: "Anillo Ígneo (Cargado)", cond: "125 caramelos totales (revisa Dinamax)", role: "⭐ Top Raids Fuego" },
+      { day: "Sáb 12 (2–5 p. m.)", dex: "#915", pre: "Lechonk", evo: "Oinkologne", move: "Bofetón Lodo (Rápido)", cond: "50 caramelos (macho y hembra reciben el ataque)", role: "PvP / Colección" },
+      { day: "Sáb 12 (2–5 p. m.)", dex: "#957–958", pre: "Tinkatink / Tinkatuff", evo: "Tinkaton", move: "Martillo Colosal (Cargado)", cond: "125 caramelos totales (aprovecha Pinia)", role: "⭐ PvP Súper/Ultra" },
+      { day: "Sáb 12 (bonus)", dex: "#393–394", pre: "Piplup / Prinplup", evo: "Empoleon", move: "Hidrocañón (Cargado)", cond: "125 caramelos • Oscuro solo sin Frustración", role: "⭐ PvP / Raids Agua" },
+      { day: "Dom 13 (2–5 p. m.)", dex: "#570", pre: "Zorua (solo normal)", evo: "Zoroark", move: "Golpe Bajo (Rápido)", cond: "⚠️ SOLO Zorua normal (NO Zorua de Hisui)", role: "Atacante Siniestro" },
+      { day: "Dom 13 (2–5 p. m.)", dex: "#624–625", pre: "Pawniard / Bisharp", evo: "Kingambit", move: "Genufendiente (Cargado)", cond: "⚠️ OBLIGATORIO: Bisharp de compañero + vencer 1 incursión Siniestro o Acero (sáb 9 a. m.–dom 9 p. m.)", role: "⭐ Top Raids/Máster" },
+      { day: "Dom 13 (2–5 p. m.)", dex: "#816–817", pre: "Sobble / Drizzile", evo: "Inteleon", move: "Hidrocañón (Cargado)", cond: "125 caramelos totales (revisa Dinamax)", role: "⭐ Top Raids Agua" },
+      { day: "Dom 13 (2–5 p. m.)", dex: "#827", pre: "Nickit", evo: "Thievul", move: "Viento Helado (Cargado)", cond: "50 caramelos", role: "PvP copas temáticas" },
+      { day: "Dom 13 (2–5 p. m.)", dex: "#996–997", pre: "Frigibax / Arctibax", evo: "Baxcalibur", move: "Asalto Espadón (Cargado)", cond: "125 caramelos • Prioridad máxima Baya Pinia", role: "⭐⭐ Top Raids Hielo / Máster" },
+      { day: "Dom 13 (bonus)", dex: "#443–444", pre: "Gible / Gabite", evo: "Garchomp", move: "Poder Terrestre (Cargado)", cond: "125 caramelos • Oscuro solo sin Frustración", role: "⭐⭐ Top Raids Tierra / Mega" },
+      { day: "Dom 13 (bonus)", dex: "#633–634", pre: "Deino / Zweilous", evo: "Hydreigon", move: "Giro Vil (Cargado)", cond: "125 caramelos • Oscuro solo sin Frustración", role: "⭐⭐ Top Raids Siniestro" },
+    ];
+
+    const FILTER_MANUAL_CARDS = [
+      { title: "🏆 100 % Perfectos (Hundos)", desc: "Muestra solo tus Pokémon con IVs 15/15/15 perfectos.", code: "4*" },
+      { title: "⚔️ Buenos para Incursiones (3★ y 4★)", desc: "Ideales para subir de nivel y atacar en Raids o Liga Máster.", code: "3*,4*" },
+      { title: "🥊 Candidatos PvP (Liga Súper / Ultra)", desc: "Ataque bajo (0–5) con Defensa y PS altos (11–15), el perfil ideal para PvP.", code: "0-1ataque&3-4defensa&3-4ps" },
+      { title: "🧹 Limpieza segura de caja (descarte)", desc: "Muestra 0★/1★/2★ descartables protegiendo Shinies, Oscuros, Favoritos, 4★, Legendarios, Suerte y Dinamax.", code: "0*,1*,2*&!variocolor&!oscuro&!favorito&!4*&!legendario&!mítico&!ultrabeast&!suerte&!evento&!dinamax&!gigamax" },
+      { title: "📅 Limpiar capturas de HOY", desc: "Filtra lo atrapado en las últimas 24 h que sea 0–2★ y no valioso para transferir rápido.", code: "antigüedad0&0*,1*,2*&!variocolor&!favorito&!oscuro" },
+      { title: "⚡ Listos para evolucionar ya", desc: "Solo muestra Pokémon que ya tienen suficientes caramelos y requisitos cumplidos.", code: "evolucionar" },
+      { title: "😈 Oscuros con Frustración (pendientes)", desc: "Úsalo en eventos del Team GO Rocket para quitarles Frustración con MT Cargada.", code: "oscuro&@frustración" },
+      { title: "✅ Oscuros buenos SIN Frustración", desc: "Oscuros 3★/4★ a los que ya les quitaste Frustración y SÍ pueden aprender ataques de evento.", code: "oscuro&!@frustración&3*,4*" },
+      { title: "🌀 Tus Dinamax y Gigamax", desc: "Encuentra rápido tu equipo para Combates Max en Nodos Energéticos.", code: "dinamax,gigamax" },
+      { title: "✈️ Lejanos (>100 km) para Caramelo XL", desc: "Intercambiar Pokémon atrapados a +100 km de distancia garantiza 1 Caramelo XL y 3 caramelos.", code: "distancia100-&!favorito&!variocolor" },
+      { title: "✨ Brillantes / Variocolor y Con Suerte", desc: "Combínalo con &3*,4* para revisar tus mejores Shinies o Pokémon con Suerte.", code: "variocolor,suerte" },
+      { title: "🏷️ Buscar por etiqueta propia", desc: "Cambia CD2026 por el nombre de cualquier etiqueta que hayas creado en tu bolsa.", code: "#CD2026" },
+    ];
+
+    const BUILDER_OPTIONS = [
+      { id: "cd2026", label: "✨ Solo CD Dic 2026", token: CD_2026_BASE },
+      { id: "iv4", label: "🏆 4* (100%)", token: "4*" },
+      { id: "iv34", label: "⚔️ 3*,4* (Raids)", token: "3*,4*" },
+      { id: "pvp", label: "🥊 PvP (0-1atq & 3-4def/ps)", token: "0-1ataque&3-4defensa&3-4ps" },
+      { id: "trash", label: "🧹 0*,1*,2* (Descarte)", token: "0*,1*,2*" },
+      { id: "evo", label: "⚡ evolucionar", token: "evolucionar" },
+      { id: "shiny", label: "✨ variocolor", token: "variocolor" },
+      { id: "noshiny", label: "🚫 !variocolor", token: "!variocolor" },
+      { id: "nofav", label: "🔒 !favorito", token: "!favorito" },
+      { id: "nofrust", label: "✅ !@frustración", token: "!@frustración" },
+      { id: "today", label: "📅 antigüedad0 (Hoy)", token: "antigüedad0" },
+      { id: "max", label: "🌀 dinamax,gigamax", token: "dinamax,gigamax" },
+    ];
+
+    let activeGuideTab = "cd2026";
+    let builderSelected = new Set(["cd2026", "nofrust"]);
+    let builderExtraTerm = "";
+
+    function updateCdSpotlightVisibility() {
+      const box = document.getElementById("cdSpotlight");
+      if (!box) return;
+      const todayCol = getTodayCol();
+      // Visible mientras estemos antes o durante el Community Day Dic 2026 (hasta 13 dic 2026)
+      box.style.display = todayCol <= "2026-12-13" ? "flex" : "none";
+    }
+
+    function getBuiltFilterString() {
+      const parts = [];
+      const extra = (builderExtraTerm || "").trim();
+      if (extra) parts.push(extra);
+      for (const opt of BUILDER_OPTIONS) {
+        if (builderSelected.has(opt.id)) parts.push(opt.token);
+      }
+      return parts.join("&");
+    }
+
+    function toggleBuilderOpt(optId) {
+      if (builderSelected.has(optId)) builderSelected.delete(optId);
+      else builderSelected.add(optId);
+      renderGuideModal();
+    }
+
+    function setBuilderExtra(val) {
+      builderExtraTerm = val;
+      const out = document.getElementById("builderOutputText");
+      if (out) out.textContent = getBuiltFilterString() || "Selecciona opciones arriba para armar tu filtro...";
+    }
+
+    function openGuideModal(tab = "cd2026") {
+      activeGuideTab = tab === "filters" ? "filters" : "cd2026";
+      renderGuideModal();
+      document.getElementById("guideModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeGuideModal() {
+      document.getElementById("guideModal").classList.remove("open");
+      if (!activeModalId) document.body.style.overflow = "";
+    }
+
+    function switchGuideTab(tab) {
+      activeGuideTab = tab;
+      renderGuideModal();
+    }
+
+    function renderGuideModal() {
+      const card = document.getElementById("guideModalCard");
+      const isCd = activeGuideTab === "cd2026";
+      const built = getBuiltFilterString();
+
+      const cdBody = `
+        <div class="guide-box" style="border-left-color:var(--error);background:rgba(243,139,168,0.08);">
+          <strong>🚫 Corrección clave — NO evoluciones Pokémon de 2025:</strong> Este fin de semana (<strong>sábado 12 y domingo 13 de diciembre de 2026</strong>) solo otorga ataques exclusivos a las <strong>14 evoluciones de 2026</strong>. Los de 2025 (Sprigatito, Fuecoco, Quaxly, Ralts, Totodile, Eevee, etc.) <strong>NO</strong> reciben movimiento legado.
+        </div>
+
+        <section>
+          <h3 class="modal-sec-title">🔍 Paso 1: Identifica en 10 segundos qué Pokémon tienes para evolucionar</h3>
+          <div class="filter-grid">
+            <div class="filter-item">
+              <div class="filter-item-title">1. Todos tus candidatos 2026 (revisar y etiquetar hoy)</div>
+              <div class="filter-item-desc">Muestra todas las pre-evoluciones válidas (excluye Zorua de Hisui). No usa <code>evolucionar</code> para que veas también a cuáles les faltan caramelos.</div>
+              <div class="filter-code-row">
+                <span>${esc(CD_2026_FILTERS.all)}</span>
+                <button class="btn btn-primary btn-sm" onclick="copyTxt(this, CD_2026_FILTERS.all)">📋 Copiar</button>
+              </div>
+            </div>
+            <div class="filter-item">
+              <div class="filter-item-title">2. Mejores para Raids / Máster (3★ y 4★ sin Frustración)</div>
+              <div class="filter-item-desc">Filtra tus mejores IVs altos ya limpios de Frustración listos para evolucionar.</div>
+              <div class="filter-code-row">
+                <span>${esc(CD_2026_FILTERS.raids)}</span>
+                <button class="btn btn-primary btn-sm" onclick="copyTxt(this, CD_2026_FILTERS.raids)">📋 Copiar</button>
+              </div>
+            </div>
+            <div class="filter-item">
+              <div class="filter-item-title">3. Candidatos PvP (Liga Súper / Ultra)</div>
+              <div class="filter-item-desc">Ataque bajo (0–5) con Defensa y PS altos (11–15). Ideal para Ninetales de Alola, Tinkaton, Empoleon y Thievul.</div>
+              <div class="filter-code-row">
+                <span>${esc(CD_2026_FILTERS.pvp)}</span>
+                <button class="btn btn-primary btn-sm" onclick="copyTxt(this, CD_2026_FILTERS.pvp)">📋 Copiar</button>
+              </div>
+            </div>
+            <div class="filter-item">
+              <div class="filter-item-title">4. Listos para evolucionar el domingo (5:00–8:30 p. m.)</div>
+              <div class="filter-item-desc">Solo muestra los que ya tienen suficientes caramelos y cumplen requisitos para evolucionar al instante.</div>
+              <div class="filter-code-row">
+                <span>${esc(CD_2026_FILTERS.ready)}</span>
+                <button class="btn btn-primary btn-sm" onclick="copyTxt(this, CD_2026_FILTERS.ready)">📋 Copiar</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h3 class="modal-sec-title">⚠️ Paso 2: Condiciones especiales de evolución (no las pases por alto)</h3>
+          <ul class="tip-list">
+            <li><strong>Bisharp ➔ Kingambit (Genufendiente):</strong> durante el evento (sábado 9:00 a. m. a domingo 9:00 p. m.) el requisito baja temporalmente de 15 a <strong>solo 1 jefe de incursión Siniestro o Acero</strong> vencido con <strong>Bisharp puesto como compañero</strong>. Haz esa incursión el sábado o temprano el domingo antes de que cierren los gimnasios.</li>
+            <li><strong>Zorua ➔ Zoroark (Golpe Bajo):</strong> aplica <strong>únicamente a Zorua normal</strong>. Zorua de Hisui NO recibe ataque de evento.</li>
+            <li><strong>Pokémon Oscuros con Frustración:</strong> si un oscuro (ej. Gible, Piplup, Vulpix o Deino oscuro) todavía tiene <em>Frustración</em>, <strong>NO</strong> aprenderá el ataque cargado aunque le compres el segundo ataque. Solo evoluciona oscuros ya limpios.</li>
+            <li><strong>Señal GPS firme al evolucionar:</strong> nunca evoluciones si ves el cartel rojo de <em>"No se ha encontrado señal de GPS"</em>; sin ubicación válida el juego no asigna el movimiento Legacy.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3 class="modal-sec-title">📋 Paso 3: Tabla completa de las 14 evoluciones de 2026</h3>
+          <div class="cd-table-wrap">
+            <table class="cd-table">
+              <thead>
+                <tr>
+                  <th>Día fuerte</th>
+                  <th>Pre-evolución (#Dex)</th>
+                  <th>Evolución</th>
+                  <th>Ataque exclusivo</th>
+                  <th>Condición / Nota</th>
+                  <th>Prioridad</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${CD_2026_EVOLUTIONS.map(r => `
+                  <tr>
+                    <td style="white-space:nowrap;color:var(--warning);font-weight:600">${esc(r.day)}</td>
+                    <td><strong>${esc(r.pre)}</strong> <span style="color:var(--muted)">(${esc(r.dex)})</span></td>
+                    <td style="color:var(--blue);font-weight:700">${esc(r.evo)}</td>
+                    <td style="color:var(--success);font-weight:600">${esc(r.move)}</td>
+                    <td>${esc(r.cond)}</td>
+                    <td style="white-space:nowrap;">${esc(r.role)}</td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h3 class="modal-sec-title">💡 Paso 4: Tips y ayudas prácticas para sacarle el máximo provecho</h3>
+          <ul class="tip-list">
+            <li><strong>Espera al domingo entre 5:00 p. m. y 8:30 p. m. para evolucionar:</strong> primero farmea ambos días (spawns y Shiny potenciados de 2:00 a 5:00 p. m.) y usa los <strong>2 intercambios especiales por día con 50 % menos Polvo</strong> para buscar con suerte antes de gastar tus caramelos.</li>
+            <li><strong>Activa una Mega Evolución Nv. 3:</strong> te multiplica los Caramelos XL y el caramelo extra en cada captura (Sábado ideal: Mega Fuego/Planta/Hada; Domingo ideal: Mega Siniestro o Dragón como Mega Tyranitar, Mega Absol o Mega Rayquaza).</li>
+            <li><strong>Usa Baya Pinia en los top de Raids:</strong> prioriza <strong>Frigibax</strong> (Baxcalibur), <strong>Gible</strong> (Garchomp), <strong>Deino</strong> (Hydreigon), <strong>Pawniard</strong> (Kingambit), <strong>Tinkatink</strong> y los 3 iniciales de Galar.</li>
+            <li><strong>Bonos activos:</strong> 2× Polvo Estelar, 2× PX, 2× Caramelos, 2× prob. Caramelo XL (Nv. 31+), 1/2 distancia de Huevos, Incienso de 3 h y Módulos Señuelo de 1 h.</li>
+          </ul>
+        </section>
+      `;
+
+      const filtersBody = `
+        <div class="guide-box" style="border-left-color:var(--success);">
+          <strong>📘 Cómo usar estos filtros en Pokémon GO:</strong> abre tu bolsa de Pokémon, toca la lupa 🔍 arriba a la derecha y pega cualquiera de las cadenas de abajo. <strong>Truco de oro:</strong> después de buscar un filtro, toca la barra otra vez, mantén presionado el filtro en <em>Recientes</em> y guárdalo como <strong>Favorito</strong> con nombre propio (ej. <em>"CD 2026"</em> o <em>"Limpiar"</em>).
+        </div>
+
+        <section>
+          <h3 class="modal-sec-title">🧩 Los 6 símbolos clave para armar cualquier búsqueda</h3>
+          <div class="filter-grid">
+            <div class="filter-item"><div class="filter-item-title"><code>,</code> (Coma) = "O"</div><div class="filter-item-desc">Muestra uno u otro. Ej: <code>gible,deino</code> muestra ambos.</div></div>
+            <div class="filter-item"><div class="filter-item-title"><code>&amp;</code> (Ampersand) = "Y"</div><div class="filter-item-desc">Debe cumplir todas las condiciones. Ej: <code>variocolor&amp;3*</code>.</div></div>
+            <div class="filter-item"><div class="filter-item-title"><code>!</code> (Exclamación) = "NO / Excluir"</div><div class="filter-item-desc">Oculta lo que no quieres tocar. Ej: <code>!favorito&amp;!variocolor</code>.</div></div>
+            <div class="filter-item"><div class="filter-item-title"><code>-</code> (Guion) = "Rango"</div><div class="filter-item-desc">Sirve para PC, números de Pokédex o días. Ej: <code>pc1000-1500</code> o <code>antigüedad0-7</code>.</div></div>
+            <div class="filter-item"><div class="filter-item-title"><code>+</code> (Más) = "Toda la familia"</div><div class="filter-item-desc">Muestra toda la línea evolutiva. Ej: <code>+gible</code> muestra Gible, Gabite y Garchomp.</div></div>
+            <div class="filter-item"><div class="filter-item-title"><code>@</code> (Arroba) = "Por ataque"</div><div class="filter-item-desc">Busca Pokémon que sepan ese ataque o tipo. Ej: <code>@frustración</code> o <code>@hielo</code>.</div></div>
+          </div>
+        </section>
+
+        <section>
+          <h3 class="modal-sec-title">🛠️ Constructor rápido de filtros (combina y copia en 1 clic)</h3>
+          <div class="filter-item">
+            <input type="text" id="builderExtraInput" value="${esc(builderExtraTerm)}" oninput="setBuilderExtra(this.value)" placeholder="Opcional: escribe especie o familia (ej. +gible o 996-997)..." />
+            <div class="builder-chips">
+              ${BUILDER_OPTIONS.map(o => `
+                <button type="button" class="b-chip ${builderSelected.has(o.id) ? "on" : ""}" onclick="toggleBuilderOpt('${o.id}')">${esc(o.label)}</button>
+              `).join("")}
+            </div>
+            <div class="filter-code-row">
+              <span id="builderOutputText">${esc(built || "Selecciona opciones arriba para armar tu filtro...")}</span>
+              <button class="btn btn-primary btn-sm" onclick="copyTxt(this, getBuiltFilterString())">📋 Copiar filtro</button>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h3 class="modal-sec-title">📋 Recetario de filtros más útiles (toca para copiar)</h3>
+          <div class="filter-grid">
+            ${FILTER_MANUAL_CARDS.map((item, idx) => `
+              <div class="filter-item">
+                <div class="filter-item-title">${esc(item.title)}</div>
+                <div class="filter-item-desc">${esc(item.desc)}</div>
+                <div class="filter-code-row">
+                  <span>${esc(item.code)}</span>
+                  <button class="btn btn-secondary btn-sm" onclick="copyTxt(this, FILTER_MANUAL_CARDS[${idx}].code)">📋 Copiar</button>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </section>
+      `;
+
+      card.innerHTML = `
+        <div class="modal-head">
+          <div>
+            <h2 id="guideModalTitle" style="margin:0;font-size:clamp(16px,2.4vw,20px);color:var(--blue);">
+              ${isCd ? "✨ Guía Community Day Diciembre 2026 (Evoluciones y Condiciones)" : "📘 Manual Práctico de Filtros para Pokémon GO"}
+            </h2>
+            <div class="brand-sub">Herramientas pensadas para ayudarte rápido desde el celular o el PC.</div>
+          </div>
+          <button class="btn btn-danger btn-sm" onclick="closeGuideModal()">✕ Cerrar</button>
+        </div>
+        <div class="guide-tabs">
+          <button class="guide-tab-btn ${isCd ? "active" : ""}" onclick="switchGuideTab('cd2026')">✨ Community Day Dic 2026</button>
+          <button class="guide-tab-btn ${!isCd ? "active" : ""}" onclick="switchGuideTab('filters')">📘 Manual de Filtros GO</button>
+        </div>
+        <div class="modal-body">
+          ${isCd ? cdBody : filtersBody}
+        </div>
+      `;
+    }
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        if (document.getElementById("guideModal").classList.contains("open")) closeGuideModal();
+      }
+    });
+
+    updateCdSpotlightVisibility();
+    if (location.hash === "#cd2026") openGuideModal("cd2026");
+    else if (location.hash === "#filtros") openGuideModal("filters");
 
     render();
     fetchLiveCatalog();
