@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-07 13:38 COT",
+  "generated_at": "2026-12-07 13:40 COT",
   "stats": {
     "total": 134,
     "pogo": 119,
@@ -2835,7 +2835,7 @@ window.POKE_ALERTS_DB = {
       "date_range_label": "12 dic 2026 -> 13 dic 2026",
       "status": "proximo",
       "tactical_summary": "Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820) • Grookey → Thwackey → Rillaboom (Tipos: Planta • Salvaje Hundo Nv.30/35: 931 / 1008)",
-      "search_filter": "+Vulpix&4*,3*",
+      "search_filter": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
       "guide_url": "https://leekduck.com/events/december-communityday2026/",
       "recommended_decks": [],
       "tactical_cards": [
@@ -2863,7 +2863,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
           "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
           "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
-          "context_label": "Evento GO: December Día de la Comunidad 2026"
+          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
         },
         {
           "title": "Vulpix → Ninetales",
@@ -2890,33 +2890,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "+Vulpix&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/ninetales/",
-          "context_label": "Evento GO: December Día de la Comunidad 2026"
-        },
-        {
-          "title": "Community Day Dic 2026 (Solo 2026)",
-          "subtitle": "Evoluciones Legacy sáb 9 a. m. – dom 9 p. m. • NO 2025",
-          "primary_type": "dragon",
-          "badge_label": "RECAP CD 2026",
-          "left_heading": "REGLAS Y CONDICIONES CLAVE",
-          "left_rows": [
-            "SOLO 14 evoluciones de 2026 (NO aplica 2025)",
-            "Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero",
-            "Zorua: solo normal (NO Hisui) • NO oscuros con Frustración",
-            "Spawns 2–5 p. m. • Evolución Legacy sáb 9 a. m. a dom 9 p. m."
-          ],
-          "right_heading": "DÍAS Y TIPS DE APROVECHAMIENTO",
-          "right_rows": [
-            "Sáb 12: Vulpix/Alola, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup",
-            "Dom 13: Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino",
-            "Evoluciona el dom 5:00–8:30 p. m. con GPS estable",
-            "2× Polvo/PX/Caramelos • 2 intercambios esp. (50% menos Polvo)"
-          ],
-          "explanation": "Copia el filtro inferior para ver todos tus candidatos de 2026 (sin Zorua de Hisui ni Frustración). Prioriza Baxcalibur, Garchomp, Hydreigon, iniciales de Galar y Kingambit (haz 1 incursión con Bisharp).",
-          "search_label": "Filtro evoluciones CD 2026 (sin Hisui ni Frustración):",
-          "search_string": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
-          "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
-          "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
-          "context_label": "Evento GO: December Día de la Comunidad 2026"
+          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
         }
       ],
       "decks_checked_at": "",
@@ -2930,7 +2904,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-07T18:40:00Z"
     },
     {
       "id": "pogo:dynamax-eevee-max-monday",
@@ -4181,7 +4155,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-07T18:40:00Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -5040,7 +5014,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-07T18:40:00Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5675,7 +5649,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-07T18:40:00Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -6208,7 +6182,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-07T18:40:00Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -7424,7 +7398,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-07T18:40:00Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
