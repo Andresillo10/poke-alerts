@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06 23:23 COT",
+  "generated_at": "2026-12-07 00:23 COT",
   "stats": {
     "total": 211,
     "pogo": 195,
     "tcgp": 16,
     "codes_active": 4,
-    "active": 49,
-    "upcoming": 103,
+    "active": 51,
+    "upcoming": 101,
     "ended": 59
   },
   "events": [
@@ -190,6 +190,164 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:deino-during-dynamax-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Deino durante Lunes Max",
+      "title_original": "Dynamax Deino during Max Monday",
+      "summary": "Dynamax Deino podrá aparecer en Combates Max desde el 7 de diciembre de 2026 hasta el 13 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "date_range_label": "07 dic 2026 -> 07 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Deino (PC 100%: 606 (Nv.20) • 758 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-07/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Deino",
+          "subtitle": "PC 100%: 606 (Nv.20) • 758 (Nv.25)",
+          "primary_type": "dark",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Siniestro/Dragón",
+            "PC 100% Nv.20: 606",
+            "PC 100% Clima Nv.25: 758",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Hada (×2.6)",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Hielo (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Tapu Bulu (Rock Smash + Nature's Madness)"
+          ],
+          "explanation": "Vulnerable a Hada, Bicho, Dragón. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 606 (normal) o 758 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Deino durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-12-07/"
+      ],
+      "published_at": "2026-11-24T21:25:16Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-11-24T21:25:16Z"
+    },
+    {
+      "id": "pogo:deino-dynamax-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Deino durante Lunes Max",
+      "title_original": "Dynamax Deino during Max Monday",
+      "summary": "Dynamax Deino podrá aparecer en Combates Max desde el 7 de diciembre de 2026 hasta el 13 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "date_range_label": "07 dic 2026 -> 07 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Deino (PC 100%: 606 (Nv.20) • 758 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-07/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Deino",
+          "subtitle": "PC 100%: 606 (Nv.20) • 758 (Nv.25)",
+          "primary_type": "dark",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Siniestro/Dragón",
+            "PC 100% Nv.20: 606",
+            "PC 100% Clima Nv.25: 758",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Hada (×2.6)",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Hielo (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Tapu Bulu (Rock Smash + Nature's Madness)"
+          ],
+          "explanation": "Vulnerable a Hada, Bicho, Dragón. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 606 (normal) o 758 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Deino durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-12-07/"
+      ],
+      "published_at": "2026-12-07T00:23:28Z",
+      "first_seen_at": "2026-11-25T14:26:18Z",
+      "last_updated_at": "2026-12-07T00:23:28Z"
     },
     {
       "id": "pogo:paradise-tropical",
@@ -3726,164 +3884,6 @@
       "last_updated_at": "2026-11-25T18:23:25Z"
     },
     {
-      "id": "pogo:deino-during-dynamax-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Deino durante Lunes Max",
-      "title_original": "Dynamax Deino during Max Monday",
-      "summary": "Dynamax Deino podrá aparecer en Combates Max desde el 7 de diciembre de 2026 hasta el 13 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "date_range_label": "07 dic 2026 -> 07 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Deino (PC 100%: 606 (Nv.20) • 758 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Deino",
-          "subtitle": "PC 100%: 606 (Nv.20) • 758 (Nv.25)",
-          "primary_type": "dark",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Siniestro/Dragón",
-            "PC 100% Nv.20: 606",
-            "PC 100% Clima Nv.25: 758",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Hada (×2.6)",
-            "• Bicho (×1.6)",
-            "• Dragón (×1.6)",
-            "• Hielo (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
-            "6. Tapu Bulu (Rock Smash + Nature's Madness)"
-          ],
-          "explanation": "Vulnerable a Hada, Bicho, Dragón. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 606 (normal) o 758 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Deino durante Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-      ],
-      "published_at": "2026-11-24T21:25:16Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-24T21:25:16Z"
-    },
-    {
-      "id": "pogo:deino-dynamax-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Deino durante Lunes Max",
-      "title_original": "Dynamax Deino during Max Monday",
-      "summary": "Dynamax Deino podrá aparecer en Combates Max desde el 7 de diciembre de 2026 hasta el 13 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "date_range_label": "07 dic 2026 -> 07 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Deino (PC 100%: 606 (Nv.20) • 758 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Deino",
-          "subtitle": "PC 100%: 606 (Nv.20) • 758 (Nv.25)",
-          "primary_type": "dark",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Siniestro/Dragón",
-            "PC 100% Nv.20: 606",
-            "PC 100% Clima Nv.25: 758",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Hada (×2.6)",
-            "• Bicho (×1.6)",
-            "• Dragón (×1.6)",
-            "• Hielo (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
-            "6. Tapu Bulu (Rock Smash + Nature's Madness)"
-          ],
-          "explanation": "Vulnerable a Hada, Bicho, Dragón. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 606 (normal) o 758 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Haxorus,Tapu Bulu",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Deino durante Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-      ],
-      "published_at": "2026-12-07T00:23:28Z",
-      "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T00:23:28Z"
-    },
-    {
       "id": "pogo:hour-raid-unannounced",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -6557,7 +6557,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T04:23:33Z"
+      "last_updated_at": "2026-12-07T05:23:16Z"
     },
     {
       "id": "pogo:and-cup-edition-great-holiday-league-mega-ultra",
@@ -8101,7 +8101,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T04:23:33Z"
+      "last_updated_at": "2026-12-07T05:23:16Z"
     },
     {
       "id": "pogo:glalie-in-mega-raids",
@@ -9369,7 +9369,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T04:23:33Z"
+      "last_updated_at": "2026-12-07T05:23:16Z"
     },
     {
       "id": "pogo:and-cup-edition-fighting-great-league-mega",
@@ -10435,7 +10435,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T04:23:33Z"
+      "last_updated_at": "2026-12-07T05:23:16Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path-your",
@@ -12591,7 +12591,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-25T14:26:18Z",
-      "last_updated_at": "2026-12-07T04:23:33Z"
+      "last_updated_at": "2026-12-07T05:23:16Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
