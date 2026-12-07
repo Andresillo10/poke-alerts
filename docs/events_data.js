@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-07 13:40 COT",
+  "generated_at": "2026-12-07 15:23 COT",
   "stats": {
     "total": 134,
     "pogo": 119,
@@ -604,7 +604,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-07T13:42:56Z",
+      "decks_checked_at": "2026-12-07T20:23:22Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -669,7 +669,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-07T13:42:56Z",
+      "decks_checked_at": "2026-12-07T20:23:22Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -729,7 +729,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-07T13:42:56Z",
+      "decks_checked_at": "2026-12-07T20:23:22Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -871,7 +871,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-07T13:42:56Z",
+      "decks_checked_at": "2026-12-07T20:23:22Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1311,7 +1311,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-07T13:42:56Z",
+      "decks_checked_at": "2026-12-07T20:23:22Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -4155,7 +4155,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:40:00Z"
+      "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -5014,7 +5014,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:40:00Z"
+      "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5331,18 +5331,24 @@ window.POKE_ALERTS_DB = {
       "category": "Evento Pokémon GO",
       "title": "Año nuevo 2027",
       "title_original": "New Year's 2027",
-      "summary": "El evento de Año Nuevo 2027 se llevará a cabo del 29 de diciembre al 4 de enero de 2027. Estén atentos para más detalles.",
-      "action_guide": "De qué trata: El evento de Año Nuevo 2027 se llevará a cabo del 29 de diciembre al 4 de enero de 2027. Estén atentos para más detalles. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "summary": "Este evento es el evento anual de Año Nuevo que presenta muchos engendros de Pokémon con sombreros festivos.",
+      "action_guide": "De qué trata: Este evento es el evento anual de Año Nuevo que presenta muchos engendros de Pokémon con sombreros festivos. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
         "🌿 Capturas y bonus"
       ],
-      "milestones": [],
+      "milestones": [
+        "🔥 Oportunidad brillante: Aipom, Abra, Popplio (aumentada)",
+        "🌿 Pokémon salvajes: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby"
+      ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
+      "rewards": "Bonificaciones: Oportunidad brillante: Aipom, Abra, Popplio (aumentada)",
+      "highlights": [
+        "Bonificaciones: Oportunidad brillante: Aipom, Abra, Popplio (aumentada)",
+        "Pokémon salvajes: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby"
+      ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-29",
@@ -5382,14 +5388,16 @@ window.POKE_ALERTS_DB = {
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
-        "ScrapedDuck JSON"
+        "ScrapedDuck JSON",
+        "Serebii GO"
       ],
       "urls": [
-        "https://leekduck.com/events/new-years-2027/"
+        "https://leekduck.com/events/new-years-2027/",
+        "https://www.serebii.net/pokemongo/events/newyear's2027.shtml"
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-11-25T00:51:28Z"
+      "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -5649,7 +5657,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:40:00Z"
+      "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -6182,7 +6190,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:40:00Z"
+      "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -7398,7 +7406,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:40:00Z"
+      "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
