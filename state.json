@@ -1,10 +1,12 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-07T18:23:28Z",
-  "last_commit_heartbeat_utc": "2026-12-07T18:23:28Z",
+  "last_run_utc": "2026-12-08T00:23:51Z",
+  "last_commit_heartbeat_utc": "2026-12-08T00:23:51Z",
   "last_weekly_meta_week": "2026-W50",
+  "last_weekly_filters_week": null,
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
+  "cd_dec_2026_reminder_sent": null,
   "seen_uids": {
     "leekduck-promo:ADIDASxPOKEMON": "2026-11-17T18:05:14Z",
     "leekduck-promo:POKEMONGOxCROCSxELECTRIFYING": "2026-11-17T18:05:14Z",
@@ -106,7 +108,7 @@
     "scrapedduck:pokemonspotlighthour2026-12-10": "2026-11-24T22:24:13Z",
     "scrapedduck:unannounced-event-december-2026": "2026-11-24T22:24:13Z",
     "scrapedduck:max-mondays-2026-12-14": "2026-11-24T22:24:13Z",
-    "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": "2026-11-24T22:24:13Z",
+    "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": "2026-12-08T00:23:51Z",
     "scrapedduck:mega-gengar-in-mega-raids-december-2026": "2026-11-24T22:24:13Z",
     "scrapedduck:unannounced-pokemon-in-5-star-raid-battles-december-2026": "2026-11-24T22:24:13Z",
     "scrapedduck:raidhour20261216": "2026-11-24T22:24:13Z",
@@ -144,8 +146,8 @@
     "scrapedduck:choose-your-path-daydream-destinations-2027-02-16": "2026-11-25T04:23:37Z",
     "pogolive:/es_MX/news/tropical-paradise-2026": "2026-11-25T18:23:25Z",
     "pogolive:/es_MX/news/pokemon-champions-celebration-event-2026": "2026-11-25T21:23:27Z",
-    "serebii-go:https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml": "2026-11-25T21:23:27Z",
-    "scrapedduck:pokemon-champions-celebration-event-2026": "2026-11-25T23:23:33Z",
+    "serebii-go:https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml": "2026-12-08T00:23:51Z",
+    "scrapedduck:pokemon-champions-celebration-event-2026": "2026-12-08T00:23:51Z",
     "scrapedduck:pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-11-25T23:23:33Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/winterholidaysthemedpromocardevent.shtml": "2026-11-26T00:23:53Z",
     "pogolive:/es_MX/news/gigantamax-inteleon-max-battle-day-2026": "2026-11-26T00:23:53Z",
@@ -301,8 +303,8 @@
     "pogo:choose-your-path-daydream-destinations-february-16-2027": "2026-11-25T04:23:37Z",
     "pogo:sumerjanse-paraiso-tropical-pokemon-go": "2026-11-25T18:23:25Z",
     "pogo:preparense-celebracion-pokemon-champions": "2026-11-25T21:23:27Z",
-    "pogo:pokemon-champions-celebration": "2026-11-25T21:23:27Z",
-    "pogo:pokemon-champions-celebration-2026": "2026-11-25T23:23:33Z",
+    "pogo:pokemon-champions-celebration": "2026-12-08T00:23:51Z",
+    "pogo:pokemon-champions-celebration-2026": "2026-12-08T00:23:51Z",
     "pogo:pokemon-champions-celebration-5-star-raid-battles": "2026-11-25T23:23:33Z",
     "pogo:pokemon-agente-tiene-una-gran-preparense-entrar-accion-dia-combates-max-inteleon": "2026-11-26T00:23:53Z",
     "pogo:gigantamax-inteleon-max-battle-day": "2026-12-05T00:23:26Z",
@@ -320,7 +322,8 @@
     "pogo:chingling-hatch-day": "2026-12-04T07:23:33Z",
     "pogo:disfruten-verano-hemisferio-sur-pokemon-tipo-agua": "2026-12-04T14:58:43Z",
     "tcgp:community-week-december-2026": "2026-12-06T00:23:39Z",
-    "pogo:celebren-inicio-2027-ano-nuevo-pokemon-go": "2026-12-07T18:23:28Z"
+    "pogo:celebren-inicio-2027-ano-nuevo-pokemon-go": "2026-12-07T18:23:28Z",
+    "pogo:great-league-mega-edition-mountain-cup-great-league-edition-daydream-destinations": "2026-12-08T00:23:51Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -382,7 +385,13 @@
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml": "2026-12-06T00:23:39Z",
     "tcgp:community-week-december-2026": "2026-12-06T00:23:39Z",
     "scrapedduck:max-mondays-2026-12-07": "2026-12-07T00:23:29Z",
-    "pogo:dynamax-deino-during-max-monday": "2026-12-07T00:23:29Z"
+    "pogo:dynamax-deino-during-max-monday": "2026-12-07T00:23:29Z",
+    "scrapedduck:pokemon-champions-celebration-event-2026": "2026-12-08T00:23:51Z",
+    "pogo:pokemon-champions-celebration-2026": "2026-12-08T00:23:51Z",
+    "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": "2026-12-08T00:23:51Z",
+    "pogo:great-league-mega-edition-mountain-cup-great-league-edition-daydream-destinations": "2026-12-08T00:23:51Z",
+    "serebii-go:https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml": "2026-12-08T00:23:51Z",
+    "pogo:pokemon-champions-celebration": "2026-12-08T00:23:51Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -407,7 +416,10 @@
     "pogo:gigantamax-inteleon-max:2026-12-05": "2026-12-05T00:23:26Z",
     "tcgp:2026-community-december-week:2026-12-06": "2026-12-06T00:23:39Z",
     "pogo:deino-dynamax-max-monday:2026-12-07": "2026-12-07T00:23:29Z",
-    "pogo:2027-ano-celebren-go-inicio-nuevo:nodate": "2026-12-07T18:23:28Z"
+    "pogo:2027-ano-celebren-go-inicio-nuevo:nodate": "2026-12-07T18:23:28Z",
+    "pogo:2026-celebration-champions:2026-12-08": "2026-12-08T00:23:51Z",
+    "pogo:cup-daydream-destinations-edition-great-league-mega-mountain:2026-12-08": "2026-12-08T00:23:51Z",
+    "pogo:celebration-champions:2026-12-08": "2026-12-08T00:23:51Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

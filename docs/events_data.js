@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-07 15:23 COT",
+  "generated_at": "2026-12-07 19:23 COT",
   "stats": {
     "total": 134,
     "pogo": 119,
@@ -3039,11 +3039,11 @@ window.POKE_ALERTS_DB = {
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "Charizard #96 Ultra 2500 (85.8) • IV 4/13/14",
+            "Charizard #127 Ultra 2500 (85.3) • IV 4/13/14",
             "  -> Dragon Breath / Blast Burn / Air Cutter",
             "PvE Raids (Fuego): Fire Spin + Blast Burn"
           ],
-          "explanation": "Familia Charmander → Charmeleon → Charizard: revisa 840 (Nv.30) y 910 (clima) para 100% IV; en competitivo Charizard rinde #96 en Ultra 2500.",
+          "explanation": "Familia Charmander → Charmeleon → Charizard: revisa 840 (Nv.30) y 910 (clima) para 100% IV; en competitivo Charizard rinde #127 en Ultra 2500.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Charmander&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
@@ -3074,26 +3074,28 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
         },
         {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
+          "title": "Starly → Staravia → Staraptor",
+          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
           "left_rows": [
-            "Bonuses: GO Transporter Energy Replenish Speed (*7 (GO Pass));",
-            "Catch Candy (*2 (GO Pass)); Raid Experience (+3000 (GO Pass));",
-            "Wild spawns: Charmander, Absol, Starly, Gible, Grookey,",
-            "Kecleon, Bagon, Litten"
+            "Base: Starly (PC 100%)",
+            "• Salvaje máx Nv.30: 616",
+            "• Clima máx Nv.35:  667",
+            "• Misión / Huevo:   308 / 410",
+            "Final: Staraptor",
+            "• PC 100% Nv.40/50: 2825 / 3194"
           ],
-          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
+            "PvE Raids (Normal): Gust + Brave Bird"
           ],
-          "explanation": "Evento de celebración de campeones Pokémon: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Charmander,Absol,Starly,Gible,Grookey,Kecleon,Bagon,Litten&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml",
+          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Starly&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
           "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
         }
       ],
@@ -3106,9 +3108,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml"
       ],
-      "published_at": "2026-11-25T21:23:27Z",
+      "published_at": "2026-12-08T00:23:51Z",
       "first_seen_at": "2026-11-25T21:23:27Z",
-      "last_updated_at": "2026-11-25T21:23:27Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:2026-celebration-champions",
@@ -3130,13 +3132,18 @@ window.POKE_ALERTS_DB = {
         "🔥 Mayor probabilidad de encontrarse con Kecleon en las Poképaradas",
         "🔥 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME",
         "🔥 el doble de Caramelos por capturar Pokémon*",
-        "🔥 3000 PX adicionales por completar Incursiones."
+        "🔥 3000 PX adicionales por completar Incursiones.",
+        "🔥 Mayor probabilidad de encontrar a Kecleon en PokéStops",
+        "🔥 7× GO Transporter Energía ganada por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME",
+        "🔥 2× Caramelos por atrapar Pokémon*",
+        "🔥 3000 XP adicionales al completar incursiones"
       ],
       "deck_intro": "",
-      "search_aliases": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
       "highlights": [
-        "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones."
+        "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
+        "Bonificaciones: Mayor probabilidad de encontrar a Kecleon en PokéStops; 7× GO Transporter Energía ganada por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; 2× Caramelos por atrapar Pokémon*; 3000 XP adicionales al completar incursiones"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -3164,12 +3171,12 @@ window.POKE_ALERTS_DB = {
             "Combina Huevo Suerte al subir amistad o completar misiones",
             "Abre y envía regalos hasta el tope diario del Pase"
           ],
-          "explanation": "Evento de celebración de los Campeones Pokémon 2026: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "explanation": "Evento de celebración de Campeones Pokémon 2026: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
           "search_label": "Filtro general para valorar capturas del evento:",
           "search_string": "4*,3*,shiny",
           "info_label": "📘 Abrir fuente oficial",
           "info_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-          "context_label": "Evento GO: Evento de celebración de los Campeones Pokémon 2026"
+          "context_label": "Evento GO: Evento de celebración de Campeones Pokémon 2026"
         }
       ],
       "decks_checked_at": "",
@@ -3181,9 +3188,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
       ],
-      "published_at": "2026-11-25T23:23:33Z",
+      "published_at": "2026-12-08T00:23:51Z",
       "first_seen_at": "2026-11-25T23:23:33Z",
-      "last_updated_at": "2026-11-26T00:23:52Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:celebration-champions-raid",
@@ -3364,7 +3371,7 @@ window.POKE_ALERTS_DB = {
       "date_range_label": "08 dic 2026 -> 15 dic 2026",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke))",
-      "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+      "search_filter": "Melmetal,Mimikyu,Clefable,Cramorant,Ninetales,Altaria",
       "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
       "recommended_decks": [],
       "tactical_cards": [
@@ -3376,24 +3383,24 @@ window.POKE_ALERTS_DB = {
           "left_heading": "TOP 6 META Y IV IDEAL",
           "left_rows": [
             "#1 Melmetal (93.9) [4/10/14]",
-            "#2 Altaria (92.8) [4/12/13]",
-            "#3 Ninetales Oscuro (92.6) [4/15/14]",
-            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
-            "#5 Cramorant (91.6) [5/15/13]",
-            "#6 Tinkaton (91.6) [4/15/14]"
+            "#2 Mimikyu (Busted) (93.5) [4/14/15]",
+            "#3 Clefable (92.4) [4/13/14]",
+            "#4 Cramorant (92.3) [5/15/13]",
+            "#5 Ninetales Oscuro (92.2) [4/15/14]",
+            "#6 Altaria (92.0) [4/12/13]"
           ],
           "right_heading": "MOVESET ÓPTIMO Y FRENOS",
           "right_rows": [
             "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Dragon Breath • Moonblast • Flamethrower",
-            "#3 Ember • Weather Ball (Fire) • Energy Ball",
-            "#4 Shadow Claw • Shadow Sneak • Play Rough",
-            "#5 Peck • Surf • Fly",
-            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
+            "#2 Shadow Claw • Shadow Sneak • Play Rough",
+            "#3 Fairy Wind • Mystical Fire • Moonblast",
+            "#4 Peck • Surf • Fly",
+            "#5 Ember • Weather Ball (Fire) • Energy Ball",
+            "Frenos al #1: Ninetales Oscuro, Marowak, Quagsire Oscuro"
           ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Marowak, Quagsire Oscuro.",
           "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+          "search_string": "Melmetal,Mimikyu,Clefable,Cramorant,Ninetales,Altaria",
           "info_label": "📊 Ver ranking PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
           "context_label": "Evento GO: Liga Súper: Edición Mega y Copa Montaña: Edición Liga Súper | Destinos de ensueño"
@@ -3408,9 +3415,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-08T00:23:51Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:gengar-mega-raid",
@@ -4155,7 +4162,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T20:23:32Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -5014,7 +5021,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T20:23:32Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5657,7 +5664,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T20:23:32Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -6190,7 +6197,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T20:23:32Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -7406,7 +7413,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T20:23:32Z"
+      "last_updated_at": "2026-12-08T00:23:51Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
