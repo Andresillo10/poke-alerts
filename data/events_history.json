@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 19:23 COT",
+  "generated_at": "2026-12-07 20:23 COT",
   "stats": {
     "total": 134,
     "pogo": 119,
@@ -3138,7 +3138,7 @@
         "🔥 3000 XP adicionales al completar incursiones"
       ],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
       "highlights": [
         "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
@@ -3189,7 +3189,7 @@
       ],
       "published_at": "2026-12-08T00:23:51Z",
       "first_seen_at": "2026-11-25T23:23:33Z",
-      "last_updated_at": "2026-12-08T00:23:51Z"
+      "last_updated_at": "2026-12-08T01:23:19Z"
     },
     {
       "id": "pogo:celebration-champions-raid",
@@ -4161,7 +4161,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T00:23:51Z"
+      "last_updated_at": "2026-12-08T01:23:19Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -5020,7 +5020,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T00:23:51Z"
+      "last_updated_at": "2026-12-08T01:23:19Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5663,7 +5663,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T00:23:51Z"
+      "last_updated_at": "2026-12-08T01:23:19Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -6196,7 +6196,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-08T00:23:51Z"
+      "last_updated_at": "2026-12-08T01:23:19Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -7412,7 +7412,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T00:23:51Z"
+      "last_updated_at": "2026-12-08T01:23:19Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
