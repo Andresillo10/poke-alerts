@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-09T01:54:47Z",
-  "last_commit_heartbeat_utc": "2026-12-09T01:54:47Z",
+  "last_run_utc": "2026-12-09T10:23:20Z",
+  "last_commit_heartbeat_utc": "2026-12-09T10:23:20Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": null,
   "one_time_ping_sent": "2026-11-18-09",
@@ -164,7 +164,8 @@
     "pogolive:/es_MX/news/pokemon-go-summer-splash-2026": "2026-12-04T14:58:43Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml": "2026-12-06T00:23:39Z",
     "pogolive:/es_MX/news/new-years-2027": "2026-12-07T18:23:28Z",
-    "scrapedduck:max-battle-day-january-2027": "2026-12-09T01:54:47Z"
+    "scrapedduck:max-battle-day-january-2027": "2026-12-09T01:54:47Z",
+    "scrapedduck:raid-day-february-2027": "2026-12-09T10:23:20Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -232,7 +233,7 @@
     "pogo:max-battle-day": "2026-12-09T01:54:47Z",
     "pogo:december-community-day": "2026-11-18T09:54:04Z",
     "pogo:minior-showers-geminids-2026": "2026-11-18T09:54:04Z",
-    "pogo:raid-day": "2026-11-18T09:54:04Z",
+    "pogo:raid-day": "2026-12-09T10:23:20Z",
     "pogo:hatch-day": "2026-11-18T09:54:04Z",
     "pogo:pokemon-go-and-duolingo-timed-research": "2026-11-18T09:54:04Z",
     "pogo:january-community-day-classic": "2026-11-18T09:54:04Z",
