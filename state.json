@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-09T00:24:07Z",
-  "last_commit_heartbeat_utc": "2026-12-09T00:24:07Z",
+  "last_run_utc": "2026-12-09T01:54:47Z",
+  "last_commit_heartbeat_utc": "2026-12-09T01:54:47Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": null,
   "one_time_ping_sent": "2026-11-18-09",
@@ -163,7 +163,8 @@
     "scrapedduck:chingling-hatch-day-2026": "2026-12-04T07:23:33Z",
     "pogolive:/es_MX/news/pokemon-go-summer-splash-2026": "2026-12-04T14:58:43Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml": "2026-12-06T00:23:39Z",
-    "pogolive:/es_MX/news/new-years-2027": "2026-12-07T18:23:28Z"
+    "pogolive:/es_MX/news/new-years-2027": "2026-12-07T18:23:28Z",
+    "scrapedduck:max-battle-day-january-2027": "2026-12-09T01:54:47Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -228,7 +229,7 @@
     "pogo:shadow-tornadus-incarnate-forme-in-shadow-raids": "2026-11-18T01:32:59Z",
     "pogo:deoxys-normal-defense-attack-and-speed-formes-in": "2026-11-25T00:24:58Z",
     "pogo:mega-metagross-in-mega-raids": "2026-11-25T00:24:58Z",
-    "pogo:max-battle-day": "2026-11-18T01:32:59Z",
+    "pogo:max-battle-day": "2026-12-09T01:54:47Z",
     "pogo:december-community-day": "2026-11-18T09:54:04Z",
     "pogo:minior-showers-geminids-2026": "2026-11-18T09:54:04Z",
     "pogo:raid-day": "2026-11-18T09:54:04Z",
