@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-08 03:23 COT",
+  "generated_at": "2026-12-08 19:24 COT",
   "stats": {
     "total": 135,
     "pogo": 120,
@@ -444,7 +444,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-08T05:23:22Z",
+      "decks_checked_at": "2026-12-09T00:24:04Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -719,7 +719,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-08T05:23:22Z",
+      "decks_checked_at": "2026-12-09T00:24:04Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -854,7 +854,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-08T05:23:22Z",
+      "decks_checked_at": "2026-12-09T00:24:04Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -996,7 +996,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-08T05:23:22Z",
+      "decks_checked_at": "2026-12-09T00:24:04Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1436,7 +1436,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-08T05:23:22Z",
+      "decks_checked_at": "2026-12-09T00:24:04Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2955,9 +2955,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/raidhour20261209/"
       ],
-      "published_at": "2026-12-08T08:23:30Z",
+      "published_at": "2026-12-09T00:24:06Z",
       "first_seen_at": "2026-12-08T08:23:30Z",
-      "last_updated_at": "2026-12-08T08:23:30Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:spotlight-starly",
@@ -3322,7 +3322,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
-          "context_label": "Evento GO: Celebración de los Campeones Pokémon Incursiones de 5 estrellas"
+          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
         },
         {
           "title": "Latios",
@@ -3355,7 +3355,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
-          "context_label": "Evento GO: Celebración de los Campeones Pokémon Incursiones de 5 estrellas"
+          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
         },
         {
           "title": "Heatran",
@@ -3387,7 +3387,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Kyogre,Garchomp",
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
-          "context_label": "Evento GO: Celebración de los Campeones Pokémon Incursiones de 5 estrellas"
+          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
         }
       ],
       "decks_checked_at": "",
@@ -3399,9 +3399,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
       ],
-      "published_at": "2026-11-25T23:23:33Z",
+      "published_at": "2026-12-09T00:24:06Z",
       "first_seen_at": "2026-11-25T23:23:33Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:gengar-mega-raid",
@@ -3475,31 +3475,6 @@ window.POKE_ALERTS_DB = {
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
           "context_label": "Evento GO: Mega Gengar en Megaincursiones"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Gengar",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-          "context_label": "Evento GO: Mega Gengar en Megaincursiones"
         }
       ],
       "decks_checked_at": "",
@@ -3511,9 +3486,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-09T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:geminids-minior-showers",
@@ -4146,7 +4121,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T08:23:30Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -5005,7 +4980,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T08:23:30Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5648,7 +5623,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T08:23:30Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -6181,7 +6156,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-08T08:23:30Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -7397,7 +7372,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T08:23:30Z"
+      "last_updated_at": "2026-12-09T00:24:06Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
