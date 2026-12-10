@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09 19:23 COT",
+  "generated_at": "2026-12-10 00:23 COT",
   "stats": {
     "total": 135,
     "pogo": 120,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 35,
-    "upcoming": 49,
-    "ended": 51
+    "active": 28,
+    "upcoming": 48,
+    "ended": 59
   },
   "events": [
     {
@@ -192,134 +192,69 @@
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
-      "id": "pogo:cobalion-heatran-latias-latios-raid-regidrago-regieleki-terrakion-virizion",
+      "id": "pogo:spotlight-starly",
       "game": "pogo",
       "game_label": "Pokémon GO",
       "kind": "event",
       "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones",
-      "title_original": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-      "summary": "Un Hora de Incursiones con Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
+      "category": "Hora Destacada",
+      "title": "Starly Hora del Pokémon Destacado",
+      "title_original": "Starly Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 10 de diciembre: El Pokémon destacados es Starly y el bono especial es 2× Polvo Estelar por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
       "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "⏰ 6:00–7:00 p. m."
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
       ],
-      "milestones": [],
+      "milestones": [
+        "🔥 2× Polvo Estelar por captura",
+        "🌿 Pokémon destacados: Starly",
+        "✨ Variocolor disponibles: Starly"
+      ],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Polvo Estelar por captura | Pokémon destacados: Starly | Variocolor disponibles: Starly",
+      "highlights": [
+        "Bonificaciones: 2× Polvo Estelar por captura",
+        "Pokémon destacados: Starly",
+        "Variocolor disponibles: Starly"
+      ],
       "promo_code": null,
       "redeem_url": null,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "date_range_label": "09 dic 2026 -> 09 dic 2026",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "date_range_label": "10 dic 2026 -> 10 dic 2026",
       "status": "activo",
-      "tactical_summary": "Latias (PC 100%: 2006 (Nv.20) • 2507 (Nv.25)) • Latios (PC 100%: 2178 (Nv.20) • 2723 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
-      "guide_url": "https://leekduck.com/events/raidhour20261209/",
+      "tactical_summary": "Starly → Staravia → Staraptor (Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Starly&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
       "recommended_decks": [],
       "tactical_cards": [
         {
-          "title": "Latias",
-          "subtitle": "PC 100%: 2006 (Nv.20) • 2507 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
+          "title": "Starly → Staravia → Staraptor",
+          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
           "left_rows": [
-            "Tipos: Dragón/Psíquico",
-            "PC 100% Nv.20: 2006",
-            "PC 100% Clima Nv.25: 2507",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Dragón (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Hada (×1.6)"
+            "Base: Starly (PC 100%)",
+            "• Salvaje máx Nv.30: 616",
+            "• Clima máx Nv.35:  667",
+            "• Misión / Huevo:   308 / 410",
+            "Final: Staraptor",
+            "• PC 100% Nv.40/50: 2825 / 3194"
           ],
-          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+            "PvE Raids (Normal): Gust + Brave Bird"
           ],
-          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2006 (normal) o 2507 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones"
-        },
-        {
-          "title": "Latios",
-          "subtitle": "PC 100%: 2178 (Nv.20) • 2723 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Dragón/Psíquico",
-            "PC 100% Nv.20: 2178",
-            "PC 100% Clima Nv.25: 2723",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Dragón (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Hada (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
-          ],
-          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2178 (normal) o 2723 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones"
-        },
-        {
-          "title": "Heatran",
-          "subtitle": "PC 100%: 2145 (Nv.20) • 2681 (Nv.25)",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Fuego/Acero",
-            "PC 100% Nv.20: 2145",
-            "PC 100% Clima Nv.25: 2681",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Tierra (×2.6)",
-            "• Agua (×1.6)",
-            "• Lucha (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
-            "4. Landorus (Therian) (Mud Shot + Sandsear Storm)",
-            "5. Kyogre Oscuro (Waterfall + Origin Pulse)",
-            "6. Garchomp Oscuro (Mud Shot + Earthquake)"
-          ],
-          "explanation": "Vulnerable a Tierra, Agua, Lucha. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2145 (normal) o 2681 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Kyogre,Garchomp",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones"
+          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Starly&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
+          "context_label": "Evento GO: Starly Hora del Pokémon Destacado"
         }
       ],
       "decks_checked_at": "",
@@ -329,11 +264,11 @@
         "ScrapedDuck JSON"
       ],
       "urls": [
-        "https://leekduck.com/events/raidhour20261209/"
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
       ],
-      "published_at": "2026-12-09T00:24:06Z",
-      "first_seen_at": "2026-12-08T08:23:30Z",
-      "last_updated_at": "2026-12-09T05:23:16Z"
+      "published_at": "2026-12-10T00:23:32Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "tcgp:2026-community-december-week",
@@ -1633,403 +1568,6 @@
       "last_updated_at": "2026-11-25T13:23:31Z"
     },
     {
-      "id": "pogo:2026-dancing-moonlight",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Dancing in the Moonlight 2026",
-      "title_original": "Dancing in the Moonlight 2026",
-      "summary": "Este evento es especial y solo está disponible en muchos mercados asiáticos, como Japón, Taiwán, Hong Kong, Corea, Indonesia y Singapur.",
-      "action_guide": "De qué trata: Este evento es especial y solo está disponible en muchos mercados asiáticos, como Japón, Taiwán, Hong Kong, Corea, Indonesia y Singapur. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 PX por captura (*2)",
-        "🌿 Pokémon salvajes: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna, Bunnelby",
-        "🔥 Catch Experience (*2)"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Catch Experience (*2)",
-      "highlights": [
-        "Bonificaciones: PX por captura (*2)",
-        "Pokémon salvajes: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna, Bunnelby"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": null,
-      "end_date": null,
-      "date_range_label": "Vigencia: September 23rd - 27th",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Clefairy → Clefable",
-          "subtitle": "Tipos: Hada • Salvaje Hundo Nv.30/35: 990 / 1073",
-          "primary_type": "fairy",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Clefairy (PC 100%)",
-            "• Salvaje máx Nv.30: 990",
-            "• Clima máx Nv.35:  1073",
-            "• Misión / Huevo:   495 / 660",
-            "Final: Clefable",
-            "• PC 100% Nv.40/50: 2437 / 2755"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Clefable #36 Ultra 2500 (89.1) • IV 4/12/15",
-            "  -> Fairy Wind / Meteor Mash / Draining Kiss",
-            "PvE Raids (Hada): Charm + Meteor Mash"
-          ],
-          "explanation": "Familia Clefairy → Clefable: revisa 990 (Nv.30) y 1073 (clima) para 100% IV; en competitivo Clefable rinde #36 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Clefairy&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/clefable/",
-          "context_label": "Evento GO: Bailando a la luz de la luna 2026"
-        },
-        {
-          "title": "Jigglypuff → Wigglytuff",
-          "subtitle": "Tipos: Normal/Hada • Salvaje Hundo Nv.30/35: 620 / 672",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Jigglypuff (PC 100%)",
-            "• Salvaje máx Nv.30: 620",
-            "• Clima máx Nv.35:  672",
-            "• Misión / Huevo:   310 / 413",
-            "Final: Wigglytuff",
-            "• PC 100% Nv.40/50: 1926 / 2178"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Wigglytuff #101 Súper 1500 (86.6) • IV 4/15/15",
-            "  -> Charm / Icy Wind / Swift",
-            "PvE Raids (Normal): Pound + Hyper Beam"
-          ],
-          "explanation": "Familia Jigglypuff → Wigglytuff: revisa 620 (Nv.30) y 672 (clima) para 100% IV; en competitivo Wigglytuff rinde #101 en Súper 1500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Jigglypuff&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/wigglytuff/",
-          "context_label": "Evento GO: Bailando a la luz de la luna 2026"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Catch Experience (*2)",
-            "Wild spawns: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna,",
-            "Bunnelby"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "Bailando a la luz de la luna 2026: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Clefairy,Jigglypuff,Teddiursa,Skitty,Munna,Bunnelby&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml",
-          "context_label": "Evento GO: Bailando a la luz de la luna 2026"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
-    },
-    {
-      "id": "pogo:area-gigantamax-go-machamp-power-up-wild",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "GO Wild Area: Gigantamax Machamp Power Up! Investigación Temporal",
-      "title_original": "GO Wild Area: Gigantamax Machamp Power Up! Timed Research",
-      "summary": "Habrá una Investigación Temporal disponible para los Entrenadores desde el viernes 6 de noviembre a las 10:00 hasta el domingo 15 de noviembre de 2026 a las 23:59, hora local. Completa la Investigación Temporal para encontrarte con Machamp Gigantamax y conseguir Caramelos Machop, Caramelos Machop XL y Partículas Max para ayudar a fortalecerlo. ¡Las tareas de la Investigación Temporal también otorgarán Polvo Estelar, Ultra Balls y mucho más!",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": null,
-      "end_date": null,
-      "date_range_label": "Vigente (detectado desde 18 nov 2026)",
-      "status": "activo",
-      "tactical_summary": "Machamp: PC 100%: 1746 (Nv.20) • 2183 (Nv.25)",
-      "search_filter": "Regigigas,Latios,Ho-Oh,Honchkrow,Staraptor,Mewtwo",
-      "guide_url": "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Machamp",
-          "subtitle": "PC 100%: 1746 (Nv.20) • 2183 (Nv.25)",
-          "primary_type": "fighting",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Lucha",
-            "PC 100% Nv.20: 1746",
-            "PC 100% Clima Nv.25: 2183",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Hada (×1.6)",
-            "• Psíquico (×1.6)",
-            "• Volador (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Regigigas Oscuro (Zen Headbutt + Crush Grip)",
-            "2. Mega Latios (Zen Headbutt + Luster Purge)",
-            "3. Ho-Oh Oscuro (Extrasensory + Brave Bird)",
-            "4. Honchkrow Oscuro (Peck + Brave Bird)",
-            "5. Staraptor Oscuro (Gust + Brave Bird)",
-            "6. Mewtwo Oscuro (Confusion + Psystrike)"
-          ],
-          "explanation": "Vulnerable a Hada, Psíquico, Volador. Lidera tu equipo con Regigigas Oscuro y verifica el 100% IV al capturar: 1746 (normal) o 2183 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Regigigas,Latios,Ho-Oh,Honchkrow,Staraptor,Mewtwo",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: GO Wild Area: Gigantamax Machamp Power Up! Investigación Temporal"
-        }
-      ],
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/"
-      ],
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-18T18:38:13Z",
-      "published_at": "2026-11-18T16:29:39Z",
-      "milestones": [],
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos"
-      ],
-      "deck_intro": ""
-    },
-    {
-      "id": "pogo:hidden-surprise",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Hidden Surprise",
-      "title_original": "Hidden Surprise",
-      "summary": "El día 352 del año, tuvo lugar un evento especial sin previo aviso en el que aparecieron más Kecleons de lo normal.",
-      "action_guide": "De qué trata: El día 352 del año, tuvo lugar un evento especial sin previo aviso en el que aparecieron más Kecleons de lo normal. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🌿 Pokémon salvajes: Kecleon"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [
-        "Pokémon salvajes: Kecleon"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": null,
-      "end_date": null,
-      "date_range_label": "Vigencia: December 18th 17:00 - 20:00",
-      "status": "activo",
-      "tactical_summary": "Kecleon (Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Kecleon&4*,3*",
-      "guide_url": "https://www.serebii.net/pokemongo/events/hiddensurprise.shtml",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Kecleon",
-          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Kecleon (PC 100%)",
-            "• Salvaje máx Nv.30: 1754",
-            "• Clima máx Nv.35:  1900",
-            "• Misión / Huevo:   877 / 1169"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Kecleon #221 Súper 1500 (81.9) • IV 4/14/14",
-            "  -> Sucker Punch / Thunder Punch / Dynamic Punch",
-            "PvE Raids (Normal): Lick + Foul Play"
-          ],
-          "explanation": "Familia Kecleon: revisa 1754 (Nv.30) y 1900 (clima) para 100% IV; en competitivo Kecleon rinde #221 en Súper 1500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Kecleon&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/kecleon/",
-          "context_label": "Evento GO: Hidden Surprise"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Wild spawns: Kecleon"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Hidden Surprise: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Kecleon&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://www.serebii.net/pokemongo/events/hiddensurprise.shtml",
-          "context_label": "Evento GO: Hidden Surprise"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://www.serebii.net/pokemongo/events/hiddensurprise.shtml"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:appears-kecleon",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Kecleon Appears",
-      "title_original": "Kecleon Appears",
-      "summary": "Este evento fue una sorpresa que siguió al evento del Día de la Comunidad. Durante este evento, cuando ibas a algunas Poképaradas, no se podían girar. En su lugar, aparecerá Kecleon en la Poképarada. Si lo tocas suficientes veces, saltará y podrás capturarlo.",
-      "action_guide": "De qué trata: Este evento fue una sorpresa que siguió al evento del Día de la Comunidad. Durante este evento, cuando ibas a algunas Poképaradas, no se podían girar. En su lugar, aparecerá Kecleon en la Poképarada. Si lo tocas suficientes... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🌿 Pokémon salvajes: Kecleon"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [
-        "Pokémon salvajes: Kecleon"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": null,
-      "end_date": null,
-      "date_range_label": "Vigencia: January 7th 5pm - 7pm",
-      "status": "activo",
-      "tactical_summary": "Kecleon (Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900) • Plan Día de la Comunidad (Ventana Legacy, Mega Caramelos XL y limpieza rápida)",
-      "search_filter": "+Kecleon&4*,3*",
-      "guide_url": "https://www.serebii.net/pokemongo/events/kecleonappears.shtml",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Kecleon",
-          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Kecleon (PC 100%)",
-            "• Salvaje máx Nv.30: 1754",
-            "• Clima máx Nv.35:  1900",
-            "• Misión / Huevo:   877 / 1169"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Kecleon #221 Súper 1500 (81.9) • IV 4/14/14",
-            "  -> Sucker Punch / Thunder Punch / Dynamic Punch",
-            "PvE Raids (Normal): Lick + Foul Play"
-          ],
-          "explanation": "Familia Kecleon: revisa 1754 (Nv.30) y 1900 (clima) para 100% IV; en competitivo Kecleon rinde #221 en Súper 1500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Kecleon&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/kecleon/",
-          "context_label": "Evento GO: Kecleon Appears"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Wild spawns: Kecleon"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Kecleon Appears: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Kecleon&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://www.serebii.net/pokemongo/events/kecleonappears.shtml",
-          "context_label": "Evento GO: Kecleon Appears"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://www.serebii.net/pokemongo/events/kecleonappears.shtml"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
       "id": "pogo:accion-agente-entrar-gran-inteleon-max-preparense-tiene-una",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2454,72 +1992,6 @@
       "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
-      "id": "pogo:choose-destinos-ensueno-path",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!",
-      "title_original": "¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!",
-      "summary": "Del martes 15 de diciembre a las 10:00 al lunes 21 de diciembre a las 20:00 (hora local)",
-      "action_guide": "Del martes 15 de diciembre a las 10:00 al lunes 21 de diciembre a las 20:00 (hora local)",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": null,
-      "date_range_label": "25 nov 2026 -> 25 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Del martes 15 de diciembre a las 10:00 al lunes 21 de",
-            "diciembre a las 20:00 (hora local)"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026",
-          "context_label": "Noticia GO: ¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-25T00:24:58Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
-    },
-    {
       "id": "pogo:clones-contraatacan-especial-raid",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2588,221 +2060,6 @@
       "published_at": "2026-11-30T18:23:47Z",
       "first_seen_at": "2026-11-30T18:23:47Z",
       "last_updated_at": "2026-11-30T18:23:47Z"
-    },
-    {
-      "id": "pogo:celebracion-champions-preparense",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Prepárense para el Evento de Celebración de Pokémon Champions!",
-      "title_original": "¡Prepárense para el Evento de Celebración de Pokémon Champions!",
-      "summary": "Desde el martes 8 de diciembre a las 10:00 hasta el lunes 14 de diciembre de 2026 a las 20:00 (hora local)",
-      "action_guide": "Desde el martes 8 de diciembre a las 10:00 hasta el lunes 14 de diciembre de 2026 a las 20:00 (hora local)",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": null,
-      "date_range_label": "25 nov 2026 -> 25 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-champions-celebration-event-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Desde el martes 8 de diciembre a las 10:00 hasta el lunes 14",
-            "de diciembre de 2026 a las 20:00 (hora local)"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Prepárense para el Evento de Celebración de Pokémon Champions!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-champions-celebration-event-2026",
-          "context_label": "Noticia GO: ¡Prepárense para el Evento de Celebración de Pokémon Champions!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/pokemon-champions-celebration-event-2026"
-      ],
-      "published_at": "2026-11-25T21:23:27Z",
-      "first_seen_at": "2026-11-25T21:23:27Z",
-      "last_updated_at": "2026-11-25T21:23:27Z"
-    },
-    {
-      "id": "pogo:go-paraiso-sumerjanse-tropical",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!",
-      "title_original": "¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!",
-      "summary": "Desde el martes 1 de diciembre a las 10:00 hasta el lunes 7 de diciembre de 2026 a las 20:00 (hora local)",
-      "action_guide": "Desde el martes 1 de diciembre a las 10:00 hasta el lunes 7 de diciembre de 2026 a las 20:00 (hora local)",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-25",
-      "end_date": null,
-      "date_range_label": "25 nov 2026 -> 25 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/tropical-paradise-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Desde el martes 1 de diciembre a las 10:00 hasta el lunes 7 de",
-            "diciembre de 2026 a las 20:00 (hora local)"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/tropical-paradise-2026",
-          "context_label": "Noticia GO: ¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/tropical-paradise-2026"
-      ],
-      "published_at": "2026-11-25T18:23:25Z",
-      "first_seen_at": "2026-11-25T18:23:25Z",
-      "last_updated_at": "2026-11-25T18:23:25Z"
-    },
-    {
-      "id": "pogo:spotlight-starly",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Starly Hora del Pokémon Destacado",
-      "title_original": "Starly Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 10 de diciembre: El Pokémon destacados es Starly y el bono especial es 2× Polvo Estelar por captura.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× Polvo Estelar por captura",
-        "🌿 Pokémon destacados: Starly",
-        "✨ Variocolor disponibles: Starly"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Polvo Estelar por captura | Pokémon destacados: Starly | Variocolor disponibles: Starly",
-      "highlights": [
-        "Bonificaciones: 2× Polvo Estelar por captura",
-        "Pokémon destacados: Starly",
-        "Variocolor disponibles: Starly"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "date_range_label": "10 dic 2026 -> 10 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Starly → Staravia → Staraptor (Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Starly&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Starly → Staravia → Staraptor",
-          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Starly (PC 100%)",
-            "• Salvaje máx Nv.30: 616",
-            "• Clima máx Nv.35:  667",
-            "• Misión / Huevo:   308 / 410",
-            "Final: Staraptor",
-            "• PC 100% Nv.40/50: 2825 / 3194"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Normal): Gust + Brave Bird"
-          ],
-          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Starly&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
-          "context_label": "Evento GO: Starly Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
-      ],
-      "published_at": "2026-12-10T00:23:32Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-10T00:23:32Z"
     },
     {
       "id": "pogo:2026-community-december",
@@ -3626,7 +2883,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-10T00:23:32Z"
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -4485,7 +3742,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-10T00:23:32Z"
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5128,7 +4385,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-10T00:23:32Z"
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -5661,7 +4918,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-10T00:23:32Z"
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6877,7 +6134,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-10T00:23:32Z"
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -10141,6 +9398,279 @@
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
+      "id": "pogo:cobalion-heatran-latias-latios-raid-regidrago-regieleki-terrakion-virizion",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones",
+      "title_original": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
+      "summary": "Un Hora de Incursiones con Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "⏰ 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "date_range_label": "09 dic 2026 -> 09 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Latias (PC 100%: 2006 (Nv.20) • 2507 (Nv.25)) • Latios (PC 100%: 2178 (Nv.20) • 2723 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+      "guide_url": "https://leekduck.com/events/raidhour20261209/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Latias",
+          "subtitle": "PC 100%: 2006 (Nv.20) • 2507 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Psíquico",
+            "PC 100% Nv.20: 2006",
+            "PC 100% Clima Nv.25: 2507",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2006 (normal) o 2507 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones"
+        },
+        {
+          "title": "Latios",
+          "subtitle": "PC 100%: 2178 (Nv.20) • 2723 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Psíquico",
+            "PC 100% Nv.20: 2178",
+            "PC 100% Clima Nv.25: 2723",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2178 (normal) o 2723 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones"
+        },
+        {
+          "title": "Heatran",
+          "subtitle": "PC 100%: 2145 (Nv.20) • 2681 (Nv.25)",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Fuego/Acero",
+            "PC 100% Nv.20: 2145",
+            "PC 100% Clima Nv.25: 2681",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Tierra (×2.6)",
+            "• Agua (×1.6)",
+            "• Lucha (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "4. Landorus (Therian) (Mud Shot + Sandsear Storm)",
+            "5. Kyogre Oscuro (Waterfall + Origin Pulse)",
+            "6. Garchomp Oscuro (Mud Shot + Earthquake)"
+          ],
+          "explanation": "Vulnerable a Tierra, Agua, Lucha. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2145 (normal) o 2681 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Kyogre,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261209/"
+      ],
+      "published_at": "2026-12-09T00:24:06Z",
+      "first_seen_at": "2026-12-08T08:23:30Z",
+      "last_updated_at": "2026-12-09T05:23:16Z"
+    },
+    {
+      "id": "pogo:2026-dancing-moonlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Dancing in the Moonlight 2026",
+      "title_original": "Dancing in the Moonlight 2026",
+      "summary": "Este evento es especial y solo está disponible en muchos mercados asiáticos, como Japón, Taiwán, Hong Kong, Corea, Indonesia y Singapur.",
+      "action_guide": "De qué trata: Este evento es especial y solo está disponible en muchos mercados asiáticos, como Japón, Taiwán, Hong Kong, Corea, Indonesia y Singapur. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 PX por captura (*2)",
+        "🌿 Pokémon salvajes: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna, Bunnelby",
+        "🔥 Catch Experience (*2)"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Catch Experience (*2)",
+      "highlights": [
+        "Bonificaciones: PX por captura (*2)",
+        "Pokémon salvajes: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna, Bunnelby"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": null,
+      "end_date": null,
+      "date_range_label": "Vigencia: September 23rd - 27th",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Clefairy → Clefable",
+          "subtitle": "Tipos: Hada • Salvaje Hundo Nv.30/35: 990 / 1073",
+          "primary_type": "fairy",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Clefairy (PC 100%)",
+            "• Salvaje máx Nv.30: 990",
+            "• Clima máx Nv.35:  1073",
+            "• Misión / Huevo:   495 / 660",
+            "Final: Clefable",
+            "• PC 100% Nv.40/50: 2437 / 2755"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Clefable #36 Ultra 2500 (89.1) • IV 4/12/15",
+            "  -> Fairy Wind / Meteor Mash / Draining Kiss",
+            "PvE Raids (Hada): Charm + Meteor Mash"
+          ],
+          "explanation": "Familia Clefairy → Clefable: revisa 990 (Nv.30) y 1073 (clima) para 100% IV; en competitivo Clefable rinde #36 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Clefairy&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/clefable/",
+          "context_label": "Evento GO: Bailando a la luz de la luna 2026"
+        },
+        {
+          "title": "Jigglypuff → Wigglytuff",
+          "subtitle": "Tipos: Normal/Hada • Salvaje Hundo Nv.30/35: 620 / 672",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Jigglypuff (PC 100%)",
+            "• Salvaje máx Nv.30: 620",
+            "• Clima máx Nv.35:  672",
+            "• Misión / Huevo:   310 / 413",
+            "Final: Wigglytuff",
+            "• PC 100% Nv.40/50: 1926 / 2178"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Wigglytuff #101 Súper 1500 (86.6) • IV 4/15/15",
+            "  -> Charm / Icy Wind / Swift",
+            "PvE Raids (Normal): Pound + Hyper Beam"
+          ],
+          "explanation": "Familia Jigglypuff → Wigglytuff: revisa 620 (Nv.30) y 672 (clima) para 100% IV; en competitivo Wigglytuff rinde #101 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Jigglypuff&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/wigglytuff/",
+          "context_label": "Evento GO: Bailando a la luz de la luna 2026"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Catch Experience (*2)",
+            "Wild spawns: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna,",
+            "Bunnelby"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Bailando a la luz de la luna 2026: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Clefairy,Jigglypuff,Teddiursa,Skitty,Munna,Bunnelby&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml",
+          "context_label": "Evento GO: Bailando a la luz de la luna 2026"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/dancinginthemoonlight2026.shtml"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
+    },
+    {
       "id": "tcgp:dual-emblem-fusion",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -10280,6 +9810,274 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:area-gigantamax-go-machamp-power-up-wild",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "GO Wild Area: Gigantamax Machamp Power Up! Investigación Temporal",
+      "title_original": "GO Wild Area: Gigantamax Machamp Power Up! Timed Research",
+      "summary": "Habrá una Investigación Temporal disponible para los Entrenadores desde el viernes 6 de noviembre a las 10:00 hasta el domingo 15 de noviembre de 2026 a las 23:59, hora local. Completa la Investigación Temporal para encontrarte con Machamp Gigantamax y conseguir Caramelos Machop, Caramelos Machop XL y Partículas Max para ayudar a fortalecerlo. ¡Las tareas de la Investigación Temporal también otorgarán Polvo Estelar, Ultra Balls y mucho más!",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": null,
+      "end_date": null,
+      "date_range_label": "Vigente (detectado desde 18 nov 2026)",
+      "status": "finalizado",
+      "tactical_summary": "Machamp: PC 100%: 1746 (Nv.20) • 2183 (Nv.25)",
+      "search_filter": "Regigigas,Latios,Ho-Oh,Honchkrow,Staraptor,Mewtwo",
+      "guide_url": "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Machamp",
+          "subtitle": "PC 100%: 1746 (Nv.20) • 2183 (Nv.25)",
+          "primary_type": "fighting",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Lucha",
+            "PC 100% Nv.20: 1746",
+            "PC 100% Clima Nv.25: 2183",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Hada (×1.6)",
+            "• Psíquico (×1.6)",
+            "• Volador (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Regigigas Oscuro (Zen Headbutt + Crush Grip)",
+            "2. Mega Latios (Zen Headbutt + Luster Purge)",
+            "3. Ho-Oh Oscuro (Extrasensory + Brave Bird)",
+            "4. Honchkrow Oscuro (Peck + Brave Bird)",
+            "5. Staraptor Oscuro (Gust + Brave Bird)",
+            "6. Mewtwo Oscuro (Confusion + Psystrike)"
+          ],
+          "explanation": "Vulnerable a Hada, Psíquico, Volador. Lidera tu equipo con Regigigas Oscuro y verifica el 100% IV al capturar: 1746 (normal) o 2183 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Regigigas,Latios,Ho-Oh,Honchkrow,Staraptor,Mewtwo",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: GO Wild Area: Gigantamax Machamp Power Up! Investigación Temporal"
+        }
+      ],
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/"
+      ],
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-18T18:38:13Z",
+      "published_at": "2026-11-18T16:29:39Z",
+      "milestones": [],
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos"
+      ],
+      "deck_intro": ""
+    },
+    {
+      "id": "pogo:hidden-surprise",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Hidden Surprise",
+      "title_original": "Hidden Surprise",
+      "summary": "El día 352 del año, tuvo lugar un evento especial sin previo aviso en el que aparecieron más Kecleons de lo normal.",
+      "action_guide": "De qué trata: El día 352 del año, tuvo lugar un evento especial sin previo aviso en el que aparecieron más Kecleons de lo normal. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🌿 Pokémon salvajes: Kecleon"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [
+        "Pokémon salvajes: Kecleon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": null,
+      "end_date": null,
+      "date_range_label": "Vigencia: December 18th 17:00 - 20:00",
+      "status": "finalizado",
+      "tactical_summary": "Kecleon (Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Kecleon&4*,3*",
+      "guide_url": "https://www.serebii.net/pokemongo/events/hiddensurprise.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Kecleon",
+          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Kecleon (PC 100%)",
+            "• Salvaje máx Nv.30: 1754",
+            "• Clima máx Nv.35:  1900",
+            "• Misión / Huevo:   877 / 1169"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Kecleon #221 Súper 1500 (81.9) • IV 4/14/14",
+            "  -> Sucker Punch / Thunder Punch / Dynamic Punch",
+            "PvE Raids (Normal): Lick + Foul Play"
+          ],
+          "explanation": "Familia Kecleon: revisa 1754 (Nv.30) y 1900 (clima) para 100% IV; en competitivo Kecleon rinde #221 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Kecleon&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/kecleon/",
+          "context_label": "Evento GO: Hidden Surprise"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Wild spawns: Kecleon"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Hidden Surprise: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Kecleon&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/hiddensurprise.shtml",
+          "context_label": "Evento GO: Hidden Surprise"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/hiddensurprise.shtml"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
+    },
+    {
+      "id": "pogo:appears-kecleon",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Kecleon Appears",
+      "title_original": "Kecleon Appears",
+      "summary": "Este evento fue una sorpresa que siguió al evento del Día de la Comunidad. Durante este evento, cuando ibas a algunas Poképaradas, no se podían girar. En su lugar, aparecerá Kecleon en la Poképarada. Si lo tocas suficientes veces, saltará y podrás capturarlo.",
+      "action_guide": "De qué trata: Este evento fue una sorpresa que siguió al evento del Día de la Comunidad. Durante este evento, cuando ibas a algunas Poképaradas, no se podían girar. En su lugar, aparecerá Kecleon en la Poképarada. Si lo tocas suficientes... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🌿 Pokémon salvajes: Kecleon"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [
+        "Pokémon salvajes: Kecleon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": null,
+      "end_date": null,
+      "date_range_label": "Vigencia: January 7th 5pm - 7pm",
+      "status": "finalizado",
+      "tactical_summary": "Kecleon (Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900) • Plan Día de la Comunidad (Ventana Legacy, Mega Caramelos XL y limpieza rápida)",
+      "search_filter": "+Kecleon&4*,3*",
+      "guide_url": "https://www.serebii.net/pokemongo/events/kecleonappears.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Kecleon",
+          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 1754 / 1900",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Kecleon (PC 100%)",
+            "• Salvaje máx Nv.30: 1754",
+            "• Clima máx Nv.35:  1900",
+            "• Misión / Huevo:   877 / 1169"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Kecleon #221 Súper 1500 (81.9) • IV 4/14/14",
+            "  -> Sucker Punch / Thunder Punch / Dynamic Punch",
+            "PvE Raids (Normal): Lick + Foul Play"
+          ],
+          "explanation": "Familia Kecleon: revisa 1754 (Nv.30) y 1900 (clima) para 100% IV; en competitivo Kecleon rinde #221 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Kecleon&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/kecleon/",
+          "context_label": "Evento GO: Kecleon Appears"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Wild spawns: Kecleon"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Kecleon Appears: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Kecleon&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/kecleonappears.shtml",
+          "context_label": "Evento GO: Kecleon Appears"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/kecleonappears.shtml"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "tcgp:4-card-collection-deck-elite-gift-handy",
@@ -11679,6 +11477,72 @@
       "last_updated_at": "2026-12-09T05:23:16Z"
     },
     {
+      "id": "pogo:choose-destinos-ensueno-path",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!",
+      "title_original": "¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!",
+      "summary": "Del martes 15 de diciembre a las 10:00 al lunes 21 de diciembre a las 20:00 (hora local)",
+      "action_guide": "Del martes 15 de diciembre a las 10:00 al lunes 21 de diciembre a las 20:00 (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": null,
+      "date_range_label": "25 nov 2026 -> 25 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Del martes 15 de diciembre a las 10:00 al lunes 21 de",
+            "diciembre a las 20:00 (hora local)"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026",
+          "context_label": "Noticia GO: ¡Exploren libremente con la Investigación Temporal de Elige tu camino durante el evento Destinos de Ensueño!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/choose-your-path-daydream-destinations-2026"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-25T00:24:58Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
+    },
+    {
       "id": "pogo:articulos-avatar-coleccion-crocs-go-inspiradas-llegan",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -11746,6 +11610,74 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:celebracion-champions-preparense",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Prepárense para el Evento de Celebración de Pokémon Champions!",
+      "title_original": "¡Prepárense para el Evento de Celebración de Pokémon Champions!",
+      "summary": "Desde el martes 8 de diciembre a las 10:00 hasta el lunes 14 de diciembre de 2026 a las 20:00 (hora local)",
+      "action_guide": "Desde el martes 8 de diciembre a las 10:00 hasta el lunes 14 de diciembre de 2026 a las 20:00 (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": null,
+      "date_range_label": "25 nov 2026 -> 25 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-champions-celebration-event-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Desde el martes 8 de diciembre a las 10:00 hasta el lunes 14",
+            "de diciembre de 2026 a las 20:00 (hora local)"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Prepárense para el Evento de Celebración de Pokémon Champions!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-champions-celebration-event-2026",
+          "context_label": "Noticia GO: ¡Prepárense para el Evento de Celebración de Pokémon Champions!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/pokemon-champions-celebration-event-2026"
+      ],
+      "published_at": "2026-11-25T21:23:27Z",
+      "first_seen_at": "2026-11-25T21:23:27Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "pogo:6-8-disfrutar-este-fin-inicien-november-semana-sesion-solo-una",
@@ -11823,6 +11755,74 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:go-paraiso-sumerjanse-tropical",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!",
+      "title_original": "¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!",
+      "summary": "Desde el martes 1 de diciembre a las 10:00 hasta el lunes 7 de diciembre de 2026 a las 20:00 (hora local)",
+      "action_guide": "Desde el martes 1 de diciembre a las 10:00 hasta el lunes 7 de diciembre de 2026 a las 20:00 (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-25",
+      "end_date": null,
+      "date_range_label": "25 nov 2026 -> 25 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/tropical-paradise-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Desde el martes 1 de diciembre a las 10:00 hasta el lunes 7 de",
+            "diciembre de 2026 a las 20:00 (hora local)"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/tropical-paradise-2026",
+          "context_label": "Noticia GO: ¡Sumérjanse en el evento Paraíso tropical de Pokémon GO!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/tropical-paradise-2026"
+      ],
+      "published_at": "2026-11-25T18:23:25Z",
+      "first_seen_at": "2026-11-25T18:23:25Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
     }
   ]
 }
