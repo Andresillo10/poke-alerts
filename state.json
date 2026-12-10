@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-09T10:23:20Z",
-  "last_commit_heartbeat_utc": "2026-12-09T10:23:20Z",
+  "last_run_utc": "2026-12-10T00:23:32Z",
+  "last_commit_heartbeat_utc": "2026-12-10T00:23:32Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": null,
   "one_time_ping_sent": "2026-11-18-09",
@@ -105,7 +105,7 @@
     "scrapedduck:mega-slowbro-in-mega-raids-december-2026": "2026-12-02T00:23:47Z",
     "scrapedduck:regidrago-in-5-star-raid-battles-december-2026": "2026-11-24T21:25:16Z",
     "scrapedduck:raidhour20261209": "2026-12-09T00:24:07Z",
-    "scrapedduck:pokemonspotlighthour2026-12-10": "2026-11-24T22:24:13Z",
+    "scrapedduck:pokemonspotlighthour2026-12-10": "2026-12-10T00:23:32Z",
     "scrapedduck:unannounced-event-december-2026": "2026-11-24T22:24:13Z",
     "scrapedduck:max-mondays-2026-12-14": "2026-11-24T22:24:13Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": "2026-12-08T00:23:51Z",
@@ -264,7 +264,7 @@
     "pogo:mega-slowbro-in-mega-raids": "2026-11-24T21:25:16Z",
     "pogo:regidrago-in-5-star-raid-battles": "2026-11-24T21:25:16Z",
     "pogo:unannounced-raid-hour": "2026-11-24T21:25:16Z",
-    "pogo:starly-spotlight-hour": "2026-11-24T22:24:13Z",
+    "pogo:starly-spotlight-hour": "2026-12-10T00:23:32Z",
     "pogo:unannounced": "2026-11-24T22:24:13Z",
     "pogo:dynamax-eevee-during-max-monday": "2026-11-24T22:24:13Z",
     "pogo:great-league-mega-edition-and-mountain-cup-great": "2026-11-24T22:24:13Z",
@@ -401,7 +401,9 @@
     "scrapedduck:mega-gengar-in-mega-raids-december-2026": "2026-12-09T00:24:07Z",
     "pogo:mega-gengar-mega-raids": "2026-12-09T00:24:07Z",
     "scrapedduck:pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-12-09T00:24:07Z",
-    "pogo:pokemon-champions-celebration-5-star-raid-battles": "2026-12-09T00:24:07Z"
+    "pogo:pokemon-champions-celebration-5-star-raid-battles": "2026-12-09T00:24:07Z",
+    "scrapedduck:pokemonspotlighthour2026-12-10": "2026-12-10T00:23:32Z",
+    "pogo:starly-spotlight-hour": "2026-12-10T00:23:32Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -432,7 +434,8 @@
     "pogo:celebration-champions:2026-12-08": "2026-12-08T00:23:51Z",
     "pogo:cobalion-heatran-latias-latios-raid-regidrago-regieleki-terrakion-virizion:2026-12-09": "2026-12-09T00:24:07Z",
     "pogo:gengar-mega-raid:2026-12-09": "2026-12-09T00:24:07Z",
-    "pogo:celebration-champions-raid:2026-12-09": "2026-12-09T00:24:07Z"
+    "pogo:celebration-champions-raid:2026-12-09": "2026-12-09T00:24:07Z",
+    "pogo:spotlight-starly:2026-12-10": "2026-12-10T00:23:32Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
