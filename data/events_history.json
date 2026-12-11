@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10 19:23 COT",
+  "generated_at": "2026-12-11 00:23 COT",
   "stats": {
     "total": 135,
     "pogo": 120,
     "tcgp": 15,
     "codes_active": 4,
     "active": 28,
-    "upcoming": 48,
-    "ended": 59
+    "upcoming": 46,
+    "ended": 61
   },
   "events": [
     {
@@ -190,85 +190,6 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:spotlight-starly",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Starly Hora del Pokémon Destacado",
-      "title_original": "Starly Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 10 de diciembre: El Pokémon destacados es Starly y el bono especial es 2× Polvo Estelar por captura.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× Polvo Estelar por captura",
-        "🌿 Pokémon destacados: Starly",
-        "✨ Variocolor disponibles: Starly"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Polvo Estelar por captura | Pokémon destacados: Starly | Variocolor disponibles: Starly",
-      "highlights": [
-        "Bonificaciones: 2× Polvo Estelar por captura",
-        "Pokémon destacados: Starly",
-        "Variocolor disponibles: Starly"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "date_range_label": "10 dic 2026 -> 10 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Starly → Staravia → Staraptor (Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Starly&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Starly → Staravia → Staraptor",
-          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Starly (PC 100%)",
-            "• Salvaje máx Nv.30: 616",
-            "• Clima máx Nv.35:  667",
-            "• Misión / Huevo:   308 / 410",
-            "Final: Staraptor",
-            "• PC 100% Nv.40/50: 2825 / 3194"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Normal): Gust + Brave Bird"
-          ],
-          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Starly&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
-          "context_label": "Evento GO: Starly Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
-      ],
-      "published_at": "2026-12-10T00:23:32Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-10T05:23:16Z"
     },
     {
       "id": "tcgp:2026-community-december-week",
@@ -988,6 +909,160 @@
       "last_updated_at": "2026-11-23T15:42:32Z"
     },
     {
+      "id": "pogo:geminids-minior-showers",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Lluvias Menores - Gemínidas",
+      "title_original": "Minior Showers - Geminids",
+      "summary": "Este evento es el tercero de los 6 eventos relacionados con la lluvia de meteoritos que introducen a Minior en el juego. Funciona desde las 17:00 hora local hasta las 23:59 hora local con apariciones mejoradas de 17:00 a 21:00 cada día. Este evento presenta diferentes Minior según el hemisferio.",
+      "action_guide": "De qué trata: Este evento es el tercero de los 6 eventos relacionados con la lluvia de meteoritos que introducen a Minior en el juego. Funciona desde las 17:00 hora local hasta las 23:59 hora local con apariciones mejoradas de 17:00 a 21:00... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🌿 Pokémon salvajes: Minior"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [
+        "Pokémon salvajes: Minior"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-16",
+      "date_range_label": "11 dic 2026 -> 16 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Minior&4*,3*",
+      "guide_url": "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Minior (Core)",
+          "subtitle": "Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128",
+          "primary_type": "rock",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Minior (Core) (PC 100%)",
+            "• Salvaje máx Nv.30: 1965",
+            "• Clima máx Nv.35:  2128",
+            "• Misión / Huevo:   982 / 1310"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Minior (Core) #160 Súper 1500 (85.2) • IV 5/14/15",
+            "  -> Rollout / Acrobatics / Power Gem",
+            "PvE Raids (Roca): Rollout + Acrobatics"
+          ],
+          "explanation": "Familia Minior (Core): revisa 1965 (Nv.30) y 2128 (clima) para 100% IV; en competitivo Minior (Core) rinde #160 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Minior&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minior_core/",
+          "context_label": "Evento GO: Lluvias Menores - Gemínidas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml"
+      ],
+      "published_at": "2026-12-11T00:23:39Z",
+      "first_seen_at": "2026-11-30T20:23:21Z",
+      "last_updated_at": "2026-12-11T05:23:18Z"
+    },
+    {
+      "id": "pogo:2026-geminids-minior-showers",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Lluvias Menores: Gemínidas 2026",
+      "title_original": "Minior Showers: Geminids 2026",
+      "summary": "¡Explora a la luz de las estrellas durante la lluvia de meteoritos Gemínidas para tener la oportunidad de encontrarte con Minior en Pokémon GO! Este Minior Shower se extenderá a partir del 11 de diciembre de 2026 a las 17:00 horas. al 16 de diciembre de 2026 a las 23:59 horas. hora local.",
+      "action_guide": "De qué trata: ¡Explora a la luz de las estrellas durante la lluvia de meteoritos Gemínidas para tener la oportunidad de encontrarte con Minior en Pokémon GO! Este Minior Shower se extenderá a partir del 11 de diciembre de 2026 a las 17:00... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Más Polvo Estelar al capturar Minior",
+        "🔥 Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día",
+        "🔥 Polvo Estelar aumentado para atrapar a Minior",
+        "🔥 Mayor probabilidad de encontrarte con Minior a partir de las 5:00 p. m. a 9:00 p.m. hora local cada día"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Polvo Estelar aumentado para atrapar a Minior; Mayor probabilidad de encontrarte con Minior a partir de las 5:00 p. m. a 9:00 p.m. hora local cada día",
+      "highlights": [
+        "Bonificaciones: Más Polvo Estelar al capturar Minior; Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día",
+        "Bonificaciones: Polvo Estelar aumentado para atrapar a Minior; Mayor probabilidad de encontrarte con Minior a partir de las 5:00 p. m. a 9:00 p.m. hora local cada día"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-16",
+      "date_range_label": "11 dic 2026 -> 16 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Minior&4*,3*",
+      "guide_url": "https://leekduck.com/events/minior-showers-geminids-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Minior (Core)",
+          "subtitle": "Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128",
+          "primary_type": "rock",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Minior (Core) (PC 100%)",
+            "• Salvaje máx Nv.30: 1965",
+            "• Clima máx Nv.35:  2128",
+            "• Misión / Huevo:   982 / 1310"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Minior (Core) #160 Súper 1500 (85.2) • IV 5/14/15",
+            "  -> Rollout / Acrobatics / Power Gem",
+            "PvE Raids (Roca): Rollout + Acrobatics"
+          ],
+          "explanation": "Familia Minior (Core): revisa 1965 (Nv.30) y 2128 (clima) para 100% IV; en competitivo Minior (Core) rinde #160 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Minior&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minior_core/",
+          "context_label": "Evento GO: Lluvias Menores: Gemínidas 2026"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/minior-showers-geminids-2026/"
+      ],
+      "published_at": "2026-12-11T00:23:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-11T05:23:18Z"
+    },
+    {
       "id": "pogo:catch-duolingo-language-new",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -1568,113 +1643,6 @@
       "last_updated_at": "2026-11-25T13:23:31Z"
     },
     {
-      "id": "pogo:accion-agente-entrar-gran-inteleon-max-preparense-tiene-una",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!",
-      "title_original": "El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!",
-      "summary": "¡Los siguientes Pokémon aparecerán en los Combates Max de seis estrellas!",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-26",
-      "end_date": null,
-      "date_range_label": "26 nov 2026 -> 26 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Inteleon (PC 100%: 1693 (Nv.20) • 2117 (Nv.25)) • Granbull (PC 100%: 1458 (Nv.20) • 1823 (Nv.25))",
-      "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
-      "guide_url": "https://pokemongolive.com/es_MX/news/gigantamax-inteleon-max-battle-day-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Inteleon",
-          "subtitle": "PC 100%: 1693 (Nv.20) • 2117 (Nv.25)",
-          "primary_type": "water",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Agua",
-            "PC 100% Nv.20: 1693",
-            "PC 100% Clima Nv.25: 2117",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Planta (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "2. Kyurem (Black) (Dragon Tail + Fusion Bolt)",
-            "3. Regieleki (Volt Switch + Thunder Cage)",
-            "4. Mega Sceptile (Bullet Seed + Frenzy Plant)",
-            "5. Xurkitree (Thunder Shock + Thunder)",
-            "6. Thundurus (Incarnate) Oscuro (Thunder Shock + Thunder)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1693 (normal) o 2117 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!"
-        },
-        {
-          "title": "Granbull",
-          "subtitle": "PC 100%: 1458 (Nv.20) • 1823 (Nv.25)",
-          "primary_type": "fairy",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hada",
-            "PC 100% Nv.20: 1458",
-            "PC 100% Clima Nv.25: 1823",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Veneno (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
-            "2. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
-            "3. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
-            "4. Metagross Oscuro (Bullet Punch + Meteor Mash)",
-            "5. Mega Lucario (Bullet Punch + Meteor Mash)",
-            "6. Dialga Oscuro (Metal Claw + Iron Head)"
-          ],
-          "explanation": "Vulnerable a Acero, Veneno. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1458 (normal) o 1823 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zamazenta,Necrozma,Zacian,Metagross,Lucario,Dialga",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/gigantamax-inteleon-max-battle-day-2026"
-      ],
-      "published_at": "2026-11-26T00:23:52Z",
-      "first_seen_at": "2026-11-26T00:23:52Z",
-      "last_updated_at": "2026-11-26T00:23:52Z"
-    },
-    {
       "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -2253,160 +2221,6 @@
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
-      "id": "pogo:geminids-minior-showers",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Lluvias Menores - Gemínidas",
-      "title_original": "Minior Showers - Geminids",
-      "summary": "Este evento es el tercero de los 6 eventos relacionados con la lluvia de meteoritos que introducen a Minior en el juego. Funciona desde las 17:00 hora local hasta las 23:59 hora local con apariciones mejoradas de 17:00 a 21:00 cada día. Este evento presenta diferentes Minior según el hemisferio.",
-      "action_guide": "De qué trata: Este evento es el tercero de los 6 eventos relacionados con la lluvia de meteoritos que introducen a Minior en el juego. Funciona desde las 17:00 hora local hasta las 23:59 hora local con apariciones mejoradas de 17:00 a 21:00... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🌿 Pokémon salvajes: Minior"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [
-        "Pokémon salvajes: Minior"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-16",
-      "date_range_label": "11 dic 2026 -> 16 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Minior&4*,3*",
-      "guide_url": "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Minior (Core)",
-          "subtitle": "Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128",
-          "primary_type": "rock",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Minior (Core) (PC 100%)",
-            "• Salvaje máx Nv.30: 1965",
-            "• Clima máx Nv.35:  2128",
-            "• Misión / Huevo:   982 / 1310"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Minior (Core) #160 Súper 1500 (85.2) • IV 5/14/15",
-            "  -> Rollout / Acrobatics / Power Gem",
-            "PvE Raids (Roca): Rollout + Acrobatics"
-          ],
-          "explanation": "Familia Minior (Core): revisa 1965 (Nv.30) y 2128 (clima) para 100% IV; en competitivo Minior (Core) rinde #160 en Súper 1500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Minior&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minior_core/",
-          "context_label": "Evento GO: Lluvias Menores - Gemínidas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml"
-      ],
-      "published_at": "2026-12-11T00:23:39Z",
-      "first_seen_at": "2026-11-30T20:23:21Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
-    },
-    {
-      "id": "pogo:2026-geminids-minior-showers",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Lluvias Menores: Gemínidas 2026",
-      "title_original": "Minior Showers: Geminids 2026",
-      "summary": "¡Explora a la luz de las estrellas durante la lluvia de meteoritos Gemínidas para tener la oportunidad de encontrarte con Minior en Pokémon GO! Este Minior Shower se extenderá a partir del 11 de diciembre de 2026 a las 17:00 horas. al 16 de diciembre de 2026 a las 23:59 horas. hora local.",
-      "action_guide": "De qué trata: ¡Explora a la luz de las estrellas durante la lluvia de meteoritos Gemínidas para tener la oportunidad de encontrarte con Minior en Pokémon GO! Este Minior Shower se extenderá a partir del 11 de diciembre de 2026 a las 17:00... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Más Polvo Estelar al capturar Minior",
-        "🔥 Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día",
-        "🔥 Polvo Estelar aumentado para atrapar a Minior",
-        "🔥 Mayor probabilidad de encontrarte con Minior a partir de las 5:00 p. m. a 9:00 p.m. hora local cada día"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Polvo Estelar aumentado para atrapar a Minior; Mayor probabilidad de encontrarte con Minior a partir de las 5:00 p. m. a 9:00 p.m. hora local cada día",
-      "highlights": [
-        "Bonificaciones: Más Polvo Estelar al capturar Minior; Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día",
-        "Bonificaciones: Polvo Estelar aumentado para atrapar a Minior; Mayor probabilidad de encontrarte con Minior a partir de las 5:00 p. m. a 9:00 p.m. hora local cada día"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-16",
-      "date_range_label": "11 dic 2026 -> 16 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Minior&4*,3*",
-      "guide_url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Minior (Core)",
-          "subtitle": "Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128",
-          "primary_type": "rock",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Minior (Core) (PC 100%)",
-            "• Salvaje máx Nv.30: 1965",
-            "• Clima máx Nv.35:  2128",
-            "• Misión / Huevo:   982 / 1310"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Minior (Core) #160 Súper 1500 (85.2) • IV 5/14/15",
-            "  -> Rollout / Acrobatics / Power Gem",
-            "PvE Raids (Roca): Rollout + Acrobatics"
-          ],
-          "explanation": "Familia Minior (Core): revisa 1965 (Nv.30) y 2128 (clima) para 100% IV; en competitivo Minior (Core) rinde #160 en Súper 1500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Minior&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minior_core/",
-          "context_label": "Evento GO: Lluvias Menores: Gemínidas 2026"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/minior-showers-geminids-2026/"
-      ],
-      "published_at": "2026-12-11T00:23:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
-    },
-    {
       "id": "pogo:bergmite-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2842,7 +2656,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
+      "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3701,7 +3515,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
+      "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4344,7 +4158,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
+      "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4877,7 +4691,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
+      "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6093,7 +5907,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T00:23:39Z"
+      "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -9501,6 +9315,85 @@
       "last_updated_at": "2026-12-09T05:23:16Z"
     },
     {
+      "id": "pogo:spotlight-starly",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Starly Hora del Pokémon Destacado",
+      "title_original": "Starly Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 10 de diciembre: El Pokémon destacados es Starly y el bono especial es 2× Polvo Estelar por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× Polvo Estelar por captura",
+        "🌿 Pokémon destacados: Starly",
+        "✨ Variocolor disponibles: Starly"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Polvo Estelar por captura | Pokémon destacados: Starly | Variocolor disponibles: Starly",
+      "highlights": [
+        "Bonificaciones: 2× Polvo Estelar por captura",
+        "Pokémon destacados: Starly",
+        "Variocolor disponibles: Starly"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "date_range_label": "10 dic 2026 -> 10 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Starly → Staravia → Staraptor (Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Starly&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Starly → Staravia → Staraptor",
+          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Starly (PC 100%)",
+            "• Salvaje máx Nv.30: 616",
+            "• Clima máx Nv.35:  667",
+            "• Misión / Huevo:   308 / 410",
+            "Final: Staraptor",
+            "• PC 100% Nv.40/50: 2825 / 3194"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Normal): Gust + Brave Bird"
+          ],
+          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Starly&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
+          "context_label": "Evento GO: Starly Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
+      ],
+      "published_at": "2026-12-10T00:23:32Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-10T05:23:16Z"
+    },
+    {
       "id": "pogo:2026-dancing-moonlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -10805,6 +10698,113 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:accion-agente-entrar-gran-inteleon-max-preparense-tiene-una",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!",
+      "title_original": "El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!",
+      "summary": "¡Los siguientes Pokémon aparecerán en los Combates Max de seis estrellas!",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-26",
+      "end_date": null,
+      "date_range_label": "26 nov 2026 -> 26 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Inteleon (PC 100%: 1693 (Nv.20) • 2117 (Nv.25)) • Granbull (PC 100%: 1458 (Nv.20) • 1823 (Nv.25))",
+      "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+      "guide_url": "https://pokemongolive.com/es_MX/news/gigantamax-inteleon-max-battle-day-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Inteleon",
+          "subtitle": "PC 100%: 1693 (Nv.20) • 2117 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua",
+            "PC 100% Nv.20: 1693",
+            "PC 100% Clima Nv.25: 2117",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "2. Kyurem (Black) (Dragon Tail + Fusion Bolt)",
+            "3. Regieleki (Volt Switch + Thunder Cage)",
+            "4. Mega Sceptile (Bullet Seed + Frenzy Plant)",
+            "5. Xurkitree (Thunder Shock + Thunder)",
+            "6. Thundurus (Incarnate) Oscuro (Thunder Shock + Thunder)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1693 (normal) o 2117 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!"
+        },
+        {
+          "title": "Granbull",
+          "subtitle": "PC 100%: 1458 (Nv.20) • 1823 (Nv.25)",
+          "primary_type": "fairy",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hada",
+            "PC 100% Nv.20: 1458",
+            "PC 100% Clima Nv.25: 1823",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Veneno (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "3. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "4. Metagross Oscuro (Bullet Punch + Meteor Mash)",
+            "5. Mega Lucario (Bullet Punch + Meteor Mash)",
+            "6. Dialga Oscuro (Metal Claw + Iron Head)"
+          ],
+          "explanation": "Vulnerable a Acero, Veneno. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1458 (normal) o 1823 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Necrozma,Zacian,Metagross,Lucario,Dialga",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: El Pokémon Agente tiene una gran misión. ¡Prepárense para entrar en acción en el Día de Combates Max de Inteleon Gigamax!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/gigantamax-inteleon-max-battle-day-2026"
+      ],
+      "published_at": "2026-11-26T00:23:52Z",
+      "first_seen_at": "2026-11-26T00:23:52Z",
+      "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
       "id": "pogo:destinos-ensueno-go-league-novedades-sobre",
