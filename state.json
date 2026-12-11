@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-10T00:23:32Z",
-  "last_commit_heartbeat_utc": "2026-12-10T00:23:32Z",
+  "last_run_utc": "2026-12-11T00:23:40Z",
+  "last_commit_heartbeat_utc": "2026-12-11T00:23:40Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": null,
   "one_time_ping_sent": "2026-11-18-09",
@@ -72,7 +72,7 @@
     "scrapedduck:mega-metagross-in-mega-raids-november-2026": "2026-11-25T00:24:58Z",
     "scrapedduck:max-battle-day-december-2026": "2026-11-18T01:32:59Z",
     "scrapedduck:december-communityday2026": "2026-11-18T09:54:04Z",
-    "scrapedduck:minior-showers-geminids-2026": "2026-11-18T09:54:04Z",
+    "scrapedduck:minior-showers-geminids-2026": "2026-12-11T00:23:40Z",
     "scrapedduck:raid-day-december-2026": "2026-11-18T09:54:04Z",
     "scrapedduck:hatch-day-december-2026": "2026-11-18T09:54:04Z",
     "scrapedduck:duolingo-timed-research-2026": "2026-11-18T09:54:04Z",
@@ -153,7 +153,7 @@
     "pogolive:/es_MX/news/gigantamax-inteleon-max-battle-day-2026": "2026-11-26T00:23:53Z",
     "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-12-05T00:23:26Z",
     "pogolive:/es_MX/news/clone-special-raid-day-2026": "2026-11-30T18:23:47Z",
-    "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-11-30T20:23:21Z",
+    "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-12-11T00:23:40Z",
     "scrapedduck:clone-special-raid-day-2026": "2026-11-30T23:23:25Z",
     "pogolive:/es_MX/news/live-events-ticketing-improvements-2026": "2026-12-01T22:23:29Z",
     "pogolive:/es_MX/news/winter-holiday-2026": "2026-12-02T18:23:30Z",
@@ -232,7 +232,7 @@
     "pogo:mega-metagross-in-mega-raids": "2026-11-25T00:24:58Z",
     "pogo:max-battle-day": "2026-12-09T01:54:47Z",
     "pogo:december-community-day": "2026-11-18T09:54:04Z",
-    "pogo:minior-showers-geminids-2026": "2026-11-18T09:54:04Z",
+    "pogo:minior-showers-geminids-2026": "2026-12-11T00:23:40Z",
     "pogo:raid-day": "2026-12-09T10:23:20Z",
     "pogo:hatch-day": "2026-11-18T09:54:04Z",
     "pogo:pokemon-go-and-duolingo-timed-research": "2026-11-18T09:54:04Z",
@@ -311,7 +311,7 @@
     "pogo:pokemon-agente-tiene-una-gran-preparense-entrar-accion-dia-combates-max-inteleon": "2026-11-26T00:23:53Z",
     "pogo:gigantamax-inteleon-max-battle-day": "2026-12-05T00:23:26Z",
     "pogo:clones-pokemon-contraatacan-durante-dia-incursiones-especial-clones": "2026-11-30T18:23:47Z",
-    "pogo:minior-showers-geminids": "2026-11-30T20:23:21Z",
+    "pogo:minior-showers-geminids": "2026-12-11T00:23:40Z",
     "pogo:clone-special-raid-day": "2026-11-30T23:23:25Z",
     "pogo:great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition": "2026-12-01T00:24:07Z",
     "pogo:llega-una-experiencia-renovada-comprar-boletos-justo-tiempo-tour-pokemon-go-alola": "2026-12-01T22:23:29Z",
@@ -403,7 +403,11 @@
     "scrapedduck:pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-12-09T00:24:07Z",
     "pogo:pokemon-champions-celebration-5-star-raid-battles": "2026-12-09T00:24:07Z",
     "scrapedduck:pokemonspotlighthour2026-12-10": "2026-12-10T00:23:32Z",
-    "pogo:starly-spotlight-hour": "2026-12-10T00:23:32Z"
+    "pogo:starly-spotlight-hour": "2026-12-10T00:23:32Z",
+    "scrapedduck:minior-showers-geminids-2026": "2026-12-11T00:23:40Z",
+    "pogo:minior-showers-geminids-2026": "2026-12-11T00:23:40Z",
+    "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-12-11T00:23:40Z",
+    "pogo:minior-showers-geminids": "2026-12-11T00:23:40Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -435,7 +439,9 @@
     "pogo:cobalion-heatran-latias-latios-raid-regidrago-regieleki-terrakion-virizion:2026-12-09": "2026-12-09T00:24:07Z",
     "pogo:gengar-mega-raid:2026-12-09": "2026-12-09T00:24:07Z",
     "pogo:celebration-champions-raid:2026-12-09": "2026-12-09T00:24:07Z",
-    "pogo:spotlight-starly:2026-12-10": "2026-12-10T00:23:32Z"
+    "pogo:spotlight-starly:2026-12-10": "2026-12-10T00:23:32Z",
+    "pogo:2026-geminids-minior-showers:2026-12-11": "2026-12-11T00:23:40Z",
+    "pogo:geminids-minior-showers:2026-12-11": "2026-12-11T00:23:40Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
