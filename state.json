@@ -1,12 +1,12 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-11T00:23:40Z",
-  "last_commit_heartbeat_utc": "2026-12-11T00:23:40Z",
+  "last_run_utc": "2026-12-11T22:23:22Z",
+  "last_commit_heartbeat_utc": "2026-12-11T22:23:22Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": null,
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
-  "cd_dec_2026_reminder_sent": null,
+  "cd_dec_2026_reminder_sent": "2026-12-cd-reminder",
   "seen_uids": {
     "leekduck-promo:ADIDASxPOKEMON": "2026-11-17T18:05:14Z",
     "leekduck-promo:POKEMONGOxCROCSxELECTRIFYING": "2026-11-17T18:05:14Z",
