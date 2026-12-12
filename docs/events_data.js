@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-11 00:23 COT",
+  "generated_at": "2026-12-11 19:23 COT",
   "stats": {
     "total": 135,
     "pogo": 120,
@@ -245,7 +245,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-11T00:23:38Z",
+      "decks_checked_at": "2026-12-12T00:23:31Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -520,7 +520,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-11T00:23:38Z",
+      "decks_checked_at": "2026-12-12T00:23:31Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -894,7 +894,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-11T00:23:38Z",
+      "decks_checked_at": "2026-12-12T00:23:31Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1190,7 +1190,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-11T00:23:38Z",
+      "decks_checked_at": "2026-12-12T00:23:31Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1630,7 +1630,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-11T00:23:38Z",
+      "decks_checked_at": "2026-12-12T00:23:31Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2103,33 +2103,6 @@ window.POKE_ALERTS_DB = {
           "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
           "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
           "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
-        },
-        {
-          "title": "Vulpix → Ninetales",
-          "subtitle": "Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820",
-          "primary_type": "fire",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Vulpix (PC 100%)",
-            "• Salvaje máx Nv.30: 757",
-            "• Clima máx Nv.35:  820",
-            "• Misión / Huevo:   378 / 504",
-            "Final: Ninetales",
-            "• PC 100% Nv.40/50: 2279 / 2577"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Ninetales #33 Súper 1500 (90.3) • IV 4/15/14",
-            "  -> Ember / Weather Ball (Fire) / Energy Ball",
-            "PvE Raids (Fuego): Fire Spin + Weather Ball (Fire)"
-          ],
-          "explanation": "Familia Vulpix → Ninetales: revisa 757 (Nv.30) y 820 (clima) para 100% IV; en competitivo Ninetales rinde #33 en Súper 1500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Vulpix&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/ninetales/",
-          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
         }
       ],
       "decks_checked_at": "",
@@ -2141,9 +2114,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/december-communityday2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-12T00:23:33Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:40:00Z"
+      "last_updated_at": "2026-12-12T00:23:33Z"
     },
     {
       "id": "pogo:dynamax-eevee-max-monday",
@@ -2657,7 +2630,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T05:23:18Z"
+      "last_updated_at": "2026-12-12T00:23:33Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3516,7 +3489,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T05:23:18Z"
+      "last_updated_at": "2026-12-12T00:23:33Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4159,7 +4132,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T05:23:18Z"
+      "last_updated_at": "2026-12-12T00:23:33Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4692,7 +4665,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-11T05:23:18Z"
+      "last_updated_at": "2026-12-12T00:23:33Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5908,7 +5881,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-11T05:23:18Z"
+      "last_updated_at": "2026-12-12T00:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
