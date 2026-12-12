@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11 19:23 COT",
+  "generated_at": "2026-12-12 00:23 COT",
   "stats": {
     "total": 135,
     "pogo": 120,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 28,
-    "upcoming": 46,
+    "active": 29,
+    "upcoming": 45,
     "ended": 61
   },
   "events": [
@@ -190,6 +190,94 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
+    },
+    {
+      "id": "pogo:2026-community-december",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Día de la Comunidad",
+      "title": "Día de la Comunidad de Diciembre 2026",
+      "title_original": "December Community Day 2026",
+      "summary": "¡Los Pokémon de los Días Comunitarios de 2026 vuelven para celebrar el fin de año! El año está a punto de terminar, lo que significa que es hora de reflexionar sobre toda la diversión que todos hemos tenido durante los Días Comunitarios de este año. Si te perdiste alguno, ¡ahora tienes la oportunidad de ponerte al día! El último Día de la Comunidad de 2026 se celebrará durante dos días: el sábado 12 de diciembre de 2026 y el domingo 13 de diciembre de 2026, de 14:00 a 17:00.",
+      "action_guide": "Qué tienes que hacer (Recap Diciembre 2026 — 12 y 13 dic.): solo aplican los 14 Pokémon de Community Days 2026 (NO evoluciones los de 2025). Ventana de evolución con ataque exclusivo: sábado 9:00 a. m. a domingo 9:00 p. m. (spawns fuertes 2:00–5:00 p. m. con 2× Polvo/PX/Caramelos y 2 intercambios especiales a mitad de Polvo). Condiciones clave: 1) Bisharp ➔ Kingambit exige derrotar 1 jefe de incursión Siniestro o Acero como compañero durante el evento; 2) Zorua solo forma normal (NO Hisui); 3) no evoluciones oscuros que aún tengan Frustración. Usa el filtro de caja de abajo y evoluciona el domingo 5:00–8:30 p. m.",
+      "requires_battles": false,
+      "activities": [
+        "🌿 Capturar salvajes (3 h)",
+        "⚡ Evolucionar por Ataque Legacy"
+      ],
+      "milestones": [
+        "🔥 Mayor aparición salvaje",
+        "🔥 el doble de XP por capturar Pokémon",
+        "🔥 el doble de Polvo Estelar por capturar Pokémon",
+        "🌿 Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
+        "✨ Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
+        "🔥 2x XP por capturar Pokémon",
+        "🔥 2x Polvo Estelar para atrapar Pokémon",
+        "🔥 2x XP al capturar Pokémon",
+        "🔥 2x Polvo Estelar al capturar Pokémon"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon | Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink | Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
+      "highlights": [
+        "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon",
+        "Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
+        "Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
+        "Bonificaciones: Mayor aparición salvaje; 2x XP por capturar Pokémon; 2x Polvo Estelar para atrapar Pokémon",
+        "Bonificaciones: Mayor aparición salvaje; 2x XP al capturar Pokémon; 2x Polvo Estelar al capturar Pokémon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_range_label": "12 dic 2026 -> 13 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820) • Grookey → Thwackey → Rillaboom (Tipos: Planta • Salvaje Hundo Nv.30/35: 931 / 1008)",
+      "search_filter": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
+      "guide_url": "https://leekduck.com/events/december-communityday2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Community Day Dic 2026 (Solo 2026)",
+          "subtitle": "Evoluciones Legacy sáb 9 a. m. – dom 9 p. m. • NO 2025",
+          "primary_type": "dragon",
+          "badge_label": "RECAP CD 2026",
+          "left_heading": "REGLAS Y CONDICIONES CLAVE",
+          "left_rows": [
+            "SOLO 14 evoluciones de 2026 (NO aplica 2025)",
+            "Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero",
+            "Zorua: solo normal (NO Hisui) • NO oscuros con Frustración",
+            "Spawns 2–5 p. m. • Evolución Legacy sáb 9 a. m. a dom 9 p. m."
+          ],
+          "right_heading": "DÍAS Y TIPS DE APROVECHAMIENTO",
+          "right_rows": [
+            "Sáb 12: Vulpix/Alola, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup",
+            "Dom 13: Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino",
+            "Evoluciona el dom 5:00–8:30 p. m. con GPS estable",
+            "2× Polvo/PX/Caramelos • 2 intercambios esp. (50% menos Polvo)"
+          ],
+          "explanation": "Copia el filtro inferior para ver todos tus candidatos de 2026 (sin Zorua de Hisui ni Frustración). Prioriza Baxcalibur, Garchomp, Hydreigon, iniciales de Galar y Kingambit (haz 1 incursión con Bisharp).",
+          "search_label": "Filtro evoluciones CD 2026 (sin Hisui ni Frustración):",
+          "search_string": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
+          "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
+          "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
+          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/december-communityday2026/"
+      ],
+      "published_at": "2026-12-12T00:23:33Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-12T05:23:20Z"
     },
     {
       "id": "tcgp:2026-community-december-week",
@@ -2030,94 +2118,6 @@
       "last_updated_at": "2026-11-30T18:23:47Z"
     },
     {
-      "id": "pogo:2026-community-december",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Día de la Comunidad",
-      "title": "Día de la Comunidad de Diciembre 2026",
-      "title_original": "December Community Day 2026",
-      "summary": "¡Los Pokémon de los Días Comunitarios de 2026 vuelven para celebrar el fin de año! El año está a punto de terminar, lo que significa que es hora de reflexionar sobre toda la diversión que todos hemos tenido durante los Días Comunitarios de este año. Si te perdiste alguno, ¡ahora tienes la oportunidad de ponerte al día! El último Día de la Comunidad de 2026 se celebrará durante dos días: el sábado 12 de diciembre de 2026 y el domingo 13 de diciembre de 2026, de 14:00 a 17:00.",
-      "action_guide": "Qué tienes que hacer (Recap Diciembre 2026 — 12 y 13 dic.): solo aplican los 14 Pokémon de Community Days 2026 (NO evoluciones los de 2025). Ventana de evolución con ataque exclusivo: sábado 9:00 a. m. a domingo 9:00 p. m. (spawns fuertes 2:00–5:00 p. m. con 2× Polvo/PX/Caramelos y 2 intercambios especiales a mitad de Polvo). Condiciones clave: 1) Bisharp ➔ Kingambit exige derrotar 1 jefe de incursión Siniestro o Acero como compañero durante el evento; 2) Zorua solo forma normal (NO Hisui); 3) no evoluciones oscuros que aún tengan Frustración. Usa el filtro de caja de abajo y evoluciona el domingo 5:00–8:30 p. m.",
-      "requires_battles": false,
-      "activities": [
-        "🌿 Capturar salvajes (3 h)",
-        "⚡ Evolucionar por Ataque Legacy"
-      ],
-      "milestones": [
-        "🔥 Mayor aparición salvaje",
-        "🔥 el doble de XP por capturar Pokémon",
-        "🔥 el doble de Polvo Estelar por capturar Pokémon",
-        "🌿 Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
-        "✨ Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
-        "🔥 2x XP por capturar Pokémon",
-        "🔥 2x Polvo Estelar para atrapar Pokémon",
-        "🔥 2x XP al capturar Pokémon",
-        "🔥 2x Polvo Estelar al capturar Pokémon"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
-      "rewards": "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon | Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink | Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
-      "highlights": [
-        "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon",
-        "Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
-        "Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
-        "Bonificaciones: Mayor aparición salvaje; 2x XP por capturar Pokémon; 2x Polvo Estelar para atrapar Pokémon",
-        "Bonificaciones: Mayor aparición salvaje; 2x XP al capturar Pokémon; 2x Polvo Estelar al capturar Pokémon"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "date_range_label": "12 dic 2026 -> 13 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820) • Grookey → Thwackey → Rillaboom (Tipos: Planta • Salvaje Hundo Nv.30/35: 931 / 1008)",
-      "search_filter": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
-      "guide_url": "https://leekduck.com/events/december-communityday2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Community Day Dic 2026 (Solo 2026)",
-          "subtitle": "Evoluciones Legacy sáb 9 a. m. – dom 9 p. m. • NO 2025",
-          "primary_type": "dragon",
-          "badge_label": "RECAP CD 2026",
-          "left_heading": "REGLAS Y CONDICIONES CLAVE",
-          "left_rows": [
-            "SOLO 14 evoluciones de 2026 (NO aplica 2025)",
-            "Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero",
-            "Zorua: solo normal (NO Hisui) • NO oscuros con Frustración",
-            "Spawns 2–5 p. m. • Evolución Legacy sáb 9 a. m. a dom 9 p. m."
-          ],
-          "right_heading": "DÍAS Y TIPS DE APROVECHAMIENTO",
-          "right_rows": [
-            "Sáb 12: Vulpix/Alola, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup",
-            "Dom 13: Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino",
-            "Evoluciona el dom 5:00–8:30 p. m. con GPS estable",
-            "2× Polvo/PX/Caramelos • 2 intercambios esp. (50% menos Polvo)"
-          ],
-          "explanation": "Copia el filtro inferior para ver todos tus candidatos de 2026 (sin Zorua de Hisui ni Frustración). Prioriza Baxcalibur, Garchomp, Hydreigon, iniciales de Galar y Kingambit (haz 1 incursión con Bisharp).",
-          "search_label": "Filtro evoluciones CD 2026 (sin Hisui ni Frustración):",
-          "search_string": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
-          "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
-          "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
-          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
-      ],
-      "published_at": "2026-12-12T00:23:33Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-12T00:23:33Z"
-    },
-    {
       "id": "pogo:dynamax-eevee-max-monday",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2629,7 +2629,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-12T00:23:33Z"
+      "last_updated_at": "2026-12-12T05:23:20Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3488,7 +3488,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-12T00:23:33Z"
+      "last_updated_at": "2026-12-12T05:23:20Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4131,7 +4131,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-12T00:23:33Z"
+      "last_updated_at": "2026-12-12T05:23:20Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4664,7 +4664,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-12T00:23:33Z"
+      "last_updated_at": "2026-12-12T05:23:20Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5880,7 +5880,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-12T00:23:33Z"
+      "last_updated_at": "2026-12-12T05:23:20Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
