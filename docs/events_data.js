@@ -1,15 +1,15 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-13 19:23 COT",
+  "generated_at": "2026-12-14 00:23 COT",
   "stats": {
     "total": 135,
     "pogo": 120,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 29,
-    "upcoming": 45,
-    "ended": 61
+    "active": 28,
+    "upcoming": 44,
+    "ended": 63
   },
   "events": [
     {
@@ -193,78 +193,66 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
-      "id": "pogo:2026-community-december",
+      "id": "pogo:dynamax-eevee-max-monday",
       "game": "pogo",
       "game_label": "Pokémon GO",
       "kind": "event",
       "kind_label": "Evento",
-      "category": "Día de la Comunidad",
-      "title": "Día de la Comunidad de Diciembre 2026",
-      "title_original": "December Community Day 2026",
-      "summary": "¡Los Pokémon de los Días Comunitarios de 2026 vuelven para celebrar el fin de año! El año está a punto de terminar, lo que significa que es hora de reflexionar sobre toda la diversión que todos hemos tenido durante los Días Comunitarios de este año. Si te perdiste alguno, ¡ahora tienes la oportunidad de ponerte al día! El último Día de la Comunidad de 2026 se celebrará durante dos días: el sábado 12 de diciembre de 2026 y el domingo 13 de diciembre de 2026, de 14:00 a 17:00.",
-      "action_guide": "Qué tienes que hacer (Recap Diciembre 2026 — 12 y 13 dic.): solo aplican los 14 Pokémon de Community Days 2026 (NO evoluciones los de 2025). Ventana de evolución con ataque exclusivo: sábado 9:00 a. m. a domingo 9:00 p. m. (spawns fuertes 2:00–5:00 p. m. con 2× Polvo/PX/Caramelos y 2 intercambios especiales a mitad de Polvo). Condiciones clave: 1) Bisharp ➔ Kingambit exige derrotar 1 jefe de incursión Siniestro o Acero como compañero durante el evento; 2) Zorua solo forma normal (NO Hisui); 3) no evoluciones oscuros que aún tengan Frustración. Usa el filtro de caja de abajo y evoluciona el domingo 5:00–8:30 p. m.",
-      "requires_battles": false,
+      "category": "Combates Max",
+      "title": "Dynamax Eevee durante Lunes Max",
+      "title_original": "Dynamax Eevee during Max Monday",
+      "summary": "Dynamax Eevee podrá aparecer en Combates Max desde el 14 de diciembre de 2026 hasta el 20 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
       "activities": [
-        "🌿 Capturar salvajes (3 h)",
-        "⚡ Evolucionar por Ataque Legacy"
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
       ],
-      "milestones": [
-        "🔥 Mayor aparición salvaje",
-        "🔥 el doble de XP por capturar Pokémon",
-        "🔥 el doble de Polvo Estelar por capturar Pokémon",
-        "🌿 Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
-        "✨ Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
-        "🔥 2x XP por capturar Pokémon",
-        "🔥 2x Polvo Estelar para atrapar Pokémon",
-        "🔥 2x XP al capturar Pokémon",
-        "🔥 2x Polvo Estelar al capturar Pokémon"
-      ],
+      "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
-      "rewards": "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon | Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink | Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
-      "highlights": [
-        "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon",
-        "Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
-        "Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
-        "Bonificaciones: Mayor aparición salvaje; 2x XP por capturar Pokémon; 2x Polvo Estelar para atrapar Pokémon",
-        "Bonificaciones: Mayor aparición salvaje; 2x XP al capturar Pokémon; 2x Polvo Estelar al capturar Pokémon"
-      ],
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
       "promo_code": null,
       "redeem_url": null,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "date_range_label": "12 dic 2026 -> 13 dic 2026",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_range_label": "14 dic 2026 -> 14 dic 2026",
       "status": "activo",
-      "tactical_summary": "Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820) • Grookey → Thwackey → Rillaboom (Tipos: Planta • Salvaje Hundo Nv.30/35: 931 / 1008)",
-      "search_filter": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
-      "guide_url": "https://leekduck.com/events/december-communityday2026/",
+      "tactical_summary": "Eevee (PC 100%: 612 (Nv.20) • 765 (Nv.25))",
+      "search_filter": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-14/",
       "recommended_decks": [],
       "tactical_cards": [
         {
-          "title": "Community Day Dic 2026 (Solo 2026)",
-          "subtitle": "Evoluciones Legacy sáb 9 a. m. – dom 9 p. m. • NO 2025",
-          "primary_type": "dragon",
-          "badge_label": "RECAP CD 2026",
-          "left_heading": "REGLAS Y CONDICIONES CLAVE",
+          "title": "Eevee",
+          "subtitle": "PC 100%: 612 (Nv.20) • 765 (Nv.25)",
+          "primary_type": "normal",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
           "left_rows": [
-            "SOLO 14 evoluciones de 2026 (NO aplica 2025)",
-            "Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero",
-            "Zorua: solo normal (NO Hisui) • NO oscuros con Frustración",
-            "Spawns 2–5 p. m. • Evolución Legacy sáb 9 a. m. a dom 9 p. m."
+            "Tipos: Normal",
+            "PC 100% Nv.20: 612",
+            "PC 100% Clima Nv.25: 765",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Lucha (×1.6)"
           ],
-          "right_heading": "DÍAS Y TIPS DE APROVECHAMIENTO",
+          "right_heading": "TOP 6 COUNTERS RAID",
           "right_rows": [
-            "Sáb 12: Vulpix/Alola, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup",
-            "Dom 13: Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino",
-            "Evoluciona el dom 5:00–8:30 p. m. con GPS estable",
-            "2× Polvo/PX/Caramelos • 2 intercambios esp. (50% menos Polvo)"
+            "1. Mega Gallade (Low Kick + Sacred Sword)",
+            "2. Keldeo (Resolute) (Low Kick + Secret Sword)",
+            "3. Terrakion (Double Kick + Sacred Sword)",
+            "4. Blaziken Oscuro (Counter + Aura Sphere)",
+            "5. Kartana (Razor Leaf + Sacred Sword)",
+            "6. Latios Oscuro (Dragon Breath + Aura Sphere)"
           ],
-          "explanation": "Copia el filtro inferior para ver todos tus candidatos de 2026 (sin Zorua de Hisui ni Frustración). Prioriza Baxcalibur, Garchomp, Hydreigon, iniciales de Galar y Kingambit (haz 1 incursión con Bisharp).",
-          "search_label": "Filtro evoluciones CD 2026 (sin Hisui ni Frustración):",
-          "search_string": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
-          "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
-          "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
-          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
+          "explanation": "Vulnerable a Lucha. Lidera tu equipo con Mega Gallade y verifica el 100% IV al capturar: 612 (normal) o 765 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Eevee durante Lunes Max"
         }
       ],
       "decks_checked_at": "",
@@ -274,77 +262,11 @@ window.POKE_ALERTS_DB = {
         "ScrapedDuck JSON"
       ],
       "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://leekduck.com/events/max-mondays-2026-12-14/"
       ],
-      "published_at": "2026-12-12T00:23:33Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-12T05:23:20Z"
-    },
-    {
-      "id": "tcgp:2026-community-december-week",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Misiones de Semana de la Comunidad diciembre de 2026",
-      "title_original": "Community Week Missions December 2026",
-      "summary": "Este evento es una colección de Misiones especial para obtener una variedad de elementos a lo largo del juego al completar Misiones.",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Misiones en juego",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres",
-        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres",
-        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres",
-        "Compartir 5 veces → 12× Reloj de Arena Mágico",
-        "Compartir 7 veces → 12× Reloj de Arena Mágico",
-        "Compartir 10 veces → 36× Reloj de Arena Mágico",
-        "Intercambia 1 vez → 24× Intercambia reloj de arena",
-        "Opere 2 veces → 12× Reloj de Arena de Sobres",
-        "Opere 3 veces",
-        "Opere 4 veces",
-        "Opere 5 veces",
-        "Enviar 1 agradecimiento → 24× Reloj de arena comercial",
-        "Enviar 3 gracias",
-        "Registrar 1 amigo",
-        "Registrar 2 amigos",
-        "Completa 1 Misiones → 12 × Reloj de arena comercial"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
-      "highlights": [
-        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
-        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
-        "Misiones: Set wishlisted cards on your profile → 20× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 1 times → 12× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 3 times → 12× Reloj de Arena de Sobres | Share 5 times → 12× Reloj de Arena Mágico | Share 7 times → 12× Reloj de Arena Mágico | Share 10 times → 36× Reloj de Arena Mágico | Trade 1 time → 24× Trade Hourglass | Trade 2 times → 12× Reloj de Arena de Sobres | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24× Trade Hourglass | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misión → 12× Trade Hourglass"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-13",
-      "date_range_label": "06 dic 2026 -> 13 dic 2026",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-12T00:23:31Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml"
-      ],
-      "published_at": "2026-12-06T00:23:39Z",
-      "first_seen_at": "2026-12-05T19:23:28Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "published_at": "2026-12-14T00:23:24Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-14T05:23:25Z"
     },
     {
       "id": "pogo:celebration-champions",
@@ -2119,82 +2041,6 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-30T18:23:47Z"
     },
     {
-      "id": "pogo:dynamax-eevee-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Eevee durante Lunes Max",
-      "title_original": "Dynamax Eevee during Max Monday",
-      "summary": "Dynamax Eevee podrá aparecer en Combates Max desde el 14 de diciembre de 2026 hasta el 20 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_range_label": "14 dic 2026 -> 14 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Eevee (PC 100%: 612 (Nv.20) • 765 (Nv.25))",
-      "search_filter": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Eevee",
-          "subtitle": "PC 100%: 612 (Nv.20) • 765 (Nv.25)",
-          "primary_type": "normal",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Normal",
-            "PC 100% Nv.20: 612",
-            "PC 100% Clima Nv.25: 765",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Lucha (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Mega Gallade (Low Kick + Sacred Sword)",
-            "2. Keldeo (Resolute) (Low Kick + Secret Sword)",
-            "3. Terrakion (Double Kick + Sacred Sword)",
-            "4. Blaziken Oscuro (Counter + Aura Sphere)",
-            "5. Kartana (Razor Leaf + Sacred Sword)",
-            "6. Latios Oscuro (Dragon Breath + Aura Sphere)"
-          ],
-          "explanation": "Vulnerable a Lucha. Lidera tu equipo con Mega Gallade y verifica el 100% IV al capturar: 612 (normal) o 765 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Eevee durante Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-      ],
-      "published_at": "2026-12-14T00:23:24Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T00:23:24Z"
-    },
-    {
       "id": "pogo:bergmite-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2630,7 +2476,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T00:23:24Z"
+      "last_updated_at": "2026-12-14T05:23:25Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3489,7 +3335,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T00:23:24Z"
+      "last_updated_at": "2026-12-14T05:23:25Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4132,7 +3978,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T00:23:24Z"
+      "last_updated_at": "2026-12-14T05:23:25Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4665,7 +4511,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-14T00:23:24Z"
+      "last_updated_at": "2026-12-14T05:23:25Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5881,7 +5727,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T00:23:24Z"
+      "last_updated_at": "2026-12-14T05:23:25Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -9366,6 +9212,160 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-10T00:23:32Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-10T05:23:16Z"
+    },
+    {
+      "id": "pogo:2026-community-december",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Día de la Comunidad",
+      "title": "Día de la Comunidad de Diciembre 2026",
+      "title_original": "December Community Day 2026",
+      "summary": "¡Los Pokémon de los Días Comunitarios de 2026 vuelven para celebrar el fin de año! El año está a punto de terminar, lo que significa que es hora de reflexionar sobre toda la diversión que todos hemos tenido durante los Días Comunitarios de este año. Si te perdiste alguno, ¡ahora tienes la oportunidad de ponerte al día! El último Día de la Comunidad de 2026 se celebrará durante dos días: el sábado 12 de diciembre de 2026 y el domingo 13 de diciembre de 2026, de 14:00 a 17:00.",
+      "action_guide": "Qué tienes que hacer (Recap Diciembre 2026 — 12 y 13 dic.): solo aplican los 14 Pokémon de Community Days 2026 (NO evoluciones los de 2025). Ventana de evolución con ataque exclusivo: sábado 9:00 a. m. a domingo 9:00 p. m. (spawns fuertes 2:00–5:00 p. m. con 2× Polvo/PX/Caramelos y 2 intercambios especiales a mitad de Polvo). Condiciones clave: 1) Bisharp ➔ Kingambit exige derrotar 1 jefe de incursión Siniestro o Acero como compañero durante el evento; 2) Zorua solo forma normal (NO Hisui); 3) no evoluciones oscuros que aún tengan Frustración. Usa el filtro de caja de abajo y evoluciona el domingo 5:00–8:30 p. m.",
+      "requires_battles": false,
+      "activities": [
+        "🌿 Capturar salvajes (3 h)",
+        "⚡ Evolucionar por Ataque Legacy"
+      ],
+      "milestones": [
+        "🔥 Mayor aparición salvaje",
+        "🔥 el doble de XP por capturar Pokémon",
+        "🔥 el doble de Polvo Estelar por capturar Pokémon",
+        "🌿 Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
+        "✨ Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
+        "🔥 2x XP por capturar Pokémon",
+        "🔥 2x Polvo Estelar para atrapar Pokémon",
+        "🔥 2x XP al capturar Pokémon",
+        "🔥 2x Polvo Estelar al capturar Pokémon"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon | Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink | Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
+      "highlights": [
+        "Bonificaciones: Mayor aparición salvaje; el doble de XP por capturar Pokémon; el doble de Polvo Estelar por capturar Pokémon",
+        "Pokémon destacados: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk, Tinkatink",
+        "Variocolor disponibles: Vulpix, Ninetales, Vulpix de Alola, Ninetales de Alola",
+        "Bonificaciones: Mayor aparición salvaje; 2x XP por capturar Pokémon; 2x Polvo Estelar para atrapar Pokémon",
+        "Bonificaciones: Mayor aparición salvaje; 2x XP al capturar Pokémon; 2x Polvo Estelar al capturar Pokémon"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_range_label": "12 dic 2026 -> 13 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820) • Grookey → Thwackey → Rillaboom (Tipos: Planta • Salvaje Hundo Nv.30/35: 931 / 1008)",
+      "search_filter": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
+      "guide_url": "https://leekduck.com/events/december-communityday2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Community Day Dic 2026 (Solo 2026)",
+          "subtitle": "Evoluciones Legacy sáb 9 a. m. – dom 9 p. m. • NO 2025",
+          "primary_type": "dragon",
+          "badge_label": "RECAP CD 2026",
+          "left_heading": "REGLAS Y CONDICIONES CLAVE",
+          "left_rows": [
+            "SOLO 14 evoluciones de 2026 (NO aplica 2025)",
+            "Bisharp ➔ Kingambit: 1 incursión Siniestro/Acero de compañero",
+            "Zorua: solo normal (NO Hisui) • NO oscuros con Frustración",
+            "Spawns 2–5 p. m. • Evolución Legacy sáb 9 a. m. a dom 9 p. m."
+          ],
+          "right_heading": "DÍAS Y TIPS DE APROVECHAMIENTO",
+          "right_rows": [
+            "Sáb 12: Vulpix/Alola, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup",
+            "Dom 13: Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino",
+            "Evoluciona el dom 5:00–8:30 p. m. con GPS estable",
+            "2× Polvo/PX/Caramelos • 2 intercambios esp. (50% menos Polvo)"
+          ],
+          "explanation": "Copia el filtro inferior para ver todos tus candidatos de 2026 (sin Zorua de Hisui ni Frustración). Prioriza Baxcalibur, Garchomp, Hydreigon, iniciales de Galar y Kingambit (haz 1 incursión con Bisharp).",
+          "search_label": "Filtro evoluciones CD 2026 (sin Hisui ni Frustración):",
+          "search_string": "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui&!@frustración",
+          "info_label": "📘 Ver Manual de Filtros y 14 evoluciones",
+          "info_url": "https://andresillo10.github.io/poke-alerts/#cd2026",
+          "context_label": "Evento GO: Día de la Comunidad de Diciembre 2026"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/december-communityday2026/"
+      ],
+      "published_at": "2026-12-12T00:23:33Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-12T05:23:20Z"
+    },
+    {
+      "id": "tcgp:2026-community-december-week",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Misiones de Semana de la Comunidad diciembre de 2026",
+      "title_original": "Community Week Missions December 2026",
+      "summary": "Este evento es una colección de Misiones especial para obtener una variedad de elementos a lo largo del juego al completar Misiones.",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Misiones en juego",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres",
+        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres",
+        "Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres",
+        "Compartir 5 veces → 12× Reloj de Arena Mágico",
+        "Compartir 7 veces → 12× Reloj de Arena Mágico",
+        "Compartir 10 veces → 36× Reloj de Arena Mágico",
+        "Intercambia 1 vez → 24× Intercambia reloj de arena",
+        "Opere 2 veces → 12× Reloj de Arena de Sobres",
+        "Opere 3 veces",
+        "Opere 4 veces",
+        "Opere 5 veces",
+        "Enviar 1 agradecimiento → 24× Reloj de arena comercial",
+        "Enviar 3 gracias",
+        "Registrar 1 amigo",
+        "Registrar 2 amigos",
+        "Completa 1 Misiones → 12 × Reloj de arena comercial"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
+      "highlights": [
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
+        "Misiones: Set wishlisted cards on your profile → 20× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 1 times → 12× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 3 times → 12× Reloj de Arena de Sobres | Share 5 times → 12× Reloj de Arena Mágico | Share 7 times → 12× Reloj de Arena Mágico | Share 10 times → 36× Reloj de Arena Mágico | Trade 1 time → 24× Trade Hourglass | Trade 2 times → 12× Reloj de Arena de Sobres | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24× Trade Hourglass | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misión → 12× Trade Hourglass"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-13",
+      "date_range_label": "06 dic 2026 -> 13 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-12T00:23:31Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/communityweekmissionsdecember2026.shtml"
+      ],
+      "published_at": "2026-12-06T00:23:39Z",
+      "first_seen_at": "2026-12-05T19:23:28Z",
+      "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
