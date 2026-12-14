@@ -1,14 +1,14 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-14 14:23 COT",
+  "generated_at": "2026-12-14 16:23 COT",
   "stats": {
-    "total": 136,
-    "pogo": 121,
+    "total": 138,
+    "pogo": 123,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 29,
-    "upcoming": 44,
+    "active": 30,
+    "upcoming": 45,
     "ended": 63
   },
   "events": [
@@ -1654,6 +1654,74 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-11-25T13:23:31Z"
     },
     {
+      "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Actualización de contenido de enero y actualizaciones de juego y calidad de vida",
+      "title_original": "Actualización de contenido de enero y actualizaciones de juego y calidad de vida",
+      "summary": "¡Es hora de comenzar el nuevo año con nuevos eventos de PokemonGO!",
+      "action_guide": "¡Es hora de comenzar el nuevo año con nuevos eventos de PokemonGO!",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-14",
+      "end_date": null,
+      "date_range_label": "14 dic 2026 -> 14 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/monthly-content-update-jan2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¡Es hora de comenzar el nuevo año con nuevos eventos de",
+            "PokemonGO!"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Actualización de contenido de enero y actualizaciones de juego y calidad de vida: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/monthly-content-update-jan2027",
+          "context_label": "Noticia GO: Actualización de contenido de enero y actualizaciones de juego y calidad de vida"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/monthly-content-update-jan2027"
+      ],
+      "published_at": "2026-12-14T21:23:35Z",
+      "first_seen_at": "2026-12-14T21:23:35Z",
+      "last_updated_at": "2026-12-14T21:23:35Z"
+    },
+    {
       "id": "pogo:2027-clasicos-community-january-treecko",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2546,7 +2614,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T19:23:29Z"
+      "last_updated_at": "2026-12-14T21:23:35Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3405,7 +3473,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T19:23:29Z"
+      "last_updated_at": "2026-12-14T21:23:35Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3712,6 +3780,136 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:classic-community-treecko",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Día de la Comunidad",
+      "title": "Treecko Día de la Comunidad Clásico",
+      "title_original": "Treecko Community Day Classic",
+      "summary": "¡Treecko, el Pokémon Wood Gecko, aparecerá durante Día de la Comunidad de Enero Classic! El evento se llevará a cabo el sábado 2 de enero de 2027, de 14:00 a 21:00 horas. a 5:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
+      "requires_battles": false,
+      "activities": [
+        "🌿 Capturar salvajes (3 h)",
+        "⚡ Evolucionar por Ataque Legacy"
+      ],
+      "milestones": [
+        "🔥 Mayor aparición salvaje",
+        "🔥 3x Catch XP",
+        "🔥 Incienso de 3 horas*",
+        "🌿 Pokémon destacados: Treecko",
+        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; 3x Catch XP; Incienso de 3 horas* | Pokémon destacados: Treecko | Variocolor disponibles: Treecko, Grovyle, Sceptile",
+      "highlights": [
+        "Bonificaciones: Mayor aparición salvaje; 3x Catch XP; Incienso de 3 horas*",
+        "Pokémon destacados: Treecko",
+        "Variocolor disponibles: Treecko, Grovyle, Sceptile"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_range_label": "02 ene 2027 -> 02 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Treecko → Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977) • Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553)",
+      "search_filter": "+Treecko&4*,3*",
+      "guide_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Treecko → Grovyle → Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Treecko (PC 100%)",
+            "• Salvaje máx Nv.30: 902",
+            "• Clima máx Nv.35:  977",
+            "• Misión / Huevo:   451 / 601",
+            "Final: Sceptile",
+            "• PC 100% Nv.40/50: 2757 / 3117"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Bullet Seed + Frenzy Plant"
+          ],
+          "explanation": "Familia Treecko → Grovyle → Sceptile: revisa 902 (Nv.30) y 977 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Bullet Seed + Frenzy Plant.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Treecko&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
+          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
+        },
+        {
+          "title": "Grovyle → Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Grovyle (PC 100%)",
+            "• Salvaje máx Nv.30: 1434",
+            "• Clima máx Nv.35:  1553",
+            "• Misión / Huevo:   717 / 956",
+            "Final: Sceptile",
+            "• PC 100% Nv.40/50: 2757 / 3117"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Bullet Seed + Frenzy Plant"
+          ],
+          "explanation": "Familia Grovyle → Sceptile: revisa 1434 (Nv.30) y 1553 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Bullet Seed + Frenzy Plant.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Grovyle&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
+          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
+        },
+        {
+          "title": "Plan Día de la Comunidad",
+          "subtitle": "Ventana Legacy, Mega Caramelos XL y limpieza rápida",
+          "primary_type": "grass",
+          "badge_label": "PLAN CD GO",
+          "left_heading": "REGLAS CLAVE DEL EVENTO",
+          "left_rows": [
+            "Ventana principal de capturas (3 horas locales)",
+            "Evoluciona hasta 5 h después para Ataque Legacy",
+            "Mayor probabilidad de Shiny y Módulos Cebo extendidos"
+          ],
+          "right_heading": "CHECKLIST EN CAJA Y CAPTURA",
+          "right_rows": [
+            "Activa Mega Evolución Nv.3 del tipo del protagonista",
+            "Conserva 4* (Hundo) + IV bajos en ataque para PvP",
+            "Limpia caja al instante con el filtro inferior"
+          ],
+          "explanation": "Ten espacio libre en caja, Ultra Balls listas y una Mega Nv.3 activa durante todo el horario para multiplicar Caramelos XL y no perder el ataque exclusivo al evolucionar.",
+          "search_label": "Filtro de limpieza rápida (no shiny / no 100%):",
+          "search_string": "0*,1*,2*&!shiny&!4*",
+          "info_label": "📘 Ver calendario oficial",
+          "info_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "published_at": "2026-12-14T21:23:35Z",
+      "first_seen_at": "2026-12-14T21:23:35Z",
+      "last_updated_at": "2026-12-14T21:23:35Z"
     },
     {
       "id": "pogo:2027-new-year",
@@ -4048,7 +4246,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T19:23:29Z"
+      "last_updated_at": "2026-12-14T21:23:35Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4581,7 +4779,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-14T19:23:29Z"
+      "last_updated_at": "2026-12-14T21:23:35Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5797,7 +5995,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T19:23:29Z"
+      "last_updated_at": "2026-12-14T21:23:35Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

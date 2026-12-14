@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-14T18:23:27Z",
-  "last_commit_heartbeat_utc": "2026-12-14T18:23:27Z",
+  "last_run_utc": "2026-12-14T21:23:35Z",
+  "last_commit_heartbeat_utc": "2026-12-14T21:23:35Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -166,7 +166,8 @@
     "pogolive:/es_MX/news/new-years-2027": "2026-12-07T18:23:28Z",
     "scrapedduck:max-battle-day-january-2027": "2026-12-09T01:54:47Z",
     "scrapedduck:raid-day-february-2027": "2026-12-09T10:23:20Z",
-    "pogolive:/es_MX/news/communitydayclassic-treecko-jan-2027": "2026-12-14T18:23:27Z"
+    "pogolive:/es_MX/news/communitydayclassic-treecko-jan-2027": "2026-12-14T18:23:27Z",
+    "pogolive:/es_MX/news/monthly-content-update-jan2027": "2026-12-14T21:23:35Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -330,7 +331,8 @@
     "pogo:latias-latios-heatran-cobalion-terrakion-virizion-regieleki-regidrago-raid-hour": "2026-12-09T00:24:07Z",
     "pogo:mega-gengar-mega-raids": "2026-12-09T00:24:07Z",
     "pogo:december-community-day-2026": "2026-12-12T00:23:33Z",
-    "pogo:clasicos-dia-comunidad-enero-2027-treecko": "2026-12-14T18:23:27Z"
+    "pogo:clasicos-dia-comunidad-enero-2027-treecko": "2026-12-14T18:23:27Z",
+    "pogo:actualizacion-contenido-enero-actualizaciones-juego-calidad-vida": "2026-12-14T21:23:35Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -451,7 +453,8 @@
     "pogo:geminids-minior-showers:2026-12-11": "2026-12-11T00:23:40Z",
     "pogo:2026-community-december:2026-12-12": "2026-12-12T00:23:33Z",
     "pogo:dynamax-eevee-max-monday:2026-12-14": "2026-12-14T00:23:24Z",
-    "pogo:2027-clasicos-community-january-treecko:nodate": "2026-12-14T18:23:27Z"
+    "pogo:2027-clasicos-community-january-treecko:nodate": "2026-12-14T18:23:27Z",
+    "pogo:actualizaciones-calidad-contenido-january-juego-update-vida:nodate": "2026-12-14T21:23:35Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
