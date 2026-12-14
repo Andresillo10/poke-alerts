@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14 00:23 COT",
+  "generated_at": "2026-12-14 13:23 COT",
   "stats": {
-    "total": 135,
-    "pogo": 120,
+    "total": 136,
+    "pogo": 121,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 28,
+    "active": 29,
     "upcoming": 44,
     "ended": 63
   },
@@ -529,7 +529,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T00:23:23Z",
+      "decks_checked_at": "2026-12-14T18:23:25Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -903,7 +903,7 @@
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T00:23:23Z",
+      "decks_checked_at": "2026-12-14T18:23:25Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1199,7 +1199,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T00:23:23Z",
+      "decks_checked_at": "2026-12-14T18:23:25Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1639,7 +1639,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T00:23:23Z",
+      "decks_checked_at": "2026-12-14T18:23:25Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1651,6 +1651,76 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-25T13:23:31Z"
+    },
+    {
+      "id": "pogo:2027-clasicos-community-january-treecko",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Clásicos del Día de la Comunidad de enero 2027: Treecko",
+      "title_original": "Clásicos del Día de la Comunidad de enero 2027: Treecko",
+      "summary": "¡Treecko, el Pokémon Geco del Bosque, será el destacado durante los Clásicos del Día de la Comunidad de enero!",
+      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-14",
+      "end_date": null,
+      "date_range_label": "14 dic 2026 -> 14 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Treecko → Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977)",
+      "search_filter": "+Treecko&4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/communitydayclassic-treecko-jan-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Treecko → Grovyle → Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Treecko (PC 100%)",
+            "• Salvaje máx Nv.30: 902",
+            "• Clima máx Nv.35:  977",
+            "• Misión / Huevo:   451 / 601",
+            "Final: Sceptile",
+            "• PC 100% Nv.40/50: 2757 / 3117"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Bullet Seed + Frenzy Plant"
+          ],
+          "explanation": "Familia Treecko → Grovyle → Sceptile: revisa 902 (Nv.30) y 977 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Bullet Seed + Frenzy Plant.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Treecko&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
+          "context_label": "Evento GO: Clásicos del Día de la Comunidad de enero 2027: Treecko"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/communitydayclassic-treecko-jan-2027"
+      ],
+      "published_at": "2026-12-14T18:23:27Z",
+      "first_seen_at": "2026-12-14T18:23:27Z",
+      "last_updated_at": "2026-12-14T18:23:27Z"
     },
     {
       "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
@@ -2475,7 +2545,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T05:23:25Z"
+      "last_updated_at": "2026-12-14T18:23:27Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3334,7 +3404,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T05:23:25Z"
+      "last_updated_at": "2026-12-14T18:23:27Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3977,7 +4047,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T05:23:25Z"
+      "last_updated_at": "2026-12-14T18:23:27Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4510,7 +4580,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-14T05:23:25Z"
+      "last_updated_at": "2026-12-14T18:23:27Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5726,7 +5796,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T05:23:25Z"
+      "last_updated_at": "2026-12-14T18:23:27Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
