@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-13T23:23:30Z",
-  "last_commit_heartbeat_utc": "2026-12-13T23:23:30Z",
+  "last_run_utc": "2026-12-14T00:23:24Z",
+  "last_commit_heartbeat_utc": "2026-12-14T00:23:24Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -107,7 +107,7 @@
     "scrapedduck:raidhour20261209": "2026-12-09T00:24:07Z",
     "scrapedduck:pokemonspotlighthour2026-12-10": "2026-12-10T00:23:32Z",
     "scrapedduck:unannounced-event-december-2026": "2026-11-24T22:24:13Z",
-    "scrapedduck:max-mondays-2026-12-14": "2026-11-24T22:24:13Z",
+    "scrapedduck:max-mondays-2026-12-14": "2026-12-14T00:23:24Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": "2026-12-08T00:23:51Z",
     "scrapedduck:mega-gengar-in-mega-raids-december-2026": "2026-12-09T00:24:07Z",
     "scrapedduck:unannounced-pokemon-in-5-star-raid-battles-december-2026": "2026-11-24T22:24:13Z",
@@ -266,7 +266,7 @@
     "pogo:unannounced-raid-hour": "2026-11-24T21:25:16Z",
     "pogo:starly-spotlight-hour": "2026-12-10T00:23:32Z",
     "pogo:unannounced": "2026-11-24T22:24:13Z",
-    "pogo:dynamax-eevee-during-max-monday": "2026-11-24T22:24:13Z",
+    "pogo:dynamax-eevee-during-max-monday": "2026-12-14T00:23:24Z",
     "pogo:great-league-mega-edition-and-mountain-cup-great": "2026-11-24T22:24:13Z",
     "pogo:mega-gengar-in-mega-raids": "2026-11-24T22:24:13Z",
     "pogo:unannounced-pokemon-in-5-star-raid-battles": "2026-11-24T22:24:13Z",
@@ -410,7 +410,9 @@
     "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-12-11T00:23:40Z",
     "pogo:minior-showers-geminids": "2026-12-11T00:23:40Z",
     "scrapedduck:december-communityday2026": "2026-12-12T00:23:33Z",
-    "pogo:december-community-day-2026": "2026-12-12T00:23:33Z"
+    "pogo:december-community-day-2026": "2026-12-12T00:23:33Z",
+    "scrapedduck:max-mondays-2026-12-14": "2026-12-14T00:23:24Z",
+    "pogo:dynamax-eevee-during-max-monday": "2026-12-14T00:23:24Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -445,7 +447,8 @@
     "pogo:spotlight-starly:2026-12-10": "2026-12-10T00:23:32Z",
     "pogo:2026-geminids-minior-showers:2026-12-11": "2026-12-11T00:23:40Z",
     "pogo:geminids-minior-showers:2026-12-11": "2026-12-11T00:23:40Z",
-    "pogo:2026-community-december:2026-12-12": "2026-12-12T00:23:33Z"
+    "pogo:2026-community-december:2026-12-12": "2026-12-12T00:23:33Z",
+    "pogo:dynamax-eevee-max-monday:2026-12-14": "2026-12-14T00:23:24Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
