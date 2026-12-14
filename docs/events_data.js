@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-14 13:23 COT",
+  "generated_at": "2026-12-14 14:23 COT",
   "stats": {
     "total": 136,
     "pogo": 121,
@@ -1670,7 +1670,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -1721,7 +1721,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-14T18:23:27Z"
+      "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
       "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
@@ -2546,7 +2546,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T18:23:27Z"
+      "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -3405,7 +3405,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T18:23:27Z"
+      "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4048,7 +4048,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T18:23:27Z"
+      "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4581,7 +4581,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-14T18:23:27Z"
+      "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5797,7 +5797,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T18:23:27Z"
+      "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
