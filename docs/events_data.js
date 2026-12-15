@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-15 10:24 COT",
+  "generated_at": "2026-12-15 11:23 COT",
   "stats": {
     "total": 155,
     "pogo": 140,
@@ -2368,7 +2368,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3122,7 +3122,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3974,7 +3974,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4322,14 +4322,16 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🌿 Pokémon destacados: Mega Latios",
-        "✨ Variocolor disponibles: Latios, Mega Latios"
+        "✨ Variocolor disponibles: Latios, Mega Latios",
+        "⚔️ Jefes: Mega Latios"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Pokémon destacados: Mega Latios | Variocolor disponibles: Latios, Mega Latios",
       "highlights": [
         "Pokémon destacados: Mega Latios",
-        "Variocolor disponibles: Latios, Mega Latios"
+        "Variocolor disponibles: Latios, Mega Latios",
+        "Jefes: Mega Latios"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -4413,7 +4415,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4855,14 +4857,16 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🌿 Pokémon destacados: Mega Latias",
-        "✨ Variocolor disponibles: Latias, Mega Latias"
+        "✨ Variocolor disponibles: Latias, Mega Latias",
+        "⚔️ Jefes: Mega Latias"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Pokémon destacados: Mega Latias | Variocolor disponibles: Latias, Mega Latias",
       "highlights": [
         "Pokémon destacados: Mega Latias",
-        "Variocolor disponibles: Latias, Mega Latias"
+        "Variocolor disponibles: Latias, Mega Latias",
+        "Jefes: Mega Latias"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -4946,7 +4950,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5385,14 +5389,16 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🌿 Pokémon destacados: Mega Mawile",
-        "✨ Variocolor disponibles: Mawile, Mega Mawile"
+        "✨ Variocolor disponibles: Mawile, Mega Mawile",
+        "⚔️ Jefes: Mega Mawile"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Pokémon destacados: Mega Mawile | Variocolor disponibles: Mawile, Mega Mawile",
       "highlights": [
         "Pokémon destacados: Mega Mawile",
-        "Variocolor disponibles: Mawile, Mega Mawile"
+        "Variocolor disponibles: Mawile, Mega Mawile",
+        "Jefes: Mega Mawile"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -5473,7 +5479,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:entei-raid-raikou-suicune",
@@ -5493,14 +5499,16 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🌿 Pokémon destacados: Raikou, Entei, Suicune",
-        "✨ Variocolor disponibles: Raikou, Entei, Suicune"
+        "✨ Variocolor disponibles: Raikou, Entei, Suicune",
+        "⚔️ Jefes: Raikou, Entei, Suicune"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Pokémon destacados: Raikou, Entei, Suicune | Variocolor disponibles: Raikou, Entei, Suicune",
       "highlights": [
         "Pokémon destacados: Raikou, Entei, Suicune",
-        "Variocolor disponibles: Raikou, Entei, Suicune"
+        "Variocolor disponibles: Raikou, Entei, Suicune",
+        "Jefes: Raikou, Entei, Suicune"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -5619,7 +5627,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5793,7 +5801,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5881,14 +5889,16 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🌿 Pokémon destacados: Mega Steelix",
-        "✨ Variocolor disponibles: Steelix, Mega Steelix"
+        "✨ Variocolor disponibles: Steelix, Mega Steelix",
+        "⚔️ Jefes: Mega Steelix"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Pokémon destacados: Mega Steelix | Variocolor disponibles: Steelix, Mega Steelix",
       "highlights": [
         "Pokémon destacados: Mega Steelix",
-        "Variocolor disponibles: Steelix, Mega Steelix"
+        "Variocolor disponibles: Steelix, Mega Steelix",
+        "Jefes: Mega Steelix"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -5971,7 +5981,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:raid-reshiram",
@@ -5991,14 +6001,16 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🌿 Pokémon destacados: Reshiram",
-        "✨ Variocolor disponibles: Reshiram"
+        "✨ Variocolor disponibles: Reshiram",
+        "⚔️ Jefes: Reshiram"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Pokémon destacados: Reshiram | Variocolor disponibles: Reshiram",
       "highlights": [
         "Pokémon destacados: Reshiram",
-        "Variocolor disponibles: Reshiram"
+        "Variocolor disponibles: Reshiram",
+        "Jefes: Reshiram"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -6081,7 +6093,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7336,7 +7348,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-15T16:23:30Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
