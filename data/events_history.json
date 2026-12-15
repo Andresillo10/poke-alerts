@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15 11:23 COT",
+  "generated_at": "2026-12-15 13:23 COT",
   "stats": {
-    "total": 155,
-    "pogo": 140,
+    "total": 156,
+    "pogo": 141,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 28,
+    "active": 29,
     "upcoming": 60,
     "ended": 67
   },
@@ -1683,6 +1683,80 @@
       "last_updated_at": "2026-12-14T19:23:29Z"
     },
     {
+      "id": "pogo:2027-charcadet-community-january",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Día de la Comunidad de Enero 2027: Charcadet",
+      "title_original": "Día de la Comunidad de Enero 2027: Charcadet",
+      "summary": "¡Charcadet, el Pokémon Piroescudero, será el destacado durante el Día de la Comunidad de Enero!",
+      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": null,
+      "date_range_label": "15 dic 2026 -> 15 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Charcadet → Armarouge → Ceruledge (Tipos: Fuego/Fantasma • Salvaje Hundo Nv.30/35: 627 / 680)",
+      "search_filter": "+Charcadet&4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/communityday-january-2027-charcadet",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Charcadet → Armarouge → Ceruledge",
+          "subtitle": "Tipos: Fuego/Fantasma • Salvaje Hundo Nv.30/35: 627 / 680",
+          "primary_type": "fire",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Charcadet (PC 100%)",
+            "• Salvaje máx Nv.30: 627",
+            "• Clima máx Nv.35:  680",
+            "• Misión / Huevo:   313 / 418",
+            "Final: Ceruledge",
+            "• PC 100% Nv.40/50: 3172 / 3586"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Armarouge #147 Master (67.6)",
+            "  -> Incinerate / Psyshock / Heat Wave",
+            "Ceruledge #171 Master (64.9)",
+            "  -> Incinerate / Shadow Ball / Heat Wave",
+            "PvE Raids (Fuego): Incinerate + Shadow Ball"
+          ],
+          "explanation": "Familia Charcadet → Armarouge → Ceruledge: revisa 627 (Nv.30) y 680 (clima) para 100% IV; en competitivo Armarouge rinde #147 en Master.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Charcadet&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/ceruledge/",
+          "context_label": "Evento GO: Día de la Comunidad de Enero 2027: Charcadet"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/communityday-january-2027-charcadet"
+      ],
+      "published_at": "2026-12-15T18:23:31Z",
+      "first_seen_at": "2026-12-15T18:23:31Z",
+      "last_updated_at": "2026-12-15T18:23:31Z"
+    },
+    {
       "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -2367,7 +2441,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3121,7 +3195,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3973,7 +4047,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4414,7 +4488,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4949,7 +5023,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5626,7 +5700,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5800,7 +5874,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6092,7 +6166,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7347,7 +7421,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-15T18:23:31Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
