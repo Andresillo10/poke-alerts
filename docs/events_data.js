@@ -1,15 +1,15 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-14 19:23 COT",
+  "generated_at": "2026-12-15 00:23 COT",
   "stats": {
     "total": 138,
     "pogo": 123,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 30,
-    "upcoming": 45,
-    "ended": 63
+    "active": 28,
+    "upcoming": 43,
+    "ended": 67
   },
   "events": [
     {
@@ -191,292 +191,6 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "pogo:dynamax-eevee-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Eevee durante Lunes Max",
-      "title_original": "Dynamax Eevee during Max Monday",
-      "summary": "Dynamax Eevee podrá aparecer en Combates Max desde el 14 de diciembre de 2026 hasta el 20 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_range_label": "14 dic 2026 -> 14 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Eevee (PC 100%: 612 (Nv.20) • 765 (Nv.25))",
-      "search_filter": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Eevee",
-          "subtitle": "PC 100%: 612 (Nv.20) • 765 (Nv.25)",
-          "primary_type": "normal",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Normal",
-            "PC 100% Nv.20: 612",
-            "PC 100% Clima Nv.25: 765",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Lucha (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Mega Gallade (Low Kick + Sacred Sword)",
-            "2. Keldeo (Resolute) (Low Kick + Secret Sword)",
-            "3. Terrakion (Double Kick + Sacred Sword)",
-            "4. Blaziken Oscuro (Counter + Aura Sphere)",
-            "5. Kartana (Razor Leaf + Sacred Sword)",
-            "6. Latios Oscuro (Dragon Breath + Aura Sphere)"
-          ],
-          "explanation": "Vulnerable a Lucha. Lidera tu equipo con Mega Gallade y verifica el 100% IV al capturar: 612 (normal) o 765 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Eevee durante Lunes Max"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-      ],
-      "published_at": "2026-12-14T00:23:24Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T05:23:25Z"
-    },
-    {
-      "id": "pogo:celebration-champions",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Evento de celebración de campeones Pokémon",
-      "title_original": "Pokemon Champions Celebration Event",
-      "summary": "Este evento es un evento especial que conmemora a los Campeones Pokémon y presenta apariciones de Pokémon en el juego.",
-      "action_guide": "De qué trata: Este evento es un evento especial que conmemora a los Campeones Pokémon y presenta apariciones de Pokémon en el juego. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Velocidad de reposición de energía del GO Transporter (*7 (GO Pass))",
-        "🔥 Caramelos por captura (*2 (Pase GO))",
-        "🔥 Experiencia de incursión (+3000 (Pase GO))",
-        "🔥 Pases de incursión en gimnasios (*2 (GO Pass Deluxe))",
-        "🌿 Pokémon salvajes: Charmander, Absol, Starly, Gible, Grookey, Kecleon, Bagon, Litten"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Velocidad de reposición de energía del GO Transporter (*7 (GO Pass)); Caramelos por captura (*2 (Pase GO)); Experiencia de incursión (+3000 (Pase GO)); Pases de incursión en gimnasios (*2 (GO Pass Deluxe))",
-      "highlights": [
-        "Bonificaciones: Velocidad de reposición de energía del GO Transporter (*7 (GO Pass)); Caramelos por captura (*2 (Pase GO)); Experiencia de incursión (+3000 (Pase GO)); Pases de incursión en gimnasios (*2 (GO Pass Deluxe))",
-        "Pokémon salvajes: Charmander, Absol, Starly, Gible, Grookey, Kecleon, Bagon, Litten"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "date_range_label": "08 dic 2026 -> 14 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Charmander → Charmeleon → Charizard (Tipos: Fuego/Volador • Salvaje Hundo Nv.30/35: 840 / 910) • Absol (Tipos: Siniestro • Salvaje Hundo Nv.30/35: 2166 / 2346)",
-      "search_filter": "+Charmander&4*,3*",
-      "guide_url": "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Charmander → Charmeleon → Charizard",
-          "subtitle": "Tipos: Fuego/Volador • Salvaje Hundo Nv.30/35: 840 / 910",
-          "primary_type": "fire",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Charmander (PC 100%)",
-            "• Salvaje máx Nv.30: 840",
-            "• Clima máx Nv.35:  910",
-            "• Misión / Huevo:   420 / 560",
-            "Final: Charizard",
-            "• PC 100% Nv.40/50: 2889 / 3266"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Charizard #127 Ultra 2500 (85.3) • IV 4/13/14",
-            "  -> Dragon Breath / Blast Burn / Air Cutter",
-            "PvE Raids (Fuego): Fire Spin + Blast Burn"
-          ],
-          "explanation": "Familia Charmander → Charmeleon → Charizard: revisa 840 (Nv.30) y 910 (clima) para 100% IV; en competitivo Charizard rinde #127 en Ultra 2500.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Charmander&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/charizard/",
-          "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
-        },
-        {
-          "title": "Absol",
-          "subtitle": "Tipos: Siniestro • Salvaje Hundo Nv.30/35: 2166 / 2346",
-          "primary_type": "dark",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Absol (PC 100%)",
-            "• Salvaje máx Nv.30: 2166",
-            "• Clima máx Nv.35:  2346",
-            "• Misión / Huevo:   1083 / 1443"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Siniestro): Snarl + Payback"
-          ],
-          "explanation": "Familia Absol: revisa 2166 (Nv.30) y 2346 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Snarl + Payback.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Absol&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/absol/",
-          "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
-        },
-        {
-          "title": "Starly → Staravia → Staraptor",
-          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Starly (PC 100%)",
-            "• Salvaje máx Nv.30: 616",
-            "• Clima máx Nv.35:  667",
-            "• Misión / Huevo:   308 / 410",
-            "Final: Staraptor",
-            "• PC 100% Nv.40/50: 2825 / 3194"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Normal): Gust + Brave Bird"
-          ],
-          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Starly&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
-          "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml"
-      ],
-      "published_at": "2026-12-08T00:23:51Z",
-      "first_seen_at": "2026-11-25T21:23:27Z",
-      "last_updated_at": "2026-12-08T05:23:27Z"
-    },
-    {
-      "id": "pogo:2026-celebration-champions",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Evento de celebración de los Campeones Pokémon 2026",
-      "title_original": "Pokémon Champions Celebration Event 2026",
-      "summary": "¡Celebra a los Campeones Pokémon en Pokémon GO con el Evento de Celebración de los Campeones Pokémon! Busca encuentros salvajes temáticos del evento, incursiones con Pokémon con un fondo especial, un Pase GO del evento y regalos por enviar Pokémon desde Pokémon HOME para visitar a los Campeones Pokémon.",
-      "action_guide": "De qué trata: ¡Celebra a los Campeones Pokémon en Pokémon GO con el Evento de Celebración de los Campeones Pokémon! Busca encuentros salvajes temáticos del evento, incursiones con Pokémon con un fondo especial, un Pase GO del evento y... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Mayor probabilidad de encontrarse con Kecleon en las Poképaradas",
-        "🔥 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME",
-        "🔥 el doble de Caramelos por capturar Pokémon*",
-        "🔥 3000 PX adicionales por completar Incursiones.",
-        "🔥 Mayor probabilidad de encontrar a Kecleon en PokéStops",
-        "🔥 7× GO Transporter Energía ganada por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME",
-        "🔥 2× Caramelos por atrapar Pokémon*",
-        "🔥 3000 XP adicionales al completar incursiones"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
-      "highlights": [
-        "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
-        "Bonificaciones: Mayor probabilidad de encontrar a Kecleon en PokéStops; 7× GO Transporter Energía ganada por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; 2× Caramelos por atrapar Pokémon*; 3000 XP adicionales al completar incursiones"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "date_range_label": "08 dic 2026 -> 14 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Increased chance to encounter Kecleon at PokéStops;",
-            "7× GO Transporter Energy gained per hour to send a Pokémon"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones",
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "Evento de celebración de Campeones Pokémon 2026: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-          "context_label": "Evento GO: Evento de celebración de Campeones Pokémon 2026"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-      ],
-      "published_at": "2026-12-08T00:23:51Z",
-      "first_seen_at": "2026-11-25T23:23:33Z",
-      "last_updated_at": "2026-12-08T05:23:27Z"
     },
     {
       "id": "tcgp:anniversary-campaign-celebration-second",
@@ -1142,6 +856,184 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-22T09:23:39Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:15-2026-choose-daydream-december-destinations-path",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026)",
+      "title_original": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+      "summary": "Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos: Explorar, Atrapar o Batalla. Su elección dará forma a las tareas Investigación Temporal y Bonificaciones a lo largo de la semana.",
+      "action_guide": "De qué trata: Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos:... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Explorar (escotilla) — 1/2 distancia para eclosionar Huevos",
+        "🔥 Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores",
+        "🔥 Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts",
+      "highlights": [
+        "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-21",
+      "date_range_label": "15 dic 2026 -> 21 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Explore (Hatch) — 1/2 Egg Hatch Distance; Catch",
+            "(Candy) — Additional Candy for catching Pokémon with Nice"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026): prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+          "context_label": "Evento GO: Elige tu camino: destinos de ensueño (15 de diciembre de 2026)"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+      ],
+      "published_at": "2026-12-15T00:23:39Z",
+      "first_seen_at": "2026-11-25T04:23:37Z",
+      "last_updated_at": "2026-12-15T05:23:24Z"
+    },
+    {
+      "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Liga Combates GO",
+      "title": "Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño",
+      "title_original": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "summary": "Liga Ultra: Edición Mega y Holiday Cup: Liga Súper Edition se ejecutarán a partir del 15 de diciembre de 2026 a la 1:00 p.m. al 22 de diciembre de 2026, a las 13:00 horas. PT. Liga Ultra: El Pokémon Edición Mega debe tener 2500 CP o menos para participar. Se permiten Pokémon megaevolucionados. Copa navideña: los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": true,
+      "activities": [
+        "🏆 Combates PvP (Liga GO)"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-22",
+      "date_range_label": "15 dic 2026 -> 22 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
+      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
+      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Score 94.1 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (94.1) [4/10/14]",
+            "#2 Mimikyu (Busted) (93.5) [4/14/15]",
+            "#3 Cramorant (92.6) [5/15/13]",
+            "#4 Quagsire Oscuro (92.5) [4/15/10]",
+            "#5 Quagsire (92.4) [4/15/10]",
+            "#6 Ninetales Oscuro (92.3) [4/15/14]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
+            "#2 Shadow Claw • Shadow Sneak • Play Rough",
+            "#3 Peck • Surf • Fly",
+            "#4 Mud Shot • Aqua Tail • Stone Edge",
+            "#5 Mud Shot • Aqua Tail • Stone Edge",
+            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
+        },
+        {
+          "title": "Liga Ultra: Mega Edition",
+          "subtitle": "#1 Actual: Tinkaton • Score 95.6 (PvPoke)",
+          "primary_type": "fairy",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Tinkaton (95.6) [12/15/15]",
+            "#2 Clefable (93.7) [4/12/15]",
+            "#3 Corviknight (93.6) [4/14/13]",
+            "#4 Muk (Alolan) (93.1) [4/15/15]",
+            "#5 Zygarde (Complete Forme) (93.1) [13/10/15]",
+            "#6 Florges (93.0) [4/13/15]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Fairy Wind • Gigaton Hammer • Bulldoze",
+            "#2 Fairy Wind • Mystical Fire • Moonblast",
+            "#3 Sand Attack • Air Cutter • Iron Head",
+            "#4 Poison Jab • Brutal Swing • Ice Punch",
+            "#5 Dragon Tail • Crunch • Bulldoze",
+            "Frenos al #1: Corviknight, Feraligatr, Zygarde (Complete Forme)"
+          ],
+          "explanation": "Liga Ultra: Mega Edition liderada por Tinkaton (Fairy Wind + Gigaton Hammer + Bulldoze); vigila counters como Corviknight, Feraligatr, Zygarde (Complete Forme).",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Tinkaton,Clefable,Corviknight,Muk,Zygarde,Florges",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/mega/2500/overall/",
+          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/"
+      ],
+      "published_at": "2026-12-15T00:23:39Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "tcgp:card-holidays-promo-themed-winter",
@@ -2109,76 +2001,6 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
-      "id": "pogo:clones-contraatacan-especial-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!",
-      "title_original": "¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!",
-      "summary": "Los siguientes Pokémon aparecerán en las incursiones el sábado 19 de diciembre de 2026 entre las 6 a. m. y las 9 p. m. (hora local), excepto de 2 p. m. a 5 p. m. (hora local).",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-30",
-      "end_date": null,
-      "date_range_label": "30 nov 2026 -> 30 nov 2026",
-      "status": "activo",
-      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "megaevolucion1-3,4*,3*",
-      "guide_url": "https://pokemongolive.com/es_MX/news/clone-special-raid-day-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Deoxys (Normal): PC 100% 1806 / 2257",
-            "Deoxys (Defense): PC 100% 1299 / 1624",
-            "Deoxys (Attack): PC 100% 1474 / 1842",
-            "Deoxys (Speed): PC 100% 1645 / 2056"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "megaevolucion1-3,4*,3*",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://pokemongolive.com/es_MX/news/clone-special-raid-day-2026",
-          "context_label": "Evento GO: ¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/clone-special-raid-day-2026"
-      ],
-      "published_at": "2026-11-30T18:23:47Z",
-      "first_seen_at": "2026-11-30T18:23:47Z",
-      "last_updated_at": "2026-11-30T18:23:47Z"
-    },
-    {
       "id": "pogo:bergmite-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2437,79 +2259,6 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
-      "id": "pogo:15-2026-choose-daydream-december-destinations-path",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026)",
-      "title_original": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-      "summary": "Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos: Explorar, Atrapar o Batalla. Su elección dará forma a las tareas Investigación Temporal y Bonificaciones a lo largo de la semana.",
-      "action_guide": "De qué trata: Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos:... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Explorar (escotilla) — 1/2 distancia para eclosionar Huevos",
-        "🔥 Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores",
-        "🔥 Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts",
-      "highlights": [
-        "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-21",
-      "date_range_label": "15 dic 2026 -> 21 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Explore (Hatch) — 1/2 Egg Hatch Distance; Catch",
-            "(Candy) — Additional Candy for catching Pokémon with Nice"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026): prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-          "context_label": "Evento GO: Elige tu camino: destinos de ensueño (15 de diciembre de 2026)"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
-      ],
-      "published_at": "2026-12-15T00:23:39Z",
-      "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
-    },
-    {
       "id": "pogo:ho-oh-raid",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2619,112 +2368,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
-    },
-    {
-      "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Liga Combates GO",
-      "title": "Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño",
-      "title_original": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "summary": "Liga Ultra: Edición Mega y Holiday Cup: Liga Súper Edition se ejecutarán a partir del 15 de diciembre de 2026 a la 1:00 p.m. al 22 de diciembre de 2026, a las 13:00 horas. PT. Liga Ultra: El Pokémon Edición Mega debe tener 2500 CP o menos para participar. Se permiten Pokémon megaevolucionados. Copa navideña: los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": true,
-      "activities": [
-        "🏆 Combates PvP (Liga GO)"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-22",
-      "date_range_label": "15 dic 2026 -> 22 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
-      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
-      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Score 94.1 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (94.1) [4/10/14]",
-            "#2 Mimikyu (Busted) (93.5) [4/14/15]",
-            "#3 Cramorant (92.6) [5/15/13]",
-            "#4 Quagsire Oscuro (92.5) [4/15/10]",
-            "#5 Quagsire (92.4) [4/15/10]",
-            "#6 Ninetales Oscuro (92.3) [4/15/14]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Shadow Claw • Shadow Sneak • Play Rough",
-            "#3 Peck • Surf • Fly",
-            "#4 Mud Shot • Aqua Tail • Stone Edge",
-            "#5 Mud Shot • Aqua Tail • Stone Edge",
-            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
-        },
-        {
-          "title": "Liga Ultra: Mega Edition",
-          "subtitle": "#1 Actual: Tinkaton • Score 95.6 (PvPoke)",
-          "primary_type": "fairy",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Tinkaton (95.6) [12/15/15]",
-            "#2 Clefable (93.7) [4/12/15]",
-            "#3 Corviknight (93.6) [4/14/13]",
-            "#4 Muk (Alolan) (93.1) [4/15/15]",
-            "#5 Zygarde (Complete Forme) (93.1) [13/10/15]",
-            "#6 Florges (93.0) [4/13/15]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Fairy Wind • Gigaton Hammer • Bulldoze",
-            "#2 Fairy Wind • Mystical Fire • Moonblast",
-            "#3 Sand Attack • Air Cutter • Iron Head",
-            "#4 Poison Jab • Brutal Swing • Ice Punch",
-            "#5 Dragon Tail • Crunch • Bulldoze",
-            "Frenos al #1: Corviknight, Feraligatr, Zygarde (Complete Forme)"
-          ],
-          "explanation": "Liga Ultra: Mega Edition liderada por Tinkaton (Fairy Wind + Gigaton Hammer + Bulldoze); vigila counters como Corviknight, Feraligatr, Zygarde (Complete Forme).",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Tinkaton,Clefable,Corviknight,Muk,Zygarde,Florges",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/mega/2500/overall/",
-          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/"
-      ],
-      "published_at": "2026-12-15T00:23:39Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3478,7 +3122,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4251,7 +3895,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4784,7 +4428,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6000,7 +5644,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T00:23:39Z"
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -9641,6 +9285,292 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
+      "id": "pogo:dynamax-eevee-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Eevee durante Lunes Max",
+      "title_original": "Dynamax Eevee during Max Monday",
+      "summary": "Dynamax Eevee podrá aparecer en Combates Max desde el 14 de diciembre de 2026 hasta el 20 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Daydream Destinations. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_range_label": "14 dic 2026 -> 14 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Eevee (PC 100%: 612 (Nv.20) • 765 (Nv.25))",
+      "search_filter": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-14/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Eevee",
+          "subtitle": "PC 100%: 612 (Nv.20) • 765 (Nv.25)",
+          "primary_type": "normal",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Normal",
+            "PC 100% Nv.20: 612",
+            "PC 100% Clima Nv.25: 765",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Lucha (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Mega Gallade (Low Kick + Sacred Sword)",
+            "2. Keldeo (Resolute) (Low Kick + Secret Sword)",
+            "3. Terrakion (Double Kick + Sacred Sword)",
+            "4. Blaziken Oscuro (Counter + Aura Sphere)",
+            "5. Kartana (Razor Leaf + Sacred Sword)",
+            "6. Latios Oscuro (Dragon Breath + Aura Sphere)"
+          ],
+          "explanation": "Vulnerable a Lucha. Lidera tu equipo con Mega Gallade y verifica el 100% IV al capturar: 612 (normal) o 765 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Gallade,Keldeo,Terrakion,Blaziken,Kartana,Latios",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Eevee durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-12-14/"
+      ],
+      "published_at": "2026-12-14T00:23:24Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-14T05:23:25Z"
+    },
+    {
+      "id": "pogo:celebration-champions",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Evento de celebración de campeones Pokémon",
+      "title_original": "Pokemon Champions Celebration Event",
+      "summary": "Este evento es un evento especial que conmemora a los Campeones Pokémon y presenta apariciones de Pokémon en el juego.",
+      "action_guide": "De qué trata: Este evento es un evento especial que conmemora a los Campeones Pokémon y presenta apariciones de Pokémon en el juego. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Velocidad de reposición de energía del GO Transporter (*7 (GO Pass))",
+        "🔥 Caramelos por captura (*2 (Pase GO))",
+        "🔥 Experiencia de incursión (+3000 (Pase GO))",
+        "🔥 Pases de incursión en gimnasios (*2 (GO Pass Deluxe))",
+        "🌿 Pokémon salvajes: Charmander, Absol, Starly, Gible, Grookey, Kecleon, Bagon, Litten"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Velocidad de reposición de energía del GO Transporter (*7 (GO Pass)); Caramelos por captura (*2 (Pase GO)); Experiencia de incursión (+3000 (Pase GO)); Pases de incursión en gimnasios (*2 (GO Pass Deluxe))",
+      "highlights": [
+        "Bonificaciones: Velocidad de reposición de energía del GO Transporter (*7 (GO Pass)); Caramelos por captura (*2 (Pase GO)); Experiencia de incursión (+3000 (Pase GO)); Pases de incursión en gimnasios (*2 (GO Pass Deluxe))",
+        "Pokémon salvajes: Charmander, Absol, Starly, Gible, Grookey, Kecleon, Bagon, Litten"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "date_range_label": "08 dic 2026 -> 14 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Charmander → Charmeleon → Charizard (Tipos: Fuego/Volador • Salvaje Hundo Nv.30/35: 840 / 910) • Absol (Tipos: Siniestro • Salvaje Hundo Nv.30/35: 2166 / 2346)",
+      "search_filter": "+Charmander&4*,3*",
+      "guide_url": "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Charmander → Charmeleon → Charizard",
+          "subtitle": "Tipos: Fuego/Volador • Salvaje Hundo Nv.30/35: 840 / 910",
+          "primary_type": "fire",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Charmander (PC 100%)",
+            "• Salvaje máx Nv.30: 840",
+            "• Clima máx Nv.35:  910",
+            "• Misión / Huevo:   420 / 560",
+            "Final: Charizard",
+            "• PC 100% Nv.40/50: 2889 / 3266"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Charizard #127 Ultra 2500 (85.3) • IV 4/13/14",
+            "  -> Dragon Breath / Blast Burn / Air Cutter",
+            "PvE Raids (Fuego): Fire Spin + Blast Burn"
+          ],
+          "explanation": "Familia Charmander → Charmeleon → Charizard: revisa 840 (Nv.30) y 910 (clima) para 100% IV; en competitivo Charizard rinde #127 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Charmander&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/charizard/",
+          "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
+        },
+        {
+          "title": "Absol",
+          "subtitle": "Tipos: Siniestro • Salvaje Hundo Nv.30/35: 2166 / 2346",
+          "primary_type": "dark",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Absol (PC 100%)",
+            "• Salvaje máx Nv.30: 2166",
+            "• Clima máx Nv.35:  2346",
+            "• Misión / Huevo:   1083 / 1443"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Siniestro): Snarl + Payback"
+          ],
+          "explanation": "Familia Absol: revisa 2166 (Nv.30) y 2346 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Snarl + Payback.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Absol&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/absol/",
+          "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
+        },
+        {
+          "title": "Starly → Staravia → Staraptor",
+          "subtitle": "Tipos: Normal/Volador • Salvaje Hundo Nv.30/35: 616 / 667",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Starly (PC 100%)",
+            "• Salvaje máx Nv.30: 616",
+            "• Clima máx Nv.35:  667",
+            "• Misión / Huevo:   308 / 410",
+            "Final: Staraptor",
+            "• PC 100% Nv.40/50: 2825 / 3194"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Normal): Gust + Brave Bird"
+          ],
+          "explanation": "Familia Starly → Staravia → Staraptor: revisa 616 (Nv.30) y 667 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Gust + Brave Bird.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Starly&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/staraptor/",
+          "context_label": "Evento GO: Evento de celebración de campeones Pokémon"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml"
+      ],
+      "published_at": "2026-12-08T00:23:51Z",
+      "first_seen_at": "2026-11-25T21:23:27Z",
+      "last_updated_at": "2026-12-08T05:23:27Z"
+    },
+    {
+      "id": "pogo:2026-celebration-champions",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Evento de celebración de los Campeones Pokémon 2026",
+      "title_original": "Pokémon Champions Celebration Event 2026",
+      "summary": "¡Celebra a los Campeones Pokémon en Pokémon GO con el Evento de Celebración de los Campeones Pokémon! Busca encuentros salvajes temáticos del evento, incursiones con Pokémon con un fondo especial, un Pase GO del evento y regalos por enviar Pokémon desde Pokémon HOME para visitar a los Campeones Pokémon.",
+      "action_guide": "De qué trata: ¡Celebra a los Campeones Pokémon en Pokémon GO con el Evento de Celebración de los Campeones Pokémon! Busca encuentros salvajes temáticos del evento, incursiones con Pokémon con un fondo especial, un Pase GO del evento y... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Mayor probabilidad de encontrarse con Kecleon en las Poképaradas",
+        "🔥 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME",
+        "🔥 el doble de Caramelos por capturar Pokémon*",
+        "🔥 3000 PX adicionales por completar Incursiones.",
+        "🔥 Mayor probabilidad de encontrar a Kecleon en PokéStops",
+        "🔥 7× GO Transporter Energía ganada por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME",
+        "🔥 2× Caramelos por atrapar Pokémon*",
+        "🔥 3000 XP adicionales al completar incursiones"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
+      "highlights": [
+        "Bonificaciones: Mayor probabilidad de encontrarse con Kecleon en las Poképaradas; 7 veces más de Energía del Transportador GO obtenida por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; el doble de Caramelos por capturar Pokémon*; 3000 PX adicionales por completar Incursiones.",
+        "Bonificaciones: Mayor probabilidad de encontrar a Kecleon en PokéStops; 7× GO Transporter Energía ganada por hora para enviar un Pokémon de Pokémon GO a Pokémon HOME; 2× Caramelos por atrapar Pokémon*; 3000 XP adicionales al completar incursiones"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "date_range_label": "08 dic 2026 -> 14 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Increased chance to encounter Kecleon at PokéStops;",
+            "7× GO Transporter Energy gained per hour to send a Pokémon"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones",
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "Evento de celebración de Campeones Pokémon 2026: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+          "context_label": "Evento GO: Evento de celebración de Campeones Pokémon 2026"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      ],
+      "published_at": "2026-12-08T00:23:51Z",
+      "first_seen_at": "2026-11-25T23:23:33Z",
+      "last_updated_at": "2026-12-08T05:23:27Z"
+    },
+    {
       "id": "pogo:2026-dancing-moonlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -11816,6 +11746,76 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:clones-contraatacan-especial-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!",
+      "title_original": "¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!",
+      "summary": "Los siguientes Pokémon aparecerán en las incursiones el sábado 19 de diciembre de 2026 entre las 6 a. m. y las 9 p. m. (hora local), excepto de 2 p. m. a 5 p. m. (hora local).",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-30",
+      "end_date": null,
+      "date_range_label": "30 nov 2026 -> 30 nov 2026",
+      "status": "finalizado",
+      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "megaevolucion1-3,4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/clone-special-raid-day-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Deoxys (Normal): PC 100% 1806 / 2257",
+            "Deoxys (Defense): PC 100% 1299 / 1624",
+            "Deoxys (Attack): PC 100% 1474 / 1842",
+            "Deoxys (Speed): PC 100% 1645 / 2056"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "megaevolucion1-3,4*,3*",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://pokemongolive.com/es_MX/news/clone-special-raid-day-2026",
+          "context_label": "Evento GO: ¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/clone-special-raid-day-2026"
+      ],
+      "published_at": "2026-11-30T18:23:47Z",
+      "first_seen_at": "2026-11-30T18:23:47Z",
+      "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
       "id": "pogo:celebracion-champions-preparense",
