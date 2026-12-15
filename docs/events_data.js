@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-14 16:23 COT",
+  "generated_at": "2026-12-14 19:23 COT",
   "stats": {
     "total": 138,
     "pogo": 123,
@@ -530,7 +530,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T18:23:25Z",
+      "decks_checked_at": "2026-12-15T00:23:38Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -904,7 +904,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T18:23:25Z",
+      "decks_checked_at": "2026-12-15T00:23:38Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1200,7 +1200,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T18:23:25Z",
+      "decks_checked_at": "2026-12-15T00:23:38Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1640,7 +1640,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-14T18:23:25Z",
+      "decks_checked_at": "2026-12-15T00:23:38Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2445,18 +2445,24 @@ window.POKE_ALERTS_DB = {
       "category": "Evento Pokémon GO",
       "title": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026)",
       "title_original": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-      "summary": "Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos: Explorar, Atrapar o Batalla. Su elección dará forma a las tareas Investigación Temporal y Bonificaciones a lo largo de la semana. Es posible que tengas oportunidades de investigación diferentes a las de otros formadores.",
+      "summary": "Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos: Explorar, Atrapar o Batalla. Su elección dará forma a las tareas Investigación Temporal y Bonificaciones a lo largo de la semana.",
       "action_guide": "De qué trata: Elige tu camino Investigación Temporal te da la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Durante una semana de Elige tu camino Investigación Temporal, podrás seleccionar uno de tres caminos:... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
         "🌿 Capturas y bonus"
       ],
-      "milestones": [],
+      "milestones": [
+        "🔥 Explorar (escotilla) — 1/2 distancia para eclosionar Huevos",
+        "🔥 Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores",
+        "🔥 Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
+      ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
+      "rewards": "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts",
+      "highlights": [
+        "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
+      ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-15",
@@ -2475,9 +2481,8 @@ window.POKE_ALERTS_DB = {
           "badge_label": "GUÍA EVENTO GO",
           "left_heading": "CLAVES Y RECOMPENSAS",
           "left_rows": [
-            "Choose Your Path Timed Research gives you the freedom to",
-            "explore Pokémon GO your way during non-event weeks! During a",
-            "Choose Your Path Timed Research week, you’ll be able to select"
+            "Bonuses: Explore (Hatch) — 1/2 Egg Hatch Distance; Catch",
+            "(Candy) — Additional Candy for catching Pokémon with Nice"
           ],
           "right_heading": "ACCIÓN RECOMENDADA",
           "right_rows": [
@@ -2500,9 +2505,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:ho-oh-raid",
@@ -2614,7 +2619,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -2643,66 +2648,66 @@ window.POKE_ALERTS_DB = {
       "date_range_label": "15 dic 2026 -> 22 dic 2026",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
-      "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
       "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
       "recommended_decks": [],
       "tactical_cards": [
         {
           "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
+          "subtitle": "#1 Actual: Melmetal • Score 94.1 (PvPoke)",
           "primary_type": "steel",
           "badge_label": "META LIGA GBL",
           "left_heading": "TOP 6 META Y IV IDEAL",
           "left_rows": [
-            "#1 Melmetal (93.9) [4/10/14]",
-            "#2 Altaria (92.8) [4/12/13]",
-            "#3 Ninetales Oscuro (92.6) [4/15/14]",
-            "#4 Mimikyu (Busted) (92.0) [4/14/15]",
-            "#5 Cramorant (91.6) [5/15/13]",
-            "#6 Tinkaton (91.6) [4/15/14]"
+            "#1 Melmetal (94.1) [4/10/14]",
+            "#2 Mimikyu (Busted) (93.5) [4/14/15]",
+            "#3 Cramorant (92.6) [5/15/13]",
+            "#4 Quagsire Oscuro (92.5) [4/15/10]",
+            "#5 Quagsire (92.4) [4/15/10]",
+            "#6 Ninetales Oscuro (92.3) [4/15/14]"
           ],
           "right_heading": "MOVESET ÓPTIMO Y FRENOS",
           "right_rows": [
             "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Dragon Breath • Moonblast • Flamethrower",
-            "#3 Ember • Weather Ball (Fire) • Energy Ball",
-            "#4 Shadow Claw • Shadow Sneak • Play Rough",
-            "#5 Peck • Surf • Fly",
-            "Frenos al #1: Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro"
+            "#2 Shadow Claw • Shadow Sneak • Play Rough",
+            "#3 Peck • Surf • Fly",
+            "#4 Mud Shot • Aqua Tail • Stone Edge",
+            "#5 Mud Shot • Aqua Tail • Stone Edge",
+            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
           ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Quagsire Oscuro, Sableye Oscuro.",
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
           "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
+          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
           "info_label": "📊 Ver ranking PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
           "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
         },
         {
           "title": "Liga Ultra: Mega Edition",
-          "subtitle": "#1 Actual: Tinkaton • Score 95.3 (PvPoke)",
+          "subtitle": "#1 Actual: Tinkaton • Score 95.6 (PvPoke)",
           "primary_type": "fairy",
           "badge_label": "META LIGA GBL",
           "left_heading": "TOP 6 META Y IV IDEAL",
           "left_rows": [
-            "#1 Tinkaton (95.3) [12/15/15]",
-            "#2 Corviknight (93.8) [4/14/13]",
-            "#3 Corviknight Oscuro (93.2) [4/14/13]",
-            "#4 Zygarde (Complete Forme) (92.9) [13/10/15]",
-            "#5 Florges (92.4) [4/13/15]",
-            "#6 Mimikyu (Busted) (92.2) [13/15/15]"
+            "#1 Tinkaton (95.6) [12/15/15]",
+            "#2 Clefable (93.7) [4/12/15]",
+            "#3 Corviknight (93.6) [4/14/13]",
+            "#4 Muk (Alolan) (93.1) [4/15/15]",
+            "#5 Zygarde (Complete Forme) (93.1) [13/10/15]",
+            "#6 Florges (93.0) [4/13/15]"
           ],
           "right_heading": "MOVESET ÓPTIMO Y FRENOS",
           "right_rows": [
             "#1 Fairy Wind • Gigaton Hammer • Bulldoze",
-            "#2 Sand Attack • Air Cutter • Iron Head",
-            "#3 Sand Attack • Air Cutter • Payback",
-            "#4 Dragon Tail • Crunch • Bulldoze",
-            "#5 Fairy Wind • Chilling Water • Disarming Voice",
+            "#2 Fairy Wind • Mystical Fire • Moonblast",
+            "#3 Sand Attack • Air Cutter • Iron Head",
+            "#4 Poison Jab • Brutal Swing • Ice Punch",
+            "#5 Dragon Tail • Crunch • Bulldoze",
             "Frenos al #1: Corviknight, Feraligatr, Zygarde (Complete Forme)"
           ],
           "explanation": "Liga Ultra: Mega Edition liderada por Tinkaton (Fairy Wind + Gigaton Hammer + Bulldoze); vigila counters como Corviknight, Feraligatr, Zygarde (Complete Forme).",
           "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Tinkaton,Corviknight,Zygarde,Florges,Mimikyu",
+          "search_string": "Tinkaton,Clefable,Corviknight,Muk,Zygarde,Florges",
           "info_label": "📊 Ver ranking PvPoke",
           "info_url": "https://pvpoke.com/rankings/mega/2500/overall/",
           "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
@@ -2717,9 +2722,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3473,7 +3478,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4246,7 +4251,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4779,7 +4784,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5995,7 +6000,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-15T00:23:39Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
