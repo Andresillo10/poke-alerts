@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15 00:23 COT",
+  "generated_at": "2026-12-15 10:24 COT",
   "stats": {
-    "total": 138,
-    "pogo": 123,
+    "total": 155,
+    "pogo": 140,
     "tcgp": 15,
     "codes_active": 4,
     "active": 28,
-    "upcoming": 43,
+    "upcoming": 60,
     "ended": 67
   },
   "events": [
@@ -243,7 +243,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T00:23:38Z",
+      "decks_checked_at": "2026-12-15T15:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -617,7 +617,7 @@
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T00:23:38Z",
+      "decks_checked_at": "2026-12-15T15:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1091,7 +1091,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T00:23:38Z",
+      "decks_checked_at": "2026-12-15T15:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1531,7 +1531,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T00:23:38Z",
+      "decks_checked_at": "2026-12-15T15:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2367,7 +2367,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3121,7 +3121,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3637,6 +3637,85 @@
       "last_updated_at": "2026-12-07T20:23:32Z"
     },
     {
+      "id": "pogo:dynamax-max-monday-roggenrola",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Roggenrola durante Lunes Max",
+      "title_original": "Dynamax Roggenrola during Max Monday",
+      "summary": "Dynamax Roggenrola podrá aparecer en Combates Max desde el 4 de enero de 2027 hasta el 10 de enero de 2027. Durante Daydream Destinations, Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana. Combates Max rotará para presentar diferentes Pokémon Dynamax. Roggenrola",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "date_range_label": "04 ene 2027 -> 04 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Roggenrola (PC 100%: 688 (Nv.20) • 860 (Nv.25))",
+      "search_filter": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
+      "guide_url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Roggenrola",
+          "subtitle": "PC 100%: 688 (Nv.20) • 860 (Nv.25)",
+          "primary_type": "rock",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Roca",
+            "PC 100% Nv.20: 688",
+            "PC 100% Clima Nv.25: 860",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Agua (×1.6)",
+            "• Lucha (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyogre Primigenio (Waterfall + Origin Pulse)",
+            "2. Groudon Oscuro (Mud Shot + Precipice Blades)",
+            "3. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "4. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "5. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "6. Ursaluna Oscuro (Rock Smash + High Horsepower)"
+          ],
+          "explanation": "Vulnerable a Acero, Agua, Lucha. Lidera tu equipo con Kyogre Primigenio y verifica el 100% IV al capturar: 688 (normal) o 860 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Roggenrola durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
       "id": "pogo:falinks-mega-raid",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -3894,7 +3973,260 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:machop-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Machop Hora del Pokémon Destacado",
+      "title_original": "Machop Spotlight Hour",
+      "summary": "Machop aparecerá con más frecuencia en estado salvaje a partir de las 6:00 p.m. a 7:00 p.m. hora local el 7 de enero. El bono especial es 2 × Transfer Candy.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× Transferencia de caramelos",
+        "🌿 Pokémon destacados: Machop",
+        "✨ Variocolor disponibles: Machop"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Transferencia de caramelos | Pokémon destacados: Machop | Variocolor disponibles: Machop",
+      "highlights": [
+        "Bonificaciones: 2× Transferencia de caramelos",
+        "Pokémon destacados: Machop",
+        "Variocolor disponibles: Machop"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "date_range_label": "07 ene 2027 -> 07 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Machop → Machoke → Machamp (Tipos: Lucha • Salvaje Hundo Nv.30/35: 1096 / 1187) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Machop&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Machop → Machoke → Machamp",
+          "subtitle": "Tipos: Lucha • Salvaje Hundo Nv.30/35: 1096 / 1187",
+          "primary_type": "fighting",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Machop (PC 100%)",
+            "• Salvaje máx Nv.30: 1096",
+            "• Clima máx Nv.35:  1187",
+            "• Misión / Huevo:   548 / 730",
+            "Final: Machamp",
+            "• PC 100% Nv.40/50: 3056 / 3455"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Machamp #81 Súper 1500 (88.7) • IV 5/15/12",
+            "  -> Karate Chop / Cross Chop / Rock Slide",
+            "PvE Raids (Lucha): Counter + Close Combat"
+          ],
+          "explanation": "Familia Machop → Machoke → Machamp: revisa 1096 (Nv.30) y 1187 (clima) para 100% IV; en competitivo Machamp rinde #81 en Súper 1500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Machop&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/machamp/",
+          "context_label": "Evento GO: Machop Hora del Pokémon Destacado"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: 2× Transfer Candy",
+            "Featured Pokémon: Machop",
+            "Shinies available: Machop"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Machop Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Machop&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+          "context_label": "Evento GO: Machop Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:dynamax-max-monday-slowpoke",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Slowpoke durante Lunes Max",
+      "title_original": "Dynamax Slowpoke during Max Monday",
+      "summary": "Dynamax Slowpoke podrá aparecer en Combates Max desde el 11 de enero de 2027 hasta el 17 de enero de 2027. Durante Daydream Destinations, Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana. Combates Max rotará para presentar diferentes Pokémon Dynamax. Perezoso",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "date_range_label": "11 ene 2027 -> 11 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Slowpoke (PC 100%: 700 (Nv.20) • 876 (Nv.25))",
+      "search_filter": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
+      "guide_url": "https://leekduck.com/events/max-mondays-2027-01-11/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Slowpoke",
+          "subtitle": "PC 100%: 700 (Nv.20) • 876 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua/Psíquico",
+            "PC 100% Nv.20: 700",
+            "PC 100% Clima Nv.25: 876",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Eléctrico (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "2. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "3. Mega Heracross (Fury Cutter + Megahorn)",
+            "4. Kyurem (Black) (Shadow Claw + Fusion Bolt)",
+            "5. Giratina (Altered) Oscuro (Shadow Claw + Shadow Force)",
+            "6. Regieleki (Volt Switch + Thunder Cage)"
+          ],
+          "explanation": "Vulnerable a Bicho, Eléctrico, Fantasma. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 700 (normal) o 876 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Slowpoke durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:marathon-up-warming-winter",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Maratón de invierno: calentamiento",
+      "title_original": "Winter Marathon: Warming Up",
+      "summary": "Maratón de invierno: calentamiento está programado del 5 al 11 de enero de 2027. Los horarios son provisionales. Estén atentos a los detalles del evento.",
+      "action_guide": "De qué trata: Maratón de invierno: calentamiento está programado del 5 al 11 de enero de 2027. Los horarios son provisionales. Estén atentos a los detalles del evento. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-11",
+      "date_range_label": "05 ene 2027 -> 11 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Winter Marathon: Warming Up is scheduled for January 5–11,",
+            "2027. Times are provisional. Stay tuned for event details."
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Maratón de invierno: calentamiento: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+          "context_label": "Evento GO: Maratón de invierno: calentamiento"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -3972,6 +4304,218 @@
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
+      "id": "pogo:latios-mega-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Latios en Megaincursiones",
+      "title_original": "Mega Latios Raid Hour",
+      "summary": "Mega Latios aparecerá en Megaincursiones desde el 6 de enero de 2027 hasta el 12 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Mega Latios Hora de Incursiones se llevará a cabo el 6 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Latios",
+        "✨ Variocolor disponibles: Latios, Mega Latios"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Latios | Variocolor disponibles: Latios, Mega Latios",
+      "highlights": [
+        "Pokémon destacados: Mega Latios",
+        "Variocolor disponibles: Latios, Mega Latios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-12",
+      "date_range_label": "06 ene 2027 -> 12 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Mega Latios • Raid Nivel 5 (PC 100%: 2178 (Nv.20) • 2723 (Nv.25) • Variocolor disponible)",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+      "guide_url": "https://leekduck.com/events/raidhour20270106/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Latios • Raid Nivel 5",
+          "subtitle": "PC 100%: 2178 (Nv.20) • 2723 (Nv.25) • Variocolor disponible",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Psíquico",
+            "PC 100% Nv.20: 2178",
+            "PC 100% Clima Nv.25: 2723",
+            "Clima: Viento",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2178 (normal) o 2723 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Latios en Megaincursiones"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Latias: PC 100% 2006 / 2507",
+            "Latios: PC 100% 2178 / 2723",
+            "Heatran: PC 100% 2145 / 2681",
+            "Cobalion: PC 100% 1727 / 2159"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Latios",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+          "context_label": "Evento GO: Mega Latios en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20270106/",
+        "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:shroomish-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Shroomish Hora del Pokémon Destacado",
+      "title_original": "Shroomish Spotlight Hour",
+      "summary": "Los hongos aparecerán con mayor frecuencia en estado salvaje a partir de las 6:00 p. m. a 7:00 p.m. hora local el 14 de enero. El bono especial es 2× Polvo Estelar por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× Polvo Estelar por captura",
+        "🌿 Pokémon destacados: Shroomish",
+        "✨ Variocolor disponibles: Shroomish"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Polvo Estelar por captura | Pokémon destacados: Shroomish | Variocolor disponibles: Shroomish",
+      "highlights": [
+        "Bonificaciones: 2× Polvo Estelar por captura",
+        "Pokémon destacados: Shroomish",
+        "Variocolor disponibles: Shroomish"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "date_range_label": "14 ene 2027 -> 14 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Shroomish → Breloom (Tipos: Planta/Lucha • Salvaje Hundo Nv.30/35: 694 / 752) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Shroomish&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Shroomish → Breloom",
+          "subtitle": "Tipos: Planta/Lucha • Salvaje Hundo Nv.30/35: 694 / 752",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Shroomish (PC 100%)",
+            "• Salvaje máx Nv.30: 694",
+            "• Clima máx Nv.35:  752",
+            "• Misión / Huevo:   347 / 463",
+            "Final: Breloom",
+            "• PC 100% Nv.40/50: 2628 / 2971"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Force Palm + Grass Knot"
+          ],
+          "explanation": "Familia Shroomish → Breloom: revisa 694 (Nv.30) y 752 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Force Palm + Grass Knot.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Shroomish&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/breloom/",
+          "context_label": "Evento GO: Shroomish Hora del Pokémon Destacado"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: 2× Catch Stardust",
+            "Featured Pokémon: Shroomish",
+            "Shinies available: Shroomish"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Trozo Estrella en sesiones de captura/recompensas"
+          ],
+          "explanation": "Shroomish Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Shroomish&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+          "context_label": "Evento GO: Shroomish Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-14/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
       "id": "pogo:community-january",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4040,6 +4584,84 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:dynamax-mareanie-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Mareanie durante Lunes Max",
+      "title_original": "Dynamax Mareanie during Max Monday",
+      "summary": "Dynamax Mareanie puede aparecer en Combates Max desde el 18 de enero de 2027 hasta el 24 de enero de 2027. Durante Daydream Destinations, Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana. Combates Max rotará para presentar diferentes Pokémon Dynamax. Mareanie",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "date_range_label": "18 ene 2027 -> 18 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Mareanie (PC 100%: 555 (Nv.20) • 694 (Nv.25))",
+      "search_filter": "Groudon,Regigigas,Zekrom,Latios,Mamoswine,Ursaluna",
+      "guide_url": "https://leekduck.com/events/max-mondays-2027-01-18/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mareanie",
+          "subtitle": "PC 100%: 555 (Nv.20) • 694 (Nv.25)",
+          "primary_type": "poison",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Veneno/Agua",
+            "PC 100% Nv.20: 555",
+            "PC 100% Clima Nv.25: 694",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Psíquico (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Regigigas Oscuro (Zen Headbutt + Crush Grip)",
+            "3. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "4. Latios Oscuro (Zen Headbutt + Luster Purge)",
+            "5. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "6. Ursaluna Oscuro (Scratch + High Horsepower)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Psíquico, Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 555 (normal) o 694 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Regigigas,Zekrom,Latios,Mamoswine,Ursaluna",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Mareanie durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:12-2027-choose-daydream-destinations-january-path",
@@ -4215,6 +4837,245 @@
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
+      "id": "pogo:latias-mega-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Latias en Megaincursiones",
+      "title_original": "Mega Latias Raid Hour",
+      "summary": "Mega Latias aparecerá en Megaincursiones desde el 13 de enero de 2027 hasta el 19 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Mega Latias Hora de Incursiones se llevará a cabo el 13 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Latias",
+        "✨ Variocolor disponibles: Latias, Mega Latias"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Latias | Variocolor disponibles: Latias, Mega Latias",
+      "highlights": [
+        "Pokémon destacados: Mega Latias",
+        "Variocolor disponibles: Latias, Mega Latias"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_range_label": "13 ene 2027 -> 19 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Mega Latias • Raid Nivel 5 (PC 100%: 2006 (Nv.20) • 2507 (Nv.25) • Variocolor disponible)",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+      "guide_url": "https://leekduck.com/events/raidhour20270113/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Latias • Raid Nivel 5",
+          "subtitle": "PC 100%: 2006 (Nv.20) • 2507 (Nv.25) • Variocolor disponible",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Psíquico",
+            "PC 100% Nv.20: 2006",
+            "PC 100% Clima Nv.25: 2507",
+            "Clima: Viento",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2006 (normal) o 2507 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Latias en Megaincursiones"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Latias: PC 100% 2006 / 2507",
+            "Latios: PC 100% 2178 / 2723",
+            "Heatran: PC 100% 2145 / 2681",
+            "Cobalion: PC 100% 1727 / 2159"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Latias",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+          "context_label": "Evento GO: Mega Latias en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20270113/",
+        "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:finneon-goldeen-remoraid-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Goldeen, Remoraid y Finneon Hora del Pokémon Destacado",
+      "title_original": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+      "summary": "Goldeen, Remoraid y Finneon aparecerán con más frecuencia en estado salvaje a partir de las 6:00 p.m. a 7:00 p.m. hora local el 21 de enero. La bonificación especial es 2× Evolution XP.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🔥 2× Evolution XP",
+        "🌿 Pokémon destacados: Goldeen, Remoraid, Finneon",
+        "✨ Variocolor disponibles: Goldeen"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Evolution XP | Pokémon destacados: Goldeen, Remoraid, Finneon | Variocolor disponibles: Goldeen",
+      "highlights": [
+        "Bonificaciones: 2× Evolution XP",
+        "Pokémon destacados: Goldeen, Remoraid, Finneon",
+        "Variocolor disponibles: Goldeen"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "date_range_label": "21 ene 2027 -> 21 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Goldeen → Seaking (Tipos: Agua • Salvaje Hundo Nv.30/35: 987 / 1070) • Remoraid → Octillery (Tipos: Agua • Salvaje Hundo Nv.30/35: 782 / 847)",
+      "search_filter": "+Goldeen&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Goldeen → Seaking",
+          "subtitle": "Tipos: Agua • Salvaje Hundo Nv.30/35: 987 / 1070",
+          "primary_type": "water",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Goldeen (PC 100%)",
+            "• Salvaje máx Nv.30: 987",
+            "• Clima máx Nv.35:  1070",
+            "• Misión / Huevo:   493 / 658",
+            "Final: Seaking",
+            "• PC 100% Nv.40/50: 2162 / 2444"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Seaking #66 Ultra 2500 (88.3) • IV 15/15/15",
+            "  -> Peck / Drill Run / Icy Wind",
+            "PvE Raids (Agua): Waterfall + Megahorn"
+          ],
+          "explanation": "Familia Goldeen → Seaking: revisa 987 (Nv.30) y 1070 (clima) para 100% IV; en competitivo Seaking rinde #66 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Goldeen&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/seaking/",
+          "context_label": "Evento GO: Goldeen, Remoraid y Finneon Hora del Pokémon Destacado"
+        },
+        {
+          "title": "Remoraid → Octillery",
+          "subtitle": "Tipos: Agua • Salvaje Hundo Nv.30/35: 782 / 847",
+          "primary_type": "water",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Remoraid (PC 100%)",
+            "• Salvaje máx Nv.30: 782",
+            "• Clima máx Nv.35:  847",
+            "• Misión / Huevo:   391 / 521",
+            "Final: Octillery",
+            "• PC 100% Nv.40/50: 2315 / 2617"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Agua): Water Gun + Gunk Shot"
+          ],
+          "explanation": "Familia Remoraid → Octillery: revisa 782 (Nv.30) y 847 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Water Gun + Gunk Shot.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Remoraid&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/octillery/",
+          "context_label": "Evento GO: Goldeen, Remoraid y Finneon Hora del Pokémon Destacado"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: 2× Evolution XP",
+            "Featured Pokémon: Goldeen, Remoraid, Finneon",
+            "Shinies available: Goldeen"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Goldeen, Remoraid y Finneon Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Goldeen,Remoraid,Finneon&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+          "context_label": "Evento GO: Goldeen, Remoraid y Finneon Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
       "id": "pogo:max",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4282,6 +5143,153 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:fishing-gone",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Ido a pescar",
+      "title_original": "Gone Fishing",
+      "summary": "Gone Fishing está programado del 19 al 25 de enero de 2027. Los horarios son provisionales. Estén atentos a los detalles del evento.",
+      "action_guide": "De qué trata: Gone Fishing está programado del 19 al 25 de enero de 2027. Los horarios son provisionales. Estén atentos a los detalles del evento. Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-25",
+      "date_range_label": "19 ene 2027 -> 25 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/gone-fishing-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Gone Fishing is scheduled for January 19–25, 2027. Times are",
+            "provisional. Stay tuned for event details."
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Ido a pescar: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/gone-fishing-2027/",
+          "context_label": "Evento GO: Ido a pescar"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:dynamax-max-monday-trapinch",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Trapinch Dynamax durante Lunes Max",
+      "title_original": "Dynamax Trapinch during Max Monday",
+      "summary": "Dynamax Trapinch podrá aparecer en Combates Max desde el 25 de enero de 2027 hasta el 31 de enero de 2027. Durante Daydream Destinations, Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana. Combates Max rotará para presentar diferentes Pokémon Dynamax. trampa",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "date_range_label": "25 ene 2027 -> 25 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Trapinch (PC 100%: 728 (Nv.20) • 910 (Nv.25))",
+      "search_filter": "Kyurem,Kyogre,Zamazenta,Kingler,Greninja,Samurott",
+      "guide_url": "https://leekduck.com/events/max-mondays-2027-01-25/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Trapinch",
+          "subtitle": "PC 100%: 728 (Nv.20) • 910 (Nv.25)",
+          "primary_type": "ground",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Tierra",
+            "PC 100% Nv.20: 728",
+            "PC 100% Clima Nv.25: 910",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Agua (×1.6)",
+            "• Hielo (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "2. Kyogre Primigenio (Waterfall + Origin Pulse)",
+            "3. Zamazenta (Crowned Shield) (Ice Fang + Behemoth Bash)",
+            "4. Kingler Oscuro (Bubble + Crabhammer)",
+            "5. Greninja Oscuro (Water Shuriken + Hydro Cannon)",
+            "6. Samurott Oscuro (Waterfall + Hydro Cannon)"
+          ],
+          "explanation": "Vulnerable a Agua, Hielo, Planta. Lidera tu equipo con Kyurem (Black) y verifica el 100% IV al capturar: 728 (normal) o 910 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyurem,Kyogre,Zamazenta,Kingler,Greninja,Samurott",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Trapinch Dynamax durante Lunes Max"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-league-master-mega",
@@ -4359,6 +5367,363 @@
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
+      "id": "pogo:mawile-mega-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Mawile en Megaincursiones",
+      "title_original": "Mega Mawile in Mega Raids",
+      "summary": "Mega Mawile aparecerá en Megaincursiones desde el 20 de enero de 2027 hasta el 26 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Mawile",
+        "✨ Variocolor disponibles: Mawile, Mega Mawile"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Mawile | Variocolor disponibles: Mawile, Mega Mawile",
+      "highlights": [
+        "Pokémon destacados: Mega Mawile",
+        "Variocolor disponibles: Mawile, Mega Mawile"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-26",
+      "date_range_label": "20 ene 2027 -> 26 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Mega Mawile (PC 100%: 934 (Nv.20) • 1167 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Groudon,Reshiram,Mamoswine,Ursaluna,Ho-Oh,Kyurem",
+      "guide_url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Mawile",
+          "subtitle": "PC 100%: 934 (Nv.20) • 1167 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Hada",
+            "PC 100% Nv.20: 934",
+            "PC 100% Clima Nv.25: 1167",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Fuego (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "4. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "5. Ho-Oh Oscuro (Incinerate + Sacred Fire)",
+            "6. Kyurem (White) (Steel Wing + Fusion Flare)"
+          ],
+          "explanation": "Vulnerable a Fuego, Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 934 (normal) o 1167 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Reshiram,Mamoswine,Ursaluna,Ho-Oh,Kyurem",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Mawile en Megaincursiones"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Latias: PC 100% 2006 / 2507",
+            "Latios: PC 100% 2178 / 2723",
+            "Heatran: PC 100% 2145 / 2681",
+            "Cobalion: PC 100% 1727 / 2159"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Mawile",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+          "context_label": "Evento GO: Mega Mawile en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:entei-raid-raikou-suicune",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Raikou, Entei y Suicune en Incursiones de 5 estrellas",
+      "title_original": "Raikou, Entei, and Suicune Raid Hour",
+      "summary": "Raikou, Entei y Suicune aparecerán en batallas de incursiones de cinco estrellas desde el 20 de enero de 2027 hasta el 26 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Raikou, Entei y Suicune Hora de Incursiones se llevará a cabo el 20 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Raikou, Entei, Suicune",
+        "✨ Variocolor disponibles: Raikou, Entei, Suicune"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Raikou, Entei, Suicune | Variocolor disponibles: Raikou, Entei, Suicune",
+      "highlights": [
+        "Pokémon destacados: Raikou, Entei, Suicune",
+        "Variocolor disponibles: Raikou, Entei, Suicune"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-26",
+      "date_range_label": "20 ene 2027 -> 26 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Raikou (PC 100%: 1972 (Nv.20) • 2466 (Nv.25)) • Entei (PC 100%: 1984 (Nv.20) • 2480 (Nv.25))",
+      "search_filter": "Groudon,Mamoswine,Ursaluna,Landorus,Piloswine,Garchomp",
+      "guide_url": "https://leekduck.com/events/raidhour20270120/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Raikou",
+          "subtitle": "PC 100%: 1972 (Nv.20) • 2466 (Nv.25)",
+          "primary_type": "electric",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Eléctrico",
+            "PC 100% Nv.20: 1972",
+            "PC 100% Clima Nv.25: 2466",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "3. Ursaluna Oscuro (Scratch + High Horsepower)",
+            "4. Landorus (Therian) (Mud Shot + Sandsear Storm)",
+            "5. Piloswine Oscuro (Ice Shard + High Horsepower)",
+            "6. Garchomp Oscuro (Mud Shot + Earthquake)"
+          ],
+          "explanation": "Vulnerable a Tierra. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 1972 (normal) o 2466 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Piloswine,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Raikou, Entei y Suicune en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Entei",
+          "subtitle": "PC 100%: 1984 (Nv.20) • 2480 (Nv.25)",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Fuego",
+            "PC 100% Nv.20: 1984",
+            "PC 100% Clima Nv.25: 2480",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Agua (×1.6)",
+            "• Roca (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyogre Primigenio (Waterfall + Origin Pulse)",
+            "2. Groudon Oscuro (Mud Shot + Precipice Blades)",
+            "3. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "4. Ursaluna Oscuro (Smack Down + High Horsepower)",
+            "5. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
+            "6. Gigalith Oscuro (Smack Down + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Agua, Roca, Tierra. Lidera tu equipo con Kyogre Primigenio y verifica el 100% IV al capturar: 1984 (normal) o 2480 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyogre,Groudon,Mamoswine,Ursaluna,Tyrantrum,Gigalith",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Raikou, Entei y Suicune en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Suicune",
+          "subtitle": "PC 100%: 1704 (Nv.20) • 2130 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua",
+            "PC 100% Nv.20: 1704",
+            "PC 100% Clima Nv.25: 2130",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "2. Kyurem (Black) (Dragon Tail + Fusion Bolt)",
+            "3. Regieleki (Volt Switch + Thunder Cage)",
+            "4. Mega Sceptile (Bullet Seed + Frenzy Plant)",
+            "5. Xurkitree (Thunder Shock + Thunder)",
+            "6. Thundurus (Incarnate) Oscuro (Thunder Shock + Thunder)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 1704 (normal) o 2130 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Raikou, Entei y Suicune en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20270120/",
+        "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:spotlight-stunky",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Stunky Hora del Pokémon Destacado",
+      "title_original": "Stunky Spotlight Hour",
+      "summary": "Stunky aparecerá con más frecuencia en estado salvaje a partir de las 6:00 p.m. a 7:00 p.m. hora local el 28 de enero. El bono especial es 2× PX por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× PX por captura",
+        "🌿 Pokémon destacados: Stunky",
+        "✨ Variocolor disponibles: Stunky"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× PX por captura | Pokémon destacados: Stunky | Variocolor disponibles: Stunky",
+      "highlights": [
+        "Bonificaciones: 2× PX por captura",
+        "Pokémon destacados: Stunky",
+        "Variocolor disponibles: Stunky"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "date_range_label": "28 ene 2027 -> 28 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Stunky → Skuntank (Tipos: Veneno/Siniestro • Salvaje Hundo Nv.30/35: 987 / 1069) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Stunky&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Stunky → Skuntank",
+          "subtitle": "Tipos: Veneno/Siniestro • Salvaje Hundo Nv.30/35: 987 / 1069",
+          "primary_type": "poison",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Stunky (PC 100%)",
+            "• Salvaje máx Nv.30: 987",
+            "• Clima máx Nv.35:  1069",
+            "• Misión / Huevo:   493 / 657",
+            "Final: Skuntank",
+            "• PC 100% Nv.40/50: 2358 / 2666"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Skuntank #190 Ultra 2500 (83.0) • IV 4/14/13",
+            "  -> Poison Jab / Crunch / Trailblaze",
+            "PvE Raids (Veneno): Poison Jab + Sludge Bomb"
+          ],
+          "explanation": "Familia Stunky → Skuntank: revisa 987 (Nv.30) y 1069 (clima) para 100% IV; en competitivo Skuntank rinde #190 en Ultra 2500.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Stunky&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/skuntank/",
+          "context_label": "Evento GO: Stunky Hora del Pokémon Destacado"
+        },
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: 2× Catch XP",
+            "Featured Pokémon: Stunky",
+            "Shinies available: Stunky"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Stunky Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro de especies del evento en tu caja:",
+          "search_string": "Stunky&3*,4*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+          "context_label": "Evento GO: Stunky Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
       "id": "pogo:mega-raid-super",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4427,7 +5792,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -4496,6 +5861,333 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:mega-raid-steelix",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Steelix en Megaincursiones",
+      "title_original": "Mega Steelix in Mega Raids",
+      "summary": "Mega Steelix aparecerá en Megaincursiones desde el 27 de enero de 2027 hasta el 2 de febrero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Steelix",
+        "✨ Variocolor disponibles: Steelix, Mega Steelix"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Steelix | Variocolor disponibles: Steelix, Mega Steelix",
+      "highlights": [
+        "Pokémon destacados: Mega Steelix",
+        "Variocolor disponibles: Steelix, Mega Steelix"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-27",
+      "end_date": "2027-02-02",
+      "date_range_label": "27 ene 2027 -> 02 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Mega Steelix (PC 100%: 1379 (Nv.20) • 1724 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Kyogre,Groudon,Reshiram,Mamoswine,Ursaluna,Ho-Oh",
+      "guide_url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Steelix",
+          "subtitle": "PC 100%: 1379 (Nv.20) • 1724 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Tierra",
+            "PC 100% Nv.20: 1379",
+            "PC 100% Clima Nv.25: 1724",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Agua (×1.6)",
+            "• Fuego (×1.6)",
+            "• Lucha (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyogre Primigenio (Waterfall + Origin Pulse)",
+            "2. Groudon Oscuro (Mud Shot + Precipice Blades)",
+            "3. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "5. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "6. Ho-Oh Oscuro (Incinerate + Sacred Fire)"
+          ],
+          "explanation": "Vulnerable a Agua, Fuego, Lucha. Lidera tu equipo con Kyogre Primigenio y verifica el 100% IV al capturar: 1379 (normal) o 1724 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyogre,Groudon,Reshiram,Mamoswine,Ursaluna,Ho-Oh",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Steelix en Megaincursiones"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Latias: PC 100% 2006 / 2507",
+            "Latios: PC 100% 2178 / 2723",
+            "Heatran: PC 100% 2145 / 2681",
+            "Cobalion: PC 100% 1727 / 2159"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Steelix",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+          "context_label": "Evento GO: Mega Steelix en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:raid-reshiram",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Reshiram en Incursiones de 5 estrellas",
+      "title_original": "Reshiram Raid Hour",
+      "summary": "Reshiram aparecerá en incursiones de cinco estrellas desde el 27 de enero de 2027 hasta el 2 de febrero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Reshiram Hora de Incursiones se llevará a cabo el 27 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Reshiram",
+        "✨ Variocolor disponibles: Reshiram"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Reshiram | Variocolor disponibles: Reshiram",
+      "highlights": [
+        "Pokémon destacados: Reshiram",
+        "Variocolor disponibles: Reshiram"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-27",
+      "end_date": "2027-02-02",
+      "date_range_label": "27 ene 2027 -> 02 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Reshiram (PC 100%: 2307 (Nv.20) • 2884 (Nv.25))",
+      "search_filter": "Eternatus,Groudon,Dialga,Kyurem,Mamoswine,Haxorus",
+      "guide_url": "https://leekduck.com/events/raidhour20270127/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Reshiram",
+          "subtitle": "PC 100%: 2307 (Nv.20) • 2884 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Fuego",
+            "PC 100% Nv.20: 2307",
+            "PC 100% Clima Nv.25: 2884",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Dragón (×1.6)",
+            "• Roca (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "3. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "4. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "5. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Dragón, Roca, Tierra. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2307 (normal) o 2884 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Groudon,Dialga,Kyurem,Mamoswine,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Reshiram en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Latias: PC 100% 2006 / 2507",
+            "Latios: PC 100% 2178 / 2723",
+            "Heatran: PC 100% 2145 / 2681",
+            "Cobalion: PC 100% 1727 / 2159"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Reshiram",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+          "context_label": "Evento GO: Reshiram en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20270127/",
+        "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:palkia-raid-shadow",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Sombra Palkia en Incursiones Oscuras",
+      "title_original": "Shadow Palkia in Shadow Raids",
+      "summary": "Shadow Palkia aparecerá en Incursiones Oscuras de cinco estrellas desde el 6 de enero de 2027 hasta el 2 de febrero de 2027.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Palkia",
+        "⚔️ Jefes: Palkia"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Palkia",
+      "highlights": [
+        "Pokémon destacados: Palkia",
+        "Jefes: Palkia"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-06",
+      "end_date": "2027-02-02",
+      "date_range_label": "06 ene 2027 -> 02 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Palkia (PC 100%: 2280 (Nv.20) • 2850 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Eternatus,Rayquaza,Dialga,Kyurem,Haxorus,Garchomp",
+      "guide_url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Palkia",
+          "subtitle": "PC 100%: 2280 (Nv.20) • 2850 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua/Dragón",
+            "PC 100% Nv.20: 2280",
+            "PC 100% Clima Nv.25: 2850",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Dragón (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "3. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "4. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "5. Haxorus Oscuro (Dragon Tail + Breaking Swipe)",
+            "6. Garchomp Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Dragón, Hada. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2280 (normal) o 2850 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Rayquaza,Dialga,Kyurem,Haxorus,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Sombra Palkia en Incursiones Oscuras"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Latias: PC 100% 2006 / 2507",
+            "Latios: PC 100% 2178 / 2723",
+            "Heatran: PC 100% 2145 / 2681",
+            "Cobalion: PC 100% 1727 / 2159"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Palkia",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+          "context_label": "Evento GO: Sombra Palkia en Incursiones Oscuras"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:community-february",
@@ -5643,7 +7335,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-15T15:24:25Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
