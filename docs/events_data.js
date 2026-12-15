@@ -1,13 +1,13 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-15 14:23 COT",
+  "generated_at": "2026-12-15 16:23 COT",
   "stats": {
-    "total": 156,
-    "pogo": 141,
+    "total": 157,
+    "pogo": 142,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 29,
+    "active": 30,
     "upcoming": 60,
     "ended": 67
   },
@@ -244,7 +244,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T15:23:20Z",
+      "decks_checked_at": "2026-12-15T21:23:23Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -618,7 +618,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T15:23:20Z",
+      "decks_checked_at": "2026-12-15T21:23:23Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1092,7 +1092,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T15:23:20Z",
+      "decks_checked_at": "2026-12-15T21:23:23Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1532,7 +1532,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T15:23:20Z",
+      "decks_checked_at": "2026-12-15T21:23:23Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2075,6 +2075,74 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-12-04T14:58:42Z"
     },
     {
+      "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Prepárense para un nuevo año de aventuras con Maratón del hielo: Calentamiento!",
+      "title_original": "¡Prepárense para un nuevo año de aventuras con Maratón del hielo: Calentamiento!",
+      "summary": "Desde el martes 5 de enero, a las 10 a. m., hasta el lunes 11 de enero de 2027, a las 8 p. m. (hora local)",
+      "action_guide": "Desde el martes 5 de enero, a las 10 a. m., hasta el lunes 11 de enero de 2027, a las 8 p. m. (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": null,
+      "date_range_label": "15 dic 2026 -> 15 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/winter-marathon-warming-up-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Desde el martes 5 de enero, a las 10 a. m., hasta el lunes 11",
+            "de enero de 2027, a las 8 p. m. (hora local)"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Prepárense para un nuevo año de aventuras con Maratón del hielo: Calentamiento!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/winter-marathon-warming-up-2027",
+          "context_label": "Noticia GO: ¡Prepárense para un nuevo año de aventuras con Maratón del hielo: Calentamiento!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/winter-marathon-warming-up-2027"
+      ],
+      "published_at": "2026-12-15T21:23:25Z",
+      "first_seen_at": "2026-12-15T21:23:25Z",
+      "last_updated_at": "2026-12-15T21:23:25Z"
+    },
+    {
       "id": "pogo:bergmite-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2442,7 +2510,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3196,7 +3264,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4048,7 +4116,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4489,7 +4557,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5024,7 +5092,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5701,7 +5769,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5875,7 +5943,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6167,7 +6235,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7422,7 +7490,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-15T21:23:25Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

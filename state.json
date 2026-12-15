@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-15T18:23:32Z",
-  "last_commit_heartbeat_utc": "2026-12-15T18:23:32Z",
+  "last_run_utc": "2026-12-15T21:23:25Z",
+  "last_commit_heartbeat_utc": "2026-12-15T21:23:25Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -185,7 +185,8 @@
     "scrapedduck:pokemonspotlighthour2027-01-28": "2026-12-15T15:24:25Z",
     "scrapedduck:shadow-palkia-in-shadow-raids-january-2027": "2026-12-15T15:24:25Z",
     "scrapedduck:mega-steelix-in-mega-raids-january-2027": "2026-12-15T15:24:25Z",
-    "pogolive:/es_MX/news/communityday-january-2027-charcadet": "2026-12-15T18:23:32Z"
+    "pogolive:/es_MX/news/communityday-january-2027-charcadet": "2026-12-15T18:23:32Z",
+    "pogolive:/es_MX/news/winter-marathon-warming-up-2027": "2026-12-15T21:23:25Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -370,7 +371,8 @@
     "pogo:stunky-spotlight-hour": "2026-12-15T15:24:25Z",
     "pogo:shadow-palkia-shadow-raids": "2026-12-15T15:24:25Z",
     "pogo:mega-steelix-mega-raids": "2026-12-15T15:24:25Z",
-    "pogo:dia-comunidad-enero-2027-charcadet": "2026-12-15T18:23:32Z"
+    "pogo:dia-comunidad-enero-2027-charcadet": "2026-12-15T18:23:32Z",
+    "pogo:preparense-un-nuevo-ano-aventuras-maraton-hielo-calentamiento": "2026-12-15T21:23:25Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -499,7 +501,8 @@
     "pogo:actualizaciones-calidad-contenido-january-juego-update-vida:nodate": "2026-12-14T21:23:35Z",
     "pogo:15-2026-choose-daydream-december-destinations-path:2026-12-15": "2026-12-15T00:23:39Z",
     "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra:2026-12-15": "2026-12-15T00:23:39Z",
-    "pogo:2027-charcadet-community-january:nodate": "2026-12-15T18:23:32Z"
+    "pogo:2027-charcadet-community-january:nodate": "2026-12-15T18:23:32Z",
+    "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un:nodate": "2026-12-15T21:23:25Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
