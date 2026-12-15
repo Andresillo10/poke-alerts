@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-15 13:23 COT",
+  "generated_at": "2026-12-15 14:23 COT",
   "stats": {
     "total": 156,
     "pogo": 141,
@@ -1700,7 +1700,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -1755,7 +1755,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
@@ -2442,7 +2442,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -3196,7 +3196,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4048,7 +4048,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4489,7 +4489,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5024,7 +5024,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5701,7 +5701,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5875,7 +5875,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6167,7 +6167,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7422,7 +7422,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T18:23:31Z"
+      "last_updated_at": "2026-12-15T19:23:18Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
