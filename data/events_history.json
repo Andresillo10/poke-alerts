@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16 00:23 COT",
+  "generated_at": "2026-12-16 03:23 COT",
   "stats": {
-    "total": 157,
-    "pogo": 142,
+    "total": 160,
+    "pogo": 145,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 25,
-    "upcoming": 58,
+    "active": 26,
+    "upcoming": 60,
     "ended": 74
   },
   "events": [
@@ -598,7 +598,7 @@
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -931,6 +931,74 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:earn-every-xp",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Gana XP todos los días",
+      "title_original": "Earn XP Every Day",
+      "summary": "Complete Investigación Temporal diario en la pestaña Eventos para ganar hasta 27.000 XP por día. Pokémon GO anunció un total de 540.000 XP en 20 días. Complete las tareas de cada día y reclame las recompensas antes de las 10:00 a. m. hora local del día siguiente.",
+      "action_guide": "De qué trata: Complete Investigación Temporal diario en la pestaña Eventos para ganar hasta 27.000 XP por día. Pokémon GO anunció un total de 540.000 XP en 20 días. Complete las tareas de cada día y reclame las recompensas antes de las... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": "2027-01-03",
+      "date_range_label": "15 dic 2026 -> 03 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/earn-xp-every-day/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Complete daily Timed Research in the Events tab to earn up to",
+            "27,000 XP per day . Pokémon GO announced a total of 540,000 XP",
+            "across 20 days. Complete each day’s tasks and claim the"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Gana XP todos los días: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/earn-xp-every-day/",
+          "context_label": "Evento GO: Gana XP todos los días"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/earn-xp-every-day/"
+      ],
+      "published_at": "2026-12-16T08:23:28Z",
+      "first_seen_at": "2026-12-16T08:23:28Z",
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:dialga-raid-shadow",
@@ -2390,6 +2458,74 @@
       "last_updated_at": "2026-12-07T18:38:19Z"
     },
     {
+      "id": "pogo:gift-holiday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Regalo navideño Investigación Temporal",
+      "title_original": "Holiday Gift Timed Research",
+      "summary": "Inicia sesión a Pokémon GO el viernes 25 de diciembre de 2026 para recibir el regalo navideño Investigación Temporal anunciado en las noticias del juego. Complete la investigación y reclame sus recompensas antes del lunes 28 de diciembre de 2026 a las 8:00 p. m. hora local.",
+      "action_guide": "De qué trata: Inicia sesión a Pokémon GO el viernes 25 de diciembre de 2026 para recibir el regalo navideño Investigación Temporal anunciado en las noticias del juego. Complete la investigación y reclame sus recompensas antes del lunes 28... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-28",
+      "date_range_label": "25 dic 2026 -> 28 dic 2026",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Log in to Pokémon GO on Friday, December 25, 2026 , to receive",
+            "the Holiday Gift Timed Research announced in the in-game news.",
+            "Complete the research and claim your rewards by Monday,"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "Regalo navideño Investigación Temporal: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/holiday-gift-timed-research/",
+          "context_label": "Evento GO: Regalo navideño Investigación Temporal"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/holiday-gift-timed-research/"
+      ],
+      "published_at": "2026-12-16T08:23:28Z",
+      "first_seen_at": "2026-12-16T08:23:28Z",
+      "last_updated_at": "2026-12-16T08:23:28Z"
+    },
+    {
       "id": "pogo:2026-holiday-winter",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2685,7 +2821,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3537,7 +3673,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -3978,7 +4114,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4080,6 +4216,140 @@
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
       "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:charcadet-community",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Día de la Comunidad",
+      "title": "Charcadet Día de la Comunidad",
+      "title_original": "Charcadet Community Day",
+      "summary": "Charcadet, el Pokémon Niño Fuego, es el Pokémon destacados de Día de la Comunidad de Enero. El evento se llevará a cabo el sábado 16 de enero de 2027, de 14:00 a 21:00 horas. a 5:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
+      "requires_battles": false,
+      "activities": [
+        "🌿 Capturar salvajes (3 h)",
+        "⚡ Evolucionar por Ataque Legacy"
+      ],
+      "milestones": [
+        "🔥 Mayor aparición salvaje",
+        "🔥 3x Catch Polvo Estelar",
+        "🔥 2x Caramelos por captura",
+        "🌿 Pokémon destacados: Charcadet",
+        "✨ Variocolor disponibles: Charcadet, Armarouge, Ceruledge"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; 3x Catch Polvo Estelar; 2x Caramelos por captura | Pokémon destacados: Charcadet | Variocolor disponibles: Charcadet, Armarouge, Ceruledge",
+      "highlights": [
+        "Bonificaciones: Mayor aparición salvaje; 3x Catch Polvo Estelar; 2x Caramelos por captura",
+        "Pokémon destacados: Charcadet",
+        "Variocolor disponibles: Charcadet, Armarouge, Ceruledge"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "date_range_label": "16 ene 2027 -> 16 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Charcadet → Armarouge → Ceruledge (Tipos: Fuego/Fantasma • Salvaje Hundo Nv.30/35: 627 / 680) • Armarouge (Tipos: Fuego/Psíquico • Salvaje Hundo Nv.30/35: 2751 / 2980)",
+      "search_filter": "+Charcadet&4*,3*",
+      "guide_url": "https://leekduck.com/events/january-communityday2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Charcadet → Armarouge → Ceruledge",
+          "subtitle": "Tipos: Fuego/Fantasma • Salvaje Hundo Nv.30/35: 627 / 680",
+          "primary_type": "fire",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Charcadet (PC 100%)",
+            "• Salvaje máx Nv.30: 627",
+            "• Clima máx Nv.35:  680",
+            "• Misión / Huevo:   313 / 418",
+            "Final: Ceruledge",
+            "• PC 100% Nv.40/50: 3172 / 3586"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Armarouge #147 Master (67.6)",
+            "  -> Incinerate / Psyshock / Heat Wave",
+            "Ceruledge #171 Master (64.9)",
+            "  -> Incinerate / Shadow Ball / Heat Wave",
+            "PvE Raids (Fuego): Incinerate + Shadow Ball"
+          ],
+          "explanation": "Familia Charcadet → Armarouge → Ceruledge: revisa 627 (Nv.30) y 680 (clima) para 100% IV; en competitivo Armarouge rinde #147 en Master.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Charcadet&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/ceruledge/",
+          "context_label": "Evento GO: Charcadet Día de la Comunidad"
+        },
+        {
+          "title": "Armarouge",
+          "subtitle": "Tipos: Fuego/Psíquico • Salvaje Hundo Nv.30/35: 2751 / 2980",
+          "primary_type": "fire",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Armarouge (PC 100%)",
+            "• Salvaje máx Nv.30: 2751",
+            "• Clima máx Nv.35:  2980",
+            "• Misión / Huevo:   1375 / 1834"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Armarouge #147 Master (67.6)",
+            "  -> Incinerate / Psyshock / Heat Wave",
+            "PvE Raids (Fuego): Incinerate + Flamethrower"
+          ],
+          "explanation": "Familia Armarouge: revisa 2751 (Nv.30) y 2980 (clima) para 100% IV; en competitivo Armarouge rinde #147 en Master.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Armarouge&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/armarouge/",
+          "context_label": "Evento GO: Charcadet Día de la Comunidad"
+        },
+        {
+          "title": "Plan Día de la Comunidad",
+          "subtitle": "Ventana Legacy, Mega Caramelos XL y limpieza rápida",
+          "primary_type": "grass",
+          "badge_label": "PLAN CD GO",
+          "left_heading": "REGLAS CLAVE DEL EVENTO",
+          "left_rows": [
+            "Ventana principal de capturas (3 horas locales)",
+            "Evoluciona hasta 5 h después para Ataque Legacy",
+            "Mayor probabilidad de Shiny y Módulos Cebo extendidos"
+          ],
+          "right_heading": "CHECKLIST EN CAJA Y CAPTURA",
+          "right_rows": [
+            "Activa Mega Evolución Nv.3 del tipo del protagonista",
+            "Conserva 4* (Hundo) + IV bajos en ataque para PvP",
+            "Limpia caja al instante con el filtro inferior"
+          ],
+          "explanation": "Ten espacio libre en caja, Ultra Balls listas y una Mega Nv.3 activa durante todo el horario para multiplicar Caramelos XL y no perder el ataque exclusivo al evolucionar.",
+          "search_label": "Filtro de limpieza rápida (no shiny / no 100%):",
+          "search_string": "0*,1*,2*&!shiny&!4*",
+          "info_label": "📘 Ver calendario oficial",
+          "info_url": "https://leekduck.com/events/january-communityday2027/",
+          "context_label": "Evento GO: Charcadet Día de la Comunidad"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+      ],
+      "published_at": "2026-12-16T08:23:28Z",
+      "first_seen_at": "2026-12-16T08:23:28Z",
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:community-january",
@@ -4513,7 +4783,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5190,7 +5460,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5364,7 +5634,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5656,7 +5926,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -6911,7 +7181,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-16T08:23:28Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
