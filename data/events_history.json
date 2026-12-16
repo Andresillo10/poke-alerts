@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15 19:23 COT",
+  "generated_at": "2026-12-16 00:23 COT",
   "stats": {
     "total": 157,
     "pogo": 142,
     "tcgp": 15,
     "codes_active": 4,
-    "active": 30,
-    "upcoming": 60,
-    "ended": 67
+    "active": 25,
+    "upcoming": 58,
+    "ended": 74
   },
   "events": [
     {
@@ -190,447 +190,6 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
-      "id": "tcgp:anniversary-campaign-celebration-second",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Campaña de Celebración 2.º Aniversario Misiones",
-      "title_original": "Second Anniversary Celebration Campaign Missions",
-      "summary": "This event is a special event that offers chances to get sobres de cartas for completing Misiones",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "📅 Iniciar sesión",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster",
-        "Inicia sesión (Día 2) → Paquete Deluxe Booster ex",
-        "Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster",
-        "Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster",
-        "Inicia sesión (Día 5) → 1× Polvo Iris",
-        "Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster",
-        "Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster",
-        "Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster",
-        "Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster",
-        "Inicia sesión (Día 10) → 3500× Polvo Iris",
-        "Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster",
-        "Inicia sesión (Día 12) → 3500× Polvo Iris",
-        "Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster",
-        "Inicia sesión (Día 14) → 3500× Polvo Iris",
-        "Collect 70 cards → 12× Reloj de Arena de Sobres",
-        "Collect 80 cards → 1× Gengar (Moneda)"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Collect 70 cards → 12× Reloj de Arena de Sobres | Collect 80 cards → 1× Gengar (Moneda)",
-      "highlights": [
-        "Misiones: Inicia sesión (Día 1) → Paquete Deluxe Megabooster | Inicia sesión (Día 2) → Paquete Deluxe Booster ex | Inicia sesión (Día 3) → Paquete Deluxe Megabooster",
-        "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Collect 70 cards → 12× Reloj de Arena de Sobres | Collect 80 cards → 1× Gengar (Moneda)"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-10-30",
-      "end_date": "2026-12-15",
-      "date_range_label": "30 oct 2026 -> 15 dic 2026",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T21:23:23Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://www.serebii.net/tcgpocket/events/secondanniversarycelebrationcampaignmissions.shtml"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-25T13:23:31Z"
-    },
-    {
-      "id": "pogo:celebration-champions-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Celebración de los Campeones Pokémon Incursiones de 5 estrellas",
-      "title_original": "Pokémon Champions Celebration 5-star Raid Battles",
-      "summary": "Como parte del Evento de Celebración de los Campeones Pokémon, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago tendrán apariciones programadas en incursiones de cinco estrellas del 9 de diciembre de 2026 al 15 de diciembre de 2026. Forman parte de la rotación estacional; el programa diario aún no se ha anunciado.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion",
-        "✨ Variocolor disponibles: Latias, Latios, Heatran, Cobalion",
-        "⚔️ Jefes: Latias, Latios, Heatran, Cobalion"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion | Variocolor disponibles: Latias, Latios, Heatran, Cobalion",
-      "highlights": [
-        "Pokémon destacados: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion",
-        "Variocolor disponibles: Latias, Latios, Heatran, Cobalion",
-        "Jefes: Latias, Latios, Heatran, Cobalion"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "date_range_label": "09 dic 2026 -> 15 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Latias (PC 100%: 2006 (Nv.20) • 2507 (Nv.25)) • Latios (PC 100%: 2178 (Nv.20) • 2723 (Nv.25))",
-      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
-      "guide_url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Latias",
-          "subtitle": "PC 100%: 2006 (Nv.20) • 2507 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Dragón/Psíquico",
-            "PC 100% Nv.20: 2006",
-            "PC 100% Clima Nv.25: 2507",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Dragón (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Hada (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
-          ],
-          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2006 (normal) o 2507 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Latios",
-          "subtitle": "PC 100%: 2178 (Nv.20) • 2723 (Nv.25)",
-          "primary_type": "dragon",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Dragón/Psíquico",
-            "PC 100% Nv.20: 2178",
-            "PC 100% Clima Nv.25: 2723",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Bicho (×1.6)",
-            "• Dragón (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Hada (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
-            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
-            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
-            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
-            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
-            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
-          ],
-          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2178 (normal) o 2723 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Heatran",
-          "subtitle": "PC 100%: 2145 (Nv.20) • 2681 (Nv.25)",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Fuego/Acero",
-            "PC 100% Nv.20: 2145",
-            "PC 100% Clima Nv.25: 2681",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Tierra (×2.6)",
-            "• Agua (×1.6)",
-            "• Lucha (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
-            "4. Landorus (Therian) (Mud Shot + Sandsear Storm)",
-            "5. Kyogre Oscuro (Waterfall + Origin Pulse)",
-            "6. Garchomp Oscuro (Mud Shot + Earthquake)"
-          ],
-          "explanation": "Vulnerable a Tierra, Agua, Lucha. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2145 (normal) o 2681 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Kyogre,Garchomp",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-      ],
-      "published_at": "2026-12-09T00:24:06Z",
-      "first_seen_at": "2026-11-25T23:23:33Z",
-      "last_updated_at": "2026-12-09T05:23:16Z"
-    },
-    {
-      "id": "pogo:cup-daydream-destinations-edition-great-league-mega-mountain",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Liga Combates GO",
-      "title": "Liga Súper: Edición Mega y Copa Montaña: Edición Liga Súper | Destinos de ensueño",
-      "title_original": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-      "summary": "Liga Súper: Edición Mega y Mountain Cup: Liga Súper Edition se ejecutarán a partir del 8 de diciembre de 2026 a la 1:00 p.m. al 15 de diciembre de 2026, a las 13:00 horas. PT. Liga Súper: El Pokémon Edición Mega debe tener 1500 CP o menos para participar. Se permiten Pokémon megaevolucionados. Copa Montaña: Los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar. Solo son elegibles los Pokémon de tipo Roca, Tierra, Hielo y Acero.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": true,
-      "activities": [
-        "🏆 Combates PvP (Liga GO)"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-15",
-      "date_range_label": "08 dic 2026 -> 15 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke))",
-      "search_filter": "Melmetal,Mimikyu,Clefable,Cramorant,Ninetales,Altaria",
-      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (93.9) [4/10/14]",
-            "#2 Mimikyu (Busted) (93.5) [4/14/15]",
-            "#3 Clefable (92.4) [4/13/14]",
-            "#4 Cramorant (92.3) [5/15/13]",
-            "#5 Ninetales Oscuro (92.2) [4/15/14]",
-            "#6 Altaria (92.0) [4/12/13]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
-            "#2 Shadow Claw • Shadow Sneak • Play Rough",
-            "#3 Fairy Wind • Mystical Fire • Moonblast",
-            "#4 Peck • Surf • Fly",
-            "#5 Ember • Weather Ball (Fire) • Energy Ball",
-            "Frenos al #1: Ninetales Oscuro, Marowak, Quagsire Oscuro"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Marowak, Quagsire Oscuro.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Mimikyu,Clefable,Cramorant,Ninetales,Altaria",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Liga Súper: Edición Mega y Copa Montaña: Edición Liga Súper | Destinos de ensueño"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/"
-      ],
-      "published_at": "2026-12-08T00:23:51Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-08T05:23:27Z"
-    },
-    {
-      "id": "pogo:gengar-mega-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Gengar en Megaincursiones",
-      "title_original": "Mega Gengar in Mega Raids",
-      "summary": "Mega Gengar será en Megaincursiones desde el 9 de diciembre de 2026 a las 6 a.m. hasta el 15 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega Gengar",
-        "✨ Variocolor disponibles: Gengar, Mega Gengar",
-        "⚔️ Jefes: Mega Gengar"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega Gengar | Variocolor disponibles: Gengar, Mega Gengar",
-      "highlights": [
-        "Pokémon destacados: Mega Gengar",
-        "Variocolor disponibles: Gengar, Mega Gengar",
-        "Jefes: Mega Gengar"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "date_range_label": "09 dic 2026 -> 15 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Mega Gengar (PC 100%: 1644 (Nv.20) • 2055 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Groudon,Latios,Necrozma,Mamoswine,Kyurem,Ursaluna",
-      "guide_url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Gengar",
-          "subtitle": "PC 100%: 1644 (Nv.20) • 2055 (Nv.25)",
-          "primary_type": "ghost",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Fantasma/Veneno",
-            "PC 100% Nv.20: 1644",
-            "PC 100% Clima Nv.25: 2055",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Fantasma (×1.6)",
-            "• Psíquico (×1.6)",
-            "• Siniestro (×1.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
-            "2. Latios Oscuro (Zen Headbutt + Luster Purge)",
-            "3. Necrozma Alas del Alba (Psycho Cut + Moongeist Beam)",
-            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
-            "5. Kyurem (Black) (Shadow Claw + Freeze Shock)",
-            "6. Ursaluna Oscuro (Smack Down + High Horsepower)"
-          ],
-          "explanation": "Vulnerable a Fantasma, Psíquico, Siniestro. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 1644 (normal) o 2055 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Groudon,Latios,Necrozma,Mamoswine,Kyurem,Ursaluna",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Mega Gengar en Megaincursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-      ],
-      "published_at": "2026-12-09T00:24:06Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-09T05:23:16Z"
-    },
-    {
-      "id": "tcgp:eevee-vee",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Misiones Eevee vii vii",
-      "title_original": "Vee Vee! Eevee Missions",
-      "summary": "This event is a special Mission based event that has you earn special Arboleda de Eevee packs. Alongside this, a special Promo sobre de cartas featuring only Eeve cards is being given to all players during the event",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "📅 Iniciar sesión",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Inicia sesión 1 día → 1× Sobre Arboleda de Eevee",
-        "Inicia sesión 2 días → 1× Sobre Arboleda de Eevee",
-        "Inicia sesión 3 días → 1× Sobre Arboleda de Eevee",
-        "Inicia sesión 4 días → 1× Sobre Arboleda de Eevee",
-        "Inicia sesión 5 días → 1× Sobre Arboleda de Eevee",
-        "Inicia sesión 6 días → 1× Sobre Arboleda de Eevee",
-        "Inicia sesión 7 días → 1× Sobre Arboleda de Eevee",
-        "🃏 Cartas y sobres destacados: Sobre Eevee vii vii"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Inicia sesión 1 día → 1× Sobre Arboleda de Eevee | Inicia sesión 2 días → 1× Sobre Arboleda de Eevee | Inicia sesión 3 días → 1× Sobre Arboleda de Eevee | Inicia sesión 4 días → 1× Sobre Arboleda de Eevee | Inicia sesión 5 días → 1× Sobre Arboleda de Eevee | Inicia sesión 6 días → 1× Sobre Arboleda de Eevee | Inicia sesión 7 días → 1× Sobre Arboleda de Eevee | Cartas y sobres destacados: Sobre Eevee vii vii",
-      "highlights": [
-        "Misiones: Día 1 → Inicia sesión 1× Sobre Promo | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 1× Sobre Promo | Día 4 → Inicia sesión 2× Sobre Promo",
-        "Misiones: Inicia sesión 1 día → Sobre Arboleda de Eevee | Inicia sesión 2 días → Sobre Arboleda de Eevee | Inicia sesión 3 días → Sobre Arboleda de Eevee",
-        "Cartas y sobres destacados: Sobre Eevee vii vii",
-        "Misiones: Inicia sesión 1 día → 1× Sobre Arboleda de Eevee | Inicia sesión 2 días → 1× Sobre Arboleda de Eevee | Inicia sesión 3 días → 1× Sobre Arboleda de Eevee | Inicia sesión 4 días → 1× Sobre Arboleda de Eevee | Inicia sesión 5 días → 1× Sobre Arboleda de Eevee | Inicia sesión 6 días → 1× Sobre Arboleda de Eevee | Inicia sesión 7 días → 1× Sobre Arboleda de Eevee",
-        "Misiones: Día 1 → Inicia sesión 1× Sobre Promo | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 1× Sobre Promo | Día 4 → Inicia sesión 2× Sobre Promo | Día 5 → Inicia sesión 1× Sobre Promo | Día 6 → Inicia sesión 2× Sobre Promo | Día 7 → Inicia sesión 2× Sobre Promo"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-20",
-      "end_date": "2026-12-15",
-      "date_range_label": "20 nov 2026 -> 15 dic 2026",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T21:23:23Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg",
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/vee-vee-eevee-missions/",
-        "https://www.serebii.net/tcgpocket/events/veeveeeeveemissions.shtml"
-      ],
-      "published_at": "2026-11-21T13:06:33Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:42:32Z"
     },
     {
       "id": "pogo:geminids-minior-showers",
@@ -930,6 +489,118 @@
       "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
+      "id": "pogo:ho-oh-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Ho-Oh en Incursiones de 5 estrellas",
+      "title_original": "Ho-Oh Raid Hour",
+      "summary": "Ho-Oh estará en batallas de incursiones de cinco estrellas desde el 16 de diciembre de 2026 hasta el 22 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Ho-Oh de 6:00 p.m. a 7:00 p. m. hora local el 16 de diciembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Ho-Oh",
+        "✨ Variocolor disponibles: Ho-Oh",
+        "⚔️ Jefes: Ho-Oh"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Ho-Oh | Variocolor disponibles: Ho-Oh",
+      "highlights": [
+        "Pokémon destacados: Ho-Oh",
+        "Variocolor disponibles: Ho-Oh",
+        "Jefes: Ho-Oh"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_range_label": "16 dic 2026 -> 22 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "megaevolucion1-3,4*,3*",
+      "guide_url": "https://leekduck.com/events/raidhour20261216/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Ho-Oh",
+          "subtitle": "PC 100%: 2207 (Nv.20) • 2759 (Nv.25)",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Fuego/Volador",
+            "PC 100% Nv.20: 2207",
+            "PC 100% Clima Nv.25: 2759",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Roca (×2.6)",
+            "• Agua (×1.6)",
+            "• Eléctrico (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
+            "2. Gigalith Oscuro (Smack Down + Meteor Beam)",
+            "3. Kyogre Primigenio (Waterfall + Origin Pulse)",
+            "4. Glimmora (Rock Throw + Meteor Beam)",
+            "5. Aggron Oscuro (Smack Down + Meteor Beam)",
+            "6. Aurorus Oscuro (Rock Throw + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Roca, Agua, Eléctrico. Lidera tu equipo con Tyrantrum Oscuro y verifica el 100% IV al capturar: 2207 (normal) o 2759 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Tyrantrum,Gigalith,Kyogre,Glimmora,Aggron,Aurorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633 / 2041",
+            "Darkrai: PC 100% 2136 / 2671",
+            "Mega Beedrill: PC 100% 1054 / 1318",
+            "Mega Houndoom: PC 100% 1505 / 1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Ho-Oh",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261216/",
+        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+      ],
+      "published_at": "2026-12-16T00:23:31Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-16T05:23:21Z"
+    },
+    {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -1035,6 +706,92 @@
       "last_updated_at": "2026-12-15T05:23:24Z"
     },
     {
+      "id": "pogo:mega-raid-skarmory",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Skarmory en Megaincursiones",
+      "title_original": "Mega Skarmory in Mega Raids",
+      "summary": "Mega Skarmory será en Megaincursiones desde el 16 de diciembre de 2026 a las 6 am hasta el 22 de diciembre de 2026 a las 10 pm hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Skarmory",
+        "✨ Variocolor disponibles: Skarmory, Mega Skarmory",
+        "⚔️ Jefes: Mega Skarmory"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Skarmory | Variocolor disponibles: Skarmory, Mega Skarmory",
+      "highlights": [
+        "Pokémon destacados: Mega Skarmory",
+        "Variocolor disponibles: Skarmory, Mega Skarmory",
+        "Jefes: Mega Skarmory",
+        "Pokémon destacados: Mega-Skarmory"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_range_label": "16 dic 2026 -> 22 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Mega Skarmory (PC 100%: 1204 (Nv.20) • 1506 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
+      "guide_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Skarmory",
+          "subtitle": "PC 100%: 1204 (Nv.20) • 1506 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Volador",
+            "PC 100% Nv.20: 1204",
+            "PC 100% Clima Nv.25: 1506",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Fuego (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "2. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
+            "3. Ho-Oh Oscuro (Incinerate + Sacred Fire)",
+            "4. Mega Blaziken (Fire Spin + Blaze Kick)",
+            "5. Kyurem (White) (Ice Fang + Fusion Flare)",
+            "6. Regieleki (Volt Switch + Thunder Cage)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Fuego. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 1204 (normal) o 1506 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Skarmory en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+      ],
+      "published_at": "2026-12-16T00:23:31Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-16T05:23:21Z"
+    },
+    {
       "id": "tcgp:card-holidays-promo-themed-winter",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -1091,7 +848,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T21:23:23Z",
+      "decks_checked_at": "2026-12-16T05:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1531,7 +1288,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-15T21:23:23Z",
+      "decks_checked_at": "2026-12-16T05:23:20Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1755,118 +1512,6 @@
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
       "last_updated_at": "2026-12-15T19:23:18Z"
-    },
-    {
-      "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "Leyenda del Silver Ocean C2 Expansión Lista de Cartas y Detalles del Set",
-      "title_original": "Legend of the Silver Ocean C2 Expansion Card List & Set Details",
-      "summary": "¡Lanzamiento del nuevo Legend of the Silver Ocean sobres de cartas el miércoles 16 de diciembre! ¡Colecciona cartas y vive una aventura a través del mar, varias islas y ruinas antiguas en busca del Pokémon legendario Lugia! ¡Esperamos que disfrutes de una experiencia de recolección aún más amplia junto con esta nueva configuración en Pokémon TCG Pocket!",
-      "action_guide": "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Novedad / Expansión",
-        "✅ Sin combates"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "date_range_label": "Desde 01 dic 2026 (sin fecha fin publicada)",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/c2/"
-      ],
-      "published_at": "2026-12-02T12:23:20Z",
-      "first_seen_at": "2026-12-02T12:23:20Z",
-      "last_updated_at": "2026-12-02T12:23:20Z"
-    },
-    {
-      "id": "pogo:alola-boletos-comprar-experiencia-go-justo-llega-renovada-tiempo-tour-una",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!",
-      "title_original": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!",
-      "summary": "Ahora comprar boletos para eventos presenciales de Pokémon GO es más fácil, más claro y está integrado directamente en pokemongo.com.",
-      "action_guide": "Ahora comprar boletos para eventos presenciales de Pokémon GO es más fácil, más claro y está integrado directamente en pokemongo.com.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "date_range_label": "01 dic 2026 -> 01 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Ahora comprar boletos para eventos presenciales de Pokémon GO",
-            "es más fácil, más claro y está integrado directamente en",
-            "pokemongo.com."
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026",
-          "context_label": "Noticia GO: Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026"
-      ],
-      "published_at": "2026-12-01T22:23:29Z",
-      "first_seen_at": "2026-12-01T22:23:29Z",
-      "last_updated_at": "2026-12-01T22:23:29Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -2398,204 +2043,6 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-07T18:38:19Z"
-    },
-    {
-      "id": "pogo:ho-oh-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Ho-Oh en Incursiones de 5 estrellas",
-      "title_original": "Ho-Oh Raid Hour",
-      "summary": "Ho-Oh estará en batallas de incursiones de cinco estrellas desde el 16 de diciembre de 2026 hasta el 22 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Ho-Oh de 6:00 p.m. a 7:00 p. m. hora local el 16 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Ho-Oh",
-        "✨ Variocolor disponibles: Ho-Oh",
-        "⚔️ Jefes: Ho-Oh"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Ho-Oh | Variocolor disponibles: Ho-Oh",
-      "highlights": [
-        "Pokémon destacados: Ho-Oh",
-        "Variocolor disponibles: Ho-Oh",
-        "Jefes: Ho-Oh"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "date_range_label": "16 dic 2026 -> 22 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "megaevolucion1-3,4*,3*",
-      "guide_url": "https://leekduck.com/events/raidhour20261216/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Ho-Oh",
-          "subtitle": "PC 100%: 2207 (Nv.20) • 2759 (Nv.25)",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Fuego/Volador",
-            "PC 100% Nv.20: 2207",
-            "PC 100% Clima Nv.25: 2759",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Roca (×2.6)",
-            "• Agua (×1.6)",
-            "• Eléctrico (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
-            "2. Gigalith Oscuro (Smack Down + Meteor Beam)",
-            "3. Kyogre Primigenio (Waterfall + Origin Pulse)",
-            "4. Glimmora (Rock Throw + Meteor Beam)",
-            "5. Aggron Oscuro (Smack Down + Meteor Beam)",
-            "6. Aurorus Oscuro (Rock Throw + Meteor Beam)"
-          ],
-          "explanation": "Vulnerable a Roca, Agua, Eléctrico. Lidera tu equipo con Tyrantrum Oscuro y verifica el 100% IV al capturar: 2207 (normal) o 2759 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Tyrantrum,Gigalith,Kyogre,Glimmora,Aggron,Aurorus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633 / 2041",
-            "Darkrai: PC 100% 2136 / 2671",
-            "Mega Beedrill: PC 100% 1054 / 1318",
-            "Mega Houndoom: PC 100% 1505 / 1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Ho-Oh",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/raidhour20261216/",
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-      ],
-      "published_at": "2026-12-16T00:23:31Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
-    },
-    {
-      "id": "pogo:mega-raid-skarmory",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Skarmory en Megaincursiones",
-      "title_original": "Mega Skarmory in Mega Raids",
-      "summary": "Mega Skarmory será en Megaincursiones desde el 16 de diciembre de 2026 a las 6 am hasta el 22 de diciembre de 2026 a las 10 pm hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Posible Shiny"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega Skarmory",
-        "✨ Variocolor disponibles: Skarmory, Mega Skarmory",
-        "⚔️ Jefes: Mega Skarmory"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega Skarmory | Variocolor disponibles: Skarmory, Mega Skarmory",
-      "highlights": [
-        "Pokémon destacados: Mega Skarmory",
-        "Variocolor disponibles: Skarmory, Mega Skarmory",
-        "Jefes: Mega Skarmory",
-        "Pokémon destacados: Mega-Skarmory"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "date_range_label": "16 dic 2026 -> 22 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Mega Skarmory (PC 100%: 1204 (Nv.20) • 1506 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
-      "guide_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Skarmory",
-          "subtitle": "PC 100%: 1204 (Nv.20) • 1506 (Nv.25)",
-          "primary_type": "steel",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Acero/Volador",
-            "PC 100% Nv.20: 1204",
-            "PC 100% Clima Nv.25: 1506",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Fuego (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Reshiram Oscuro (Fire Fang + Fusion Flare)",
-            "2. Zekrom Oscuro (Charge Beam + Fusion Bolt)",
-            "3. Ho-Oh Oscuro (Incinerate + Sacred Fire)",
-            "4. Mega Blaziken (Fire Spin + Blaze Kick)",
-            "5. Kyurem (White) (Ice Fang + Fusion Flare)",
-            "6. Regieleki (Volt Switch + Thunder Cage)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Fuego. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 1204 (normal) o 1506 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Mega Skarmory en Megaincursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
-      ],
-      "published_at": "2026-12-16T00:23:31Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
     },
     {
       "id": "pogo:delibird-spotlight",
@@ -3238,7 +2685,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4090,7 +3537,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4531,7 +3978,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5066,7 +4513,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5743,7 +5190,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5917,7 +5364,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -6209,7 +5656,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7464,7 +6911,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T00:23:31Z"
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -11391,6 +10838,447 @@
       "last_updated_at": "2026-12-08T05:23:27Z"
     },
     {
+      "id": "tcgp:anniversary-campaign-celebration-second",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Campaña de Celebración 2.º Aniversario Misiones",
+      "title_original": "Second Anniversary Celebration Campaign Missions",
+      "summary": "This event is a special event that offers chances to get sobres de cartas for completing Misiones",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "📅 Iniciar sesión",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster",
+        "Inicia sesión (Día 2) → Paquete Deluxe Booster ex",
+        "Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster",
+        "Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster",
+        "Inicia sesión (Día 5) → 1× Polvo Iris",
+        "Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster",
+        "Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster",
+        "Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster",
+        "Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster",
+        "Inicia sesión (Día 10) → 3500× Polvo Iris",
+        "Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster",
+        "Inicia sesión (Día 12) → 3500× Polvo Iris",
+        "Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 14) → 3500× Polvo Iris",
+        "Collect 70 cards → 12× Reloj de Arena de Sobres",
+        "Collect 80 cards → 1× Gengar (Moneda)"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Collect 70 cards → 12× Reloj de Arena de Sobres | Collect 80 cards → 1× Gengar (Moneda)",
+      "highlights": [
+        "Misiones: Inicia sesión (Día 1) → Paquete Deluxe Megabooster | Inicia sesión (Día 2) → Paquete Deluxe Booster ex | Inicia sesión (Día 3) → Paquete Deluxe Megabooster",
+        "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Collect 70 cards → 12× Reloj de Arena de Sobres | Collect 80 cards → 1× Gengar (Moneda)"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-10-30",
+      "end_date": "2026-12-15",
+      "date_range_label": "30 oct 2026 -> 15 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-15T21:23:23Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/secondanniversarycelebrationcampaignmissions.shtml"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-25T13:23:31Z"
+    },
+    {
+      "id": "pogo:celebration-champions-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Celebración de los Campeones Pokémon Incursiones de 5 estrellas",
+      "title_original": "Pokémon Champions Celebration 5-star Raid Battles",
+      "summary": "Como parte del Evento de Celebración de los Campeones Pokémon, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago tendrán apariciones programadas en incursiones de cinco estrellas del 9 de diciembre de 2026 al 15 de diciembre de 2026. Forman parte de la rotación estacional; el programa diario aún no se ha anunciado.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion",
+        "✨ Variocolor disponibles: Latias, Latios, Heatran, Cobalion",
+        "⚔️ Jefes: Latias, Latios, Heatran, Cobalion"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion | Variocolor disponibles: Latias, Latios, Heatran, Cobalion",
+      "highlights": [
+        "Pokémon destacados: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion",
+        "Variocolor disponibles: Latias, Latios, Heatran, Cobalion",
+        "Jefes: Latias, Latios, Heatran, Cobalion"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_range_label": "09 dic 2026 -> 15 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Latias (PC 100%: 2006 (Nv.20) • 2507 (Nv.25)) • Latios (PC 100%: 2178 (Nv.20) • 2723 (Nv.25))",
+      "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+      "guide_url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Latias",
+          "subtitle": "PC 100%: 2006 (Nv.20) • 2507 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Psíquico",
+            "PC 100% Nv.20: 2006",
+            "PC 100% Clima Nv.25: 2507",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2006 (normal) o 2507 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Latios",
+          "subtitle": "PC 100%: 2178 (Nv.20) • 2723 (Nv.25)",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Dragón/Psíquico",
+            "PC 100% Nv.20: 2178",
+            "PC 100% Clima Nv.25: 2723",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Bicho (×1.6)",
+            "• Dragón (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hada (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Eternatus (Dragon Tail + Dynamax Cannon)",
+            "2. Kyurem (Black) (Dragon Tail + Freeze Shock)",
+            "3. Mega Rayquaza (Dragon Tail + Breaking Swipe)",
+            "4. Dialga (Origin) (Dragon Breath + Roar of Time)",
+            "5. Necrozma Alas del Alba (Shadow Claw + Moongeist Beam)",
+            "6. Haxorus Oscuro (Dragon Tail + Breaking Swipe)"
+          ],
+          "explanation": "Vulnerable a Bicho, Dragón, Fantasma. Lidera tu equipo con Eternatus y verifica el 100% IV al capturar: 2178 (normal) o 2723 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Heatran",
+          "subtitle": "PC 100%: 2145 (Nv.20) • 2681 (Nv.25)",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Fuego/Acero",
+            "PC 100% Nv.20: 2145",
+            "PC 100% Clima Nv.25: 2681",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Tierra (×2.6)",
+            "• Agua (×1.6)",
+            "• Lucha (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "3. Ursaluna Oscuro (Rock Smash + High Horsepower)",
+            "4. Landorus (Therian) (Mud Shot + Sandsear Storm)",
+            "5. Kyogre Oscuro (Waterfall + Origin Pulse)",
+            "6. Garchomp Oscuro (Mud Shot + Earthquake)"
+          ],
+          "explanation": "Vulnerable a Tierra, Agua, Lucha. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 2145 (normal) o 2681 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Kyogre,Garchomp",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Celebración de campeones Pokémon Incursiones de 5 estrellas"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+      ],
+      "published_at": "2026-12-09T00:24:06Z",
+      "first_seen_at": "2026-11-25T23:23:33Z",
+      "last_updated_at": "2026-12-09T05:23:16Z"
+    },
+    {
+      "id": "pogo:cup-daydream-destinations-edition-great-league-mega-mountain",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Liga Combates GO",
+      "title": "Liga Súper: Edición Mega y Copa Montaña: Edición Liga Súper | Destinos de ensueño",
+      "title_original": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+      "summary": "Liga Súper: Edición Mega y Mountain Cup: Liga Súper Edition se ejecutarán a partir del 8 de diciembre de 2026 a la 1:00 p.m. al 15 de diciembre de 2026, a las 13:00 horas. PT. Liga Súper: El Pokémon Edición Mega debe tener 1500 CP o menos para participar. Se permiten Pokémon megaevolucionados. Copa Montaña: Los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar. Solo son elegibles los Pokémon de tipo Roca, Tierra, Hielo y Acero.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": true,
+      "activities": [
+        "🏆 Combates PvP (Liga GO)"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "date_range_label": "08 dic 2026 -> 15 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke))",
+      "search_filter": "Melmetal,Mimikyu,Clefable,Cramorant,Ninetales,Altaria",
+      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Score 93.9 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (93.9) [4/10/14]",
+            "#2 Mimikyu (Busted) (93.5) [4/14/15]",
+            "#3 Clefable (92.4) [4/13/14]",
+            "#4 Cramorant (92.3) [5/15/13]",
+            "#5 Ninetales Oscuro (92.2) [4/15/14]",
+            "#6 Altaria (92.0) [4/12/13]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Thunder Shock • Double Iron Bash • Dynamic Punch",
+            "#2 Shadow Claw • Shadow Sneak • Play Rough",
+            "#3 Fairy Wind • Mystical Fire • Moonblast",
+            "#4 Peck • Surf • Fly",
+            "#5 Ember • Weather Ball (Fire) • Energy Ball",
+            "Frenos al #1: Ninetales Oscuro, Marowak, Quagsire Oscuro"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Thunder Shock + Double Iron Bash + Dynamic Punch); vigila counters como Ninetales Oscuro, Marowak, Quagsire Oscuro.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Mimikyu,Clefable,Cramorant,Ninetales,Altaria",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Liga Súper: Edición Mega y Copa Montaña: Edición Liga Súper | Destinos de ensueño"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/"
+      ],
+      "published_at": "2026-12-08T00:23:51Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-08T05:23:27Z"
+    },
+    {
+      "id": "pogo:gengar-mega-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Gengar en Megaincursiones",
+      "title_original": "Mega Gengar in Mega Raids",
+      "summary": "Mega Gengar será en Megaincursiones desde el 9 de diciembre de 2026 a las 6 a.m. hasta el 15 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Gengar",
+        "✨ Variocolor disponibles: Gengar, Mega Gengar",
+        "⚔️ Jefes: Mega Gengar"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Gengar | Variocolor disponibles: Gengar, Mega Gengar",
+      "highlights": [
+        "Pokémon destacados: Mega Gengar",
+        "Variocolor disponibles: Gengar, Mega Gengar",
+        "Jefes: Mega Gengar"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_range_label": "09 dic 2026 -> 15 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Mega Gengar (PC 100%: 1644 (Nv.20) • 2055 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Groudon,Latios,Necrozma,Mamoswine,Kyurem,Ursaluna",
+      "guide_url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Gengar",
+          "subtitle": "PC 100%: 1644 (Nv.20) • 2055 (Nv.25)",
+          "primary_type": "ghost",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Fantasma/Veneno",
+            "PC 100% Nv.20: 1644",
+            "PC 100% Clima Nv.25: 2055",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Fantasma (×1.6)",
+            "• Psíquico (×1.6)",
+            "• Siniestro (×1.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Mud Shot + Precipice Blades)",
+            "2. Latios Oscuro (Zen Headbutt + Luster Purge)",
+            "3. Necrozma Alas del Alba (Psycho Cut + Moongeist Beam)",
+            "4. Mamoswine Oscuro (Mud Slap + High Horsepower)",
+            "5. Kyurem (Black) (Shadow Claw + Freeze Shock)",
+            "6. Ursaluna Oscuro (Smack Down + High Horsepower)"
+          ],
+          "explanation": "Vulnerable a Fantasma, Psíquico, Siniestro. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 1644 (normal) o 2055 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Latios,Necrozma,Mamoswine,Kyurem,Ursaluna",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Gengar en Megaincursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+      ],
+      "published_at": "2026-12-09T00:24:06Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-09T05:23:16Z"
+    },
+    {
+      "id": "tcgp:eevee-vee",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Misiones Eevee vii vii",
+      "title_original": "Vee Vee! Eevee Missions",
+      "summary": "This event is a special Mission based event that has you earn special Arboleda de Eevee packs. Alongside this, a special Promo sobre de cartas featuring only Eeve cards is being given to all players during the event",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "📅 Iniciar sesión",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Inicia sesión 1 día → 1× Sobre Arboleda de Eevee",
+        "Inicia sesión 2 días → 1× Sobre Arboleda de Eevee",
+        "Inicia sesión 3 días → 1× Sobre Arboleda de Eevee",
+        "Inicia sesión 4 días → 1× Sobre Arboleda de Eevee",
+        "Inicia sesión 5 días → 1× Sobre Arboleda de Eevee",
+        "Inicia sesión 6 días → 1× Sobre Arboleda de Eevee",
+        "Inicia sesión 7 días → 1× Sobre Arboleda de Eevee",
+        "🃏 Cartas y sobres destacados: Sobre Eevee vii vii"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Inicia sesión 1 día → 1× Sobre Arboleda de Eevee | Inicia sesión 2 días → 1× Sobre Arboleda de Eevee | Inicia sesión 3 días → 1× Sobre Arboleda de Eevee | Inicia sesión 4 días → 1× Sobre Arboleda de Eevee | Inicia sesión 5 días → 1× Sobre Arboleda de Eevee | Inicia sesión 6 días → 1× Sobre Arboleda de Eevee | Inicia sesión 7 días → 1× Sobre Arboleda de Eevee | Cartas y sobres destacados: Sobre Eevee vii vii",
+      "highlights": [
+        "Misiones: Día 1 → Inicia sesión 1× Sobre Promo | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 1× Sobre Promo | Día 4 → Inicia sesión 2× Sobre Promo",
+        "Misiones: Inicia sesión 1 día → Sobre Arboleda de Eevee | Inicia sesión 2 días → Sobre Arboleda de Eevee | Inicia sesión 3 días → Sobre Arboleda de Eevee",
+        "Cartas y sobres destacados: Sobre Eevee vii vii",
+        "Misiones: Inicia sesión 1 día → 1× Sobre Arboleda de Eevee | Inicia sesión 2 días → 1× Sobre Arboleda de Eevee | Inicia sesión 3 días → 1× Sobre Arboleda de Eevee | Inicia sesión 4 días → 1× Sobre Arboleda de Eevee | Inicia sesión 5 días → 1× Sobre Arboleda de Eevee | Inicia sesión 6 días → 1× Sobre Arboleda de Eevee | Inicia sesión 7 días → 1× Sobre Arboleda de Eevee",
+        "Misiones: Día 1 → Inicia sesión 1× Sobre Promo | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 1× Sobre Promo | Día 4 → Inicia sesión 2× Sobre Promo | Día 5 → Inicia sesión 1× Sobre Promo | Día 6 → Inicia sesión 2× Sobre Promo | Día 7 → Inicia sesión 2× Sobre Promo"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-15",
+      "date_range_label": "20 nov 2026 -> 15 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/best-decks-dual-fusion-c1-meta-tier-list-snapshot-week-1/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "2026-12-16T05:23:20Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg",
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/vee-vee-eevee-missions/",
+        "https://www.serebii.net/tcgpocket/events/veeveeeeveemissions.shtml"
+      ],
+      "published_at": "2026-11-21T13:06:33Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-16T05:23:21Z"
+    },
+    {
       "id": "pogo:2026-dancing-moonlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -12804,6 +12692,51 @@
       "last_updated_at": "2026-12-11T05:23:18Z"
     },
     {
+      "id": "tcgp:card-details-expansion-legend-list-ocean-set-silver",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Leyenda del Silver Ocean C2 Expansión Lista de Cartas y Detalles del Set",
+      "title_original": "Legend of the Silver Ocean C2 Expansion Card List & Set Details",
+      "summary": "¡Lanzamiento del nuevo Legend of the Silver Ocean sobres de cartas el miércoles 16 de diciembre! ¡Colecciona cartas y vive una aventura a través del mar, varias islas y ruinas antiguas en busca del Pokémon legendario Lugia! ¡Esperamos que disfrutes de una experiencia de recolección aún más amplia junto con esta nueva configuración en Pokémon TCG Pocket!",
+      "action_guide": "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Novedad / Expansión",
+        "✅ Sin combates"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "date_range_label": "Desde 01 dic 2026 (sin fecha fin publicada)",
+      "status": "finalizado",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/c2/"
+      ],
+      "published_at": "2026-12-02T12:23:20Z",
+      "first_seen_at": "2026-12-02T12:23:20Z",
+      "last_updated_at": "2026-12-16T05:23:21Z"
+    },
+    {
       "id": "pogo:destinos-ensueno-go-league-novedades-sobre",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -12870,6 +12803,73 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T14:23:19Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:alola-boletos-comprar-experiencia-go-justo-llega-renovada-tiempo-tour-una",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!",
+      "title_original": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!",
+      "summary": "Ahora comprar boletos para eventos presenciales de Pokémon GO es más fácil, más claro y está integrado directamente en pokemongo.com.",
+      "action_guide": "Ahora comprar boletos para eventos presenciales de Pokémon GO es más fácil, más claro y está integrado directamente en pokemongo.com.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "date_range_label": "01 dic 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Ahora comprar boletos para eventos presenciales de Pokémon GO",
+            "es más fácil, más claro y está integrado directamente en",
+            "pokemongo.com."
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026",
+          "context_label": "Noticia GO: Llega una experiencia renovada para comprar boletos, ¡justo a tiempo para el Tour de Pokémon GO: Alola!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/live-events-ticketing-improvements-2026"
+      ],
+      "published_at": "2026-12-01T22:23:29Z",
+      "first_seen_at": "2026-12-01T22:23:29Z",
+      "last_updated_at": "2026-12-16T05:23:21Z"
     },
     {
       "id": "pogo:2027-campeonato-consigue-internacional-latinoamerica-recompensas-siguelo",
