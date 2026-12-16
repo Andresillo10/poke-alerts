@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-15T21:23:25Z",
-  "last_commit_heartbeat_utc": "2026-12-15T21:23:25Z",
+  "last_run_utc": "2026-12-16T00:23:32Z",
+  "last_commit_heartbeat_utc": "2026-12-16T00:23:32Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -111,12 +111,12 @@
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": "2026-12-08T00:23:51Z",
     "scrapedduck:mega-gengar-in-mega-raids-december-2026": "2026-12-09T00:24:07Z",
     "scrapedduck:unannounced-pokemon-in-5-star-raid-battles-december-2026": "2026-11-24T22:24:13Z",
-    "scrapedduck:raidhour20261216": "2026-11-24T22:24:13Z",
+    "scrapedduck:raidhour20261216": "2026-12-16T00:23:32Z",
     "scrapedduck:pokemonspotlighthour2026-12-17": "2026-11-24T22:24:13Z",
     "scrapedduck:max-mondays-2026-12-21": "2026-11-24T23:24:35Z",
     "scrapedduck:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition": "2026-12-15T00:23:39Z",
     "scrapedduck:ho-oh-in-5-star-raid-battles-december-2026": "2026-11-24T23:24:35Z",
-    "scrapedduck:mega-skarmory-in-mega-raids-december-2026": "2026-11-24T23:24:35Z",
+    "scrapedduck:mega-skarmory-in-mega-raids-december-2026": "2026-12-16T00:23:32Z",
     "scrapedduck:raidhour20261223": "2026-11-24T23:24:35Z",
     "scrapedduck:pokemonspotlighthour2026-12-24": "2026-11-24T23:24:35Z",
     "scrapedduck:winter-holiday-2026": "2026-11-24T23:24:35Z",
@@ -291,7 +291,7 @@
     "pogo:great-league-mega-edition-and-mountain-cup-great": "2026-11-24T22:24:13Z",
     "pogo:mega-gengar-in-mega-raids": "2026-11-24T22:24:13Z",
     "pogo:unannounced-pokemon-in-5-star-raid-battles": "2026-11-24T22:24:13Z",
-    "pogo:ho-oh-raid-hour": "2026-11-24T22:24:13Z",
+    "pogo:ho-oh-raid-hour": "2026-12-16T00:23:32Z",
     "pogo:bergmite-spotlight-hour": "2026-11-24T22:24:13Z",
     "pogo:dynamax-alolan-sandshrew-during-max-monday": "2026-11-24T23:24:35Z",
     "pogo:ultra-league-mega-edition-and-holiday-cup-great": "2026-11-24T23:24:35Z",
@@ -372,7 +372,8 @@
     "pogo:shadow-palkia-shadow-raids": "2026-12-15T15:24:25Z",
     "pogo:mega-steelix-mega-raids": "2026-12-15T15:24:25Z",
     "pogo:dia-comunidad-enero-2027-charcadet": "2026-12-15T18:23:32Z",
-    "pogo:preparense-un-nuevo-ano-aventuras-maraton-hielo-calentamiento": "2026-12-15T21:23:25Z"
+    "pogo:preparense-un-nuevo-ano-aventuras-maraton-hielo-calentamiento": "2026-12-15T21:23:25Z",
+    "pogo:mega-skarmory-mega-raids": "2026-12-16T00:23:32Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -460,7 +461,11 @@
     "scrapedduck:choose-your-path-daydream-destinations-2026-12-15": "2026-12-15T00:23:39Z",
     "pogo:choose-path-daydream-destinations-december-15-2026": "2026-12-15T00:23:39Z",
     "scrapedduck:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition": "2026-12-15T00:23:39Z",
-    "pogo:ultra-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-15T00:23:39Z"
+    "pogo:ultra-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-15T00:23:39Z",
+    "scrapedduck:raidhour20261216": "2026-12-16T00:23:32Z",
+    "pogo:ho-oh-raid-hour": "2026-12-16T00:23:32Z",
+    "scrapedduck:mega-skarmory-in-mega-raids-december-2026": "2026-12-16T00:23:32Z",
+    "pogo:mega-skarmory-mega-raids": "2026-12-16T00:23:32Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -502,7 +507,9 @@
     "pogo:15-2026-choose-daydream-december-destinations-path:2026-12-15": "2026-12-15T00:23:39Z",
     "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra:2026-12-15": "2026-12-15T00:23:39Z",
     "pogo:2027-charcadet-community-january:nodate": "2026-12-15T18:23:32Z",
-    "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un:nodate": "2026-12-15T21:23:25Z"
+    "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un:nodate": "2026-12-15T21:23:25Z",
+    "pogo:ho-oh-raid:2026-12-16": "2026-12-16T00:23:32Z",
+    "pogo:mega-raid-skarmory:2026-12-16": "2026-12-16T00:23:32Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
