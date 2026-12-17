@@ -1,13 +1,13 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-17 10:23 COT",
+  "generated_at": "2026-12-17 13:23 COT",
   "stats": {
-    "total": 162,
-    "pogo": 145,
+    "total": 163,
+    "pogo": 146,
     "tcgp": 17,
     "codes_active": 4,
-    "active": 26,
+    "active": 27,
     "upcoming": 59,
     "ended": 77
   },
@@ -776,7 +776,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T09:23:53Z",
+      "decks_checked_at": "2026-12-17T18:23:29Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1284,7 +1284,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T09:23:53Z",
+      "decks_checked_at": "2026-12-17T18:23:29Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1494,7 +1494,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T10:23:20Z",
+      "decks_checked_at": "2026-12-17T18:23:29Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1923,6 +1923,84 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
       "last_updated_at": "2026-12-15T21:23:25Z"
+    },
+    {
+      "id": "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Una escalofriante presencia espectral llega para el Día de Supermegaincursiones de Froslass!",
+      "title_original": "¡Una escalofriante presencia espectral llega para el Día de Supermegaincursiones de Froslass!",
+      "summary": "¡El siguiente Pokémon hará su debut en Pokémon GO en las supermegaincursiones!",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-17",
+      "end_date": null,
+      "date_range_label": "17 dic 2026 -> 17 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Froslass (PC 100%: 1166 (Nv.20) • 1457 (Nv.25))",
+      "search_filter": "Zamazenta,Reshiram,Necrozma,Zacian,Tyrantrum,Gigalith",
+      "guide_url": "https://pokemongolive.com/es_MX/news/froslass-super-mega-raid-day-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Froslass",
+          "subtitle": "PC 100%: 1166 (Nv.20) • 1457 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo/Fantasma",
+            "PC 100% Nv.20: 1166",
+            "PC 100% Clima Nv.25: 1457",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Fuego (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "4. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "5. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
+            "6. Gigalith Oscuro (Smack Down + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Acero, Fantasma, Fuego. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1166 (normal) o 1457 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Necrozma,Zacian,Tyrantrum,Gigalith",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: ¡Una escalofriante presencia espectral llega para el Día de Supermegaincursiones de Froslass!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/froslass-super-mega-raid-day-2027"
+      ],
+      "published_at": "2026-12-17T18:23:36Z",
+      "first_seen_at": "2026-12-17T18:23:36Z",
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:clone-raid-special",
@@ -2788,7 +2866,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3640,7 +3718,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4081,7 +4159,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4750,7 +4828,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5427,7 +5505,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5601,7 +5679,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5893,7 +5971,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7148,7 +7226,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-17T18:23:36Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

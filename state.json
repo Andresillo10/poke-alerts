@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-17T14:23:24Z",
-  "last_commit_heartbeat_utc": "2026-12-17T14:23:24Z",
+  "last_run_utc": "2026-12-17T18:23:36Z",
+  "last_commit_heartbeat_utc": "2026-12-17T18:23:36Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -190,7 +190,8 @@
     "scrapedduck:earn-xp-every-day": "2026-12-16T08:23:28Z",
     "scrapedduck:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/": "2026-12-17T09:23:54Z",
-    "ptcgpocket-gg:https://ptcgpocket.gg/new-year-2027-missions/": "2026-12-17T14:23:24Z"
+    "ptcgpocket-gg:https://ptcgpocket.gg/new-year-2027-missions/": "2026-12-17T14:23:24Z",
+    "pogolive:/es_MX/news/froslass-super-mega-raid-day-2027": "2026-12-17T18:23:36Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -381,7 +382,8 @@
     "pogo:earn-xp-every-day": "2026-12-16T08:23:28Z",
     "pogo:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
     "tcgp:legend-silver-ocean-emblem": "2026-12-17T09:23:54Z",
-    "tcgp:new-year-2027": "2026-12-17T14:23:24Z"
+    "tcgp:new-year-2027": "2026-12-17T14:23:24Z",
+    "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -525,7 +527,8 @@
     "pogo:earn-every-xp:2026-12-15": "2026-12-16T08:23:28Z",
     "pogo:bergmite-spotlight:2026-12-17": "2026-12-17T00:16:28Z",
     "tcgp:emblem-legend-ocean-silver:nodate": "2026-12-17T09:23:54Z",
-    "tcgp:2027-new-year:nodate": "2026-12-17T14:23:24Z"
+    "tcgp:2027-new-year:nodate": "2026-12-17T14:23:24Z",
+    "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una:nodate": "2026-12-17T18:23:36Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
