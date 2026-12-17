@@ -1,13 +1,13 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-17 00:23 COT",
+  "generated_at": "2026-12-17 04:23 COT",
   "stats": {
-    "total": 160,
+    "total": 161,
     "pogo": 145,
-    "tcgp": 15,
+    "tcgp": 16,
     "codes_active": 4,
-    "active": 24,
+    "active": 25,
     "upcoming": 59,
     "ended": 77
   },
@@ -776,7 +776,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T00:16:27Z",
+      "decks_checked_at": "2026-12-17T09:23:53Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1284,7 +1284,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T00:16:27Z",
+      "decks_checked_at": "2026-12-17T09:23:53Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1296,6 +1296,146 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-25T13:23:31Z"
+    },
+    {
+      "id": "tcgp:emblem-legend-ocean-silver",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combate TCG Pocket",
+      "title": "Leyenda del Océano Plateado Evento de Emblemas",
+      "title_original": "Legend of the Silver Ocean Emblem Event",
+      "summary": "Los jugadores pueden dirigirse a la sección Batalla > Versus > Partido de evento del juego para seleccionar un mazo y comenzar. Obtienes emblemas según la cantidad de victorias que obtengas durante el período del evento.",
+      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Hacer combates"
+      ],
+      "milestones": [
+        "1 victoria → Emblema del evento",
+        "3 victorias → Emblema del evento",
+        "5 victorias → Emblema del evento",
+        "9 victorias → Emblema del evento",
+        "Participa en 1 combate Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Gana 1 Combates Versus → 1000 Polvo Iris",
+        "Gana 3 Combates Versus → 1500 Polvo Iris",
+        "Gana 5 Combates Versus → 2500 Polvo Iris"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "Evento de Emblemas Emblem Event Versus",
+      "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 Combates Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
+      "highlights": [
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 Combates Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-17",
+      "end_date": null,
+      "date_range_label": "Desde 17 dic 2026 (sin fecha fin publicada)",
+      "status": "activo",
+      "tactical_summary": "3 mazos QR: Magnezone Miraidon ex, Dedenne ex Indeedee ex, Mega Altaria ex Espeon",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Magnezone Miraidon ex",
+          "mission_tag": "Campeón torneo (67.9% WR • #1/126p (10-2))",
+          "energy_label": "Rayo",
+          "strategy": "Atacante clave Miraidon ex (140 HP, hasta 20 daño, hab. Legendary Drive) en energía Rayo con apoyo de Magnezone, Oricorio (Safeguard). Motor: robo/búsqueda, aceleración de energía, presión al rival, aguante.",
+          "cards": [
+            "2× Magnemite",
+            "2× Magneton",
+            "2× Magnezone",
+            "2× Oricorio",
+            "1× Miraidon ex",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Clemont",
+            "1× Copycat",
+            "1× Cyrus",
+            "1× Giant Cape",
+            "1× Lisia",
+            "1× Professor Turo",
+            "1× Serena's Choice"
+          ],
+          "qr_payload": "C5iWqJiWqJidTJiaXpiaaJiahpicApiXwJiWnpiWnpiXogkAM+oAM+oAA9QAA9QAM/4AM/4AGUYAGUYAR6QBBA==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=C5iWqJiWqJidTJiaXpiaaJiahpicApiXwJiWnpiWnpiXogkAM%2BoAM%2BoAA9QAA9QAM%2F4AM%2F4AGUYAGUYAR6QBBA%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/haryanto/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/haryanto/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 2: Dedenne ex Indeedee ex",
+          "mission_tag": "Campeón torneo (46.9% WR • #2/29p (7-3))",
+          "energy_label": "Rayo/Planta/Psíquico",
+          "strategy": "Atacante clave Teal Mask Ogerpon ex (130 HP, hasta 60 daño, hab. Soothing Wind) en energía Rayo/Planta/Psíquico con apoyo de Indeedee ex (Watch Over), Dedenne ex. Motor: robo/búsqueda, presión al rival, aguante.",
+          "cards": [
+            "2× Dedenne ex",
+            "2× Oricorio",
+            "1× Indeedee ex",
+            "1× Teal Mask Ogerpon ex",
+            "2× Copycat",
+            "2× Electric Generator",
+            "2× Eviolite",
+            "2× Poké Ball",
+            "1× Cyrus",
+            "1× Giant Cape",
+            "1× Professor's Research",
+            "1× Protective Poncho",
+            "1× Serena's Choice",
+            "1× Small Balloon"
+          ],
+          "qr_payload": "DpiaXpiaXpidTJiWqJiXwJiWnpiWnpibEpibEpidJJidJJiauJicFpiXogYASxQASxQAGUYAGUYANgYALv4DBAEF",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DpiaXpiaXpidTJiWqJiXwJiWnpiWnpibEpibEpidJJidJJiauJicFpiXogYASxQASxQAGUYAGUYANgYALv4DBAEF",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6b2154220b0fde77631dead8/player/jmei00/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6b2154220b0fde77631dead8/player/jmei00/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 3: Mega Altaria ex Espeon",
+          "mission_tag": "Campeón torneo (43.8% WR • #3/126p (9-1))",
+          "energy_label": "Psíquico",
+          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Espeon, Darkrai (Bad Dreams). Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Darkrai",
+            "2× Eevee",
+            "2× Espeon",
+            "2× Swablu",
+            "1× Igglybuff",
+            "1× Mega Altaria ex",
+            "2× Copycat",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Field Blower",
+            "1× Sabrina",
+            "1× Small Balloon",
+            "1× Training Area"
+          ],
+          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/jlng/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/jlng/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        }
+      ],
+      "tactical_cards": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/"
+      ],
+      "published_at": "2026-12-17T09:23:54Z",
+      "first_seen_at": "2026-12-17T09:23:54Z",
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -2578,7 +2718,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3430,7 +3570,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -3871,7 +4011,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4540,7 +4680,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5217,7 +5357,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5391,7 +5531,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5683,7 +5823,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -6938,7 +7078,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-17T09:23:54Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
