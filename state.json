@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-17T18:23:36Z",
-  "last_commit_heartbeat_utc": "2026-12-17T18:23:36Z",
+  "last_run_utc": "2026-12-17T22:23:24Z",
+  "last_commit_heartbeat_utc": "2026-12-17T22:23:24Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -191,7 +191,9 @@
     "scrapedduck:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/": "2026-12-17T09:23:54Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/new-year-2027-missions/": "2026-12-17T14:23:24Z",
-    "pogolive:/es_MX/news/froslass-super-mega-raid-day-2027": "2026-12-17T18:23:36Z"
+    "pogolive:/es_MX/news/froslass-super-mega-raid-day-2027": "2026-12-17T18:23:36Z",
+    "scrapedduck:froslass-super-mega-raid-day-2027": "2026-12-17T22:23:24Z",
+    "scrapedduck:super-mega-raid-day-january-30-2027": "2026-12-17T22:23:24Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -263,7 +265,7 @@
     "pogo:hatch-day": "2026-11-18T09:54:04Z",
     "pogo:pokemon-go-and-duolingo-timed-research": "2026-11-18T09:54:04Z",
     "pogo:january-community-day-classic": "2026-11-18T09:54:04Z",
-    "pogo:super-mega-raid-day": "2026-11-18T09:54:04Z",
+    "pogo:super-mega-raid-day": "2026-12-17T22:23:24Z",
     "pogo:adidas-pokemon-timed-research": "2026-11-18T09:54:04Z",
     "pogo:january-community-day": "2026-11-18T12:34:10Z",
     "pogo:february-community-day": "2026-11-18T12:34:10Z",
@@ -383,7 +385,8 @@
     "pogo:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
     "tcgp:legend-silver-ocean-emblem": "2026-12-17T09:23:54Z",
     "tcgp:new-year-2027": "2026-12-17T14:23:24Z",
-    "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z"
+    "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z",
+    "pogo:froslass-super-mega-raid-day": "2026-12-17T22:23:24Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",

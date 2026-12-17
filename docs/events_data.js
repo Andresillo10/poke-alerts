@@ -1,14 +1,14 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-17 13:23 COT",
+  "generated_at": "2026-12-17 17:23 COT",
   "stats": {
-    "total": 163,
-    "pogo": 146,
+    "total": 164,
+    "pogo": 147,
     "tcgp": 17,
     "codes_active": 4,
     "active": 27,
-    "upcoming": 59,
+    "upcoming": 60,
     "ended": 77
   },
   "events": [
@@ -1349,7 +1349,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T15:23:18Z",
+      "decks_checked_at": "2026-12-17T22:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2866,7 +2866,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3718,7 +3718,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -3824,6 +3824,116 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
       "last_updated_at": "2026-12-15T15:24:25Z"
+    },
+    {
+      "id": "pogo:froslass-mega-raid-super",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Froslass Súper Mega Día de Incursiones",
+      "title_original": "Froslass Super Mega Raid Day",
+      "summary": "¡Llega una escalofriante presencia espectral! Mega Froslass hace su debut en Pokémon GO durante Froslass Super Mega Día de Incursiones el sábado 9 de enero de 2027, de 2:00 p.m. a 5:00 p.m. ¡hora local!",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Posible Shiny"
+      ],
+      "milestones": [
+        "🔥 El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico",
+        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs",
+        "🔥 Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado",
+        "🔥 Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
+      "highlights": [
+        "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_range_label": "09 ene 2027 -> 09 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Froslass (PC 100%: 1166 (Nv.20) • 1457 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Zamazenta,Reshiram,Necrozma,Zacian,Tyrantrum,Gigalith",
+      "guide_url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Froslass",
+          "subtitle": "PC 100%: 1166 (Nv.20) • 1457 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo/Fantasma",
+            "PC 100% Nv.20: 1166",
+            "PC 100% Clima Nv.25: 1457",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Fuego (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Crowned Shield) (Metal Claw + Behemoth Bash)",
+            "2. Reshiram Oscuro (Fire Fang + Fusion Flare)",
+            "3. Necrozma Melena Crepuscular (Metal Claw + Sunsteel Strike)",
+            "4. Zacian (Crowned Sword) (Metal Claw + Behemoth Blade)",
+            "5. Tyrantrum Oscuro (Rock Throw + Meteor Beam)",
+            "6. Gigalith Oscuro (Smack Down + Meteor Beam)"
+          ],
+          "explanation": "Vulnerable a Acero, Fantasma, Fuego. Lidera tu equipo con Zamazenta (Crowned Shield) y verifica el 100% IV al capturar: 1166 (normal) o 1457 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Necrozma,Zacian,Tyrantrum,Gigalith",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Froslass Súper Mega Día de Incursiones"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Ho-Oh: PC 100% 2207 / 2759",
+            "Mega Skarmory: PC 100% 1204 / 1506",
+            "Shadow Dialga: PC 100% 2307 / 2884"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Froslass",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+          "context_label": "Evento GO: Froslass Súper Mega Día de Incursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+      ],
+      "published_at": "2026-12-17T22:23:24Z",
+      "first_seen_at": "2026-12-17T22:23:24Z",
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -4159,7 +4269,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4828,7 +4938,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5505,7 +5615,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5971,7 +6081,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7226,7 +7336,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-17T22:23:24Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
