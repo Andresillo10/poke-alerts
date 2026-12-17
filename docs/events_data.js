@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-17 09:23 COT",
+  "generated_at": "2026-12-17 10:23 COT",
   "stats": {
     "total": 162,
     "pogo": 145,
@@ -1335,7 +1335,8 @@ window.POKE_ALERTS_DB = {
       "search_aliases": "",
       "rewards": "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promoción | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promoción | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promoción | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Has completado 12 misiones de la tabla de arriba → 120× Sobre Promo | Terminado 20 Misiones de la tabla de arriba → 10× Sobre Promo",
       "highlights": [
-        "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promoción | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promoción | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promoción | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Has completado 12 misiones de la tabla de arriba → 120× Sobre Promo | Terminado 20 Misiones de la tabla de arriba → 10× Sobre Promo"
+        "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promoción | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promoción | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promoción | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Has completado 12 misiones de la tabla de arriba → 120× Sobre Promo | Terminado 20 Misiones de la tabla de arriba → 10× Sobre Promo",
+        "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promo | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promo | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promo | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Finished 12 mission from above table → 120× Sobre Promo | Finished 20 Misiones from above table → 10× Sobre Promo"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1348,7 +1349,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "",
+      "decks_checked_at": "2026-12-17T15:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1359,7 +1360,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T14:23:24Z",
       "first_seen_at": "2026-12-17T14:23:24Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -2787,7 +2788,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3639,7 +3640,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4080,7 +4081,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4749,7 +4750,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5426,7 +5427,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5600,7 +5601,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5892,7 +5893,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7147,7 +7148,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T14:23:24Z"
+      "last_updated_at": "2026-12-17T15:23:18Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
