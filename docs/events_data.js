@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-16 03:23 COT",
+  "generated_at": "2026-12-16 19:16 COT",
   "stats": {
     "total": 160,
     "pogo": 145,
@@ -849,7 +849,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-16T05:23:20Z",
+      "decks_checked_at": "2026-12-17T00:16:27Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1357,7 +1357,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-16T05:23:20Z",
+      "decks_checked_at": "2026-12-17T00:16:27Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1911,37 +1911,15 @@ window.POKE_ALERTS_DB = {
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "Avalugg #239 Ultra 2500 (81.0) • IV 4/15/12",
-            "  -> Ice Fang / Icy Wind / Crunch",
+            "Avalugg #141 Master (68.4)",
+            "  -> Ice Fang / Avalanche / Chilling Water",
             "PvE Raids (Hielo): Ice Fang + Avalanche"
           ],
-          "explanation": "Familia Bergmite → Avalugg: revisa 1041 (Nv.30) y 1128 (clima) para 100% IV; en competitivo Avalugg rinde #239 en Ultra 2500.",
+          "explanation": "Familia Bergmite → Avalugg: revisa 1041 (Nv.30) y 1128 (clima) para 100% IV; en competitivo Avalugg rinde #141 en Master.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Bergmite&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/avalugg/",
-          "context_label": "Evento GO: Bergmite Hora del Pokémon Destacado"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: 2× Evolution XP",
-            "Featured Pokémon: Bergmite",
-            "Shinies available: Bergmite"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "Bergmite Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Bergmite&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
           "context_label": "Evento GO: Bergmite Hora del Pokémon Destacado"
         }
       ],
@@ -1954,9 +1932,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-17T00:16:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:clone-raid-special",
@@ -2822,7 +2800,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3674,7 +3652,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4115,7 +4093,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4784,7 +4762,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5461,7 +5439,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5635,7 +5613,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5927,7 +5905,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7182,7 +7160,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-17T00:16:28Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
