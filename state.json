@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-17T22:23:24Z",
-  "last_commit_heartbeat_utc": "2026-12-17T22:23:24Z",
+  "last_run_utc": "2026-12-18T07:23:43Z",
+  "last_commit_heartbeat_utc": "2026-12-18T07:23:43Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -193,7 +193,8 @@
     "ptcgpocket-gg:https://ptcgpocket.gg/new-year-2027-missions/": "2026-12-17T14:23:24Z",
     "pogolive:/es_MX/news/froslass-super-mega-raid-day-2027": "2026-12-17T18:23:36Z",
     "scrapedduck:froslass-super-mega-raid-day-2027": "2026-12-17T22:23:24Z",
-    "scrapedduck:super-mega-raid-day-january-30-2027": "2026-12-17T22:23:24Z"
+    "scrapedduck:super-mega-raid-day-january-30-2027": "2026-12-17T22:23:24Z",
+    "scrapedduck:gigantamax-inteleon-max-battle-day-makeup": "2026-12-18T07:23:43Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -386,7 +387,8 @@
     "tcgp:legend-silver-ocean-emblem": "2026-12-17T09:23:54Z",
     "tcgp:new-year-2027": "2026-12-17T14:23:24Z",
     "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z",
-    "pogo:froslass-super-mega-raid-day": "2026-12-17T22:23:24Z"
+    "pogo:froslass-super-mega-raid-day": "2026-12-17T22:23:24Z",
+    "pogo:makeup-gigantamax-inteleon-max-battle-day": "2026-12-18T07:23:43Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
