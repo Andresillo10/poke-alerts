@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17 21:23 COT",
+  "generated_at": "2026-12-18 00:23 COT",
   "stats": {
     "total": 164,
     "pogo": 147,
     "tcgp": 17,
     "codes_active": 4,
-    "active": 27,
+    "active": 26,
     "upcoming": 60,
-    "ended": 77
+    "ended": 78
   },
   "events": [
     {
@@ -190,87 +190,6 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
-    },
-    {
-      "id": "pogo:bergmite-spotlight",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Bergmite Hora del Pokémon Destacado",
-      "title_original": "Bergmite Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 17 de diciembre: El Pokémon destacados es Bergmite y el bono especial es 2× PX al evolucionar.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🔥 2× PX al evolucionar",
-        "🌿 Pokémon destacados: Bergmite",
-        "✨ Variocolor disponibles: Bergmite"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× PX al evolucionar | Pokémon destacados: Bergmite | Variocolor disponibles: Bergmite",
-      "highlights": [
-        "Bonificaciones: 2× PX al evolucionar",
-        "Pokémon destacados: Bergmite",
-        "Variocolor disponibles: Bergmite"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "date_range_label": "17 dic 2026 -> 17 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Bergmite → Avalugg (Tipos: Hielo • Salvaje Hundo Nv.30/35: 1041 / 1128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Bergmite&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Bergmite → Avalugg",
-          "subtitle": "Tipos: Hielo • Salvaje Hundo Nv.30/35: 1041 / 1128",
-          "primary_type": "ice",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Bergmite (PC 100%)",
-            "• Salvaje máx Nv.30: 1041",
-            "• Clima máx Nv.35:  1128",
-            "• Misión / Huevo:   520 / 694",
-            "Final: Avalugg",
-            "• PC 100% Nv.40/50: 3198 / 3615"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "Avalugg #141 Master (68.4)",
-            "  -> Ice Fang / Avalanche / Chilling Water",
-            "PvE Raids (Hielo): Ice Fang + Avalanche"
-          ],
-          "explanation": "Familia Bergmite → Avalugg: revisa 1041 (Nv.30) y 1128 (clima) para 100% IV; en competitivo Avalugg rinde #141 en Master.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Bergmite&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/avalugg/",
-          "context_label": "Evento GO: Bergmite Hora del Pokémon Destacado"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
-      ],
-      "published_at": "2026-12-17T00:16:28Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -1348,7 +1267,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T22:23:18Z",
+      "decks_checked_at": "2026-12-18T05:23:22Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2861,7 +2780,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3713,7 +3632,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4264,7 +4183,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4933,7 +4852,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5610,7 +5529,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6076,7 +5995,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7331,7 +7250,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T05:23:23Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -11851,6 +11770,87 @@
       "published_at": "2026-12-11T00:23:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
+    },
+    {
+      "id": "pogo:bergmite-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Bergmite Hora del Pokémon Destacado",
+      "title_original": "Bergmite Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 17 de diciembre: El Pokémon destacados es Bergmite y el bono especial es 2× PX al evolucionar.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🔥 2× PX al evolucionar",
+        "🌿 Pokémon destacados: Bergmite",
+        "✨ Variocolor disponibles: Bergmite"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× PX al evolucionar | Pokémon destacados: Bergmite | Variocolor disponibles: Bergmite",
+      "highlights": [
+        "Bonificaciones: 2× PX al evolucionar",
+        "Pokémon destacados: Bergmite",
+        "Variocolor disponibles: Bergmite"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "date_range_label": "17 dic 2026 -> 17 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Bergmite → Avalugg (Tipos: Hielo • Salvaje Hundo Nv.30/35: 1041 / 1128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Bergmite&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Bergmite → Avalugg",
+          "subtitle": "Tipos: Hielo • Salvaje Hundo Nv.30/35: 1041 / 1128",
+          "primary_type": "ice",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Bergmite (PC 100%)",
+            "• Salvaje máx Nv.30: 1041",
+            "• Clima máx Nv.35:  1128",
+            "• Misión / Huevo:   520 / 694",
+            "Final: Avalugg",
+            "• PC 100% Nv.40/50: 3198 / 3615"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "Avalugg #141 Master (68.4)",
+            "  -> Ice Fang / Avalanche / Chilling Water",
+            "PvE Raids (Hielo): Ice Fang + Avalanche"
+          ],
+          "explanation": "Familia Bergmite → Avalugg: revisa 1041 (Nv.30) y 1128 (clima) para 100% IV; en competitivo Avalugg rinde #141 en Master.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Bergmite&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/avalugg/",
+          "context_label": "Evento GO: Bergmite Hora del Pokémon Destacado"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
+      ],
+      "published_at": "2026-12-17T00:16:28Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-17T05:23:22Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
