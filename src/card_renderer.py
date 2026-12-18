@@ -7,8 +7,15 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 from src.config import GAME_LABELS, KIND_LABELS
-from src.event_guide import build_event_action_guide
+from src.event_guide import build_event_action_guide, extract_event_milestones
 from src.models import AlertItem, format_item_dates_es
+
+
+def _clean_for_pillow(text: str) -> str:
+    """Elimina emojis no-BMP que DejaVuSans no renderiza en PNG, manteniendo acentos y flechas."""
+    cleaned = "".join(ch for ch in (text or "") if ord(ch) <= 0xFFFF and ch not in ("\ufe0f", "\u200d"))
+    cleaned = cleaned.replace("➔", "→").replace("  ", " ")
+    return " ".join(cleaned.split())
 
 CARD_WIDTH = 1080
 CARD_HEIGHT = 600
@@ -285,9 +292,9 @@ def render_alert_card(item: AlertItem, output_path: Path) -> Path:
         code_font = _fit_single_line_font(draw, item.promo_code, "mono", content_w - 48)
         draw.text((PADDING + 24, box_top + 46), item.promo_code, font=code_font, fill="#FFFFFF")
     else:
-        # Tarjeta de evento/noticia con caja de detalle equilibrada
-        box_top = max(y + 10, 260)
-        box_bottom = 482
+        # Tarjeta de evento/noticia con guía clara en español humano + hitos limpios (sin '|')
+        box_top = max(y + 10, 250)
+        box_bottom = 486
         draw.rounded_rectangle(
             (PADDING, box_top, CARD_WIDTH - PADDING, box_bottom),
             radius=18,
@@ -297,30 +304,37 @@ def render_alert_card(item: AlertItem, output_path: Path) -> Path:
         )
         draw.text(
             (PADDING + 24, box_top + 16),
-            "RESUMEN Y CÓMO APROVECHARLO:",
+            "QUÉ TIENES QUE HACER Y CLAVES DEL EVENTO:",
             font=label_font,
             fill=theme["highlight"],
         )
         inner_y = box_top + 48
-        max_summary_lines = 2 if item.guide_bullets else 3
-        for line in _wrap_text(draw, item.summary, body_font, content_w - 48, max_lines=max_summary_lines):
+        milestones = extract_event_milestones(item)
+        raw_tip = _clean_for_pillow(build_event_action_guide(item, milestones=milestones, compact=True))
+        for dup_pref in ("Qué tienes que hacer:", "De qué trata:"):
+            if raw_tip.lower().startswith(dup_pref.lower()):
+                raw_tip = raw_tip[len(dup_pref):].strip()
+        max_tip_lines = 2 if milestones else 3
+        for line in _wrap_text(draw, raw_tip or _clean_for_pillow(item.summary), body_font, content_w - 48, max_lines=max_tip_lines):
             draw.text((PADDING + 24, inner_y), line, font=body_font, fill=theme["text"])
             inner_y += 30
 
-        if item.guide_bullets:
-            inner_y += 4
-            for bullet in item.guide_bullets[:3]:
-                for line in _wrap_text(draw, f"• {bullet}", footer_font, content_w - 48, max_lines=1):
-                    if inner_y <= box_bottom - 22:
+        if milestones:
+            inner_y += 8
+            for ms in milestones[:3]:
+                ms_clean = _clean_for_pillow(ms)
+                for line in _wrap_text(draw, f"• {ms_clean}", footer_font, content_w - 48, max_lines=1):
+                    if inner_y <= box_bottom - 24:
                         draw.text((PADDING + 24, inner_y), line, font=footer_font, fill=theme["muted"])
-                        inner_y += 26
-        else:
-            raw_tip = build_event_action_guide(item, compact=True)
-            clean_tip = raw_tip.replace("📍 ", "").replace("🎯 ", "").replace("➔", "->")
-            for line in _wrap_text(draw, f"Qué hacer: {clean_tip}", footer_font, content_w - 48, max_lines=2):
-                if inner_y <= box_bottom - 22:
-                    draw.text((PADDING + 24, inner_y), line, font=footer_font, fill=theme["muted"])
-                    inner_y += 25
+                        inner_y += 28
+        elif item.guide_bullets:
+            inner_y += 8
+            for bullet in item.guide_bullets[:3]:
+                b_clean = _clean_for_pillow(bullet.split(" | ")[0])
+                for line in _wrap_text(draw, f"• {b_clean}", footer_font, content_w - 48, max_lines=1):
+                    if inner_y <= box_bottom - 24:
+                        draw.text((PADDING + 24, inner_y), line, font=footer_font, fill=theme["muted"])
+                        inner_y += 28
 
     # Pie informativo
     draw.line((PADDING, 512, CARD_WIDTH - PADDING, 512), fill="#334155", width=2)

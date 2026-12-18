@@ -35,11 +35,11 @@ def format_validity_window(
     d_dt = parse_date_flex(detected_iso)
 
     if s_dt and e_dt:
-        return f"{format_date_es(s_dt)} -> {format_date_es(e_dt)}"
+        return f"{format_date_es(s_dt)} → {format_date_es(e_dt)}"
     if s_dt and not e_dt:
         return f"Desde {format_date_es(s_dt)} (sin fecha fin publicada)"
     if e_dt and d_dt:
-        return f"Detectado {format_date_es(d_dt)} -> Hasta {format_date_es(e_dt)}"
+        return f"Desde {format_date_es(d_dt)} → Hasta {format_date_es(e_dt)}"
     if e_dt:
         return f"Válido hasta {format_date_es(e_dt)}"
     if raw_expires:
@@ -175,22 +175,27 @@ def render_weekly_codes_card(
         draw.text((48, 210), "Sin códigos promocionales activos esta semana.", font=title_font, fill="#CBD5E1")
     else:
         max_show = min(len(entries), 6)
-        block_h = 78 if max_show <= 5 else 68
+        block_h = 104 if max_show <= 4 else (84 if max_show == 5 else 72)
         for idx, ent in enumerate(entries[:max_show], 1):
-            tag = "[GO]" if ent.game == "pogo" else "[TCGP]"
-            tag_color = "#38BDF8" if ent.game == "pogo" else "#C084FC"
-            draw.text((44, y), f"{idx}. {tag}", font=row_bold, fill=tag_color)
-            tw = int(draw.textlength(f"{idx}. {tag} ", font=row_bold))
-            draw.text((44 + tw, y), ent.code, font=row_bold, fill="#FACC15")
+            card_b = min(y + block_h - 12, 654)
+            is_go = ent.game == "pogo"
+            tag = "POKÉMON GO" if is_go else "TCG POCKET"
+            tag_bg = "#0C4A6E" if is_go else "#4C1D95"
+            tag_fg = "#38BDF8" if is_go else "#E9D5FF"
+            draw.rounded_rectangle((40, y, _CARD_W - 40, card_b), radius=14, fill="#11102A", outline="#312E81", width=2)
+            tw = int(draw.textlength(tag, font=badge_font)) + 20
+            draw.rounded_rectangle((56, y + 12, 56 + tw, y + 38), radius=9, fill=tag_bg)
+            draw.text((66, y + 16), tag, font=badge_font, fill=tag_fg)
+            draw.text((56 + tw + 14, y + 12), f"#{idx}  {ent.code}", font=row_bold, fill="#FACC15")
             detail = _wrap_text(
                 draw,
-                f"Premio: {ent.rewards_es} | {ent.window_label}",
+                f"Premio: {ent.rewards_es}  •  {ent.window_label}",
                 row_font,
-                _CARD_W - 108,
+                _CARD_W - 120,
                 1,
             )
             if detail:
-                draw.text((64, y + 26), detail[0], font=row_font, fill="#E2E8F0")
+                draw.text((56, y + 46), detail[0], font=row_font, fill="#E2E8F0")
             y += block_h
 
     draw.text((28, 682), "Toca cualquier código en el mensaje para copiarlo y usa el botón Canjear", font=sub_font, fill="#94A3B8")
@@ -199,40 +204,47 @@ def render_weekly_codes_card(
 
 
 def build_weekly_codes_caption(entries: list[ActiveCodeEntry], *, week_label: str) -> str:
-    """Construye el pie HTML para Telegram con códigos copiables y vigencia."""
+    """Construye el pie HTML para Telegram con códigos copiables, emojis y vigencia limpia."""
     if not entries:
         return (
-            f"🎁 <b>Consolidado semanal de códigos ({html.escape(week_label)})</b>\n\n"
-            "📭 No hay códigos promocionales activos reportados esta semana en Pokémon GO ni en TCG Pocket."
+            f"🎁 <b>Códigos Activos de la Semana • {html.escape(week_label)}</b>\n\n"
+            "<blockquote>📭 Esta semana no hay códigos promocionales vigentes en Pokémon GO ni en TCG Pocket.\n"
+            "🔔 En cuanto salga uno nuevo te avisaré al instante.</blockquote>"
         )
 
     lines = [
-        f"🎁 <b>Consolidado semanal de códigos activos ({len(entries)})</b>",
-        f"📅 <i>Corte semanal: {html.escape(week_label)}</i>",
+        f"🎁 <b>Códigos de Regalo Activos ({len(entries)})</b> ✨",
+        f"🗓️ <i>Resumen dominical • {html.escape(week_label)}</i>",
         "",
     ]
     for idx, ent in enumerate(entries, 1):
+        g_ico = "⚡" if ent.game == "pogo" else "🃏"
         lines.append(
-            f"{idx}. <b>{html.escape(ent.game_label)}</b> • <code>{html.escape(ent.code)}</code>\n"
-            f"   🎁 {html.escape(ent.rewards_es)}\n"
-            f"   ⏳ {html.escape(ent.window_label)}"
+            f"{idx}️⃣ {g_ico} <b>{html.escape(ent.game_label)}</b>\n"
+            f"   🔑 <code>{html.escape(ent.code)}</code>\n"
+            f"   🎉 {html.escape(ent.rewards_es)}\n"
+            f"   ⏳ <i>{html.escape(ent.window_label)}</i>"
         )
     lines.append("")
-    lines.append("📋 <i>Toca cada código para copiarlo directo y presiona el botón para canjear.</i>")
+    lines.append("<blockquote>👆 <i>Toca cualquier código para copiarlo y usa los botones de abajo para canjearlo en segundos.</i></blockquote>")
     return "\n".join(lines)[:TELEGRAM_CAPTION_LIMIT]
 
 
 def build_weekly_codes_keyboard(entries: list[ActiveCodeEntry]) -> dict[str, list[list[dict[str, str]]]]:
-    """Genera botones directos de canje (hasta 4 códigos en 2 filas)."""
+    """Genera botones directos de canje (hasta 4 códigos en 2 filas) + acceso al Panel Web."""
+    from src.config import DASHBOARD_PUBLIC_URL
+
     rows: list[list[dict[str, str]]] = []
     cur: list[dict[str, str]] = []
     for ent in entries[:4]:
         if not ent.redeem_url:
             continue
-        cur.append({"text": f"🎁 Canjear {ent.code[:18]}", "url": ent.redeem_url})
+        cur.append({"text": f"🎁 Canjear {ent.code[:16]}", "url": ent.redeem_url})
         if len(cur) == 2:
             rows.append(cur)
             cur = []
     if cur:
         rows.append(cur)
+    if DASHBOARD_PUBLIC_URL:
+        rows.append([{"text": "🌐 Abrir Panel Web y Eventos", "url": DASHBOARD_PUBLIC_URL}])
     return {"inline_keyboard": rows}

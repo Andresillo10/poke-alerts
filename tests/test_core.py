@@ -1888,6 +1888,54 @@ class CorePipelineTests(unittest.TestCase):
             self.assertIn(token, tool_html)
         self.assertIn("./filtros.html", dash_html)
 
+    def test_v16_polished_messages_glossary_and_modern_ui(self) -> None:
+        from src.code_digest import format_validity_window
+        from src.filters_digest import build_weekly_filters_message
+
+        # 1. Limpieza de traducciones crudas detectadas en producción
+        self.assertEqual(apply_post_translation_fixes("Explorar (escotilla) — 2× Evolution XP"), "Explorar (Eclosión) — 2× PX al evolucionar")
+        self.assertIn("Buenos Lanzamientos", apply_post_translation_fixes("Catch (Candy): dulces adicionales con Nice Throws"))
+        self.assertIn("caramelos extra", apply_post_translation_fixes("Catch (Candy): dulces adicionales con Nice Throws"))
+        self.assertIn("Reclutas del Team GO Rocket", apply_post_translation_fixes("Team GO Rocket Grunts"))
+        self.assertEqual(apply_post_translation_fixes("Finished 12 mission from above table"), "Completa 12 misiones del evento")
+        self.assertIn("→", format_validity_window("2026-09-25", "2027-01-15"))
+
+        # 2. Mensajes de Telegram con emojis de juego/energía y bloques <blockquote> bien cerrados
+        tcgp_ev = AlertItem(
+            uid="serebii-tcgp:winter",
+            game="tcgp",
+            kind="event",
+            title="Fiestas de Invierno",
+            summary="Evento de prueba",
+            url="https://serebii.net/x",
+            source_name="Serebii TCGP",
+            starts_on="2026-12-17",
+            expires_at="2026-12-26",
+            guide_bullets=("Misiones: Completa 5 Misiones → 1× Carta Promo | Inicia sesión (Día 1) → 1× Sobre Promo",),
+            language="es",
+        )
+        cap = build_telegram_caption(tcgp_ev)
+        self.assertIn("🃏", cap)
+        self.assertIn("<blockquote>", cap)
+        self.assertIn("</blockquote>", cap)
+        self.assertEqual(cap.count("<blockquote>"), cap.count("</blockquote>"))
+        self.assertNotIn("Qué tienes que hacer: Qué tienes que hacer:", cap)
+
+        flt_msg, _ = build_weekly_filters_message(week_label="2026-W51", today_cot=date(2026, 12, 20))
+        self.assertIn("<blockquote>", flt_msg)
+        self.assertEqual(flt_msg.count("<blockquote>"), flt_msg.count("</blockquote>"))
+
+        # 3. Rediseño web: balance de backticks, helpers de limpieza y conmutador ES/EN en filtros.html
+        docs_dir = Path(__file__).resolve().parent.parent / "docs"
+        dash_html = (docs_dir / "index.html").read_text(encoding="utf-8")
+        tool_html = (docs_dir / "filtros.html").read_text(encoding="utf-8")
+        self.assertEqual(dash_html.count("`") % 2, 0)
+        self.assertEqual(tool_html.count("`") % 2, 0)
+        for token in ("polishText", "cleanGuideText", "eventTitleEmoji", "showToast", "scrollTopBtn", "Plus Jakarta Sans"):
+            self.assertIn(token, dash_html)
+        for token in ("toggleLang", "localizeFilterCode", "ES_TO_EN_TOKENS", "Plus Jakarta Sans"):
+            self.assertIn(token, tool_html)
+
 
 if __name__ == "__main__":
     unittest.main()

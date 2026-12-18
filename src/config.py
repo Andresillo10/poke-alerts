@@ -76,10 +76,10 @@ KIND_LABELS = {
 }
 
 TELEGRAM_KIND_HEADERS = {
-    ("pogo", "code"): "🎁 ¡Nuevo código promocional!",
-    ("pogo", "event"): "⚡ ¡Nuevo evento en camino!",
-    ("pogo", "news"): "📢 Noticia oficial de Entrenador",
-    ("tcgp", "code"): "🎁 ¡Nuevo código de regalo!",
-    ("tcgp", "event"): "🃏 ¡Evento especial en TCG Pocket!",
-    ("tcgp", "news"): "📢 Novedad en TCG Pocket",
+    ("pogo", "code"): "🎁 ¡Código de regalo!",
+    ("pogo", "event"): "⚡ ¡Evento destacado!",
+    ("pogo", "news"): "📣 Novedad oficial",
+    ("tcgp", "code"): "🎁 ¡Código de regalo!",
+    ("tcgp", "event"): "✨ ¡Evento especial!",
+    ("tcgp", "news"): "📣 Novedad oficial",
 }

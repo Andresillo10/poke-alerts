@@ -43,6 +43,66 @@ from src.pogo_intel import PogoTacticalCard
 LOGGER = logging.getLogger(__name__)
 
 
+_ENERGY_EMOJI_ES: dict[str, str] = {
+    "Planta": "🌿 Planta",
+    "Fuego": "🔥 Fuego",
+    "Agua": "💧 Agua",
+    "Rayo": "⚡ Rayo",
+    "Eléctrico": "⚡ Rayo",
+    "Psíquico": "🔮 Psíquico",
+    "Lucha": "🥊 Lucha",
+    "Oscuro": "🌙 Oscuro",
+    "Siniestro": "🌙 Oscuro",
+    "Metálico": "⚙️ Metálico",
+    "Acero": "⚙️ Metálico",
+    "Dragón": "🐉 Dragón",
+    "Incoloro": "⭐ Incoloro",
+}
+
+
+def _game_icon(game: str) -> str:
+    """Devuelve el emoji distintivo del juego."""
+    return "⚡" if game == "pogo" else "🃏"
+
+
+def _title_emoji(item: AlertItem) -> str:
+    """Elige un emoji contextual para el título de la alerta."""
+    if item.kind == "code":
+        return "🎁"
+    if item.kind == "news":
+        return "📣"
+    low = item.title.lower()
+    if any(k in low for k in ("incursión", "incursiones", "raid", "megaincurs")):
+        return "⚔️"
+    if any(k in low for k in ("destacado", "spotlight")):
+        return "🔦"
+    if any(k in low for k in ("dinamax", "dynamax", "gigamax", "gigantamax", "lunes max", "combates max")):
+        return "🌀"
+    if any(k in low for k in ("emblema", "emblem", "liga", "clasificatorio", "ranked")):
+        return "🏆"
+    if any(k in low for k in ("comunidad", "community", "aniversario", "fiestas", "año nuevo")):
+        return "🎉"
+    return "✨"
+
+
+def _milestone_prefix(text: str) -> str:
+    """Asigna un emoji limpio a un hito si no trae uno al inicio."""
+    if text[:1] in ("🔥", "✨", "🌿", "🃏", "⚔️", "📅", "📦", "🏅", "🎯", "🎁", "🎉"):
+        return ""
+    low = text.lower()
+    if any(k in low for k in ("victoria", "emblema", "gana ")):
+        return "🏅 "
+    if any(k in low for k in ("inicia sesión", "día ")):
+        return "📅 "
+    if any(k in low for k in ("sobre", "pack", "carta")):
+        return "📦 "
+    if any(k in low for k in ("elección mágica", "promo")):
+        return "✨ "
+    if any(k in low for k in ("combate", "batalla", "versus")):
+        return "⚔️ "
+    return "🎯 "
+
+
 def _format_bullet(bullet: str) -> str:
     """Agrega ícono visual según el tipo de detalle del evento."""
     lower = bullet.lower()
@@ -56,7 +116,7 @@ def _format_bullet(bullet: str) -> str:
         return f"🃏 {html.escape(bullet)}"
     if lower.startswith(("variocolor", "shinies")):
         return f"✨ {html.escape(bullet)}"
-    return f"• {html.escape(bullet)}"
+    return f"🔹 {html.escape(bullet)}"
 
 
 def _shorten_line(text: str, max_len: int = 92) -> str:
@@ -68,7 +128,8 @@ def _shorten_line(text: str, max_len: int = 92) -> str:
 
 
 def build_telegram_caption(item: AlertItem) -> str:
-    """Construye un mensaje HTML corto, escaneable y accionable para Telegram."""
+    """Construye un mensaje HTML corto, cálido, visual y accionable para Telegram."""
+    game_ico = _game_icon(item.game)
     game_name = html.escape(TELEGRAM_GAME_NAMES[item.game])
     raw_header = (
         "🚀 ¡YA DISPONIBLE HOY!"
@@ -76,6 +137,7 @@ def build_telegram_caption(item: AlertItem) -> str:
         else TELEGRAM_KIND_HEADERS.get((item.game, item.kind), "✨ ¡Nueva alerta Pokémon!")
     )
     kind_header = html.escape(raw_header)
+    title_ico = _title_emoji(item)
     title = html.escape(item.title)
     summary = html.escape(item.summary)
 
@@ -83,22 +145,25 @@ def build_telegram_caption(item: AlertItem) -> str:
     requires_battles, activities = classify_event_activities(item, milestones=milestones)
 
     lines = [
-        f"<b>{game_name}</b> • {kind_header}",
-        f"✨ <b>{title}</b>",
+        f"{game_ico} <b>{game_name}</b> • {kind_header}",
+        f"{title_ico} <b>{title}</b>",
     ]
-    if activities:
+    if activities and item.kind != "code":
         lines.append(" • ".join(html.escape(a) for a in activities[:2]))
 
-    if item.rewards and item.kind == "code":
-        lines.append(f"🎁 <b>Premio:</b> {html.escape(_shorten_line(item.rewards, 110))}")
     pretty_dates = format_item_dates_es(item.starts_on, item.expires_at)
     if pretty_dates:
-        date_label = "Válido hasta" if item.kind == "code" else "Fechas"
-        lines.append(f"⏳ <b>{date_label}:</b> {html.escape(pretty_dates)}")
+        date_ico = "⏳" if item.kind == "code" else "🗓️"
+        date_label = "Válido hasta" if item.kind == "code" else "Vigencia"
+        lines.append(f"{date_ico} <b>{date_label}:</b> {html.escape(pretty_dates)}")
 
     if item.promo_code:
+        if item.rewards:
+            lines.append(f"🎉 <b>Premio:</b> {html.escape(_shorten_line(item.rewards, 110))}")
         lines.append("")
-        lines.append(f"📋 <b>Código (toca para copiar):</b> <code>{html.escape(item.promo_code)}</code>")
+        lines.append(
+            f"<blockquote>🔑 <b>Código (toca para copiar):</b>\n<code>{html.escape(item.promo_code)}</code></blockquote>"
+        )
     else:
         raw_action = build_event_action_guide(
             item,
@@ -114,26 +179,29 @@ def build_telegram_caption(item: AlertItem) -> str:
             max_chars=165,
         )
         if action_txt:
-            lines.append(f"🧭 <b>Qué tienes que hacer:</b> {html.escape(action_txt)}")
+            for dup_pref in ("Qué tienes que hacer:", "De qué trata:"):
+                if action_txt.lower().startswith(dup_pref.lower()):
+                    action_txt = action_txt[len(dup_pref):].strip()
+            lines.append(f"<blockquote>🧭 <b>Qué tienes que hacer:</b> {html.escape(action_txt)}</blockquote>")
 
     if milestones and item.kind != "code":
-        lines.append("🎁 <b>Claves:</b>")
+        lines.append("🎁 <b>Premios y claves:</b>")
         for ms in milestones[:TELEGRAM_MAX_MILESTONES]:
-            short_ms = _shorten_line(ms, 88)
-            prefix = "" if short_ms[:1] in ("🔥", "✨", "🌿", "🃏", "⚔️") else "• "
+            short_ms = _shorten_line(ms, 84)
+            prefix = _milestone_prefix(short_ms)
             lines.append(f"{prefix}{html.escape(short_ms)}")
         if len(milestones) > TELEGRAM_MAX_MILESTONES:
-            lines.append(f"<i>+{len(milestones) - TELEGRAM_MAX_MILESTONES} detalles más en el Panel Web.</i>")
+            lines.append(f"👀 <i>+{len(milestones) - TELEGRAM_MAX_MILESTONES} detalles más en el Panel Web.</i>")
     elif item.guide_bullets and item.kind != "code":
         for bullet in item.guide_bullets[:2]:
-            lines.append(_format_bullet(_shorten_line(bullet, 92)))
+            lines.append(_format_bullet(_shorten_line(bullet, 90)))
     elif not (item.kind == "code" and item.rewards) and item.kind == "code":
         short_sum = _shorten_line(summary, 110)
         if short_sum:
             lines.append(f"💬 {short_sum}")
 
     if item.game == "tcgp" and requires_battles:
-        lines.append("⚔️ <i>Abajo van 3 mazos optimizados con QR.</i>")
+        lines.append("⚔️ <i>Abajo van 3 mazos con QR listos para importar.</i>")
     elif item.deck_guide_title and item.game != "tcgp":
         lines.append(f"📘 <b>Guía:</b> {html.escape(_shorten_line(item.deck_guide_title, 70))}")
 
@@ -156,12 +224,16 @@ def build_single_deck_caption(
     extra_note: str | None = None,
 ) -> str:
     """Construye la explicación individual en HTML para una sola baraja con QR."""
-    energy = "/".join(ENERGY_ID_LABELS_ES.get(e, "?") for e in deck.energy_types)
+    energy_parts = [
+        _ENERGY_EMOJI_ES.get(ENERGY_ID_LABELS_ES.get(e, "?"), ENERGY_ID_LABELS_ES.get(e, "?"))
+        for e in deck.energy_types
+    ]
+    energy = " / ".join(energy_parts)
     strategy = describe_deck_strategy(deck)
     lines = [
         f"{header_tag} • <b>{html.escape(deck.title)}</b>",
-        f"⚡ <b>{html.escape(energy)}</b> • {html.escape(deck.mission_tag)}",
-        f"💡 <b>Explicación:</b> {html.escape(strategy)}",
+        f"{html.escape(energy)} • 🎯 {html.escape(deck.mission_tag)}",
+        f"<blockquote>💡 <b>Explicación:</b> {html.escape(strategy)}</blockquote>",
     ]
     if extra_note:
         lines.append(f"📊 <i>{html.escape(extra_note)}</i>")
@@ -383,9 +455,8 @@ def build_pogo_tactical_caption(
     """Construye el pie de foto de una tarjeta GO con filtro de búsqueda copiable."""
     lines = [
         f"{header_tag} • <b>{html.escape(card.title)}</b>",
-        f"🎯 {html.escape(card.subtitle)}",
-        f"💡 {html.escape(card.explanation)}",
-        f"📋 <b>Filtro GO (toca para copiar):</b> <code>{html.escape(card.search_string)}</code>",
+        f"<blockquote>🎯 {html.escape(card.subtitle)}\n💡 {html.escape(card.explanation)}</blockquote>",
+        f"🔍 <b>Filtro GO (toca para copiar):</b>\n<code>{html.escape(card.search_string)}</code>",
     ]
     return "\n".join(lines)[:TELEGRAM_CAPTION_LIMIT]
 
@@ -395,11 +466,14 @@ def build_pogo_tactical_keyboard(
     *,
     fallback_url: str = "",
 ) -> dict[str, list[list[dict[str, str]]]]:
-    """Construye botón contextual URL para tarjetas tácticas de Pokémon GO."""
+    """Construye botón contextual URL para tarjetas tácticas de Pokémon GO + herramienta de filtros."""
     target = card.info_url or fallback_url
-    if not target:
-        return {"inline_keyboard": []}
-    return {"inline_keyboard": [[{"text": card.info_label, "url": target}]]}
+    rows: list[list[dict[str, str]]] = []
+    if target:
+        rows.append([{"text": card.info_label, "url": target}])
+    if DASHBOARD_FILTERS_URL:
+        rows.append([{"text": "🛠️ Más filtros copiables GO", "url": DASHBOARD_FILTERS_URL}])
+    return {"inline_keyboard": rows}
 
 
 def send_telegram_pogo_card(

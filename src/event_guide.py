@@ -451,11 +451,11 @@ def build_event_action_guide(
     if ev_type in ("raid-hour", "raid-day", "raid-battles") or any(
         k in title_l for k in ("incursiones", "megaincursiones", "raid hour", "raid day", "raid battles", "mega raid", "shadow raid")
     ):
-        hour_note = " (foco especial de 6:00 a 7:00 p. m. hora local)" if ("hora de incursiones" in title_l or "raid hour" in title_l) else ""
+        hour_note = " — foco de 6:00 a 7:00 p. m. hora local" if ("hora de incursiones" in title_l or "raid hour" in title_l) else ""
         if compact:
-            return f"Ve a Gimnasios (o pase remoto){hour_note} y vence al jefe con los Top Counters; revisa si salió 100% IV con el PC de abajo."
+            return f"Ve a Gimnasios o entra con pase remoto{hour_note} y vence al jefe con los Top Counters para buscar 100% IV / Shiny."
         return (
-            f"Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto){hour_note}, derrótalo usando los Top Counters "
+            f"Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto{hour_note}, derrótalo usando los Top Counters "
             f"listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV."
         )
 

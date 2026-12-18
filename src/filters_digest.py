@@ -29,14 +29,15 @@ def build_weekly_filters_message(
     show_cd_dec_2026 = ref_day <= _CD_DEC_2026_LAST_DAY
 
     lines = [
-        f"🔍 <b>Filtros Pokémon GO • Domingo ({html.escape(week_label)})</b>",
-        "<i>Toca cualquier código gris para copiar y pegar en tu bolsa:</i>",
+        f"🔍 <b>Filtros Rápidos Pokémon GO • Domingo</b> ✨",
+        f"🗓️ <i>Semana {html.escape(week_label)} • Toca cualquier código para copiarlo</i>",
         "",
-        "🏆 <b>100% IV (Hundos):</b> <code>4*</code>",
-        "⚔️ <b>Raids / Máster:</b> <code>3*,4*</code>",
-        f"🥊 <b>PvP (Súper/Ultra):</b> <code>{html.escape(PVP_IV_FILTER)}</code>",
-        f"🧹 <b>Limpieza segura:</b>\n<code>{html.escape(SAFE_CLEANUP_FILTER)}</code>",
-        f"📅 <b>Limpiar capturas hoy:</b>\n<code>{html.escape(TODAY_CLEANUP_FILTER)}</code>",
+        "🏆 <b>100% Perfectos (Hundos):</b> <code>4*</code>",
+        "⚔️ <b>Raids y Liga Máster:</b> <code>3*,4*</code>",
+        f"🥊 <b>PvP (Súper / Ultra):</b> <code>{html.escape(PVP_IV_FILTER)}</code>",
+        "",
+        f"🧹 <b>Limpieza segura (protege valiosos):</b>\n<code>{html.escape(SAFE_CLEANUP_FILTER)}</code>",
+        f"📅 <b>Limpiar capturas de hoy:</b>\n<code>{html.escape(TODAY_CLEANUP_FILTER)}</code>",
         f"😈 <b>Oscuros con Frustración:</b> <code>{html.escape(SHADOW_FRUSTRATION_FILTER)}</code>",
     ]
 
@@ -44,21 +45,20 @@ def build_weekly_filters_message(
         lines.extend(
             [
                 "",
-                "✨ <b>CD Dic 2026 (12–13 dic., SOLO 2026):</b>",
+                "✨ <b>Especial CD Dic 2026 (12–13 dic., SOLO 2026):</b>",
                 f"<code>{html.escape(CD_DEC_2026_EVO_FILTER)}</code>",
-                "<i>⚠️ NO 2025 • Bisharp: compañero + 1 incursión Siniestro/Acero.</i>",
+                "<blockquote>⚠️ <i>NO 2025 • Bisharp pide 1 incursión Siniestro/Acero de compañero.</i></blockquote>",
             ]
         )
     else:
         lines.extend(
             [
                 "⚡ <b>Listos para evolucionar:</b> <code>evolucionar</code>",
-                "🌀 <b>Dinamax / Gigamax:</b> <code>dinamax,gigamax</code>",
+                "🌀 <b>Dinamax y Gigamax:</b> <code>dinamax,gigamax</code>",
+                "",
+                "<blockquote>💡 <i>Abre la herramienta web para ver +20 filtros, armar los tuyos y guardar favoritos.</i></blockquote>",
             ]
         )
-
-    lines.append("")
-    lines.append("💡 <i>Tip: guarda tus favoritos en la herramienta web (20+ filtros y constructor).</i>")
 
     rows: list[list[dict[str, str]]] = [
         [{"text": "🛠️ Abrir Herramienta y Constructor de Filtros", "url": DASHBOARD_FILTERS_URL}],
