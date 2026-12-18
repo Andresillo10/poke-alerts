@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-18 04:24 COT",
+  "generated_at": "2026-12-18 04:46 COT",
   "stats": {
     "total": 166,
     "pogo": 148,
@@ -1459,7 +1459,8 @@ window.POKE_ALERTS_DB = {
       "search_aliases": "",
       "rewards": "Misiones: Inicia sesión → 1× Sobre promoción | Abre 1 sobre con energía → 1× Sobre promoción | Abre 2 sobres con energía | Elección Mágica 1 vez | Elección Mágica 2 veces | Participa en 1 batalla → 1× Sobre Promo | Participa en 2 batallas | Termina 1 misión en la tabla anterior → 1× Cupón de evento | Termine 2 Misiones en la tabla anterior → 3 | Termina 3 Misiones en la tabla anterior → 4× Sobre Promo | Termina 4 Misiones en la tabla anterior → 1× Cupón de evento | Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2 | Principiante → ? | Intermedio → ? | Avanzado → ? | Experto → 100%",
       "highlights": [
-        "Misiones: Inicia sesión → 1× Sobre promoción | Abre 1 sobre con energía → 1× Sobre promoción | Abre 2 sobres con energía | Elección Mágica 1 vez | Elección Mágica 2 veces | Participa en 1 batalla → 1× Sobre Promo | Participa en 2 batallas | Termina 1 misión en la tabla anterior → 1× Cupón de evento | Termine 2 Misiones en la tabla anterior → 3 | Termina 3 Misiones en la tabla anterior → 4× Sobre Promo | Termina 4 Misiones en la tabla anterior → 1× Cupón de evento | Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2 | Principiante → ? | Intermedio → ? | Avanzado → ? | Experto → 100%"
+        "Misiones: Inicia sesión → 1× Sobre promoción | Abre 1 sobre con energía → 1× Sobre promoción | Abre 2 sobres con energía | Elección Mágica 1 vez | Elección Mágica 2 veces | Participa en 1 batalla → 1× Sobre Promo | Participa en 2 batallas | Termina 1 misión en la tabla anterior → 1× Cupón de evento | Termine 2 Misiones en la tabla anterior → 3 | Termina 3 Misiones en la tabla anterior → 4× Sobre Promo | Termina 4 Misiones en la tabla anterior → 1× Cupón de evento | Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2 | Principiante → ? | Intermedio → ? | Avanzado → ? | Experto → 100%",
+        "Misiones: Inicia sesión → 1× Sobre Promo | Abre 1 sobre con energía → 1× Sobre Promo | Abre 2 sobres con energía | Haz 1 Elección Mágica | Haz 2 Elecciones Mágicas | Participa en 1 batalla → 1× Sobre Promo | Participa en 2 batallas | Finish 1 mission in the above table → 1× Cupón de evento | Finish 2 Misiones in the above table → 3 | Finish 3 Misiones in the above table → 4× Sobre Promo | Finish 4 Misiones in the above table → 1× Cupón de evento | Difficulty → Chance for a Sobre Promo C Series Vol.2 Drop | Beginner → ? | Intermediate → ? | Advanced → ? | Expert → 100%"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1542,7 +1543,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "",
+      "decks_checked_at": "2026-12-18T09:46:40Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1553,7 +1554,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T09:24:12Z",
       "first_seen_at": "2026-12-18T09:24:12Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -2914,7 +2915,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3766,7 +3767,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4317,7 +4318,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5092,7 +5093,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5769,7 +5770,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6235,7 +6236,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7490,7 +7491,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T09:24:12Z"
+      "last_updated_at": "2026-12-18T09:46:41Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
