@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-18T15:23:29Z",
-  "last_commit_heartbeat_utc": "2026-12-18T15:23:29Z",
+  "last_run_utc": "2026-12-18T21:23:24Z",
+  "last_commit_heartbeat_utc": "2026-12-18T21:23:24Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -196,7 +196,8 @@
     "scrapedduck:super-mega-raid-day-january-30-2027": "2026-12-17T22:23:24Z",
     "scrapedduck:gigantamax-inteleon-max-battle-day-makeup": "2026-12-18T07:23:43Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/promo-pack-c-series-vol-2/": "2026-12-18T09:24:12Z",
-    "ptcgpocket-gg:https://ptcgpocket.gg/light-up-relay-themed-promo-card-event/": "2026-12-18T15:23:29Z"
+    "ptcgpocket-gg:https://ptcgpocket.gg/light-up-relay-themed-promo-card-event/": "2026-12-18T15:23:29Z",
+    "pogolive:/es_MX/news/gone-fishing-2027": "2026-12-18T21:23:24Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -392,7 +393,8 @@
     "pogo:froslass-super-mega-raid-day": "2026-12-17T22:23:24Z",
     "pogo:makeup-gigantamax-inteleon-max-battle-day": "2026-12-18T07:23:43Z",
     "tcgp:promo-pack-series-vol-2": "2026-12-18T09:24:12Z",
-    "tcgp:light-up-relay-themed-promo-card": "2026-12-18T15:23:29Z"
+    "tcgp:light-up-relay-themed-promo-card": "2026-12-18T15:23:29Z",
+    "pogo:reunan-equipo-debut-wishiwashi-durante-pesca": "2026-12-18T21:23:24Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -539,7 +541,8 @@
     "tcgp:2027-new-year:nodate": "2026-12-17T14:23:24Z",
     "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una:nodate": "2026-12-17T18:23:36Z",
     "tcgp:2-pack-promo-series-vol:nodate": "2026-12-18T09:24:12Z",
-    "tcgp:card-light-promo-relay-themed-up:nodate": "2026-12-18T15:23:29Z"
+    "tcgp:card-light-promo-relay-themed-up:nodate": "2026-12-18T15:23:29Z",
+    "pogo:debut-equipo-pesca-reunan-wishiwashi:nodate": "2026-12-18T21:23:24Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

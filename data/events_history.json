@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 11:20 COT",
+  "generated_at": "2026-12-18 16:23 COT",
   "stats": {
-    "total": 167,
-    "pogo": 148,
+    "total": 168,
+    "pogo": 149,
     "tcgp": 19,
     "codes_active": 4,
-    "active": 28,
+    "active": 29,
     "upcoming": 61,
     "ended": 78
   },
@@ -1267,7 +1267,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T14:23:16Z",
+      "decks_checked_at": "2026-12-18T21:23:24Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2037,6 +2037,74 @@
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
+    },
+    {
+      "id": "pogo:debut-equipo-pesca-reunan-wishiwashi",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!",
+      "title_original": "¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!",
+      "summary": "Desde el martes 19 de enero a las 10 a. m. hasta el lunes 25 de enero de 2027 a las 8 p. m. (hora local)",
+      "action_guide": "Desde el martes 19 de enero a las 10 a. m. hasta el lunes 25 de enero de 2027 a las 8 p. m. (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-18",
+      "end_date": null,
+      "date_range_label": "18 dic 2026 → 18 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Wishiwashi (Tipos: Agua • Salvaje Hundo Nv.30/35: 297 / 322)",
+      "search_filter": "+Wishiwashi&4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/gone-fishing-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Wishiwashi",
+          "subtitle": "Tipos: Agua • Salvaje Hundo Nv.30/35: 297 / 322",
+          "primary_type": "water",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Wishiwashi (PC 100%)",
+            "• Salvaje máx Nv.30: 297",
+            "• Clima máx Nv.35:  322",
+            "• Misión / Huevo:   148 / 198"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Agua): Waterfall + Surf"
+          ],
+          "explanation": "Familia Wishiwashi: revisa 297 (Nv.30) y 322 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Waterfall + Surf.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Wishiwashi&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/wishiwashi/",
+          "context_label": "Evento GO: ¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/gone-fishing-2027"
+      ],
+      "published_at": "2026-12-18T21:23:24Z",
+      "first_seen_at": "2026-12-18T21:23:24Z",
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una",
@@ -2980,7 +3048,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3832,7 +3900,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4383,7 +4451,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5158,7 +5226,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5835,7 +5903,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6301,7 +6369,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7556,7 +7624,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T16:20:26Z"
+      "last_updated_at": "2026-12-18T21:23:24Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
