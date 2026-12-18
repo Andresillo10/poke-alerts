@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-17 17:23 COT",
+  "generated_at": "2026-12-17 21:23 COT",
   "stats": {
     "total": 164,
     "pogo": 147,
@@ -37,7 +37,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": "https://store.pokemongo.com/offer-redemption?passcode=ADIDASxPOKEMON",
       "start_date": "2026-09-25",
       "end_date": "2027-01-15",
-      "date_range_label": "25 sep 2026 -> 15 ene 2027",
+      "date_range_label": "25 sep 2026 → 15 ene 2027",
       "status": "activo",
       "tactical_summary": "",
       "search_filter": "ADIDASxPOKEMON",
@@ -55,7 +55,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXENCHANTING",
@@ -82,7 +82,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": "https://store.pokemongo.com/offer-redemption?passcode=POKEMONGOxCROCSxENCHANTING",
       "start_date": null,
       "end_date": "2027-12-31",
-      "date_range_label": "Detectado 18 nov 2026 -> Hasta 31 dic 2027",
+      "date_range_label": "Desde 18 nov 2026 → Hasta 31 dic 2027",
       "status": "activo",
       "tactical_summary": "",
       "search_filter": "POKEMONGOxCROCSxENCHANTING",
@@ -100,7 +100,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXMELODY",
@@ -127,7 +127,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": "https://store.pokemongo.com/offer-redemption?passcode=POKEMONGOxCROCSxMELODY",
       "start_date": null,
       "end_date": "2027-12-31",
-      "date_range_label": "Detectado 18 nov 2026 -> Hasta 31 dic 2027",
+      "date_range_label": "Desde 18 nov 2026 → Hasta 31 dic 2027",
       "status": "activo",
       "tactical_summary": "",
       "search_filter": "POKEMONGOxCROCSxMELODY",
@@ -145,7 +145,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXELECTRIFYING",
@@ -172,7 +172,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": "https://store.pokemongo.com/offer-redemption?passcode=POKEMONGOxCROCSxELECTRIFYING",
       "start_date": null,
       "end_date": "2027-12-31",
-      "date_range_label": "Detectado 18 nov 2026 -> Hasta 31 dic 2027",
+      "date_range_label": "Desde 18 nov 2026 → Hasta 31 dic 2027",
       "status": "activo",
       "tactical_summary": "",
       "search_filter": "POKEMONGOxCROCSxELECTRIFYING",
@@ -190,7 +190,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:bergmite-spotlight",
@@ -201,7 +201,7 @@ window.POKE_ALERTS_DB = {
       "category": "Hora Destacada",
       "title": "Bergmite Hora del Pokémon Destacado",
       "title_original": "Bergmite Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 17 de diciembre: El Pokémon destacados es Bergmite y el bono especial es 2× Evolution XP.",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 17 de diciembre: El Pokémon destacados es Bergmite y el bono especial es 2× PX al evolucionar.",
       "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
       "requires_battles": false,
       "activities": [
@@ -209,15 +209,15 @@ window.POKE_ALERTS_DB = {
         "✨ Bonus activo 1 hora"
       ],
       "milestones": [
-        "🔥 2× Evolution XP",
+        "🔥 2× PX al evolucionar",
         "🌿 Pokémon destacados: Bergmite",
         "✨ Variocolor disponibles: Bergmite"
       ],
       "deck_intro": "",
       "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Evolution XP | Pokémon destacados: Bergmite | Variocolor disponibles: Bergmite",
+      "rewards": "Bonificaciones: 2× PX al evolucionar | Pokémon destacados: Bergmite | Variocolor disponibles: Bergmite",
       "highlights": [
-        "Bonificaciones: 2× Evolution XP",
+        "Bonificaciones: 2× PX al evolucionar",
         "Pokémon destacados: Bergmite",
         "Variocolor disponibles: Bergmite"
       ],
@@ -298,7 +298,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-11-17",
       "end_date": "2026-12-21",
-      "date_range_label": "17 nov 2026 -> 21 dic 2026",
+      "date_range_label": "17 nov 2026 → 21 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -341,7 +341,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-22T09:23:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:15-2026-choose-daydream-december-destinations-path",
@@ -360,21 +360,21 @@ window.POKE_ALERTS_DB = {
         "🌿 Capturas y bonus"
       ],
       "milestones": [
-        "🔥 Explorar (escotilla) — 1/2 distancia para eclosionar Huevos",
-        "🔥 Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores",
-        "🔥 Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
+        "🔥 Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos",
+        "🔥 Capturar (Caramelos): caramelos extra para atrapar Pokémon con Buenos Lanzamientos o mejores",
+        "🔥 Batalla (Team GO Rocket): componentes extra misteriosos de Reclutas del Team GO Rocket"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts",
+      "rewards": "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos): caramelos extra para atrapar Pokémon con Buenos Lanzamientos o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Reclutas del Team GO Rocket",
       "highlights": [
-        "Bonificaciones: Explorar (escotilla) — 1/2 distancia para eclosionar Huevos; Catch (Candy): dulces adicionales para atrapar Pokémon con Nice Throws o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Team GO Rocket Grunts"
+        "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos): caramelos extra para atrapar Pokémon con Buenos Lanzamientos o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Reclutas del Team GO Rocket"
       ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-21",
-      "date_range_label": "15 dic 2026 -> 21 dic 2026",
+      "date_range_label": "15 dic 2026 → 21 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -414,7 +414,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:ho-oh-raid",
@@ -426,7 +426,7 @@ window.POKE_ALERTS_DB = {
       "title": "Ho-Oh en Incursiones de 5 estrellas",
       "title_original": "Ho-Oh Raid Hour",
       "summary": "Ho-Oh estará en batallas de incursiones de cinco estrellas desde el 16 de diciembre de 2026 hasta el 22 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Ho-Oh de 6:00 p.m. a 7:00 p. m. hora local el 16 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -449,7 +449,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-16",
       "end_date": "2026-12-22",
-      "date_range_label": "16 dic 2026 -> 22 dic 2026",
+      "date_range_label": "16 dic 2026 → 22 dic 2026",
       "status": "activo",
       "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "megaevolucion1-3,4*,3*",
@@ -526,7 +526,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -552,7 +552,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-22",
-      "date_range_label": "15 dic 2026 -> 22 dic 2026",
+      "date_range_label": "15 dic 2026 → 22 dic 2026",
       "status": "activo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
       "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
@@ -631,7 +631,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -643,7 +643,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Skarmory en Megaincursiones",
       "title_original": "Mega Skarmory in Mega Raids",
       "summary": "Mega Skarmory será en Megaincursiones desde el 16 de diciembre de 2026 a las 6 am hasta el 22 de diciembre de 2026 a las 10 pm hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -667,7 +667,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-16",
       "end_date": "2026-12-22",
-      "date_range_label": "16 dic 2026 -> 22 dic 2026",
+      "date_range_label": "16 dic 2026 → 22 dic 2026",
       "status": "activo",
       "tactical_summary": "Mega Skarmory (PC 100%: 1204 (Nv.20) • 1506 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
@@ -717,7 +717,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "tcgp:card-holidays-promo-themed-winter",
@@ -743,16 +743,16 @@ window.POKE_ALERTS_DB = {
         "Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster",
         "Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres",
         "Collect 3 different Cartas Promo from this event → 12× Relojes de Arena",
-        "Trade 1 time → 36× Reloj de Arena Mágico",
+        "Intercambia 1 vez → 36× Reloj de Arena Mágico",
         "Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster",
-        "Collect 25 cards → 1× Fusión Dual Pikachu Booster",
-        "Collect 50 cards → 12× Reloj de Arena de Sobres",
+        "Consigue 25 cartas → 1× Fusión Dual Pikachu Booster",
+        "Consigue 50 cartas → 12× Reloj de Arena de Sobres",
         "Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster",
-        "Share 3 times → 36× Reloj de Arena Mágico",
+        "Comparte 3 veces → 36× Reloj de Arena Mágico",
         "Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster",
         "Haz 5 Elecciones Mágicas → 12× Relojes de Arena",
-        "Collect 30 cards → 1× Sobre Promo",
-        "Collect 60 cards → 12× Relojes de Arena",
+        "Consigue 30 cartas → 1× Sobre Promo",
+        "Consigue 60 cartas → 12× Relojes de Arena",
         "Abre 2 sobres con energía → 1× Sobre Promo"
       ],
       "deck_intro": "",
@@ -760,23 +760,23 @@ window.POKE_ALERTS_DB = {
       "rewards": "Misiones: Completa 5 Misiones → 1× Stantler Carta Promo | Completa 10 Misiones → 1× Alcremie Carta Promo | Completa 15 Misiones → 1× Delibird Carta Promo | Semana 1 - A partir del 26 de noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Opere 1 vez → 36× Reloj de Arena Mágico | Elección Mágica 1 vez → 1× Fusión Dual Pikachu Booster | Recoge 25 cartas → 1 × Fusión Dual Pikachu Booster | Recoge 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - A partir del 3 de diciembre | Semana 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Compartir 3 veces → 36× Reloj de Arena Mágico | Elección Mágica 3 veces → 1× Fusión Dual Pikach",
       "highlights": [
         "Misiones: Consigue 3 Cartas Promo diferentes de este evento → 12 Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2 Sobres Promo | Inicia sesión (Día 3) → 12 Relojes de Arena",
-        "Misiones: Collect 3 different Cartas Promo from this event → 12× Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promo | Inicia sesión (Día 3) → 12× Relojes de Arena | Trade 1 time → 36 | Haz 1 Elección Mágica → 1× Sobre Promo | Collect 25 cards → 1× Sobre Promo | Collect 50 cards → 12× Relojes de Arena | Week 2 Inicia sesión (Día 2) → 1× Sobre Promo | Week 2 Inicia sesión (Día 4) → 1× Sobre Promo | Share 3 times → 36 | Haz 3 Elecciones Mágicas → 1× Sobre Promo | Haz 5 Elecciones Mágicas → 12× Relojes de Arena | Collect 30 cards → 1× Sobre Promo | Collect 60 cards → 12× Relojes de Arena | Abre 2 sobres con energía → 1× Sobre Promo",
+        "Misiones: Collect 3 different Cartas Promo from this event → 12× Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promo | Inicia sesión (Día 3) → 12× Relojes de Arena | Intercambia 1 vez → 36 | Haz 1 Elección Mágica → 1× Sobre Promo | Consigue 25 cartas → 1× Sobre Promo | Consigue 50 cartas → 12× Relojes de Arena | Semana 2 · Inicia sesión (Día 2) → 1× Sobre Promo | Semana 2 · Inicia sesión (Día 4) → 1× Sobre Promo | Comparte 3 veces → 36 | Haz 3 Elecciones Mágicas → 1× Sobre Promo | Haz 5 Elecciones Mágicas → 12× Relojes de Arena | Consigue 30 cartas → 1× Sobre Promo | Consigue 60 cartas → 12× Relojes de Arena | Abre 2 sobres con energía → 1× Sobre Promo",
         "Misiones: Completa 5 Misiones → 1× Stantler Carta Promo | Completa 10 Misiones → 1× Alcremie Carta Promo | Completa 15 Misiones → 1× Delibird Carta Promo | Semana 1 - A partir del 26 de noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Opere 1 vez → 36× Reloj de Arena Mágico | Elección Mágica 1 vez → 1× Fusión Dual Pikachu Booster | Recoge 25 cartas → 1 × Fusión Dual Pikachu Booster | Recoge 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - A partir del 3 de diciembre | Semana 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Compartir 3 veces → 36× Reloj de Arena Mágico | Elección Mágica 3 veces → 1× Fusión Dual Pikachu Booster",
         "Cartas y sobres destacados: Stantler",
-        "Misiones: Completa 5 misiones → 1× Stantler Carta Promo | Completa 10 misiones → 1× Alcremie Carta Promo | Completa 15 misiones → 1× Delibird Carta Promo | Week 1 - From November 26th | Inicia sesión (Día 1) → 1× Three-Card-Set Backdrop (C1) - Winter Holidays (portrait backdrop) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Trade 1 time → 36× Reloj de Arena Mágico | Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster | Collect 25 cards → 1× Fusión Dual Pikachu Booster | Collect 50 cards → 12× Reloj de Arena de Sobres | Week 2 - From December 3rd | Week 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Week 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Share 3 times → 36× Reloj de Arena Mágico | Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster"
+        "Misiones: Completa 5 misiones → 1× Stantler Carta Promo | Completa 10 misiones → 1× Alcremie Carta Promo | Completa 15 misiones → 1× Delibird Carta Promo | Week 1 - From November 26th | Inicia sesión (Día 1) → 1× Three-Card-Set Backdrop (C1) - Winter Holidays (portrait backdrop) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Intercambia 1 vez → 36× Reloj de Arena Mágico | Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster | Consigue 25 cartas → 1× Fusión Dual Pikachu Booster | Consigue 50 cartas → 12× Reloj de Arena de Sobres | Week 2 - From December 3rd | Semana 2 · Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 · Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Comparte 3 veces → 36× Reloj de Arena Mágico | Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster"
       ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-11-26",
       "end_date": "2026-12-26",
-      "date_range_label": "26 nov 2026 -> 26 dic 2026",
+      "date_range_label": "26 nov 2026 → 26 dic 2026",
       "status": "activo",
       "tactical_summary": "",
       "search_filter": "",
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T18:23:29Z",
+      "decks_checked_at": "2026-12-18T02:23:24Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -789,7 +789,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-26T06:23:35Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -816,7 +816,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-11-17",
       "end_date": "2026-12-31",
-      "date_range_label": "17 nov 2026 -> 31 dic 2026",
+      "date_range_label": "17 nov 2026 → 31 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -858,7 +858,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:earn-every-xp",
@@ -869,8 +869,8 @@ window.POKE_ALERTS_DB = {
       "category": "Evento Pokémon GO",
       "title": "Gana XP todos los días",
       "title_original": "Earn XP Every Day",
-      "summary": "Complete Investigación Temporal diario en la pestaña Eventos para ganar hasta 27.000 XP por día. Pokémon GO anunció un total de 540.000 XP en 20 días. Complete las tareas de cada día y reclame las recompensas antes de las 10:00 a. m. hora local del día siguiente.",
-      "action_guide": "De qué trata: Complete Investigación Temporal diario en la pestaña Eventos para ganar hasta 27.000 XP por día. Pokémon GO anunció un total de 540.000 XP en 20 días. Complete las tareas de cada día y reclame las recompensas antes de las... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "summary": "Completa la Investigación Temporal diaria en la pestaña Eventos para ganar hasta 27.000 XP por día. Pokémon GO anunció un total de 540.000 XP en 20 días. Complete las tareas de cada día y reclame las recompensas antes de las 10:00 a. m. hora local del día siguiente.",
+      "action_guide": "De qué trata: Completa la Investigación Temporal diaria en la pestaña Eventos para ganar hasta 27.000 XP por día. Pokémon GO anunció un total de 540.000 XP en 20 días. Complete las tareas de cada día y reclame las recompensas antes de las... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -885,7 +885,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-15",
       "end_date": "2027-01-03",
-      "date_range_label": "15 dic 2026 -> 03 ene 2027",
+      "date_range_label": "15 dic 2026 → 03 ene 2027",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -926,7 +926,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:dialga-raid-shadow",
@@ -938,7 +938,7 @@ window.POKE_ALERTS_DB = {
       "title": "Dialga Oscuro en Incursiones Oscuras",
       "title_original": "Shadow Dialga in Shadow Raids",
       "summary": "Shadow Dialga aparecerá en Incursiones Oscuras de cinco estrellas del 2 de diciembre de 2026 al 5 de enero de 2027.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -961,7 +961,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-02",
       "end_date": "2027-01-05",
-      "date_range_label": "02 dic 2026 -> 05 ene 2027",
+      "date_range_label": "02 dic 2026 → 05 ene 2027",
       "status": "activo",
       "tactical_summary": "Dialga (PC 100%: 2307 (Nv.20) • 2884 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Groudon,Mamoswine,Ursaluna,Gallade,Keldeo,Terrakion",
@@ -1011,7 +1011,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:december-go-pass",
@@ -1047,7 +1047,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-01",
       "end_date": "2027-01-05",
-      "date_range_label": "01 dic 2026 -> 05 ene 2027",
+      "date_range_label": "01 dic 2026 → 05 ene 2027",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1088,7 +1088,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-01T00:24:06Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:adidas",
@@ -1115,7 +1115,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-09-25",
       "end_date": "2027-01-15",
-      "date_range_label": "25 sep 2026 -> 15 ene 2027",
+      "date_range_label": "25 sep 2026 → 15 ene 2027",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1158,7 +1158,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:daydream-destinations",
@@ -1192,7 +1192,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-01",
       "end_date": "2027-03-01",
-      "date_range_label": "01 dic 2026 -> 01 mar 2027",
+      "date_range_label": "01 dic 2026 → 01 mar 2027",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1234,7 +1234,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-01T00:24:06Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "tcgp:pika-pikachu",
@@ -1277,14 +1277,14 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-10-20",
       "end_date": "2027-10-20",
-      "date_range_label": "20 oct 2026 -> 20 oct 2027",
+      "date_range_label": "20 oct 2026 → 20 oct 2027",
       "status": "activo",
       "tactical_summary": "",
       "search_filter": "",
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T18:23:29Z",
+      "decks_checked_at": "2026-12-18T02:23:24Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1295,7 +1295,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-25T13:23:31Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -1314,29 +1314,29 @@ window.POKE_ALERTS_DB = {
         "✅ Sin combates"
       ],
       "milestones": [
-        "Día 1 → Inicia sesión 1× Moneda del evento",
-        "Día 2 → Inicia sesión 1× Sobre Promo",
-        "Día 3 → Inicia sesión 30× Cupón de evento",
-        "Día 4 → Inicia sesión 1× Sobre Promoción",
-        "Día 5 → Inicia sesión 1× Fundas del evento",
-        "Día 6 → Inicia sesión 1× Sobre Promo",
-        "Día 7 → Inicia sesión 30× Cupón de evento",
-        "Día 8 → Inicia sesión 5000× Polvo Iris",
-        "Día 9 → Inicia sesión 1× Tapete del evento",
-        "Día 10 → Inicia sesión 3500× Sobre Promoción",
-        "Día 11 → Inicia sesión 30× Cupón de evento",
-        "Día 12 → Inicia sesión 3500× Sobre Promoción",
-        "Día 13 → 24× Inicia sesión",
-        "Día 14 → Inicia sesión 5000× Polvo Iris",
-        "Has completado 12 misiones de la tabla de arriba → 120× Sobre Promo",
-        "Terminado 20 Misiones de la tabla de arriba → 10× Sobre Promo"
+        "Inicia sesión (Día 1) → 1× Moneda del evento",
+        "Inicia sesión (Día 2) → 1× Sobre Promo",
+        "Inicia sesión (Día 3) → 30× Cupón de evento",
+        "Inicia sesión (Día 4) → 1× Sobre Promoción",
+        "Inicia sesión (Día 5) → 1× Fundas del evento",
+        "Inicia sesión (Día 6) → 1× Sobre Promo",
+        "Inicia sesión (Día 7) → 30× Cupón de evento",
+        "Inicia sesión (Día 8) → 5000× Polvo Iris",
+        "Inicia sesión (Día 9) → 1× Tapete del evento",
+        "Inicia sesión (Día 10) → 3500× Sobre Promoción",
+        "Inicia sesión (Día 11) → 30× Cupón de evento",
+        "Inicia sesión (Día 12) → 3500× Sobre Promoción",
+        "Inicia sesión (Día 13) → 24× premio del día",
+        "Inicia sesión (Día 14) → 5000× Polvo Iris",
+        "Completa 12 misiones del evento → 120× Sobre Promo",
+        "Completa 20 misiones del evento → 10× Sobre Promo"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promoción | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promoción | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promoción | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Has completado 12 misiones de la tabla de arriba → 120× Sobre Promo | Terminado 20 Misiones de la tabla de arriba → 10× Sobre Promo",
+      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promoción | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promoción | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promoción | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo",
       "highlights": [
-        "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promoción | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promoción | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promoción | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Has completado 12 misiones de la tabla de arriba → 120× Sobre Promo | Terminado 20 Misiones de la tabla de arriba → 10× Sobre Promo",
-        "Misiones: Día 1 → Inicia sesión 1× Moneda del evento | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 30× Cupón de evento | Día 4 → Inicia sesión 1× Sobre Promo | Día 5 → Inicia sesión 1× Fundas del evento | Día 6 → Inicia sesión 1× Sobre Promo | Día 7 → Inicia sesión 30× Cupón de evento | Día 8 → Inicia sesión 5000× Polvo Iris | Día 9 → Inicia sesión 1× Tapete del evento | Día 10 → Inicia sesión 3500× Sobre Promo | Día 11 → Inicia sesión 30× Cupón de evento | Día 12 → Inicia sesión 3500× Sobre Promo | Día 13 → 24× Inicia sesión | Día 14 → Inicia sesión 5000× Polvo Iris | Finished 12 mission from above table → 120× Sobre Promo | Finished 20 Misiones from above table → 10× Sobre Promo"
+        "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promoción | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promoción | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promoción | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo",
+        "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promo | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promo | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promo | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1360,7 +1360,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T14:23:24Z",
       "first_seen_at": "2026-12-17T14:23:24Z",
-      "last_updated_at": "2026-12-17T15:23:18Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -1387,20 +1387,16 @@ window.POKE_ALERTS_DB = {
         "Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Gana 1 Combates Versus → 1000 Polvo Iris",
+        "Gana 1 combate Versus → 1000 Polvo Iris",
         "Gana 3 Combates Versus → 1500 Polvo Iris",
-        "Gana 5 Combates Versus → 2500 Polvo Iris",
-        "1 win → Emblema del evento",
-        "3 wins → Emblema del evento",
-        "5 wins → Emblema del evento",
-        "9 wins → Emblema del evento"
+        "Gana 5 Combates Versus → 2500 Polvo Iris"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor).",
       "search_aliases": "Evento de Emblemas Emblem Event Versus",
-      "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 Combates Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
+      "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
       "highlights": [
-        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 Combates Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
-        "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris"
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1494,7 +1490,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-17T18:23:29Z",
+      "decks_checked_at": "2026-12-18T02:23:24Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1505,7 +1501,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T09:23:54Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-17T10:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -1531,7 +1527,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-14",
       "end_date": null,
-      "date_range_label": "14 dic 2026 -> 14 dic 2026",
+      "date_range_label": "14 dic 2026 → 14 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1573,7 +1569,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-clasicos-community-january-treecko",
@@ -1599,7 +1595,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-14",
       "end_date": null,
-      "date_range_label": "14 dic 2026 -> 14 dic 2026",
+      "date_range_label": "14 dic 2026 → 14 dic 2026",
       "status": "activo",
       "tactical_summary": "Treecko → Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977)",
       "search_filter": "+Treecko&4*,3*",
@@ -1643,7 +1639,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-14T19:23:29Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-charcadet-community-january",
@@ -1669,7 +1665,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-15",
       "end_date": null,
-      "date_range_label": "15 dic 2026 -> 15 dic 2026",
+      "date_range_label": "15 dic 2026 → 15 dic 2026",
       "status": "activo",
       "tactical_summary": "Charcadet → Armarouge → Ceruledge (Tipos: Fuego/Fantasma • Salvaje Hundo Nv.30/35: 627 / 680)",
       "search_filter": "+Charcadet&4*,3*",
@@ -1717,7 +1713,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-15T19:23:18Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -1743,7 +1739,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-07",
       "end_date": null,
-      "date_range_label": "07 dic 2026 -> 07 dic 2026",
+      "date_range_label": "07 dic 2026 → 07 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1785,7 +1781,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-07T18:23:28Z",
       "first_seen_at": "2026-12-07T18:23:28Z",
-      "last_updated_at": "2026-12-07T18:23:28Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:agua-disfruten-hemisferio-sur-tipo-verano",
@@ -1811,7 +1807,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-04",
       "end_date": null,
-      "date_range_label": "04 dic 2026 -> 04 dic 2026",
+      "date_range_label": "04 dic 2026 → 04 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1854,7 +1850,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-04T14:58:42Z",
       "first_seen_at": "2026-12-04T14:58:42Z",
-      "last_updated_at": "2026-12-04T14:58:42Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -1880,7 +1876,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-15",
       "end_date": null,
-      "date_range_label": "15 dic 2026 -> 15 dic 2026",
+      "date_range_label": "15 dic 2026 → 15 dic 2026",
       "status": "activo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -1922,7 +1918,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
-      "last_updated_at": "2026-12-15T21:23:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una",
@@ -1934,7 +1930,7 @@ window.POKE_ALERTS_DB = {
       "title": "¡Una escalofriante presencia espectral llega para el Día de Supermegaincursiones de Froslass!",
       "title_original": "¡Una escalofriante presencia espectral llega para el Día de Supermegaincursiones de Froslass!",
       "summary": "¡El siguiente Pokémon hará su debut en Pokémon GO en las supermegaincursiones!",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": false,
       "activities": [
         "📢 Anuncio oficial"
@@ -1948,7 +1944,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-17",
       "end_date": null,
-      "date_range_label": "17 dic 2026 -> 17 dic 2026",
+      "date_range_label": "17 dic 2026 → 17 dic 2026",
       "status": "activo",
       "tactical_summary": "Froslass (PC 100%: 1166 (Nv.20) • 1457 (Nv.25))",
       "search_filter": "Zamazenta,Reshiram,Necrozma,Zacian,Tyrantrum,Gigalith",
@@ -2000,7 +1996,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T18:23:36Z",
       "first_seen_at": "2026-12-17T18:23:36Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:clone-raid-special",
@@ -2012,7 +2008,7 @@ window.POKE_ALERTS_DB = {
       "title": "Clonar especial Día de Incursiones",
       "title_original": "Clone Special Raid Day",
       "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios"
@@ -2033,7 +2029,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "date_range_label": "19 dic 2026 -> 19 dic 2026",
+      "date_range_label": "19 dic 2026 → 19 dic 2026",
       "status": "proximo",
       "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "megaevolucion1-3,4*,3*",
@@ -2077,7 +2073,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-30T23:23:24Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-11-30T23:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:alolan-dynamax-max-monday-sandshrew",
@@ -2104,7 +2100,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
-      "date_range_label": "21 dic 2026 -> 21 dic 2026",
+      "date_range_label": "21 dic 2026 → 21 dic 2026",
       "status": "proximo",
       "tactical_summary": "Sandshrew (PC 100%: 720 (Nv.20) • 901 (Nv.25))",
       "search_filter": "Kyurem,Kyogre,Zamazenta,Kingler,Greninja,Samurott",
@@ -2155,7 +2151,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:delibird-spotlight",
@@ -2190,7 +2186,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
-      "date_range_label": "24 dic 2026 -> 24 dic 2026",
+      "date_range_label": "24 dic 2026 → 24 dic 2026",
       "status": "proximo",
       "tactical_summary": "Delibird (Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Delibird&4*,3*",
@@ -2254,7 +2250,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:chingling-hatch",
@@ -2287,7 +2283,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-26",
       "end_date": "2026-12-26",
-      "date_range_label": "26 dic 2026 -> 26 dic 2026",
+      "date_range_label": "26 dic 2026 → 26 dic 2026",
       "status": "proximo",
       "tactical_summary": "Chingling → Chimecho (Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934) • Plan Día de Eclosiones (Optimización de incubadoras, huevos 2km y Polvo)",
       "search_filter": "+Chingling&4*,3*",
@@ -2355,7 +2351,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-04T07:23:32Z",
       "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-04T07:23:32Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:hatch",
@@ -2450,7 +2446,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-28",
       "end_date": "2026-12-28",
-      "date_range_label": "28 dic 2026 -> 28 dic 2026",
+      "date_range_label": "28 dic 2026 → 28 dic 2026",
       "status": "proximo",
       "tactical_summary": "Magikarp (PC 100%: 157 (Nv.20) • 196 (Nv.25))",
       "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
@@ -2500,7 +2496,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:gift-holiday",
@@ -2527,7 +2523,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-25",
       "end_date": "2026-12-28",
-      "date_range_label": "25 dic 2026 -> 28 dic 2026",
+      "date_range_label": "25 dic 2026 → 28 dic 2026",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -2568,7 +2564,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2026-holiday-winter",
@@ -2604,7 +2600,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-22",
       "end_date": "2026-12-28",
-      "date_range_label": "22 dic 2026 -> 28 dic 2026",
+      "date_range_label": "22 dic 2026 → 28 dic 2026",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -2648,7 +2644,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-02T19:23:28Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
@@ -2674,7 +2670,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-22",
       "end_date": "2026-12-29",
-      "date_range_label": "22 dic 2026 -> 29 dic 2026",
+      "date_range_label": "22 dic 2026 → 29 dic 2026",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Master (Sin límite) (#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -2753,7 +2749,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:lugia-raid",
@@ -2765,7 +2761,7 @@ window.POKE_ALERTS_DB = {
       "title": "Lugia en Incursiones de 5 estrellas",
       "title_original": "Lugia Raid Hour",
       "summary": "Lugia estará en batallas de incursiones de cinco estrellas desde el 23 de diciembre de 2026 hasta el 29 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Lugia a partir de las 6:00 p.m. a 7:00 p. m. hora local el 23 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -2788,7 +2784,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "date_range_label": "23 dic 2026 -> 29 dic 2026",
+      "date_range_label": "23 dic 2026 → 29 dic 2026",
       "status": "proximo",
       "tactical_summary": "Lugia (PC 100%: 2115 (Nv.20) • 2645 (Nv.25))",
       "search_filter": "Kyurem,Zekrom,Necrozma,Tyrantrum,Gigalith,Glimmora",
@@ -2866,7 +2862,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -2878,7 +2874,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Glalia en Megaincursiones",
       "title_original": "Mega Glalie in Mega Raids",
       "summary": "Mega Glalie será en Megaincursiones desde el 23 de diciembre de 2026 a las 6 a.m. hasta el 29 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -2901,7 +2897,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "date_range_label": "23 dic 2026 -> 29 dic 2026",
+      "date_range_label": "23 dic 2026 → 29 dic 2026",
       "status": "proximo",
       "tactical_summary": "Mega Glalie (PC 100%: 1203 (Nv.20) • 1504 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
@@ -2978,7 +2974,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -3013,7 +3009,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
-      "date_range_label": "31 dic 2026 -> 31 dic 2026",
+      "date_range_label": "31 dic 2026 → 31 dic 2026",
       "status": "proximo",
       "tactical_summary": "Plusle (Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1524 / 1651) • Minun (Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1452 / 1573)",
       "search_filter": "+Plusle&4*,3*",
@@ -3102,7 +3098,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:classic-community-january",
@@ -3209,7 +3205,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "date_range_label": "02 ene 2027 -> 02 ene 2027",
+      "date_range_label": "02 ene 2027 → 02 ene 2027",
       "status": "proximo",
       "tactical_summary": "Treecko → Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977) • Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553)",
       "search_filter": "+Treecko&4*,3*",
@@ -3302,7 +3298,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-14T21:23:35Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-new-year",
@@ -3335,7 +3331,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-29",
       "end_date": "2027-01-04",
-      "date_range_label": "29 dic 2026 -> 04 ene 2027",
+      "date_range_label": "29 dic 2026 → 04 ene 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -3379,7 +3375,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T20:23:32Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:dynamax-max-monday-roggenrola",
@@ -3406,7 +3402,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-04",
       "end_date": "2027-01-04",
-      "date_range_label": "04 ene 2027 -> 04 ene 2027",
+      "date_range_label": "04 ene 2027 → 04 ene 2027",
       "status": "proximo",
       "tactical_summary": "Roggenrola (PC 100%: 688 (Nv.20) • 860 (Nv.25))",
       "search_filter": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
@@ -3458,7 +3454,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -3470,7 +3466,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Falinks en Megaincursiones",
       "title_original": "Mega Falinks in Mega Raids",
       "summary": "Mega Falinks será en Megaincursiones desde el 30 de diciembre de 2026 a las 6 am hasta el 5 de enero de 2027 a las 10 pm hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -3493,7 +3489,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-30",
       "end_date": "2027-01-05",
-      "date_range_label": "30 dic 2026 -> 05 ene 2027",
+      "date_range_label": "30 dic 2026 → 05 ene 2027",
       "status": "proximo",
       "tactical_summary": "Mega Falinks (PC 100%: 1347 (Nv.20) • 1683 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Regigigas,Latios,Ho-Oh,Honchkrow,Staraptor,Mewtwo",
@@ -3569,7 +3565,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:landorus-raid-therian-thundurus-tornadus",
@@ -3581,7 +3577,7 @@ window.POKE_ALERTS_DB = {
       "title": "Tornadus, Thundurus y Landorus (Therian Formes) en Incursiones de 5 estrellas",
       "title_original": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
       "summary": "Tornadus (Therian), Thundurus (Therian) y Landorus (Therian) estarán en batallas de incursiones de cinco estrellas desde el 30 de diciembre de 2026 al 5 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Tornadus (Therian Forme), Thundurus (Therian Forme) y Landorus (Therian Forme) de 6:00 p.m. a 7:00 p. m. hora local el 30 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -3604,7 +3600,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-30",
       "end_date": "2027-01-05",
-      "date_range_label": "30 dic 2026 -> 05 ene 2027",
+      "date_range_label": "30 dic 2026 → 05 ene 2027",
       "status": "proximo",
       "tactical_summary": "Tornadus (Therian) (PC 100%: 1837 (Nv.20) • 2296 (Nv.25)) • Thundurus (Therian) (PC 100%: 2091 (Nv.20) • 2614 (Nv.25))",
       "search_filter": "Kyurem,Zekrom,Tyrantrum,Gigalith,Glimmora,Aggron",
@@ -3718,7 +3714,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -3753,7 +3749,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-07",
       "end_date": "2027-01-07",
-      "date_range_label": "07 ene 2027 -> 07 ene 2027",
+      "date_range_label": "07 ene 2027 → 07 ene 2027",
       "status": "proximo",
       "tactical_summary": "Machop → Machoke → Machamp (Tipos: Lucha • Salvaje Hundo Nv.30/35: 1096 / 1187) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Machop&4*,3*",
@@ -3823,7 +3819,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:froslass-mega-raid-super",
@@ -3835,7 +3831,7 @@ window.POKE_ALERTS_DB = {
       "title": "Froslass Súper Mega Día de Incursiones",
       "title_original": "Froslass Super Mega Raid Day",
       "summary": "¡Llega una escalofriante presencia espectral! Mega Froslass hace su debut en Pokémon GO durante Froslass Super Mega Día de Incursiones el sábado 9 de enero de 2027, de 2:00 p.m. a 5:00 p.m. ¡hora local!",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -3857,7 +3853,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-09",
       "end_date": "2027-01-09",
-      "date_range_label": "09 ene 2027 -> 09 ene 2027",
+      "date_range_label": "09 ene 2027 → 09 ene 2027",
       "status": "proximo",
       "tactical_summary": "Froslass (PC 100%: 1166 (Nv.20) • 1457 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Zamazenta,Reshiram,Necrozma,Zacian,Tyrantrum,Gigalith",
@@ -3933,7 +3929,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T22:23:24Z",
       "first_seen_at": "2026-12-17T22:23:24Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -3960,7 +3956,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-11",
       "end_date": "2027-01-11",
-      "date_range_label": "11 ene 2027 -> 11 ene 2027",
+      "date_range_label": "11 ene 2027 → 11 ene 2027",
       "status": "proximo",
       "tactical_summary": "Slowpoke (PC 100%: 700 (Nv.20) • 876 (Nv.25))",
       "search_filter": "Zekrom,Necrozma,Heracross,Kyurem,Giratina,Regieleki",
@@ -4012,7 +4008,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:marathon-up-warming-winter",
@@ -4039,7 +4035,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-05",
       "end_date": "2027-01-11",
-      "date_range_label": "05 ene 2027 -> 11 ene 2027",
+      "date_range_label": "05 ene 2027 → 11 ene 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -4081,7 +4077,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -4107,7 +4103,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-05",
       "end_date": "2027-01-12",
-      "date_range_label": "05 ene 2027 -> 12 ene 2027",
+      "date_range_label": "05 ene 2027 → 12 ene 2027",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -4156,7 +4152,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:latios-mega-raid",
@@ -4168,7 +4164,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Latios en Megaincursiones",
       "title_original": "Mega Latios Raid Hour",
       "summary": "Mega Latios aparecerá en Megaincursiones desde el 6 de enero de 2027 hasta el 12 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Mega Latios Hora de Incursiones se llevará a cabo el 6 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -4191,7 +4187,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-06",
       "end_date": "2027-01-12",
-      "date_range_label": "06 ene 2027 -> 12 ene 2027",
+      "date_range_label": "06 ene 2027 → 12 ene 2027",
       "status": "proximo",
       "tactical_summary": "Mega Latios • Raid Nivel 5 (PC 100%: 2178 (Nv.20) • 2723 (Nv.25) • Variocolor disponible)",
       "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
@@ -4269,7 +4265,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4304,7 +4300,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-14",
       "end_date": "2027-01-14",
-      "date_range_label": "14 ene 2027 -> 14 ene 2027",
+      "date_range_label": "14 ene 2027 → 14 ene 2027",
       "status": "proximo",
       "tactical_summary": "Shroomish → Breloom (Tipos: Planta/Lucha • Salvaje Hundo Nv.30/35: 694 / 752) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Shroomish&4*,3*",
@@ -4370,7 +4366,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:charcadet-community",
@@ -4407,7 +4403,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-16",
       "end_date": "2027-01-16",
-      "date_range_label": "16 ene 2027 -> 16 ene 2027",
+      "date_range_label": "16 ene 2027 → 16 ene 2027",
       "status": "proximo",
       "tactical_summary": "Charcadet → Armarouge → Ceruledge (Tipos: Fuego/Fantasma • Salvaje Hundo Nv.30/35: 627 / 680) • Armarouge (Tipos: Fuego/Psíquico • Salvaje Hundo Nv.30/35: 2751 / 2980)",
       "search_filter": "+Charcadet&4*,3*",
@@ -4504,7 +4500,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-16T08:23:28Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:community-january",
@@ -4601,7 +4597,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-18",
       "end_date": "2027-01-18",
-      "date_range_label": "18 ene 2027 -> 18 ene 2027",
+      "date_range_label": "18 ene 2027 → 18 ene 2027",
       "status": "proximo",
       "tactical_summary": "Mareanie (PC 100%: 555 (Nv.20) • 694 (Nv.25))",
       "search_filter": "Groudon,Regigigas,Zekrom,Latios,Mamoswine,Ursaluna",
@@ -4652,7 +4648,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:12-2027-choose-daydream-destinations-january-path",
@@ -4679,7 +4675,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-12",
       "end_date": "2027-01-18",
-      "date_range_label": "12 ene 2027 -> 18 ene 2027",
+      "date_range_label": "12 ene 2027 → 18 ene 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -4720,7 +4716,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-jungle-league-mega-ultra",
@@ -4746,7 +4742,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-12",
       "end_date": "2027-01-19",
-      "date_range_label": "12 ene 2027 -> 19 ene 2027",
+      "date_range_label": "12 ene 2027 → 19 ene 2027",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -4825,7 +4821,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:latias-mega-raid",
@@ -4837,7 +4833,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Latias en Megaincursiones",
       "title_original": "Mega Latias Raid Hour",
       "summary": "Mega Latias aparecerá en Megaincursiones desde el 13 de enero de 2027 hasta el 19 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Mega Latias Hora de Incursiones se llevará a cabo el 13 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -4860,7 +4856,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-13",
       "end_date": "2027-01-19",
-      "date_range_label": "13 ene 2027 -> 19 ene 2027",
+      "date_range_label": "13 ene 2027 → 19 ene 2027",
       "status": "proximo",
       "tactical_summary": "Mega Latias • Raid Nivel 5 (PC 100%: 2006 (Nv.20) • 2507 (Nv.25) • Variocolor disponible)",
       "search_filter": "Eternatus,Kyurem,Rayquaza,Dialga,Necrozma,Haxorus",
@@ -4938,7 +4934,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -4949,7 +4945,7 @@ window.POKE_ALERTS_DB = {
       "category": "Incursiones GO",
       "title": "Goldeen, Remoraid y Finneon Hora del Pokémon Destacado",
       "title_original": "Goldeen, Remoraid, and Finneon Spotlight Hour",
-      "summary": "Goldeen, Remoraid y Finneon aparecerán con más frecuencia en estado salvaje a partir de las 6:00 p.m. a 7:00 p.m. hora local el 21 de enero. La bonificación especial es 2× Evolution XP.",
+      "summary": "Goldeen, Remoraid y Finneon aparecerán con más frecuencia en estado salvaje a partir de las 6:00 p.m. a 7:00 p.m. hora local el 21 de enero. La bonificación especial es 2× PX al evolucionar.",
       "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
       "requires_battles": true,
       "activities": [
@@ -4957,15 +4953,15 @@ window.POKE_ALERTS_DB = {
         "✨ Posible Shiny"
       ],
       "milestones": [
-        "🔥 2× Evolution XP",
+        "🔥 2× PX al evolucionar",
         "🌿 Pokémon destacados: Goldeen, Remoraid, Finneon",
         "✨ Variocolor disponibles: Goldeen"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Evolution XP | Pokémon destacados: Goldeen, Remoraid, Finneon | Variocolor disponibles: Goldeen",
+      "rewards": "Bonificaciones: 2× PX al evolucionar | Pokémon destacados: Goldeen, Remoraid, Finneon | Variocolor disponibles: Goldeen",
       "highlights": [
-        "Bonificaciones: 2× Evolution XP",
+        "Bonificaciones: 2× PX al evolucionar",
         "Pokémon destacados: Goldeen, Remoraid, Finneon",
         "Variocolor disponibles: Goldeen"
       ],
@@ -4973,7 +4969,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-21",
       "end_date": "2027-01-21",
-      "date_range_label": "21 ene 2027 -> 21 ene 2027",
+      "date_range_label": "21 ene 2027 → 21 ene 2027",
       "status": "proximo",
       "tactical_summary": "Goldeen → Seaking (Tipos: Agua • Salvaje Hundo Nv.30/35: 987 / 1070) • Remoraid → Octillery (Tipos: Agua • Salvaje Hundo Nv.30/35: 782 / 847)",
       "search_filter": "+Goldeen&4*,3*",
@@ -5066,7 +5062,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:max",
@@ -5092,7 +5088,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
-      "date_range_label": "23 ene 2027 -> 23 ene 2027",
+      "date_range_label": "23 ene 2027 → 23 ene 2027",
       "status": "proximo",
       "tactical_summary": "Estrategia Combates Max (Gestión de Partículas Max y Nodos Energéticos)",
       "search_filter": "dinamax,gigamax",
@@ -5135,7 +5131,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:fishing-gone",
@@ -5162,7 +5158,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-19",
       "end_date": "2027-01-25",
-      "date_range_label": "19 ene 2027 -> 25 ene 2027",
+      "date_range_label": "19 ene 2027 → 25 ene 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -5204,7 +5200,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:dynamax-max-monday-trapinch",
@@ -5231,7 +5227,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-25",
       "end_date": "2027-01-25",
-      "date_range_label": "25 ene 2027 -> 25 ene 2027",
+      "date_range_label": "25 ene 2027 → 25 ene 2027",
       "status": "proximo",
       "tactical_summary": "Trapinch (PC 100%: 728 (Nv.20) • 910 (Nv.25))",
       "search_filter": "Kyurem,Kyogre,Zamazenta,Kingler,Greninja,Samurott",
@@ -5282,7 +5278,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-league-master-mega",
@@ -5308,7 +5304,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-19",
       "end_date": "2027-01-26",
-      "date_range_label": "19 ene 2027 -> 26 ene 2027",
+      "date_range_label": "19 ene 2027 → 26 ene 2027",
       "status": "proximo",
       "tactical_summary": "Liga Master (Sin límite) (#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke))",
       "search_filter": "Palkia,Zacian,Kyurem,Metagross,Kyogre,Dialga",
@@ -5357,7 +5353,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:mawile-mega-raid",
@@ -5369,7 +5365,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Mawile en Megaincursiones",
       "title_original": "Mega Mawile in Mega Raids",
       "summary": "Mega Mawile aparecerá en Megaincursiones desde el 20 de enero de 2027 hasta el 26 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -5392,7 +5388,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-20",
       "end_date": "2027-01-26",
-      "date_range_label": "20 ene 2027 -> 26 ene 2027",
+      "date_range_label": "20 ene 2027 → 26 ene 2027",
       "status": "proximo",
       "tactical_summary": "Mega Mawile (PC 100%: 934 (Nv.20) • 1167 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Groudon,Reshiram,Mamoswine,Ursaluna,Ho-Oh,Kyurem",
@@ -5467,7 +5463,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:entei-raid-raikou-suicune",
@@ -5479,7 +5475,7 @@ window.POKE_ALERTS_DB = {
       "title": "Raikou, Entei y Suicune en Incursiones de 5 estrellas",
       "title_original": "Raikou, Entei, and Suicune Raid Hour",
       "summary": "Raikou, Entei y Suicune aparecerán en batallas de incursiones de cinco estrellas desde el 20 de enero de 2027 hasta el 26 de enero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Raikou, Entei y Suicune Hora de Incursiones se llevará a cabo el 20 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -5502,7 +5498,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-20",
       "end_date": "2027-01-26",
-      "date_range_label": "20 ene 2027 -> 26 ene 2027",
+      "date_range_label": "20 ene 2027 → 26 ene 2027",
       "status": "proximo",
       "tactical_summary": "Raikou (PC 100%: 1972 (Nv.20) • 2466 (Nv.25)) • Entei (PC 100%: 1984 (Nv.20) • 2480 (Nv.25))",
       "search_filter": "Groudon,Mamoswine,Ursaluna,Landorus,Piloswine,Garchomp",
@@ -5615,7 +5611,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -5650,7 +5646,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-28",
       "end_date": "2027-01-28",
-      "date_range_label": "28 ene 2027 -> 28 ene 2027",
+      "date_range_label": "28 ene 2027 → 28 ene 2027",
       "status": "proximo",
       "tactical_summary": "Stunky → Skuntank (Tipos: Veneno/Siniestro • Salvaje Hundo Nv.30/35: 987 / 1069) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Stunky&4*,3*",
@@ -5718,7 +5714,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:mega-raid-super",
@@ -5730,7 +5726,7 @@ window.POKE_ALERTS_DB = {
       "title": "Súper Mega Día de Incursiones",
       "title_original": "Super Mega Raid Day",
       "summary": "El evento Super Mega Día de Incursiones se llevará a cabo el 9 de enero de 2027 de 2 p.m. a 5 p.m. Estén atentos para más detalles.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios"
@@ -5744,7 +5740,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-30",
       "end_date": "2027-01-30",
-      "date_range_label": "30 ene 2027 -> 30 ene 2027",
+      "date_range_label": "30 ene 2027 → 30 ene 2027",
       "status": "proximo",
       "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "megaevolucion1-3,4*,3*",
@@ -5789,7 +5785,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-17T18:23:36Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -5816,7 +5812,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-26",
       "end_date": "2027-02-01",
-      "date_range_label": "26 ene 2027 -> 01 feb 2027",
+      "date_range_label": "26 ene 2027 → 01 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -5857,7 +5853,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:mega-raid-steelix",
@@ -5869,7 +5865,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Steelix en Megaincursiones",
       "title_original": "Mega Steelix in Mega Raids",
       "summary": "Mega Steelix aparecerá en Megaincursiones desde el 27 de enero de 2027 hasta el 2 de febrero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -5892,7 +5888,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-27",
       "end_date": "2027-02-02",
-      "date_range_label": "27 ene 2027 -> 02 feb 2027",
+      "date_range_label": "27 ene 2027 → 02 feb 2027",
       "status": "proximo",
       "tactical_summary": "Mega Steelix (PC 100%: 1379 (Nv.20) • 1724 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Kyogre,Groudon,Reshiram,Mamoswine,Ursaluna,Ho-Oh",
@@ -5969,7 +5965,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T16:23:30Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:raid-reshiram",
@@ -5981,7 +5977,7 @@ window.POKE_ALERTS_DB = {
       "title": "Reshiram en Incursiones de 5 estrellas",
       "title_original": "Reshiram Raid Hour",
       "summary": "Reshiram aparecerá en incursiones de cinco estrellas desde el 27 de enero de 2027 hasta el 2 de febrero de 2027. Los jefes de incursión cambian a las 6:00 a. m. hora local. Hora de Incursiones Reshiram Hora de Incursiones se llevará a cabo el 27 de enero a partir de las 6:00 p.m. a 7:00 p.m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -6004,7 +6000,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-27",
       "end_date": "2027-02-02",
-      "date_range_label": "27 ene 2027 -> 02 feb 2027",
+      "date_range_label": "27 ene 2027 → 02 feb 2027",
       "status": "proximo",
       "tactical_summary": "Reshiram (PC 100%: 2307 (Nv.20) • 2884 (Nv.25))",
       "search_filter": "Eternatus,Groudon,Dialga,Kyurem,Mamoswine,Haxorus",
@@ -6081,7 +6077,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -6093,7 +6089,7 @@ window.POKE_ALERTS_DB = {
       "title": "Sombra Palkia en Incursiones Oscuras",
       "title_original": "Shadow Palkia in Shadow Raids",
       "summary": "Shadow Palkia aparecerá en Incursiones Oscuras de cinco estrellas desde el 6 de enero de 2027 hasta el 2 de febrero de 2027.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios"
@@ -6113,7 +6109,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-01-06",
       "end_date": "2027-02-02",
-      "date_range_label": "06 ene 2027 -> 02 feb 2027",
+      "date_range_label": "06 ene 2027 → 02 feb 2027",
       "status": "proximo",
       "tactical_summary": "Palkia (PC 100%: 2280 (Nv.20) • 2850 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "Eternatus,Rayquaza,Dialga,Kyurem,Haxorus,Garchomp",
@@ -6188,7 +6184,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-15T15:24:25Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:community-february",
@@ -6215,7 +6211,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-06",
       "end_date": "2027-02-06",
-      "date_range_label": "06 feb 2027 -> 06 feb 2027",
+      "date_range_label": "06 feb 2027 → 06 feb 2027",
       "status": "proximo",
       "tactical_summary": "Plan Día de la Comunidad (Ventana Legacy, Mega Caramelos XL y limpieza rápida)",
       "search_filter": "0*,1*,2*&!shiny&!4*",
@@ -6258,7 +6254,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-great-league-master-mega",
@@ -6284,7 +6280,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-02",
       "end_date": "2027-02-09",
-      "date_range_label": "02 feb 2027 -> 09 feb 2027",
+      "date_range_label": "02 feb 2027 → 09 feb 2027",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Master (Sin límite) (#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -6363,7 +6359,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:raid",
@@ -6375,7 +6371,7 @@ window.POKE_ALERTS_DB = {
       "title": "Día de Incursiones",
       "title_original": "Raid Day",
       "summary": "El evento Día de Incursiones tendrá lugar el 19 de diciembre de 2026 de 14 a 17 horas. Estén atentos para más detalles.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios"
@@ -6389,7 +6385,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-13",
       "end_date": "2027-02-13",
-      "date_range_label": "13 feb 2027 -> 13 feb 2027",
+      "date_range_label": "13 feb 2027 → 13 feb 2027",
       "status": "proximo",
       "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "megaevolucion1-3,4*,3*",
@@ -6434,7 +6430,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-cup-edition-euic-go-great-league-love-mega-ultra",
@@ -6460,7 +6456,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-09",
       "end_date": "2027-02-16",
-      "date_range_label": "09 feb 2027 -> 16 feb 2027",
+      "date_range_label": "09 feb 2027 → 16 feb 2027",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -6539,7 +6535,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:16-2027-choose-daydream-destinations-february-path",
@@ -6566,7 +6562,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-16",
       "end_date": "2027-02-21",
-      "date_range_label": "16 feb 2027 -> 21 feb 2027",
+      "date_range_label": "16 feb 2027 → 21 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -6607,7 +6603,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-tour",
@@ -6634,7 +6630,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-19",
       "end_date": "2027-02-21",
-      "date_range_label": "19 feb 2027 -> 21 feb 2027",
+      "date_range_label": "19 feb 2027 → 21 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -6677,7 +6673,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-night-tour-ultra",
@@ -6709,7 +6705,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-19",
       "end_date": "2027-02-21",
-      "date_range_label": "19 feb 2027 -> 21 feb 2027",
+      "date_range_label": "19 feb 2027 → 21 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -6749,7 +6745,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-03T11:23:42Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-tour",
@@ -6776,7 +6772,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-19",
       "end_date": "2027-02-22",
-      "date_range_label": "19 feb 2027 -> 22 feb 2027",
+      "date_range_label": "19 feb 2027 → 22 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -6819,7 +6815,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-night-tour-ultra",
@@ -6851,7 +6847,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-20",
       "end_date": "2027-02-22",
-      "date_range_label": "20 feb 2027 -> 22 feb 2027",
+      "date_range_label": "20 feb 2027 → 22 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -6891,7 +6887,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-03T11:23:42Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-catch-cup-edition-go-great-league-master-mega",
@@ -6917,7 +6913,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-16",
       "end_date": "2027-02-23",
-      "date_range_label": "16 feb 2027 -> 23 feb 2027",
+      "date_range_label": "16 feb 2027 → 23 feb 2027",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Master (Sin límite) (#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -6996,7 +6992,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-alola-global-go-tour",
@@ -7023,7 +7019,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-27",
       "end_date": "2027-02-28",
-      "date_range_label": "27 feb 2027 -> 28 feb 2027",
+      "date_range_label": "27 feb 2027 → 28 feb 2027",
       "status": "proximo",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -7066,7 +7062,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:alola-global-go-tour",
@@ -7103,7 +7099,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-27",
       "end_date": "2027-02-28",
-      "date_range_label": "27 feb 2027 -> 28 feb 2027",
+      "date_range_label": "27 feb 2027 → 28 feb 2027",
       "status": "proximo",
       "tactical_summary": "Sandshrew → Sandslash (Tipos: Tierra • Salvaje Hundo Nv.30/35: 1081 / 1171) • Vulpix → Ninetales (Tipos: Fuego • Salvaje Hundo Nv.30/35: 757 / 820)",
       "search_filter": "+Sandshrew&4*,3*",
@@ -7198,7 +7194,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-03T09:23:33Z",
       "first_seen_at": "2026-12-03T09:23:33Z",
-      "last_updated_at": "2026-12-03T09:23:33Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:edition-great-league-master-mega-ultra",
@@ -7224,7 +7220,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-02-23",
       "end_date": "2027-03-02",
-      "date_range_label": "23 feb 2027 -> 02 mar 2027",
+      "date_range_label": "23 feb 2027 → 02 mar 2027",
       "status": "proximo",
       "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
       "search_filter": "Melmetal,Altaria,Ninetales,Mimikyu,Cramorant,Tinkaton",
@@ -7336,7 +7332,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T22:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -7368,7 +7364,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-05-03",
       "end_date": "2027-05-08",
-      "date_range_label": "03 may 2027 -> 08 may 2027",
+      "date_range_label": "03 may 2027 → 08 may 2027",
       "status": "proximo",
       "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Minior&4*,3*",
@@ -7434,7 +7430,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-delta-minior-showers-southern",
@@ -7466,7 +7462,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-07-28",
       "end_date": "2027-08-02",
-      "date_range_label": "28 jul 2027 -> 02 ago 2027",
+      "date_range_label": "28 jul 2027 → 02 ago 2027",
       "status": "proximo",
       "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Minior&4*,3*",
@@ -7532,7 +7528,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-minior-perseids-showers",
@@ -7564,7 +7560,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2027-08-10",
       "end_date": "2027-08-15",
-      "date_range_label": "10 ago 2027 -> 15 ago 2027",
+      "date_range_label": "10 ago 2027 → 15 ago 2027",
       "status": "proximo",
       "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Minior&4*,3*",
@@ -7630,7 +7626,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:grookey-scorbunny-sobble-spotlight",
@@ -8633,7 +8629,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Banette in Mega Raids",
       "title_original": "Mega Banette in Mega Raids",
       "summary": "Mega Banette estará en Megaincursiones desde el 16 de noviembre de 2026 a las 6:00 hasta el 24 de noviembre de 2026 a las 22:00, hora local. Los jefes de incursión cambian a las 6:00 h, hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -8981,7 +8977,7 @@ window.POKE_ALERTS_DB = {
       "title": "Clefable Super Mega Día de Incursiones",
       "title_original": "Clefable Super Mega Raid Day",
       "summary": "¡Mega Clefable hace su debut en Pokémon GO durante el Super Mega Día de Incursiones de Clefable el sábado 28 de noviembre de 2026, de 14:00 a 17:00, hora local!",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -9315,7 +9311,7 @@ window.POKE_ALERTS_DB = {
       "title": "Deoxys (formas normal, de defensa, de ataque y de velocidad) en Incursiones de 5 estrellas",
       "title_original": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
       "summary": "Deoxys (Normal), Deoxys (Defensa), Deoxys (Ataque) y Deoxys (Velocidad) estarán en incursiones de cinco estrellas desde el 25 de noviembre de 2026 hasta el 1 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Deoxys (formas normal, de defensa, de ataque y de velocidad) de 6:00 p.m. a 7:00 p. m. hora local el 25 de noviembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -9640,7 +9636,7 @@ window.POKE_ALERTS_DB = {
       "title": "MegaMetagross en Megaincursiones",
       "title_original": "Mega Metagross in Mega Raids",
       "summary": "Mega Metagross será en Megaincursiones desde el 25 de noviembre de 2026 a las 6 a.m. hasta el 1 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -9752,7 +9748,7 @@ window.POKE_ALERTS_DB = {
       "title": "Tornado Sombrío (Forma Avatar) en Incursiones Oscuras",
       "title_original": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
       "summary": "Shadow Tornadus (Forma Avatar) aparecerá en Incursiones Oscuras de cinco estrellas todos los fines de semana desde el 16 de noviembre de 2026 hasta el 1 de diciembre de 2026.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios"
@@ -9977,7 +9973,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-11-18",
       "end_date": "2026-12-02",
-      "date_range_label": "18 nov 2026 -> 02 dic 2026",
+      "date_range_label": "18 nov 2026 → 02 dic 2026",
       "status": "finalizado",
       "tactical_summary": "3 mazos QR: Raboot Lopunny, Paldean Clodsire, Mew ex Mega Mewtwo ex",
       "search_filter": "",
@@ -10070,7 +10066,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:spotlight-wimpod",
@@ -10410,7 +10406,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Slowbro en Megaincursiones",
       "title_original": "Mega Slowbro in Mega Raids",
       "summary": "Mega Slowbro será en Megaincursiones desde el 2 de diciembre de 2026 a las 6 a.m. hasta el 8 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -10497,7 +10493,7 @@ window.POKE_ALERTS_DB = {
       "title": "Regidrago en Incursiones de 5 estrellas",
       "title_original": "Regidrago Raid Hour",
       "summary": "Regidrago estará en batallas de incursiones de cinco estrellas desde el 2 de diciembre de 2026 hasta el 8 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horarios de incursiones También habrá un Hora de Incursiones con Regidrago desde las 6:00 p.m. a 7:00 p. m. hora local el 2 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -10609,7 +10605,7 @@ window.POKE_ALERTS_DB = {
       "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago Hora de Incursiones",
       "title_original": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
       "summary": "Un Hora de Incursiones con Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago está programado a partir de las 6:00 p.m. a 7:00 p. m. hora local. Durante esta hora habrá un mayor número de incursiones de cinco estrellas.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto) (foco especial de 6:00 a 7:00 p. m. hora local), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto — foco de 6:00 a 7:00 p. m. hora local, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -10950,7 +10946,7 @@ window.POKE_ALERTS_DB = {
       "highlights": [
         "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 10× Reloj de arena comercial",
         "Misiones: Establece tarjetas en la lista de deseos en tu perfil → 20× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 veces → 12× Reloj de Arena de Sobres | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o que no esté en su tarjeta dex 3 veces → 12× Reloj de Arena de Sobres | Compartir 5 veces → 12× Reloj de Arena Mágico | Compartir 7 veces → 12× Reloj de Arena Mágico | Compartir 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Intercambia reloj de arena | Opere 2 veces → 12× Reloj de Arena de Sobres | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24× Reloj de arena comercial | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Completa 1 Misiones → 12 × Reloj de arena comercial",
-        "Misiones: Set wishlisted cards on your profile → 20× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 1 times → 12× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 3 times → 12× Reloj de Arena de Sobres | Share 5 times → 12× Reloj de Arena Mágico | Share 7 times → 12× Reloj de Arena Mágico | Share 10 times → 36× Reloj de Arena Mágico | Trade 1 time → 24× Trade Hourglass | Trade 2 times → 12× Reloj de Arena de Sobres | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24× Trade Hourglass | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misión → 12× Trade Hourglass"
+        "Misiones: Set wishlisted cards on your profile → 20× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 1 times → 12× Reloj de Arena de Sobres | Share a card that's on your share partner's wishlist or not in their card dex 3 times → 12× Reloj de Arena de Sobres | Comparte 5 veces → 12× Reloj de Arena Mágico | Comparte 7 veces → 12× Reloj de Arena Mágico | Comparte 10 veces → 36× Reloj de Arena Mágico | Intercambia 1 vez → 24× Trade Hourglass | Intercambia 2 veces → 12× Reloj de Arena de Sobres | Intercambia 3 veces | Intercambia 4 veces | Intercambia 5 veces | Send 1 thanks → 24× Trade Hourglass | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misión → 12× Trade Hourglass"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -11293,15 +11289,15 @@ window.POKE_ALERTS_DB = {
         "Inicia sesión (Día 12) → 3500× Polvo Iris",
         "Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster",
         "Inicia sesión (Día 14) → 3500× Polvo Iris",
-        "Collect 70 cards → 12× Reloj de Arena de Sobres",
-        "Collect 80 cards → 1× Gengar (Moneda)"
+        "Consigue 70 cartas → 12× Reloj de Arena de Sobres",
+        "Consigue 80 cartas → 1× Gengar (Moneda)"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Collect 70 cards → 12× Reloj de Arena de Sobres | Collect 80 cards → 1× Gengar (Moneda)",
+      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Consigue 70 cartas → 12× Reloj de Arena de Sobres | Consigue 80 cartas → 1× Gengar (Moneda)",
       "highlights": [
         "Misiones: Inicia sesión (Día 1) → Paquete Deluxe Megabooster | Inicia sesión (Día 2) → Paquete Deluxe Booster ex | Inicia sesión (Día 3) → Paquete Deluxe Megabooster",
-        "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Collect 70 cards → 12× Reloj de Arena de Sobres | Collect 80 cards → 1× Gengar (Moneda)"
+        "Misiones: Inicia sesión (Día 1) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 2) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 3) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 4) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 5) → 1× Polvo Iris | Inicia sesión (Día 6) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 7) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 8) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 9) → 1× Deluxe Pack Mega Booster | Inicia sesión (Día 10) → 3500× Polvo Iris | Inicia sesión (Día 11) → 1× Deluxe Pack ex Booster | Inicia sesión (Día 12) → 3500× Polvo Iris | Inicia sesión (Día 13) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 14) → 3500× Polvo Iris | Consigue 70 cartas → 12× Reloj de Arena de Sobres | Consigue 80 cartas → 1× Gengar (Moneda)"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -11337,7 +11333,7 @@ window.POKE_ALERTS_DB = {
       "title": "Celebración de los Campeones Pokémon Incursiones de 5 estrellas",
       "title_original": "Pokémon Champions Celebration 5-star Raid Battles",
       "summary": "Como parte del Evento de Celebración de los Campeones Pokémon, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki y Regidrago tendrán apariciones programadas en incursiones de cinco estrellas del 9 de diciembre de 2026 al 15 de diciembre de 2026. Forman parte de la rotación estacional; el programa diario aún no se ha anunciado.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -11564,7 +11560,7 @@ window.POKE_ALERTS_DB = {
       "title": "Mega Gengar en Megaincursiones",
       "title_original": "Mega Gengar in Mega Raids",
       "summary": "Mega Gengar será en Megaincursiones desde el 9 de diciembre de 2026 a las 6 a.m. hasta el 15 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -11671,17 +11667,17 @@ window.POKE_ALERTS_DB = {
       "search_aliases": "",
       "rewards": "Misiones: Inicia sesión 1 día → 1× Sobre Arboleda de Eevee | Inicia sesión 2 días → 1× Sobre Arboleda de Eevee | Inicia sesión 3 días → 1× Sobre Arboleda de Eevee | Inicia sesión 4 días → 1× Sobre Arboleda de Eevee | Inicia sesión 5 días → 1× Sobre Arboleda de Eevee | Inicia sesión 6 días → 1× Sobre Arboleda de Eevee | Inicia sesión 7 días → 1× Sobre Arboleda de Eevee | Cartas y sobres destacados: Sobre Eevee vii vii",
       "highlights": [
-        "Misiones: Día 1 → Inicia sesión 1× Sobre Promo | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 1× Sobre Promo | Día 4 → Inicia sesión 2× Sobre Promo",
+        "Misiones: Inicia sesión (Día 1) → 1× Sobre Promo | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 1× Sobre Promo | Inicia sesión (Día 4) → 2× Sobre Promo",
         "Misiones: Inicia sesión 1 día → Sobre Arboleda de Eevee | Inicia sesión 2 días → Sobre Arboleda de Eevee | Inicia sesión 3 días → Sobre Arboleda de Eevee",
         "Cartas y sobres destacados: Sobre Eevee vii vii",
         "Misiones: Inicia sesión 1 día → 1× Sobre Arboleda de Eevee | Inicia sesión 2 días → 1× Sobre Arboleda de Eevee | Inicia sesión 3 días → 1× Sobre Arboleda de Eevee | Inicia sesión 4 días → 1× Sobre Arboleda de Eevee | Inicia sesión 5 días → 1× Sobre Arboleda de Eevee | Inicia sesión 6 días → 1× Sobre Arboleda de Eevee | Inicia sesión 7 días → 1× Sobre Arboleda de Eevee",
-        "Misiones: Día 1 → Inicia sesión 1× Sobre Promo | Día 2 → Inicia sesión 1× Sobre Promo | Día 3 → Inicia sesión 1× Sobre Promo | Día 4 → Inicia sesión 2× Sobre Promo | Día 5 → Inicia sesión 1× Sobre Promo | Día 6 → Inicia sesión 2× Sobre Promo | Día 7 → Inicia sesión 2× Sobre Promo"
+        "Misiones: Inicia sesión (Día 1) → 1× Sobre Promo | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 1× Sobre Promo | Inicia sesión (Día 4) → 2× Sobre Promo | Inicia sesión (Día 5) → 1× Sobre Promo | Inicia sesión (Día 6) → 2× Sobre Promo | Inicia sesión (Día 7) → 2× Sobre Promo"
       ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-11-20",
       "end_date": "2026-12-15",
-      "date_range_label": "20 nov 2026 -> 15 dic 2026",
+      "date_range_label": "20 nov 2026 → 15 dic 2026",
       "status": "finalizado",
       "tactical_summary": "",
       "search_filter": "",
@@ -11701,7 +11697,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-21T13:06:33Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:geminids-minior-showers",
@@ -11811,7 +11807,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-16",
-      "date_range_label": "11 dic 2026 -> 16 dic 2026",
+      "date_range_label": "11 dic 2026 → 16 dic 2026",
       "status": "finalizado",
       "tactical_summary": "Minior (Core) (Tipos: Roca/Volador • Salvaje Hundo Nv.30/35: 1965 / 2128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Minior&4*,3*",
@@ -11855,7 +11851,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-11T00:23:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-11T05:23:18Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
@@ -12002,25 +11998,25 @@ window.POKE_ALERTS_DB = {
         "⚔️ Hacer combates"
       ],
       "milestones": [
-        "1 win → Emblema del evento",
-        "3 wins → Emblema del evento",
-        "5 wins → Emblema del evento",
-        "9 wins → Emblema del evento",
+        "1 victoria → Emblema del evento",
+        "3 victorias → Emblema del evento",
+        "5 victorias → Emblema del evento",
+        "9 victorias → Emblema del evento",
         "Participa en 1 combate Versus → 3 Reloj de Arena de Sobres",
         "Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres",
         "Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres",
         "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres",
-        "Win 1 Combates Versus → 1000 Polvo Iris",
-        "Win 3 Combates Versus → 1500 Polvo Iris",
-        "Win 5 Combates Versus → 2500 Polvo Iris"
+        "Gana 1 combate Versus → 1000 Polvo Iris",
+        "Gana 3 combates Versus → 1500 Polvo Iris",
+        "Gana 5 combates Versus → 2500 Polvo Iris"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
       "search_aliases": "Fusión Dual Dual Fusion C1 Evento de Emblemas Emblem Event Versus",
-      "rewards": "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris",
+      "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris",
       "highlights": [
-        "Misiones: 1 win | 3 wins | 5 wins | 9 wins",
-        "Misiones: 1 win → Emblema del evento | 3 wins → Emblema del evento | 5 wins → Emblema del evento | 9 wins → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Win 1 Combates Versus → 1000 Polvo Iris | Win 3 Combates Versus → 1500 Polvo Iris | Win 5 Combates Versus → 2500 Polvo Iris"
+        "Misiones: 1 victoria | 3 victorias | 5 victorias | 9 victorias",
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 3 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -12125,7 +12121,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:area-gigantamax-go-machamp-power-up-wild",
@@ -12467,26 +12463,26 @@ window.POKE_ALERTS_DB = {
         "Set wishlisted cards on your profile",
         "Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo",
         "Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo",
-        "Share 5 times → 12",
-        "Share 7 times → 12",
-        "Share 10 times → 36",
-        "Trade 1 time → 12",
-        "Trade 2 times → 12× Sobre Promo",
-        "Trade 3 times",
-        "Trade 4 times",
-        "Trade 5 times",
+        "Comparte 5 veces → 12",
+        "Comparte 7 veces → 12",
+        "Comparte 10 veces → 36",
+        "Intercambia 1 vez → 12",
+        "Intercambia 2 veces → 12× Sobre Promo",
+        "Intercambia 3 veces",
+        "Intercambia 4 veces",
+        "Intercambia 5 veces",
         "Send 1 thanks → 24",
         "Send 3 thanks",
         "Register 1 friend",
         "Register 2 friends",
-        "Finished 1 mission from above table → 12"
+        "Completa 1 misiones del evento → 12"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12 | Share 7 times → 12 | Share 10 times → 36 | Trade 1 time → 12 | Trade 2 times → 12× Sobre Promo | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Finished 1 mission from above table → 12",
+      "rewards": "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12 | Comparte 7 veces → 12 | Comparte 10 veces → 36 | Intercambia 1 vez → 12 | Intercambia 2 veces → 12× Sobre Promo | Intercambia 3 veces | Intercambia 4 veces | Intercambia 5 veces | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misiones del evento → 12",
       "highlights": [
-        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12",
-        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Share 5 times → 12 | Share 7 times → 12 | Share 10 times → 36 | Trade 1 time → 12 | Trade 2 times → 12× Sobre Promo | Trade 3 times | Trade 4 times | Trade 5 times | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Finished 1 mission from above table → 12"
+        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12",
+        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12 | Comparte 7 veces → 12 | Comparte 10 veces → 36 | Intercambia 1 vez → 12 | Intercambia 2 veces → 12× Sobre Promo | Intercambia 3 veces | Intercambia 4 veces | Intercambia 5 veces | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misiones del evento → 12"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -12510,7 +12506,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "tcgp:2026-drop-promo-reissue",
@@ -12713,9 +12709,9 @@ window.POKE_ALERTS_DB = {
         "🏆 Combates Clasificatorios"
       ],
       "milestones": [
-        "Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
-        "Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
-        "Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points",
+        "Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points",
+        "Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points",
+        "Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points",
         "Ultra Ball → 10 0 0",
         "Master Ball → 10 -10 0",
         "Rank Season End → Rank New Season",
@@ -12732,10 +12728,10 @@ window.POKE_ALERTS_DB = {
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia tomados del meta real de torneos para cumplirlo (sigo revisando si aparece uno mejor).",
       "search_aliases": "",
-      "rewards": "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
+      "rewards": "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
       "highlights": [
-        "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0",
-        "Misiones: Beginner → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Poké Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Great Ball → 10 0 2 Wins: 3 Points 3 Wins: 6 Points 4 Wins: 9 Points 5 Wins: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2"
+        "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0",
+        "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -12840,7 +12836,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-03T05:23:15Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2026-contenido-december-update",
@@ -13407,7 +13403,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-01",
       "end_date": null,
-      "date_range_label": "01 dic 2026 -> 01 dic 2026",
+      "date_range_label": "01 dic 2026 → 01 dic 2026",
       "status": "finalizado",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -13448,7 +13444,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T22:23:29Z",
       "first_seen_at": "2026-12-01T22:23:29Z",
-      "last_updated_at": "2026-12-16T05:23:21Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:2027-campeonato-consigue-internacional-latinoamerica-recompensas-siguelo",
@@ -13671,7 +13667,7 @@ window.POKE_ALERTS_DB = {
       "title": "¡Bailen a la luz de la Luna durante el Día de supermegaincursiones: Clefable!",
       "title_original": "¡Bailen a la luz de la Luna durante el Día de supermegaincursiones: Clefable!",
       "summary": "¡El Pokémon siguiente hará su debut en las supermegaincursiones de Pokémon GO!",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": false,
       "activities": [
         "📢 Anuncio oficial"
@@ -13966,7 +13962,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-02",
       "end_date": null,
-      "date_range_label": "02 dic 2026 -> 02 dic 2026",
+      "date_range_label": "02 dic 2026 → 02 dic 2026",
       "status": "finalizado",
       "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "4*,3*,shiny",
@@ -14008,7 +14004,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T18:23:30Z",
       "first_seen_at": "2026-12-02T18:23:30Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:december-emocionantes-go-pass-recompensas",
@@ -14224,7 +14220,7 @@ window.POKE_ALERTS_DB = {
       "title": "¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!",
       "title_original": "¡Los clones de Pokémon contraatacan durante el Día de Incursiones especial: Clones!",
       "summary": "Los siguientes Pokémon aparecerán en las incursiones el sábado 19 de diciembre de 2026 entre las 6 a. m. y las 9 p. m. (hora local), excepto de 2 p. m. a 5 p. m. (hora local).",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos (o entra con pase remoto), derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
       "requires_battles": false,
       "activities": [
         "📢 Anuncio oficial"
@@ -14238,7 +14234,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-11-30",
       "end_date": null,
-      "date_range_label": "30 nov 2026 -> 30 nov 2026",
+      "date_range_label": "30 nov 2026 → 30 nov 2026",
       "status": "finalizado",
       "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
       "search_filter": "megaevolucion1-3,4*,3*",
@@ -14282,7 +14278,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-30T18:23:47Z",
       "first_seen_at": "2026-11-30T18:23:47Z",
-      "last_updated_at": "2026-12-15T05:23:24Z"
+      "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
       "id": "pogo:celebracion-champions-preparense",
