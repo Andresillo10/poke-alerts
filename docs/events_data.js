@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-18 04:46 COT",
+  "generated_at": "2026-12-18 09:23 COT",
   "stats": {
     "total": 166,
     "pogo": 148,
@@ -1268,7 +1268,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T05:23:22Z",
+      "decks_checked_at": "2026-12-18T14:23:16Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2915,7 +2915,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3767,7 +3767,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4318,7 +4318,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5093,7 +5093,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5770,7 +5770,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6236,7 +6236,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7491,7 +7491,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T09:46:41Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -12045,7 +12045,7 @@ window.POKE_ALERTS_DB = {
       "redeem_url": null,
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
-      "date_range_label": "17 dic 2026 -> 17 dic 2026",
+      "date_range_label": "17 dic 2026 → 17 dic 2026",
       "status": "finalizado",
       "tactical_summary": "Bergmite → Avalugg (Tipos: Hielo • Salvaje Hundo Nv.30/35: 1041 / 1128) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
       "search_filter": "+Bergmite&4*,3*",
@@ -12091,7 +12091,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T00:16:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-17T05:23:22Z"
+      "last_updated_at": "2026-12-18T14:23:17Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
