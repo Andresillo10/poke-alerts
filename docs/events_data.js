@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-18 10:23 COT",
+  "generated_at": "2026-12-18 11:20 COT",
   "stats": {
     "total": 167,
     "pogo": 148,
@@ -695,7 +695,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T09:24:02Z",
+      "decks_checked_at": "2026-12-18T16:20:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1203,7 +1203,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T09:24:02Z",
+      "decks_checked_at": "2026-12-18T16:20:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1312,13 +1312,16 @@ window.POKE_ALERTS_DB = {
         "Elección Mágica 3 veces → 1× Sobre Promo",
         "Elección Mágica 5 veces → 12× Sobre Promo",
         "Recoge 30 cartas → 1× Sobre Promo",
-        "Recoge 60 cartas → 12× Sobre Promo"
+        "Recoge 60 cartas → 12× Sobre Promo",
+        "Collect 3 different Cartas Promo from this event → 12× Sobre Promo",
+        "Collect 5 Lightning cards → 36"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Misiones: Recoge 3 Cartas Promo diferentes de este evento → 12× Sobre Promo | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promoción | Inicia sesión (Día 3) → 12× Sobre Promoción | Recoge 5 cartas de Rayo → 36 | Elección Mágica 1 vez → 1× Sobre Promo | Recoge 25 cartas → 1× Sobre Promo | Recoge 50 cartas → 12× Sobre Promo | Semana 2 Inicia sesión (Día 2) → 12× Sobre Promo | Semana 2 Inicia sesión (Día 4) → 1× Sobre Promo | Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36 | Elección Mágica 3 veces → 1× Sobre Promo | Elección Mágica 5 veces → 12× Sobre Promo | Recoge 30 cartas → 1× Sobre Promo | Recoge 60 cartas → 12× Sobre Promo | Semana 2 Inicia sesión (Día 2) → 1× Sobre Promoción",
+      "rewards": "Misiones: Collect 3 different Cartas Promo from this event → 12× Sobre Promo | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promo | Inicia sesión (Día 3) → 12× Sobre Promo | Collect 5 Lightning cards → 36 | Haz 1 Elección Mágica → 1× Sobre Promo | Consigue 25 cartas → 1× Sobre Promo | Consigue 50 cartas → 12× Sobre Promo | Semana 2 · Inicia sesión (Día 2) → 12× Sobre Promo | Semana 2 · Inicia sesión (Día 4) → 1× Sobre Promo | Gana 1 combate Versus with 8 or more 1 cards included in your deck → 36 | Haz 3 Elecciones Mágicas → 1× Sobre Promo | Haz 5 Elecciones Mágicas → 12× Sobre Promo | Consigue 30 cartas → 1× Sobre Promo | Consigue 60 cartas → 12× Sobre Promo | Semana 2 · Inicia sesión (Día 2) → 1× Sobre Promo",
       "highlights": [
-        "Misiones: Recoge 3 Cartas Promo diferentes de este evento → 12× Sobre Promo | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promoción | Inicia sesión (Día 3) → 12× Sobre Promoción | Recoge 5 cartas de Rayo → 36 | Elección Mágica 1 vez → 1× Sobre Promo | Recoge 25 cartas → 1× Sobre Promo | Recoge 50 cartas → 12× Sobre Promo | Semana 2 Inicia sesión (Día 2) → 12× Sobre Promo | Semana 2 Inicia sesión (Día 4) → 1× Sobre Promo | Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36 | Elección Mágica 3 veces → 1× Sobre Promo | Elección Mágica 5 veces → 12× Sobre Promo | Recoge 30 cartas → 1× Sobre Promo | Recoge 60 cartas → 12× Sobre Promo | Semana 2 Inicia sesión (Día 2) → 1× Sobre Promoción"
+        "Misiones: Recoge 3 Cartas Promo diferentes de este evento → 12× Sobre Promo | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promoción | Inicia sesión (Día 3) → 12× Sobre Promoción | Recoge 5 cartas de Rayo → 36 | Elección Mágica 1 vez → 1× Sobre Promo | Recoge 25 cartas → 1× Sobre Promo | Recoge 50 cartas → 12× Sobre Promo | Semana 2 Inicia sesión (Día 2) → 12× Sobre Promo | Semana 2 Inicia sesión (Día 4) → 1× Sobre Promo | Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36 | Elección Mágica 3 veces → 1× Sobre Promo | Elección Mágica 5 veces → 12× Sobre Promo | Recoge 30 cartas → 1× Sobre Promo | Recoge 60 cartas → 12× Sobre Promo | Semana 2 Inicia sesión (Día 2) → 1× Sobre Promoción",
+        "Misiones: Collect 3 different Cartas Promo from this event → 12× Sobre Promo | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promo | Inicia sesión (Día 3) → 12× Sobre Promo | Collect 5 Lightning cards → 36 | Haz 1 Elección Mágica → 1× Sobre Promo | Consigue 25 cartas → 1× Sobre Promo | Consigue 50 cartas → 12× Sobre Promo | Semana 2 · Inicia sesión (Día 2) → 12× Sobre Promo | Semana 2 · Inicia sesión (Día 4) → 1× Sobre Promo | Gana 1 combate Versus with 8 or more 1 cards included in your deck → 36 | Haz 3 Elecciones Mágicas → 1× Sobre Promo | Haz 5 Elecciones Mágicas → 12× Sobre Promo | Consigue 30 cartas → 1× Sobre Promo | Consigue 60 cartas → 12× Sobre Promo | Semana 2 · Inicia sesión (Día 2) → 1× Sobre Promo"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1331,7 +1334,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/eevee-grove-meta-tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "",
+      "decks_checked_at": "2026-12-18T16:20:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1342,7 +1345,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T15:23:28Z",
       "first_seen_at": "2026-12-18T15:23:28Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -1469,7 +1472,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T09:24:02Z",
+      "decks_checked_at": "2026-12-18T16:20:18Z",
       "decks_updated_at": "2026-12-18T09:24:02Z",
       "decks_updated_label": "18 dic · 04:24 COT",
       "sources": [
@@ -1606,7 +1609,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T09:46:40Z",
+      "decks_checked_at": "2026-12-18T16:20:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2978,7 +2981,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3830,7 +3833,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4381,7 +4384,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5156,7 +5159,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5833,7 +5836,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6299,7 +6302,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7554,7 +7557,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T15:23:28Z"
+      "last_updated_at": "2026-12-18T16:20:26Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
