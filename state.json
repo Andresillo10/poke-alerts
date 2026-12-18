@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-18T07:23:43Z",
-  "last_commit_heartbeat_utc": "2026-12-18T07:23:43Z",
+  "last_run_utc": "2026-12-18T09:24:12Z",
+  "last_commit_heartbeat_utc": "2026-12-18T09:24:12Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -194,7 +194,8 @@
     "pogolive:/es_MX/news/froslass-super-mega-raid-day-2027": "2026-12-17T18:23:36Z",
     "scrapedduck:froslass-super-mega-raid-day-2027": "2026-12-17T22:23:24Z",
     "scrapedduck:super-mega-raid-day-january-30-2027": "2026-12-17T22:23:24Z",
-    "scrapedduck:gigantamax-inteleon-max-battle-day-makeup": "2026-12-18T07:23:43Z"
+    "scrapedduck:gigantamax-inteleon-max-battle-day-makeup": "2026-12-18T07:23:43Z",
+    "ptcgpocket-gg:https://ptcgpocket.gg/promo-pack-c-series-vol-2/": "2026-12-18T09:24:12Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -388,7 +389,8 @@
     "tcgp:new-year-2027": "2026-12-17T14:23:24Z",
     "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z",
     "pogo:froslass-super-mega-raid-day": "2026-12-17T22:23:24Z",
-    "pogo:makeup-gigantamax-inteleon-max-battle-day": "2026-12-18T07:23:43Z"
+    "pogo:makeup-gigantamax-inteleon-max-battle-day": "2026-12-18T07:23:43Z",
+    "tcgp:promo-pack-series-vol-2": "2026-12-18T09:24:12Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -533,7 +535,8 @@
     "pogo:bergmite-spotlight:2026-12-17": "2026-12-17T00:16:28Z",
     "tcgp:emblem-legend-ocean-silver:nodate": "2026-12-17T09:23:54Z",
     "tcgp:2027-new-year:nodate": "2026-12-17T14:23:24Z",
-    "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una:nodate": "2026-12-17T18:23:36Z"
+    "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una:nodate": "2026-12-17T18:23:36Z",
+    "tcgp:2-pack-promo-series-vol:nodate": "2026-12-18T09:24:12Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
@@ -544,5 +547,11 @@
     "PTCGPocket.gg": 0,
     "PTCGPocket Codes": 0
   },
-  "last_weekly_codes_week": "2026-W50"
+  "last_weekly_codes_week": "2026-W50",
+  "deck_upgrade_notified": {
+    "tcgp:emblem-legend-ocean-silver": {
+      "sig": "1× Rainbow Cave|1× Repel|2× Blue's Provocation|2× Charizard|2× Charmander|2× Charmeleon|2× Entei ex|2× Flame Patch|2× Poké Ball|2× Professor's Research|2× Serena's Choice || 1× Field Blower|1× Igglybuff|1× Mega Altaria ex|1× Sabrina|1× Small Balloon|1× Training Area|2× Copycat|2× Darkrai|2× Eevee|2× Espeon|2× Poké Ball|2× Professor's Research|2× Swablu || 1× Clemont|1× Copycat|1× Cyrus|1× Giant Cape|1× Lisia|1× Miraidon ex|1× Professor Turo|1× Serena's Choice|2× Magnemite|2× Magneton|2× Magnezone|2× Oricorio|2× Poké Ball|2× Professor's Research",
+      "sent_at": "2026-12-18T09:24:02Z"
+    }
+  }
 }

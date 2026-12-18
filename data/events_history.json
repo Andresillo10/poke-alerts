@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 02:23 COT",
+  "generated_at": "2026-12-18 04:24 COT",
   "stats": {
-    "total": 165,
+    "total": 166,
     "pogo": 148,
-    "tcgp": 17,
+    "tcgp": 18,
     "codes_active": 4,
-    "active": 26,
+    "active": 27,
     "upcoming": 61,
     "ended": 78
   },
@@ -694,7 +694,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T02:23:24Z",
+      "decks_checked_at": "2026-12-18T09:24:02Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1202,7 +1202,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T02:23:24Z",
+      "decks_checked_at": "2026-12-18T09:24:02Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1309,7 +1309,7 @@
         "Gana 3 Combates Versus → 1500 Polvo Iris",
         "Gana 5 Combates Versus → 2500 Polvo Iris"
       ],
-      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor).",
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor). • 🔄 Revisado/actualizado: 18 dic · 04:24 COT",
       "search_aliases": "Evento de Emblemas Emblem Event Versus",
       "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
       "highlights": [
@@ -1322,13 +1322,63 @@
       "end_date": null,
       "date_range_label": "Desde 17 dic 2026 (sin fecha fin publicada)",
       "status": "activo",
-      "tactical_summary": "3 mazos QR: Magnezone Miraidon ex, Dedenne ex Indeedee ex, Mega Altaria ex Espeon",
+      "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Mega Altaria ex Espeon, Magnezone Miraidon ex",
       "search_filter": "",
       "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
       "recommended_decks": [
         {
-          "title": "Opción 1: Magnezone Miraidon ex",
-          "mission_tag": "Campeón torneo (67.9% WR • #1/126p (10-2))",
+          "title": "Opción 1: Miraidon ex Magnezone",
+          "mission_tag": "Campeón torneo (57.3% WR • #3/82p (9-1))",
+          "energy_label": "Fuego",
+          "strategy": "Control en energía Fuego: Charizard habilita Blue's Provocation para arrastrar amenazas de la banca rival junto a Entei ex.",
+          "cards": [
+            "2× Charizard",
+            "2× Charmander",
+            "2× Charmeleon",
+            "2× Entei ex",
+            "2× Blue's Provocation",
+            "2× Flame Patch",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "1× Rainbow Cave",
+            "1× Repel"
+          ],
+          "qr_payload": "DJiWqJiWqJidTJidTJidQpidQpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJiWqJiWqJidTJidTJidQpidQpiWnpiWnpiaDpiaDpiY4pictggAPwIAPwIAPwwAPwwAVb4AVb4AJ%2BIAJ%2BIBAg%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6b232577d3a8bbad6366b88f/player/r1nnegantcg/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6b232577d3a8bbad6366b88f/player/r1nnegantcg/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 2: Mega Altaria ex Espeon",
+          "mission_tag": "Campeón torneo (52.0% WR • #1/43p (7-2))",
+          "energy_label": "Psíquico",
+          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Espeon, Darkrai (Bad Dreams). Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Darkrai",
+            "2× Eevee",
+            "2× Espeon",
+            "2× Swablu",
+            "1× Igglybuff",
+            "1× Mega Altaria ex",
+            "2× Copycat",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "1× Field Blower",
+            "1× Sabrina",
+            "1× Small Balloon",
+            "1× Training Area"
+          ],
+          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6b23a5c2d3a8bbad6366bbd6/player/crackportero/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6b23a5c2d3a8bbad6366bbd6/player/crackportero/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO"
+        },
+        {
+          "title": "Opción 3: Magnezone Miraidon ex",
+          "mission_tag": "Campeón torneo (57.0% WR • #1/126p (10-2))",
           "energy_label": "Rayo",
           "strategy": "Atacante clave Miraidon ex (140 HP, hasta 20 daño, hab. Legendary Drive) en energía Rayo con apoyo de Magnezone, Oricorio (Safeguard). Motor: robo/búsqueda, aceleración de energía, presión al rival, aguante.",
           "cards": [
@@ -1352,65 +1402,12 @@
           "champion_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/haryanto/decklist",
           "source_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/haryanto/decklist",
           "badge": "CAMPEÓN TORNEO + EVENTO"
-        },
-        {
-          "title": "Opción 2: Dedenne ex Indeedee ex",
-          "mission_tag": "Campeón torneo (46.9% WR • #2/29p (7-3))",
-          "energy_label": "Rayo/Planta/Psíquico",
-          "strategy": "Atacante clave Teal Mask Ogerpon ex (130 HP, hasta 60 daño, hab. Soothing Wind) en energía Rayo/Planta/Psíquico con apoyo de Indeedee ex (Watch Over), Dedenne ex. Motor: robo/búsqueda, presión al rival, aguante.",
-          "cards": [
-            "2× Dedenne ex",
-            "2× Oricorio",
-            "1× Indeedee ex",
-            "1× Teal Mask Ogerpon ex",
-            "2× Copycat",
-            "2× Electric Generator",
-            "2× Eviolite",
-            "2× Poké Ball",
-            "1× Cyrus",
-            "1× Giant Cape",
-            "1× Professor's Research",
-            "1× Protective Poncho",
-            "1× Serena's Choice",
-            "1× Small Balloon"
-          ],
-          "qr_payload": "DpiaXpiaXpidTJiWqJiXwJiWnpiWnpibEpibEpidJJidJJiauJicFpiXogYASxQASxQAGUYAGUYANgYALv4DBAEF",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DpiaXpiaXpidTJiWqJiXwJiWnpiWnpibEpibEpidJJidJJiauJicFpiXogYASxQASxQAGUYAGUYANgYALv4DBAEF",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6b2154220b0fde77631dead8/player/jmei00/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6b2154220b0fde77631dead8/player/jmei00/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
-        },
-        {
-          "title": "Opción 3: Mega Altaria ex Espeon",
-          "mission_tag": "Campeón torneo (43.8% WR • #3/126p (9-1))",
-          "energy_label": "Psíquico",
-          "strategy": "Atacante clave Mega Altaria ex (190 HP, hasta 40 daño) en energía Psíquico con apoyo de Espeon, Darkrai (Bad Dreams). Motor: robo/búsqueda, presión al rival.",
-          "cards": [
-            "2× Darkrai",
-            "2× Eevee",
-            "2× Espeon",
-            "2× Swablu",
-            "1× Igglybuff",
-            "1× Mega Altaria ex",
-            "2× Copycat",
-            "2× Poké Ball",
-            "2× Professor's Research",
-            "1× Field Blower",
-            "1× Sabrina",
-            "1× Small Balloon",
-            "1× Training Area"
-          ],
-          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/jlng/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/jlng/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T02:23:24Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
+      "decks_checked_at": "2026-12-18T09:24:02Z",
+      "decks_updated_at": "2026-12-18T09:24:02Z",
+      "decks_updated_label": "18 dic · 04:24 COT",
       "sources": [
         "PTCGPocket.gg"
       ],
@@ -1419,7 +1416,143 @@
       ],
       "published_at": "2026-12-17T09:23:54Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
+    },
+    {
+      "id": "tcgp:2-pack-promo-series-vol",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento TCG Pocket",
+      "title": "Serie Sobre Promo C vol. 2",
+      "title_original": "Promo Pack C Series Vol. 2",
+      "summary": "La serie Sobre Promo C vol. 2 le da al Misiones diarias una actualización, agregando Sobre Promo C Series Vol. 2 sobres de cartas para las recompensas, junto con un Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2).",
+      "action_guide": "NO toca hacer combates. Entra al menú Elección Mágica varias veces al día: las elecciones extra gratuitas y especiales (Chansey Pick) rotan cada ~30 min a 1 hora para sacar las cartas destacadas y cupones de tienda.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Hacer combates",
+        "📦 Abrir sobres",
+        "✨ Elección Mágica",
+        "📅 Iniciar sesión"
+      ],
+      "milestones": [
+        "Inicia sesión → 1× Sobre promoción",
+        "Abre 1 sobre con energía → 1× Sobre promoción",
+        "Abre 2 sobres con energía",
+        "Elección Mágica 1 vez",
+        "Elección Mágica 2 veces",
+        "Participa en 1 batalla → 1× Sobre Promo",
+        "Participa en 2 batallas",
+        "Termina 1 misión en la tabla anterior → 1× Cupón de evento",
+        "Termine 2 Misiones en la tabla anterior → 3",
+        "Termina 3 Misiones en la tabla anterior → 4× Sobre Promo",
+        "Termina 4 Misiones en la tabla anterior → 1× Cupón de evento",
+        "Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2",
+        "Principiante → ?",
+        "Intermedio → ?",
+        "Avanzado → ?",
+        "Experto → 100%"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "",
+      "rewards": "Misiones: Inicia sesión → 1× Sobre promoción | Abre 1 sobre con energía → 1× Sobre promoción | Abre 2 sobres con energía | Elección Mágica 1 vez | Elección Mágica 2 veces | Participa en 1 batalla → 1× Sobre Promo | Participa en 2 batallas | Termina 1 misión en la tabla anterior → 1× Cupón de evento | Termine 2 Misiones en la tabla anterior → 3 | Termina 3 Misiones en la tabla anterior → 4× Sobre Promo | Termina 4 Misiones en la tabla anterior → 1× Cupón de evento | Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2 | Principiante → ? | Intermedio → ? | Avanzado → ? | Experto → 100%",
+      "highlights": [
+        "Misiones: Inicia sesión → 1× Sobre promoción | Abre 1 sobre con energía → 1× Sobre promoción | Abre 2 sobres con energía | Elección Mágica 1 vez | Elección Mágica 2 veces | Participa en 1 batalla → 1× Sobre Promo | Participa en 2 batallas | Termina 1 misión en la tabla anterior → 1× Cupón de evento | Termine 2 Misiones en la tabla anterior → 3 | Termina 3 Misiones en la tabla anterior → 4× Sobre Promo | Termina 4 Misiones en la tabla anterior → 1× Cupón de evento | Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2 | Principiante → ? | Intermedio → ? | Avanzado → ? | Experto → 100%"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-18",
+      "end_date": null,
+      "date_range_label": "Desde 18 dic 2026 (sin fecha fin publicada)",
+      "status": "activo",
+      "tactical_summary": "3 mazos QR: Meta Sinergia, Control Lucha, Temática C1",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Meta Sinergia",
+          "mission_tag": "Sinergia rápida y consistente",
+          "energy_label": "Psíquico",
+          "strategy": "Combo Rabbit Jumping en energía Psíquico: Raboot en banca suma +3 monedas por copia para disparar el daño de Azumarill y Lopunny.",
+          "cards": [
+            "2× Azumarill",
+            "2× Buneary",
+            "2× Lopunny",
+            "2× Marill",
+            "2× Raboot",
+            "2× Scorbunny",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "2× X Speed"
+          ],
+          "qr_payload": "CJiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAwAWYgAWYgAWZIAWZIAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAwAWYgAWYgAWZIAWZIAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gBBQ%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/tier-list/",
+          "badge": "EVENTO TCG POCKET"
+        },
+        {
+          "title": "Opción 2: Control Lucha",
+          "mission_tag": "Aceleración y control",
+          "energy_label": "Lucha",
+          "strategy": "Aceleración con Rika en energía Lucha: carga 2 energías Lucha directo a Paldean Clodsire (130 daño) o Whiscash para atacar rápido.",
+          "cards": [
+            "2× Barboach",
+            "2× Paldean Clodsire",
+            "2× Paldean Wooper",
+            "2× Whiscash",
+            "2× Abandoned Station",
+            "2× Max Repel",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Rika",
+            "2× Serena's Choice"
+          ],
+          "qr_payload": "DJidVpidVpiddJiddJiWqJiWqJiWnpiWnpidTJidTJidEJidEAgAV+QAV+QAV+4AV+4AWAwAWAwAWBYAWBYBBg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJidVpidVpiddJiddJiWqJiWqJiWnpiWnpidTJidTJidEJidEAgAV%2BQAV%2BQAV%2B4AV%2B4AWAwAWAwAWBYAWBYBBg%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/tier-list/",
+          "badge": "EVENTO TCG POCKET"
+        },
+        {
+          "title": "Opción 3: Temática C1",
+          "mission_tag": "Alternativa Oscuridad",
+          "energy_label": "Oscuridad",
+          "strategy": "Control en energía Oscuridad: Pidgeot habilita Blue's Provocation para arrastrar amenazas de la banca rival junto a Umbreon.",
+          "cards": [
+            "2× Eevee",
+            "2× Pidgeot",
+            "2× Pidgeotto",
+            "2× Pidgey",
+            "2× Umbreon",
+            "2× Blue's Provocation",
+            "2× Poké Ball",
+            "2× Professor's Research",
+            "2× Serena's Choice",
+            "2× X Speed"
+          ],
+          "qr_payload": "CpidQpidQpiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAoAWTgAWTgAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoBBw==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidQpidQpiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAoAWTgAWTgAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoBBw%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/tier-list/",
+          "badge": "EVENTO TCG POCKET"
+        }
+      ],
+      "tactical_cards": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/promo-pack-c-series-vol-2/"
+      ],
+      "published_at": "2026-12-18T09:24:12Z",
+      "first_seen_at": "2026-12-18T09:24:12Z",
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -2780,7 +2913,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3632,7 +3765,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4183,7 +4316,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4958,7 +5091,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5635,7 +5768,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6101,7 +6234,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7356,7 +7489,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T07:23:42Z"
+      "last_updated_at": "2026-12-18T09:24:12Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
