@@ -226,7 +226,11 @@ def classify_event_activities(
         acts = ["⚔️ Incursiones en Gimnasios"]
         if "hora de incursiones" in title_l or "raid hour" in title_l:
             acts.append("⏰ 6:00–7:00 p. m.")
-        if "variocolor" in hay or "shiny" in hay:
+        if item.shiny_status == "active":
+            acts.append("✨ Shiny activo")
+        elif item.shiny_status == "unavailable":
+            acts.append("🚫 Sin Shiny")
+        elif "variocolor" in hay or "shiny" in hay:
             acts.append("✨ Posible Shiny")
         return True, acts
     if ev_type == "go-battle-league" or any(k in hay for k in ("liga súper", "liga ultra", "liga master", "great league", "ultra league", "master league", "laic")):
@@ -452,11 +456,12 @@ def build_event_action_guide(
         k in title_l for k in ("incursiones", "megaincursiones", "raid hour", "raid day", "raid battles", "mega raid", "shadow raid")
     ):
         hour_note = " — foco de 6:00 a 7:00 p. m. hora local" if ("hora de incursiones" in title_l or "raid hour" in title_l) else ""
+        target_goal = "100% IV (sin versión Shiny)" if item.shiny_status == "unavailable" else "100% IV / Shiny"
         if compact:
-            return f"Ve a Gimnasios o entra con pase remoto{hour_note} y vence al jefe con los Top Counters para buscar 100% IV / Shiny."
+            return f"Ve a Gimnasios o entra con pase remoto{hour_note} y vence al jefe con los Top Counters para buscar {target_goal}."
         return (
             f"Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto{hour_note}, derrótalo usando los Top Counters "
-            f"listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV."
+            f"listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es {target_goal}."
         )
 
     if "eclosion" in title_l or "hatch day" in title_l:

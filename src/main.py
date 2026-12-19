@@ -54,6 +54,7 @@ from src.pogo_intel import (
     PogoTacticalCard,
     build_pogo_event_cards,
     build_pogo_weekly_meta_report,
+    enrich_featured_pokemon_cp,
     is_december_2026_community_day,
     load_pogo_catalog,
 )
@@ -775,10 +776,23 @@ def _sync_unified_catalog(
             and prev.get("status") == "activo"
             and "milestones" not in prev
         )
+        needs_visuals = bool(
+            item.game == "pogo"
+            and item.kind == "event"
+            and (
+                not prev
+                or (
+                    prev.get("status") in ("activo", "proximo")
+                    and "shiny_status" not in prev
+                    and (item.uid.startswith("scrapedduck:") or "serebii.net" in item.url)
+                )
+            )
+        )
         has_basic_cache = bool(
             prev
             and prev.get("title")
             and not needs_milestones
+            and not needs_visuals
             and (already_has_source or (prev.get("rewards") and "Consultar detalle" not in prev["rewards"]))
         )
         is_active_tcgp_event = bool(
@@ -831,6 +845,18 @@ def _sync_unified_catalog(
             tact_cards = list(prev.get("tactical_cards") or [])
         else:
             enriched = enrich_alert_item(session, item, events_cache=events_cache)
+            if enriched.game == "pogo" and enriched.featured_pokemon:
+                try:
+                    if not pogo_catalog_holder:
+                        pogo_catalog_holder.append(load_pogo_catalog(session))
+                    enriched = replace(
+                        enriched,
+                        featured_pokemon=enrich_featured_pokemon_cp(
+                            enriched.featured_pokemon, pogo_catalog_holder[0]
+                        ),
+                    )
+                except Exception as exc:
+                    LOGGER.warning("[VisualCP] Sin PC 100%% para %s: %s", enriched.uid, exc)
             loc = localize_alert_item(enriched, enable_remote=enable_remote and not has_basic_cache)
             if has_basic_cache and prev:
                 loc = replace(
@@ -1074,9 +1100,21 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
     for idx, item in enumerate(to_notify):
         enriched = enrich_alert_item(session, item, events_cache=events_cache)
+        if enriched.game == "pogo" and enriched.featured_pokemon:
+            try:
+                if not pogo_catalog_holder:
+                    pogo_catalog_holder.append(load_pogo_catalog(session))
+                enriched = replace(
+                    enriched,
+                    featured_pokemon=enrich_featured_pokemon_cp(
+                        enriched.featured_pokemon, pogo_catalog_holder[0]
+                    ),
+                )
+            except Exception as exc:
+                LOGGER.warning("[VisualCP] Sin PC 100%% para %s: %s", enriched.uid, exc)
         localized = localize_alert_item(enriched, enable_remote=not args.no_translate)
         png_path = args.out_dir / _safe_filename(localized.uid)
-        render_alert_card(localized, png_path)
+        render_alert_card(localized, png_path, session=session)
 
         deck_cards = _maybe_build_tcgp_decks(
             session=session,

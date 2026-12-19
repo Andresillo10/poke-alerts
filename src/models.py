@@ -76,6 +76,49 @@ def format_item_dates_es(starts_on: str | None, expires_at: str | None) -> str:
 
 GameType = Literal["pogo", "tcgp"]
 AlertKind = Literal["code", "event", "news"]
+ShinyStatus = Literal["active", "unavailable", "unknown"]
+
+
+@dataclass(frozen=True)
+class FeaturedPokemon:
+    """Pokémon destacado de un evento con sprite oficial, rol, PC 100% y estado Shiny."""
+
+    name: str
+    image_url: str
+    can_be_shiny: bool | None = None
+    shiny_image_url: str | None = None
+    role: str = ""
+    cp_normal: int | None = None
+    cp_boosted: int | None = None
+
+    def to_dict(self) -> dict[str, object]:
+        return {
+            "name": self.name,
+            "image_url": self.image_url,
+            "can_be_shiny": self.can_be_shiny,
+            "shiny_image_url": self.shiny_image_url,
+            "role": self.role,
+            "cp_normal": self.cp_normal,
+            "cp_boosted": self.cp_boosted,
+        }
+
+    @classmethod
+    def from_dict(cls, raw: dict[str, object]) -> "FeaturedPokemon":
+        return cls(
+            name=str(raw.get("name") or "").strip(),
+            image_url=str(raw.get("image_url") or "").strip(),
+            can_be_shiny=(
+                bool(raw["can_be_shiny"])
+                if raw.get("can_be_shiny") is not None
+                else None
+            ),
+            shiny_image_url=(str(raw["shiny_image_url"]).strip() or None)
+            if raw.get("shiny_image_url")
+            else None,
+            role=str(raw.get("role") or "").strip(),
+            cp_normal=int(raw["cp_normal"]) if raw.get("cp_normal") else None,
+            cp_boosted=int(raw["cp_boosted"]) if raw.get("cp_boosted") else None,
+        )
 
 _BOILERPLATE_RE = re.compile(
     r"\b(ranking guide|all rewards|guide|missions?|mision(?:es)?|event|events|evento|eventos|leek duck|ptcgpocket)\b"
@@ -106,6 +149,10 @@ class AlertItem:
     deck_guide_title: str | None = None
     starts_on: str | None = None
     is_launch_reminder: bool = False
+    banner_image_url: str | None = None
+    featured_pokemon: tuple[FeaturedPokemon, ...] = ()
+    shiny_status: ShinyStatus = "unknown"
+    shiny_note: str | None = None
 
     def with_spanish_copy(
         self,

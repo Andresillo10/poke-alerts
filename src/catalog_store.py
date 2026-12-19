@@ -17,7 +17,7 @@ from src.event_guide import (
     extract_event_milestones,
 )
 from src.glossary import apply_post_translation_fixes
-from src.models import AlertItem, build_topic_key, canonical_topic_signature
+from src.models import AlertItem, FeaturedPokemon, build_topic_key, canonical_topic_signature
 from src.scrapers import parse_serebii_end_date, parse_serebii_start_date
 
 _COT_TZ = timezone(timedelta(hours=-5))
@@ -253,6 +253,13 @@ def _merge_existing_rows(a: dict[str, Any], b: dict[str, Any], canon_id: str) ->
         merged["tactical_summary"] = secondary["tactical_summary"]
     if not merged.get("search_filter") and secondary.get("search_filter"):
         merged["search_filter"] = secondary["search_filter"]
+    if not merged.get("banner_image_url") and secondary.get("banner_image_url"):
+        merged["banner_image_url"] = secondary["banner_image_url"]
+    if not merged.get("featured_pokemon") and secondary.get("featured_pokemon"):
+        merged["featured_pokemon"] = list(secondary["featured_pokemon"])
+    if (not merged.get("shiny_status") or merged.get("shiny_status") == "unknown") and secondary.get("shiny_status") in ("active", "unavailable"):
+        merged["shiny_status"] = secondary["shiny_status"]
+        merged["shiny_note"] = secondary.get("shiny_note")
     fs_vals = [x for x in (primary.get("first_seen_at"), secondary.get("first_seen_at")) if x]
     if fs_vals:
         merged["first_seen_at"] = min(fs_vals)
@@ -319,6 +326,14 @@ def sync_events_catalog(
             rewards=copied.get("rewards"),
             guide_bullets=tuple(copied.get("highlights") or ()),
             starts_on=copied.get("start_date"),
+            banner_image_url=copied.get("banner_image_url"),
+            featured_pokemon=tuple(
+                FeaturedPokemon.from_dict(fp)
+                for fp in (copied.get("featured_pokemon") or [])
+                if isinstance(fp, dict)
+            ),
+            shiny_status=copied.get("shiny_status") if copied.get("shiny_status") in ("active", "unavailable", "unknown") else "unknown",
+            shiny_note=copied.get("shiny_note"),
         )
         ms_old = extract_event_milestones(pseudo, highlights=list(copied.get("highlights") or []))
         existing_decks = list(copied.get("recommended_decks") or [])
@@ -443,12 +458,39 @@ def sync_events_catalog(
             if raw_tactical_cards is not None and (len(raw_tactical_cards) > 0 or not prev.get("tactical_cards"))
             else list(prev.get("tactical_cards") or [])
         )
+        final_banner = str(
+            loc_item.banner_image_url
+            or raw_item.banner_image_url
+            or (extra_ev.get("image") if extra_ev else "")
+            or prev.get("banner_image_url")
+            or ""
+        ).strip() or None
+        raw_fp_list = [fp.to_dict() for fp in (loc_item.featured_pokemon or raw_item.featured_pokemon)]
+        prev_fp_list = list(prev.get("featured_pokemon") or [])
+        final_featured_pokemon = raw_fp_list if (raw_fp_list and (len(raw_fp_list) >= len(prev_fp_list) or not prev_fp_list)) else prev_fp_list
+        cand_shiny = loc_item.shiny_status if loc_item.shiny_status != "unknown" else raw_item.shiny_status
+        prev_shiny = prev.get("shiny_status") if prev.get("shiny_status") in ("active", "unavailable") else "unknown"
+        if cand_shiny != "unknown":
+            final_shiny_status = cand_shiny
+            final_shiny_note = loc_item.shiny_note or raw_item.shiny_note or prev.get("shiny_note")
+        else:
+            final_shiny_status = prev_shiny
+            final_shiny_note = prev.get("shiny_note")
+
         enriched_loc = loc_item.with_spanish_copy(
             title=final_title,
             summary=final_summary,
             rewards=final_rewards,
             guide_bullets=tuple(merged_highlights),
         )
+        if final_shiny_status != enriched_loc.shiny_status or final_banner != enriched_loc.banner_image_url:
+            from dataclasses import replace as _dc_replace
+            enriched_loc = _dc_replace(
+                enriched_loc,
+                banner_image_url=final_banner,
+                shiny_status=final_shiny_status,
+                shiny_note=final_shiny_note,
+            )
         milestones = extract_event_milestones(
             enriched_loc,
             extra_ev=extra_ev,
@@ -514,6 +556,10 @@ def sync_events_catalog(
             "guide_url": final_guide,
             "recommended_decks": final_rec_decks,
             "tactical_cards": final_tactical_cards,
+            "banner_image_url": final_banner,
+            "featured_pokemon": final_featured_pokemon,
+            "shiny_status": final_shiny_status,
+            "shiny_note": final_shiny_note,
             "decks_checked_at": decks_checked_at,
             "decks_updated_at": decks_updated_at,
             "decks_updated_label": decks_updated_label,

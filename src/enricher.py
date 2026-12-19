@@ -7,12 +7,13 @@ import logging
 import re
 from dataclasses import replace
 from typing import Any
+from urllib.parse import quote, urljoin, urlsplit, urlunsplit
 
 import requests
 from bs4 import BeautifulSoup
 
 from src.config import REQUEST_TIMEOUT_SEC, URLS
-from src.models import AlertItem
+from src.models import AlertItem, FeaturedPokemon, ShinyStatus
 from src.scrapers import fetch_text_safe
 
 LOGGER = logging.getLogger(__name__)
@@ -285,6 +286,426 @@ def find_tcgp_deck_guide(session: requests.Session, item: AlertItem) -> tuple[st
     return URLS["ptcgpocket_gg_tier_list"], "Mejores Mazos y Tier List (PTCGPocket.gg)"
 
 
+def _normalize_img_url(raw_url: str | None, base_url: str = "") -> str:
+    """Normaliza URLs de imágenes (relativas y con espacios como 'Mega Skarmory.png')."""
+    if not raw_url:
+        return ""
+    u = raw_url.strip()
+    if not u or u.startswith("data:"):
+        return ""
+    if base_url and not u.startswith(("http://", "https://")):
+        u = urljoin(base_url, u)
+    parts = urlsplit(u)
+    safe_path = quote(parts.path, safe="/:@!$&'()*+,;=-._~%")
+    return urlunsplit((parts.scheme, parts.netloc, safe_path, parts.query, parts.fragment))
+
+
+def _norm_pkmn_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", (name or "").lower())
+
+
+def _infer_leekduck_role(heading_text: str, parent_classes: list[str] | None = None) -> str:
+    """Mapea encabezados de sección de LeekDuck a etiquetas cortas en español."""
+    h = (heading_text or "").lower()
+    pcls = " ".join(c.lower() for c in (parent_classes or []))
+    if "-dmax" in pcls or any(k in h for k in ("max battle", "dynamax", "gigantamax", "max monday")):
+        return "Dinamax"
+    if "5-star" in h or "five-star" in h:
+        return "Raid 5★"
+    if "3-star" in h or "three-star" in h:
+        return "Raid 3★"
+    if "1-star" in h or "one-star" in h:
+        return "Raid 1★"
+    if "mega" in h:
+        return "Mega Raid"
+    if "shadow" in h:
+        return "Oscuro"
+    if "debut" in h:
+        return "Debut"
+    if "raid" in h:
+        return "Incursión"
+    if "egg" in h or "hatch" in h:
+        return "Huevos"
+    if "research" in h:
+        return "Misiones"
+    if "wild" in h or "spawn" in h:
+        return "Salvaje"
+    if "featured" in h:
+        return "Destacado"
+    return ""
+
+
+def _role_priority(role: str, can_be_shiny: bool | None) -> tuple[int, int]:
+    """Prioriza jefes 5★/Mega/Dinamax, Shiny activos en incursiones/destacados y debuts."""
+    r = (role or "").lower()
+    if any(k in r for k in ("raid 5", "mega raid", "dinamax")):
+        tier = 0
+    elif can_be_shiny is True and any(k in r for k in ("debut", "raid", "incurs", "hora destac", "comunidad", "destacado")):
+        tier = 1
+    elif "debut" in r:
+        tier = 2
+    elif any(k in r for k in ("raid 3", "raid 1", "incurs", "hora destac", "comunidad", "destacado")):
+        tier = 3
+    elif any(k in r for k in ("huevos", "misiones", "oscuro")):
+        tier = 4
+    else:
+        tier = 5
+    shiny_rank = 0 if can_be_shiny is True else (1 if can_be_shiny is False else 2)
+    return (tier, shiny_rank)
+
+
+_NO_SHINY_RE = re.compile(
+    r"(?:will not be available|won'?t be available|cannot be encountered as shiny|"
+    r"not available (?:as|in) shiny|shiny forms? not available|no estar[aá] disponible.*variocolor)",
+    re.IGNORECASE,
+)
+_YES_SHINY_RE = re.compile(
+    r"(?:may encounter a? ?shiny|can be (?:encountered as )?shiny|shiny .+ will debut|"
+    r"increased chance of encountering shiny|encuentro variocolor|probabilidad aumentada.*shiny)",
+    re.IGNORECASE,
+)
+_BOOSTED_SHINY_RE = re.compile(
+    r"(?:increased chance of encountering shiny|boosted shiny|probabilidad aumentada)",
+    re.IGNORECASE,
+)
+
+
+def _build_shiny_summary(
+    pokemon: list[FeaturedPokemon],
+    *,
+    explicit_no_shiny: bool = False,
+    explicit_yes_shiny: bool = False,
+    boosted_shiny: bool = False,
+    extra_shiny_names: list[str] | None = None,
+) -> tuple[ShinyStatus, str | None]:
+    """Determina el estado Shiny real ('active', 'unavailable' o 'unknown') sin falsos positivos."""
+    shiny_names: list[str] = [p.name for p in pokemon if p.can_be_shiny is True]
+    for nm in extra_shiny_names or []:
+        if not nm:
+            continue
+        low_nm = nm.lower()
+        if any(low_nm == s.lower() or f"mega {low_nm}" == s.lower() for s in shiny_names):
+            continue
+        shiny_names.append(nm)
+
+    if shiny_names or explicit_yes_shiny:
+        boost_tag = " (prob. aumentada)" if boosted_shiny else ""
+        if shiny_names:
+            shown = ", ".join(shiny_names[:3])
+            extra_cnt = len(shiny_names) - 3
+            suffix = f" (+{extra_cnt})" if extra_cnt > 0 else ""
+            return "active", f"Shiny ACTIVO{boost_tag}: {shown}{suffix}"
+        return "active", f"Shiny ACTIVO en este evento{boost_tag}"
+
+    if explicit_no_shiny or (pokemon and all(p.can_be_shiny is False for p in pokemon)):
+        return "unavailable", "Shiny NO disponible en este evento (confirmado)"
+
+    return "unknown", None
+
+
+def extract_scrapedduck_visuals(
+    ev_data: dict[str, Any],
+) -> tuple[str | None, list[FeaturedPokemon], ShinyStatus, str | None]:
+    """Extrae banner, sprites Pokémon y estado Shiny desde events.json de ScrapedDuck."""
+    if not ev_data:
+        return None, [], "unknown", None
+
+    banner = _normalize_img_url(ev_data.get("image")) or None
+    extra = ev_data.get("extraData") or {}
+    mon_list: list[FeaturedPokemon] = []
+    shiny_names: list[str] = []
+    explicit_no = False
+
+    spotlight = extra.get("spotlight") or {}
+    if spotlight:
+        sp_can = spotlight.get("canBeShiny")
+        sp_list = spotlight.get("list") or []
+        if sp_list:
+            for p in sp_list:
+                nm = str(p.get("name") or "").strip()
+                img = _normalize_img_url(p.get("image"))
+                can_sh = p.get("canBeShiny") if "canBeShiny" in p else sp_can
+                if nm and img:
+                    mon_list.append(
+                        FeaturedPokemon(
+                            name=nm,
+                            image_url=img,
+                            can_be_shiny=bool(can_sh) if can_sh is not None else None,
+                            role="Hora Destacada",
+                        )
+                    )
+        elif spotlight.get("name") and spotlight.get("image"):
+            mon_list.append(
+                FeaturedPokemon(
+                    name=str(spotlight["name"]).strip(),
+                    image_url=_normalize_img_url(spotlight["image"]),
+                    can_be_shiny=bool(sp_can) if sp_can is not None else None,
+                    role="Hora Destacada",
+                )
+            )
+        if sp_can is False and not any(m.can_be_shiny for m in mon_list):
+            explicit_no = True
+
+    raids = extra.get("raidbattles") or {}
+    if raids:
+        shiny_map: dict[str, str] = {}
+        for s in raids.get("shinies") or []:
+            snm = str(s.get("name") or "").strip()
+            simg = _normalize_img_url(s.get("image"))
+            if snm:
+                shiny_names.append(snm)
+                if simg:
+                    shiny_map[_norm_pkmn_key(snm)] = simg
+        bosses = raids.get("bosses") or []
+        for b in bosses:
+            bnm = str(b.get("name") or "").strip()
+            bimg = _normalize_img_url(b.get("image"))
+            can_sh = b.get("canBeShiny")
+            if bnm and bimg:
+                s_img = shiny_map.get(_norm_pkmn_key(bnm))
+                is_sh = True if (can_sh is True or s_img) else (False if can_sh is False else None)
+                role = "Mega Raid" if bnm.lower().startswith("mega ") else "Incursión"
+                mon_list.append(
+                    FeaturedPokemon(
+                        name=bnm,
+                        image_url=bimg,
+                        can_be_shiny=is_sh,
+                        shiny_image_url=s_img,
+                        role=role,
+                    )
+                )
+        if bosses and all(b.get("canBeShiny") is False for b in bosses) and not shiny_names:
+            explicit_no = True
+
+    cday = extra.get("communityday") or {}
+    if cday:
+        cd_shiny_map: dict[str, str] = {}
+        for s in cday.get("shinies") or []:
+            snm = str(s.get("name") or "").strip()
+            simg = _normalize_img_url(s.get("image"))
+            if snm:
+                shiny_names.append(snm)
+                if simg:
+                    cd_shiny_map[_norm_pkmn_key(snm)] = simg
+        for p in cday.get("spawns") or []:
+            pnm = str(p.get("name") or "").strip()
+            pimg = _normalize_img_url(p.get("image"))
+            if pnm and pimg:
+                s_img = cd_shiny_map.get(_norm_pkmn_key(pnm))
+                is_sh = True if (s_img or _norm_pkmn_key(pnm) in cd_shiny_map) else None
+                mon_list.append(
+                    FeaturedPokemon(
+                        name=pnm,
+                        image_url=pimg,
+                        can_be_shiny=is_sh,
+                        shiny_image_url=s_img,
+                        role="Día Comunidad",
+                    )
+                )
+
+    status, note = _build_shiny_summary(
+        mon_list,
+        explicit_no_shiny=explicit_no,
+        extra_shiny_names=shiny_names,
+    )
+    return banner, mon_list[:8], status, note
+
+
+def parse_leekduck_visuals_html(
+    raw_html: str,
+    *,
+    base_url: str = "https://leekduck.com/",
+) -> tuple[str | None, list[FeaturedPokemon], ShinyStatus, str | None]:
+    """Extrae banner, sprites reales con su rol y estado Shiny exacto desde HTML de LeekDuck."""
+    soup = BeautifulSoup(raw_html, "html.parser")
+    og = soup.select_one('meta[property="og:image"]')
+    banner = _normalize_img_url(og.get("content") if og else None, base_url=base_url) or None
+
+    # Analiza la sección [H2/H3] Shiny para confirmar disponibilidad o indisponibilidad oficial
+    shiny_section_texts: list[str] = []
+    for h in soup.select("h2, h3"):
+        if "shiny" in h.get_text(" ", strip=True).lower():
+            sib = h.find_next_sibling()
+            while sib and sib.name not in ("h2", "h3"):
+                if sib.name == "p":
+                    txt = " ".join(sib.get_text(" ", strip=True).split())
+                    if txt:
+                        shiny_section_texts.append(txt)
+                sib = sib.find_next_sibling()
+
+    shiny_blob = " ".join(shiny_section_texts)
+    explicit_no_shiny = bool(_NO_SHINY_RE.search(shiny_blob))
+    explicit_yes_shiny = bool(_YES_SHINY_RE.search(shiny_blob)) and not explicit_no_shiny
+    boosted_shiny = bool(_BOOSTED_SHINY_RE.search(shiny_blob))
+
+    shiny_gallery: dict[str, str] = {}
+    shiny_gallery_names: list[str] = []
+    ordered_keys: list[str] = []
+    merged_by_key: dict[str, FeaturedPokemon] = {}
+    any_shiny_icon_present = False
+
+    for li in soup.select(".pkmn-list-item"):
+        prev_h = li.find_previous(["h2", "h3", "h4"])
+        h_txt = prev_h.get_text(" ", strip=True) if prev_h else ""
+        nm_el = li.select_one(".pkmn-name")
+        img_el = li.select_one(".pkmn-list-img img")
+        raw_name = _unescape_clean(nm_el.get_text(" ", strip=True)) if nm_el else ""
+        img_url = _normalize_img_url(img_el.get("src") if img_el else None, base_url=base_url)
+        if not raw_name or not img_url:
+            continue
+
+        # Detecta la galería exclusiva de sprites Shiny para no duplicar Pokémon en la lista principal
+        is_shiny_gallery = "shiny" in h_txt.lower() or "_shiny" in img_url.lower() or "/shiny%20" in img_url.lower()
+        if is_shiny_gallery:
+            shiny_gallery[_norm_pkmn_key(raw_name)] = img_url
+            shiny_gallery_names.append(raw_name)
+            continue
+
+        display_name = raw_name
+        if "copy2019" in img_url.lower() and "clone" not in display_name.lower():
+            display_name = f"Clone {display_name}"
+
+        has_icon = bool(li.select_one(".shiny-icon"))
+        if has_icon:
+            any_shiny_icon_present = True
+        parent_cls = list(li.parent.get("class") or []) if li.parent else []
+        role = _infer_leekduck_role(h_txt, parent_cls)
+        if display_name.lower().startswith("mega ") and role in ("Incursión", ""):
+            role = "Mega Raid"
+        key = _norm_pkmn_key(display_name)
+        can_sh: bool | None = True if has_icon else (False if explicit_no_shiny else None)
+
+        if key in merged_by_key:
+            prev_fp = merged_by_key[key]
+            best_role = prev_fp.role if _role_priority(prev_fp.role, True)[0] <= _role_priority(role, True)[0] else role
+            merged_by_key[key] = replace(
+                prev_fp,
+                can_be_shiny=True if (prev_fp.can_be_shiny is True or can_sh is True) else (prev_fp.can_be_shiny if prev_fp.can_be_shiny is not None else can_sh),
+                role=best_role or prev_fp.role or role,
+            )
+        else:
+            ordered_keys.append(key)
+            merged_by_key[key] = FeaturedPokemon(
+                name=display_name,
+                image_url=img_url,
+                can_be_shiny=can_sh,
+                role=role,
+            )
+
+    final_mons: list[FeaturedPokemon] = []
+    for key in ordered_keys:
+        fp = merged_by_key[key]
+        s_img = shiny_gallery.get(key)
+        # También intenta empatar "Mega Skarmory" con "Skarmory" en galería shiny
+        if not s_img and fp.name.lower().startswith("mega "):
+            s_img = shiny_gallery.get(_norm_pkmn_key(fp.name[5:]))
+        can_sh = fp.can_be_shiny
+        if explicit_no_shiny:
+            can_sh = False
+        elif s_img and can_sh is None:
+            can_sh = True
+        elif any_shiny_icon_present and can_sh is None:
+            # En páginas donde LeekDuck marca .shiny-icon activamente, los sin ícono no tienen shiny activo
+            can_sh = False
+        final_mons.append(replace(fp, can_be_shiny=can_sh, shiny_image_url=s_img))
+
+    # Ordena priorizando Jefes Raid 5★ / Mega / Dinamax / Debuts y Pokémon con Shiny activo
+    indexed = list(enumerate(final_mons))
+    indexed.sort(key=lambda pair: (*_role_priority(pair[1].role, pair[1].can_be_shiny), pair[0]))
+    sorted_mons = [fp for _, fp in indexed][:8]
+
+    status, note = _build_shiny_summary(
+        sorted_mons,
+        explicit_no_shiny=explicit_no_shiny,
+        explicit_yes_shiny=explicit_yes_shiny or bool(shiny_gallery),
+        boosted_shiny=boosted_shiny,
+        extra_shiny_names=shiny_gallery_names if not explicit_no_shiny else [],
+    )
+    return banner, sorted_mons, status, note
+
+
+def extract_serebii_visuals_html(
+    detail_html: str,
+    *,
+    base_url: str = "https://www.serebii.net/pokemongo/",
+) -> tuple[str | None, list[FeaturedPokemon], ShinyStatus, str | None]:
+    """Extrae banner, sprites Pokémon e íconos shiny desde páginas de eventos de Serebii GO."""
+    soup = BeautifulSoup(detail_html, "html.parser")
+    root = soup.select_one("main") or soup
+
+    banner: str | None = None
+    for img in root.find_all("img"):
+        src = str(img.get("src") or "").strip()
+        low = src.lower()
+        if "/pokemongo/" in low and low.endswith((".jpg", ".jpeg", ".png")) and "/icons/" not in low and "/pokemon/" not in low:
+            banner = _normalize_img_url(src, base_url=base_url)
+            break
+
+    mons: list[FeaturedPokemon] = []
+    seen: set[str] = set()
+    for tbl in root.select("table.dextab, table.dextable"):
+        trs = tbl.find_all("tr", recursive=False)
+        if not trs:
+            tbody = tbl.find("tbody", recursive=False)
+            trs = tbody.find_all("tr", recursive=False) if tbody else []
+        if len(trs) < 2:
+            continue
+        header = [c.get_text(" ", strip=True).lower() for c in trs[0].find_all(["th", "td"], recursive=False)]
+        if header[:3] != ["no.", "pic", "name"]:
+            continue
+        for tr in trs[1:]:
+            cells = tr.find_all(["th", "td"], recursive=False)
+            if len(cells) < 3:
+                continue
+            a_tag = cells[2].find("a")
+            nm = _unescape_clean(a_tag.get_text(" ", strip=True) if a_tag else cells[2].get_text(" ", strip=True))
+            pic_img = cells[1].find("img")
+            pic_src = _normalize_img_url(pic_img.get("src") if pic_img else None, base_url=base_url)
+            if not nm or not pic_src:
+                continue
+            key = _norm_pkmn_key(nm)
+            if key in seen:
+                continue
+            seen.add(key)
+            row_imgs = [str(im.get("src") or "").lower() for im in tr.find_all("img")]
+            has_shiny = any("shiny.png" in s or "shiny" in s for s in row_imgs)
+            mons.append(
+                FeaturedPokemon(
+                    name=nm,
+                    image_url=pic_src,
+                    can_be_shiny=True if has_shiny else None,
+                    role="Destacado",
+                )
+            )
+            if len(mons) >= 8:
+                break
+
+    full_txt = root.get_text(" ", strip=True)
+    explicit_no = bool(_NO_SHINY_RE.search(full_txt))
+    status, note = _build_shiny_summary(mons, explicit_no_shiny=explicit_no)
+    return banner, mons, status, note
+
+
+def _merge_visual_metadata(
+    primary_banner: str | None,
+    primary_mons: list[FeaturedPokemon],
+    primary_status: ShinyStatus,
+    primary_note: str | None,
+    fallback_banner: str | None,
+    fallback_mons: list[FeaturedPokemon],
+    fallback_status: ShinyStatus,
+    fallback_note: str | None,
+) -> tuple[str | None, tuple[FeaturedPokemon, ...], ShinyStatus, str | None]:
+    """Combina metadatos visuales de HTML (más ricos) con JSON de ScrapedDuck sin perder datos."""
+    banner = primary_banner or fallback_banner
+    mons = primary_mons or fallback_mons
+    if primary_status != "unknown":
+        status, note = primary_status, primary_note
+    else:
+        status, note = fallback_status, fallback_note
+    return banner, tuple(mons[:8]), status, note
+
+
 def parse_scrapedduck_extra(ev_data: dict[str, Any]) -> list[str]:
     """Extrae bonificaciones, Pokémon, incursiones y variocolor desde events.json."""
     extra = ev_data.get("extraData") or {}
@@ -326,8 +747,8 @@ def _enrich_scrapedduck(
     session: requests.Session,
     item: AlertItem,
     events_cache: dict[str, dict[str, Any]],
-) -> tuple[str | None, list[str]]:
-    """Enriquece eventos de ScrapedDuck usando events.json y descripción LeekDuck."""
+) -> tuple[str | None, list[str], str | None, tuple[FeaturedPokemon, ...], ShinyStatus, str | None]:
+    """Enriquece eventos de ScrapedDuck usando events.json y página HTML de LeekDuck."""
     intro: str | None = None
 
     if not events_cache:
@@ -343,6 +764,12 @@ def _enrich_scrapedduck(
     ev_id = item.uid.removeprefix("scrapedduck:")
     ev_data = events_cache.get(ev_id, {})
     bullets = parse_scrapedduck_extra(ev_data)
+    sd_banner, sd_mons, sd_status, sd_note = extract_scrapedduck_visuals(ev_data)
+
+    html_banner: str | None = None
+    html_mons: list[FeaturedPokemon] = []
+    html_status: ShinyStatus = "unknown"
+    html_note: str | None = None
 
     if "leekduck.com" in item.url:
         try:
@@ -364,10 +791,25 @@ def _enrich_scrapedduck(
                 bullets.append("Bonuses: " + "; ".join(dom_bonuses))
             if dom_spawns and not any(b.startswith("Featured Pokémon:") for b in bullets):
                 bullets.append("Featured Pokémon: " + ", ".join(dom_spawns))
+
+            html_banner, html_mons, html_status, html_note = parse_leekduck_visuals_html(
+                raw_html,
+                base_url=item.url,
+            )
         except Exception as exc:
             LOGGER.warning("[Enricher LeekDuck] Sin detalle extra (%s).", exc)
 
-    return intro, bullets
+    banner, mons, shiny_status, shiny_note = _merge_visual_metadata(
+        html_banner,
+        html_mons,
+        html_status,
+        html_note,
+        sd_banner or item.banner_image_url,
+        sd_mons,
+        sd_status,
+        sd_note,
+    )
+    return intro, bullets, banner, mons, shiny_status, shiny_note
 
 
 def _enrich_pogolive_es(session: requests.Session, item: AlertItem) -> str | None:
@@ -392,19 +834,31 @@ def enrich_alert_item(
     item: AlertItem,
     events_cache: dict[str, dict[str, Any]] | None = None,
 ) -> AlertItem:
-    """Enriquece únicamente alertas de eventos/noticias con misiones, spawns, bonus y mazos."""
+    """Enriquece alertas de eventos/noticias con misiones, spawns, bonus, sprites Pokémon y Shiny."""
     if item.kind == "code":
         return item
 
     cache = events_cache if events_cache is not None else {}
     intro: str | None = None
     bullets: list[str] = []
+    banner_url: str | None = item.banner_image_url
+    featured_mons: tuple[FeaturedPokemon, ...] = item.featured_pokemon
+    shiny_status: ShinyStatus = item.shiny_status
+    shiny_note: str | None = item.shiny_note
 
     try:
         if "serebii.net" in item.url:
-            intro, bullets = parse_serebii_detail_html(fetch_text_safe(session, item.url))
+            raw_html = fetch_text_safe(session, item.url)
+            intro, bullets = parse_serebii_detail_html(raw_html)
+            if item.game == "pogo":
+                sb, sm, ss, sn = extract_serebii_visuals_html(raw_html, base_url=item.url)
+                banner_url, featured_mons, shiny_status, shiny_note = _merge_visual_metadata(
+                    sb, sm, ss, sn, banner_url, list(featured_mons), shiny_status, shiny_note
+                )
         elif item.uid.startswith("scrapedduck:"):
-            intro, bullets = _enrich_scrapedduck(session, item, cache)
+            intro, bullets, banner_url, featured_mons, shiny_status, shiny_note = _enrich_scrapedduck(
+                session, item, cache
+            )
         elif "ptcgpocket.gg" in item.url:
             intro, bullets = parse_ptcgpocket_detail_html(fetch_text_safe(session, item.url))
         elif "pokemongolive.com" in item.url:
@@ -423,4 +877,8 @@ def enrich_alert_item(
         guide_bullets=tuple(bullets[:4]),
         deck_guide_url=deck_url,
         deck_guide_title=deck_title,
+        banner_image_url=banner_url,
+        featured_pokemon=featured_mons,
+        shiny_status=shiny_status,
+        shiny_note=shiny_note,
     )

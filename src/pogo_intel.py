@@ -5,13 +5,13 @@ from __future__ import annotations
 import logging
 import math
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Any
 
 import requests
 
 from src.config import REQUEST_TIMEOUT_SEC, URLS
-from src.models import AlertItem
+from src.models import AlertItem, FeaturedPokemon
 
 LOGGER = logging.getLogger(__name__)
 
@@ -384,7 +384,7 @@ class PogoCatalog:
             )
 
     def resolve_pokemon(self, query: str) -> PogoPokemon | None:
-        """Resuelve un nombre de Pokémon en varios formatos (Mega X, Shadow X, Forma)."""
+        """Resuelve un nombre de Pokémon en varios formatos (Mega, Shadow, Regional, Armored, Disfraces)."""
         clean = " ".join(query.strip().split())
         if not clean:
             return None
@@ -404,6 +404,47 @@ class PogoCatalog:
         if lower.startswith("eternamax "):
             rest = clean[10:].strip()
             cand = self.by_id.get(f"{_norm_key(rest)}_eternamax")
+            if cand:
+                return cand
+        # Formas regionales y variantes con prefijo (Alolan, Galarian, Hisuian, Paldean, Armored, Primal, Origin)
+        for pref, suffix in (
+            ("armored ", "armored"),
+            ("alolan ", "alolan"),
+            ("galarian ", "galarian"),
+            ("hisuian ", "hisuian"),
+            ("paldean ", "paldean"),
+            ("primal ", "primal"),
+            ("origin forme ", "origin"),
+            ("altered forme ", "altered"),
+            ("therian forme ", "therian"),
+            ("incarnate forme ", "incarnate"),
+        ):
+            if lower.startswith(pref):
+                rest = clean[len(pref) :].strip()
+                cand = (
+                    self.by_name_lower.get(f"{rest.lower()} ({suffix})")
+                    or self.by_id.get(f"{_norm_key(rest)}_{suffix}")
+                    or self.resolve_pokemon(rest)
+                )
+                if cand:
+                    return cand
+        # Prefijos de disfraz o mecánica (Clone, Holiday, Winter Attire, Dynamax, Gigantamax, etc.)
+        costume_clean = re.sub(
+            r"^(?:clone|dynamax|gigantamax|holiday attire|winter attire|autumn attire|summer attire|spring attire|"
+            r"holiday|festive|halloween|costumed?|detective|party hat|flower crown|sunglasses|safari|captain|"
+            r"balloon|flying|new year(?:'s)?|spooky festival|fashion week|harvest festival)\s+",
+            "",
+            clean,
+            flags=re.IGNORECASE,
+        ).strip()
+        if costume_clean and costume_clean.lower() != lower:
+            cand = self.resolve_pokemon(costume_clean)
+            if cand:
+                return cand
+        # Sufijos descriptivos de disfraz ("Pikachu wearing a ...")
+        no_wear = re.sub(r"\s+(?:wearing|with|in)\b.*$", "", clean, flags=re.IGNORECASE).strip()
+        if no_wear and no_wear.lower() != lower:
+            cand = self.resolve_pokemon(no_wear)
             if cand:
                 return cand
         if lower in self.by_id:
@@ -1450,3 +1491,42 @@ def build_pogo_event_cards(
             cards.append(pb)
 
     return cards[:3]
+
+
+def enrich_featured_pokemon_cp(
+    featured: tuple[FeaturedPokemon, ...] | list[FeaturedPokemon],
+    catalog: PogoCatalog,
+) -> tuple[FeaturedPokemon, ...]:
+    """Completa el PC 100% IV (normal y potenciado por clima) para cada Pokémon destacado."""
+    out: list[FeaturedPokemon] = []
+    for fp in featured:
+        if fp.cp_normal and fp.cp_boosted:
+            out.append(fp)
+            continue
+        mon = catalog.resolve_pokemon(fp.name)
+        if not mon:
+            out.append(fp)
+            continue
+        catch_mon = catalog.resolve_catch_form(mon)
+        role_low = (fp.role or "").lower()
+        is_wild = any(k in role_low for k in ("salvaje", "destacad", "comunidad", "wild", "spotlight"))
+        is_research = "mision" in role_low or "investig" in role_low
+        if is_research:
+            cp_n = catch_mon.cp_100(15)
+            cp_b = None
+        elif is_wild:
+            cp_n = catch_mon.cp_100(30)
+            cp_b = catch_mon.cp_100(35)
+        else:
+            # Incursiones, Mega Raids, Dinamax, Huevos -> Nv.20 normal / Nv.25 clima
+            raid_entry = _find_matching_raid_entry(fp.name, catalog)
+            cp_n = (raid_entry.cp_normal_max if (raid_entry and raid_entry.cp_normal_max) else None) or catch_mon.cp_100(20)
+            cp_b = (raid_entry.cp_boosted_max if (raid_entry and raid_entry.cp_boosted_max) else None) or catch_mon.cp_100(25)
+        out.append(
+            replace(
+                fp,
+                cp_normal=fp.cp_normal or cp_n,
+                cp_boosted=fp.cp_boosted or cp_b,
+            )
+        )
+    return tuple(out)

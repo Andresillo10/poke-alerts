@@ -157,6 +157,13 @@ def build_telegram_caption(item: AlertItem) -> str:
         date_label = "Válido hasta" if item.kind == "code" else "Vigencia"
         lines.append(f"{date_ico} <b>{date_label}:</b> {html.escape(pretty_dates)}")
 
+    if item.game == "pogo" and item.kind != "code":
+        if item.shiny_status == "active":
+            sh_detail = (item.shiny_note or "Disponible en este evento").removeprefix("Shiny ACTIVO").lstrip(": ").strip()
+            lines.append(f"✨ <b>Shiny ACTIVO:</b> {html.escape(_shorten_line(sh_detail or 'Disponible en este evento', 95))}")
+        elif item.shiny_status == "unavailable":
+            lines.append("🚫 <b>Shiny:</b> NO disponible en este evento (confirmado)")
+
     if item.promo_code:
         if item.rewards:
             lines.append(f"🎉 <b>Premio:</b> {html.escape(_shorten_line(item.rewards, 110))}")

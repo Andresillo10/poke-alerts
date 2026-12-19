@@ -488,6 +488,131 @@
     .ev-dates { font-size: 12.5px; font-weight: 700; color: var(--warning); }
     .ev-pub   { font-size: 11px; font-weight: 600; color: var(--subtle); }
 
+    /* Banner visual + vitrina de Pokémon destacados y estado Shiny (Pokémon GO) */
+    .ev-banner-wrap {
+      position: relative;
+      margin: -16px -16px 2px -16px;
+      height: 122px;
+      overflow: hidden;
+      border-radius: 15px 15px 0 0;
+      background: #0B1020;
+    }
+    .ev-banner-wrap.modal-banner {
+      margin: 0;
+      height: 175px;
+      border-radius: 14px;
+      border: 1px solid var(--border-soft);
+    }
+    .ev-banner-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .ev-banner-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(11, 16, 32, 0.12) 0%, rgba(19, 25, 42, 0.88) 100%);
+      pointer-events: none;
+    }
+
+    .shiny-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .shiny-bar.active {
+      background: linear-gradient(135deg, rgba(250, 204, 21, 0.18), rgba(245, 158, 11, 0.08));
+      border: 1px solid rgba(250, 204, 21, 0.55);
+      color: #FEF08A;
+    }
+    .shiny-bar.unavailable {
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.16), rgba(30, 18, 34, 0.72));
+      border: 1px solid rgba(251, 113, 133, 0.42);
+      color: #FECDD3;
+    }
+
+    .pkmn-showcase {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+      gap: 7px;
+    }
+    .pkmn-showcase.modal-grid {
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      gap: 9px;
+    }
+    .pkmn-chip {
+      position: relative;
+      background: linear-gradient(160deg, rgba(20, 30, 56, 0.94), rgba(11, 16, 32, 0.96));
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px;
+      padding: 7px 5px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 3px;
+      min-width: 0;
+    }
+    .pkmn-chip.is-shiny {
+      border-color: rgba(250, 204, 21, 0.62);
+      background: linear-gradient(160deg, rgba(46, 35, 12, 0.72), rgba(16, 22, 42, 0.96));
+    }
+    .pkmn-chip .pk-role {
+      font-size: 9.5px;
+      font-weight: 800;
+      color: #BAE6FD;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 1px 6px;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .pkmn-chip .pk-shiny-tag {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      font-size: 11px;
+      line-height: 1;
+      background: rgba(58, 40, 7, 0.92);
+      border: 1px solid rgba(250, 204, 21, 0.75);
+      border-radius: 999px;
+      padding: 2px 4px;
+    }
+    .pkmn-chip img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.5));
+    }
+    .pkmn-showcase.modal-grid .pkmn-chip img {
+      width: 68px;
+      height: 68px;
+    }
+    .pkmn-chip .pk-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: #F8FAFC;
+      line-height: 1.2;
+      overflow-wrap: anywhere;
+    }
+    .pkmn-chip .pk-cp {
+      font-size: 10px;
+      font-weight: 800;
+      color: #FDE047;
+      white-space: nowrap;
+    }
+
     .activity-row { display: flex; flex-wrap: wrap; gap: 6px; }
     .act-pill {
       display: inline-flex; align-items: center; gap: 4px;
@@ -1773,10 +1898,12 @@
         if (qNorm) {
           const deckHay = (ev.recommended_decks || []).map(d => `${d.title} ${d.strategy} ${(d.cards || []).join(" ")}`).join(" ");
           const pogoHay = (ev.tactical_cards || []).map(c => `${c.title} ${c.subtitle} ${c.explanation} ${(c.left_rows || []).join(" ")} ${(c.right_rows || []).join(" ")}`).join(" ");
+          const pkmnHay = (ev.featured_pokemon || []).map(p => `${p.name} ${p.role || ""} ${p.can_be_shiny ? "shiny variocolor" : ""}`).join(" ");
+          const shinyHay = ev.shiny_status === "active" ? `shiny activo variocolor ${ev.shiny_note || ""}` : (ev.shiny_status === "unavailable" ? `sin shiny no disponible ${ev.shiny_note || ""}` : "");
           const hayNorm = normSearch([
             ev.title, ev.title_original, ev.summary, ev.action_guide, ev.search_aliases,
             ev.rewards, ev.category, ev.promo_code, ev.tactical_summary, ev.search_filter,
-            ...(ev.highlights || []), ...(ev.sources || []), deckHay, pogoHay
+            ...(ev.highlights || []), ...(ev.sources || []), deckHay, pogoHay, pkmnHay, shinyHay
           ].join(" "));
           const words = hayNorm.split(/[^a-z0-9]+/).filter(w => w.length >= 3);
           if (!matchesEventSearch(hayNorm, words, qNorm)) return false;
@@ -1836,6 +1963,60 @@
       if (st === "activo") return `<span class="pill live">🟢 ACTIVO</span>`;
       if (st === "proximo") return `<span class="pill warn">🚀 PRÓXIMO</span>`;
       return `<span class="pill">🏁 FINALIZADO</span>`;
+    }
+
+    function renderShinyPill(ev) {
+      if (ev.game !== "pogo" || ev.kind === "code") return "";
+      if (ev.shiny_status === "active") return `<span class="pill gold">✨ SHINY ACTIVO</span>`;
+      if (ev.shiny_status === "unavailable") return `<span class="pill err">🚫 SIN SHINY</span>`;
+      return "";
+    }
+
+    function renderShinyBar(ev) {
+      if (ev.game !== "pogo" || ev.kind === "code") return "";
+      if (ev.shiny_status === "active") {
+        return `<div class="shiny-bar active">✨ <span>${esc(ev.shiny_note || "Shiny ACTIVO en este evento")}</span></div>`;
+      }
+      if (ev.shiny_status === "unavailable") {
+        return `<div class="shiny-bar unavailable">🚫 <span>${esc(ev.shiny_note || "Shiny NO disponible en este evento (confirmado)")}</span></div>`;
+      }
+      return "";
+    }
+
+    function renderBannerHtml(ev, isModal = false) {
+      if (!ev.banner_image_url || ev.kind === "code") return "";
+      return `
+        <div class="ev-banner-wrap ${isModal ? "modal-banner" : ""}">
+          <img class="ev-banner-img" src="${esc(ev.banner_image_url)}" alt="${esc(ev.title)}" loading="lazy" onerror="this.parentElement.remove()" />
+        </div>
+      `;
+    }
+
+    function renderPokemonShowcase(ev, isModal = false) {
+      const mons = ev.featured_pokemon || [];
+      if (!mons.length) return "";
+      const limit = isModal ? 8 : 5;
+      const shown = mons.slice(0, limit);
+      const extra = mons.length - shown.length;
+      return `
+        <div>
+          <div class="pkmn-showcase ${isModal ? "modal-grid" : ""}">
+            ${shown.map(p => {
+              const cpTxt = p.cp_normal ? (p.cp_boosted ? `${p.cp_normal}/${p.cp_boosted}` : `${p.cp_normal}`) : "";
+              return `
+                <div class="pkmn-chip ${p.can_be_shiny === true ? "is-shiny" : ""}" title="${esc(p.name)}${p.can_be_shiny === true ? " (Shiny activo)" : (p.can_be_shiny === false ? " (Sin Shiny)" : "")}">
+                  ${p.can_be_shiny === true ? `<span class="pk-shiny-tag" title="Shiny disponible">✨</span>` : ""}
+                  ${p.role ? `<span class="pk-role">${esc(p.role)}</span>` : ""}
+                  <img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy" onerror="this.style.display='none'" />
+                  <span class="pk-name">${esc(p.name)}</span>
+                  ${cpTxt ? `<span class="pk-cp">💯 ${esc(cpTxt)}</span>` : ""}
+                </div>
+              `;
+            }).join("")}
+          </div>
+          ${extra > 0 ? `<div class="ms-more">+ ${extra} Pokémon destacado(s) más en «Ver detalle» ▸</div>` : ""}
+        </div>
+      `;
     }
 
     function polishText(raw) {
@@ -2079,6 +2260,7 @@
             <div class="badges" style="margin-bottom:8px;">
               <span class="pill blue">${esc(ev.game_label)}</span>
               ${statusPill(ev._status)}
+              ${renderShinyPill(ev)}
               <span class="pill info">${esc(categoryIcon(ev.category))} ${esc(ev.category)}</span>
             </div>
             <h2 id="modalTitle" style="margin:0;font-size:clamp(17px,2.4vw,22px);color:var(--text);line-height:1.25;">${esc(ev.title)}</h2>
@@ -2090,6 +2272,14 @@
           <button class="btn btn-danger btn-sm" onclick="closeEventModal()" aria-label="Cerrar ventana">✕ Cerrar</button>
         </div>
         <div class="modal-body">
+          ${renderBannerHtml(ev, true)}
+          ${renderShinyBar(ev)}
+          ${(ev.featured_pokemon && ev.featured_pokemon.length) ? `
+            <section>
+              <h3 class="modal-sec-title" style="color:var(--blue);">🐾 Pokémon destacados del evento y PC 100% IV</h3>
+              ${renderPokemonShowcase(ev, true)}
+            </section>
+          ` : ""}
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <button class="mark-btn ${mk.done ? "on" : ""}" onclick="toggleMark(decodeURIComponent('${safeEid}'),'done')">${mk.done ? "✅ Completado" : "☐ Marcar completado"}</button>
             <button class="mark-btn ${mk.star ? "star-on" : ""}" onclick="toggleMark(decodeURIComponent('${safeEid}'),'star')">${mk.star ? "★ Prioritario" : "☆ Marcar prioritario"}</button>
@@ -2348,10 +2538,12 @@
 
         return `
           <article class="${cardClasses}" onclick="openEventModal(decodeURIComponent('${safeEid}'), event)">
+            ${renderBannerHtml(ev, false)}
             <div class="ev-top">
               <div class="badges">
                 ${selectedGame === "all" ? `<span class="pill ${ev.game === "tcgp" ? "info" : "blue"}">${gBadge}</span>` : ""}
                 ${statusPill(ev._status)}
+                ${renderShinyPill(ev)}
                 <span class="pill ${ev.kind === "code" ? "gold" : "info"}">${esc(categoryIcon(ev.category))} ${esc(ev.category)}</span>
               </div>
               <div class="marks">
@@ -2366,6 +2558,8 @@
               <div class="ev-dates">🗓️ ${esc(ev.date_range_label)}</div>
               <div class="ev-pub">🕒 ${esc(pubTxt)}</div>
             </div>
+            ${renderShinyBar(ev)}
+            ${renderPokemonShowcase(ev, false)}
             ${renderActivityPills(ev)}
             ${ev.action_guide ? `
               <div class="guide-box">

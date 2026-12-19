@@ -1936,6 +1936,191 @@ class CorePipelineTests(unittest.TestCase):
         for token in ("toggleLang", "localizeFilterCode", "ES_TO_EN_TOKENS", "Plus Jakarta Sans"):
             self.assertIn(token, tool_html)
 
+    def test_v17_pogo_pokemon_images_and_shiny_status(self) -> None:
+        from PIL import Image
+        from src.enricher import extract_scrapedduck_visuals, parse_leekduck_visuals_html
+        from src.models import FeaturedPokemon
+        from src.pogo_intel import PogoCatalog, enrich_featured_pokemon_cp
+
+        # 1. LeekDuck HTML con Shiny explícitamente NO disponible (ej. Clone Special Raid Day)
+        clone_html = """
+        <html><head><meta property="og:image" content="https://cdn.leekduck.com/banner-clone.jpg" /></head>
+        <body>
+          <h3>Appearing in 1-Star Raids</h3>
+          <ul class="pkmn-list-flex">
+            <li class="pkmn-list-item"><div class="pkmn-list-img"><img src="https://cdn.leekduck.com/pokemon_icon_pm0025_00_pgo_copy2019.png"/></div><div class="pkmn-name">Pikachu</div></li>
+          </ul>
+          <h3>Appearing in 5-Star Raids</h3>
+          <ul class="pkmn-list-flex">
+            <li class="pkmn-list-item"><div class="pkmn-list-img"><img src="https://cdn.leekduck.com/pokemon_icon_pm0150_00_pgo_a.png"/></div><div class="pkmn-name">Armored Mewtwo</div></li>
+          </ul>
+          <h2>Shiny</h2>
+          <p>Shiny Armored Mewtwo and Shiny Clone Pokémon will not be available during this event.</p>
+        </body></html>
+        """
+        banner, mons, sh_status, sh_note = parse_leekduck_visuals_html(clone_html)
+        self.assertEqual(banner, "https://cdn.leekduck.com/banner-clone.jpg")
+        self.assertEqual(sh_status, "unavailable")
+        self.assertIn("NO disponible", sh_note or "")
+        self.assertEqual(len(mons), 2)
+        self.assertEqual(mons[0].name, "Armored Mewtwo")
+        self.assertEqual(mons[0].role, "Raid 5★")
+        self.assertFalse(mons[0].can_be_shiny)
+        self.assertEqual(mons[1].name, "Clone Pikachu")
+
+        # 2. LeekDuck HTML con Shiny ACTIVO + galería Shiny sin duplicar el Pokémon
+        hooh_html = """
+        <html><head><meta property="og:image" content="https://cdn.leekduck.com/hooh.jpg" /></head>
+        <body>
+          <h2>Raids</h2>
+          <ul class="pkmn-list-flex">
+            <li class="pkmn-list-item">
+              <div class="pkmn-list-img"><img src="https://cdn.leekduck.com/pokemon_icon_250_00.png"/></div>
+              <img class="shiny-icon" src="/shiny.svg"/>
+              <div class="pkmn-name">Ho-Oh</div>
+            </li>
+          </ul>
+          <h2>Shiny</h2>
+          <p>If you're lucky, you may encounter a Shiny Ho-Oh.</p>
+          <ul class="pkmn-list-flex">
+            <li class="pkmn-list-item">
+              <div class="pkmn-list-img"><img src="https://cdn.leekduck.com/pokemon_icon_250_00_shiny.png"/></div>
+              <div class="pkmn-name">Ho-Oh</div>
+            </li>
+          </ul>
+        </body></html>
+        """
+        _, h_mons, h_status, h_note = parse_leekduck_visuals_html(hooh_html)
+        self.assertEqual(h_status, "active")
+        self.assertIn("Ho-Oh", h_note or "")
+        self.assertEqual(len(h_mons), 1)
+        self.assertTrue(h_mons[0].can_be_shiny)
+        self.assertEqual(h_mons[0].shiny_image_url, "https://cdn.leekduck.com/pokemon_icon_250_00_shiny.png")
+
+        # 3. ScrapedDuck Spotlight visual + resolución de formas regionales/disfraz y PC 100%
+        sd_banner, sd_mons, sd_status, sd_note = extract_scrapedduck_visuals(
+            {
+                "image": "https://cdn.leekduck.com/spotlight.jpg",
+                "extraData": {
+                    "spotlight": {
+                        "name": "Bergmite",
+                        "canBeShiny": True,
+                        "image": "https://cdn.leekduck.com/pm712.icon.png",
+                    }
+                },
+            }
+        )
+        self.assertEqual(sd_banner, "https://cdn.leekduck.com/spotlight.jpg")
+        self.assertEqual(sd_status, "active")
+        self.assertEqual(sd_mons[0].name, "Bergmite")
+
+        mini_cat = PogoCatalog(
+            raw_pokemon=[
+                {
+                    "dex": 150,
+                    "speciesId": "mewtwo_armored",
+                    "speciesName": "Mewtwo (Armored)",
+                    "baseStats": {"atk": 182, "def": 278, "hp": 214},
+                    "types": ["psychic", "none"],
+                    "fastMoves": [],
+                    "chargedMoves": [],
+                    "released": True,
+                },
+                {
+                    "dex": 27,
+                    "speciesId": "sandshrew_alolan",
+                    "speciesName": "Sandshrew (Alolan)",
+                    "baseStats": {"atk": 125, "def": 129, "hp": 137},
+                    "types": ["ice", "steel"],
+                    "fastMoves": [],
+                    "chargedMoves": [],
+                    "released": True,
+                },
+            ],
+            raw_moves=[],
+        )
+        self.assertEqual(mini_cat.resolve_pokemon("Armored Mewtwo").species_id, "mewtwo_armored")
+        self.assertEqual(mini_cat.resolve_pokemon("Alolan Sandshrew").species_id, "sandshrew_alolan")
+        self.assertEqual(mini_cat.resolve_pokemon("Winter Attire Alolan Sandshrew").species_id, "sandshrew_alolan")
+        enriched_cp = enrich_featured_pokemon_cp(mons[:1], mini_cat)
+        self.assertEqual(enriched_cp[0].cp_normal, 1821)
+        self.assertEqual(enriched_cp[0].cp_boosted, 2276)
+
+        # 4. Captions de Telegram y renderizado PNG infográfico offline (sin fallar sin red)
+        no_shiny_ev = AlertItem(
+            uid="scrapedduck:clone-test",
+            game="pogo",
+            kind="event",
+            title="Clone Special Día de Incursiones",
+            summary="Incursiones especiales de Pokémon Clon.",
+            url="https://leekduck.com/events/clone-special-raid-day-2026/",
+            source_name="ScrapedDuck JSON",
+            starts_on="2026-12-19",
+            expires_at="2026-12-19",
+            language="es",
+            featured_pokemon=enriched_cp,
+            shiny_status="unavailable",
+            shiny_note="Shiny NO disponible en este evento (confirmado)",
+        )
+        cap_no = build_telegram_caption(no_shiny_ev)
+        self.assertIn("🚫 <b>Shiny:</b> NO disponible", cap_no)
+        self.assertNotIn("100% IV / Shiny", cap_no)
+
+        yes_shiny_ev = AlertItem(
+            uid="scrapedduck:hooh-test",
+            game="pogo",
+            kind="event",
+            title="Ho-Oh en Incursiones de 5 estrellas",
+            summary="Ho-Oh en incursiones.",
+            url="https://leekduck.com/events/ho-oh/",
+            source_name="ScrapedDuck JSON",
+            starts_on="2026-12-16",
+            expires_at="2026-12-22",
+            language="es",
+            featured_pokemon=(
+                FeaturedPokemon(
+                    name="Ho-Oh",
+                    image_url="",
+                    can_be_shiny=True,
+                    role="Raid 5★",
+                    cp_normal=2207,
+                    cp_boosted=2759,
+                ),
+            ),
+            shiny_status="active",
+            shiny_note="Shiny ACTIVO: Ho-Oh",
+        )
+        cap_yes = build_telegram_caption(yes_shiny_ev)
+        self.assertIn("✨ <b>Shiny ACTIVO:</b> Ho-Oh", cap_yes)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_png = Path(tmp) / "infographic.png"
+            render_alert_card(yes_shiny_ev, out_png)
+            self.assertTrue(out_png.exists())
+            with Image.open(out_png) as im:
+                self.assertEqual(im.width, 1080)
+                self.assertGreater(im.height, 750)
+
+            # 5. Persistencia en catálogo JSON + verificación de hooks en docs/index.html
+            hist_p = Path(tmp) / "events_history.json"
+            js_p = Path(tmp) / "events_data.js"
+            doc, changed = sync_events_catalog(
+                history_path=hist_p,
+                dashboard_js_path=js_p,
+                records_input=[{"raw": yes_shiny_ev, "localized": yes_shiny_ev}],
+            )
+            self.assertTrue(changed)
+            saved = doc["events"][0]
+            self.assertEqual(saved["shiny_status"], "active")
+            self.assertEqual(saved["shiny_note"], "Shiny ACTIVO: Ho-Oh")
+            self.assertEqual(len(saved["featured_pokemon"]), 1)
+            self.assertEqual(saved["featured_pokemon"][0]["cp_normal"], 2207)
+
+        dash_html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(dash_html.count("`") % 2, 0)
+        for token in ("renderShinyPill", "renderShinyBar", "renderPokemonShowcase", "renderBannerHtml", "pkmn-chip"):
+            self.assertIn(token, dash_html)
+
 
 if __name__ == "__main__":
     unittest.main()

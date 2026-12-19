@@ -290,6 +290,7 @@ def fetch_scrapedduck_events(session: requests.Session, now_utc: datetime | None
                     expires_at=window,
                     language="en",
                     starts_on=starts_on,
+                    banner_image_url=(ev.get("image") or "").strip() or None,
                 )
             )
         return FetchResult(source, items, ok=True)
