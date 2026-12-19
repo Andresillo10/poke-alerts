@@ -639,9 +639,142 @@ def sync_events_catalog(
         dashboard_js_path.parent.mkdir(parents=True, exist_ok=True)
         json_text = json.dumps(candidate_doc, indent=2, ensure_ascii=False) + "\n"
         history_path.write_text(json_text, encoding="utf-8")
+        # Minifica docs/events_data.js para recortar ~40% el peso en móviles sin perder ningún dato
+        compact_js = json.dumps(candidate_doc, ensure_ascii=False, separators=(",", ":"))
         dashboard_js_path.write_text(
             "// Generado automáticamente por poke-alerts; no editar manualmente.\n"
-            f"window.POKE_ALERTS_DB = {json_text.strip()};\n",
+            f"window.POKE_ALERTS_DB={compact_js};\n",
             encoding="utf-8",
         )
     return candidate_doc, changed
+
+
+def is_weekly_meta_stale(
+    meta_path: Path,
+    *,
+    now_utc: datetime | None = None,
+    max_age_hours: int = 72,
+) -> bool:
+    """Indica si el archivo weekly_meta.json falta o supera `max_age_hours` de antigüedad."""
+    if not meta_path.exists():
+        return True
+    try:
+        doc = json.loads(meta_path.read_text(encoding="utf-8"))
+        raw_iso = str(doc.get("generated_utc") or "")
+        if not raw_iso:
+            return True
+        prev_dt = datetime.fromisoformat(raw_iso.replace("Z", "+00:00"))
+        if prev_dt.tzinfo is None:
+            prev_dt = prev_dt.replace(tzinfo=timezone.utc)
+        ref = now_utc or datetime.now(timezone.utc)
+        return (ref - prev_dt) >= timedelta(hours=max_age_hours)
+    except Exception:
+        return True
+
+
+def save_weekly_meta_snapshot(
+    *,
+    meta_path: Path,
+    meta_js_path: Path,
+    tcgp_report: Any | None = None,
+    pogo_cards: list[Any] | None = None,
+    now_utc: datetime | None = None,
+) -> dict[str, Any]:
+    """Persiste el Meta competitivo (Top TCG Pocket + Top Ligas/Raids GO) para el Panel Web."""
+    from src.deck_qr import (
+        ENERGY_ID_LABELS_ES,
+        build_qr_download_url,
+        describe_deck_strategy,
+        select_deck_cover_cards,
+    )
+
+    ref_utc = now_utc or datetime.now(timezone.utc)
+    now_cot = ref_utc.astimezone(_COT_TZ)
+    existing: dict[str, Any] = {}
+    if meta_path.exists():
+        try:
+            raw = json.loads(meta_path.read_text(encoding="utf-8"))
+            if isinstance(raw, dict):
+                existing = raw
+        except Exception:
+            existing = {}
+
+    tcgp_block = existing.get("tcgp") or {
+        "window_label": "",
+        "analyzed_tournaments": 0,
+        "analyzed_entries": 0,
+        "decks": [],
+    }
+    if tcgp_report and getattr(tcgp_report, "archetypes", None):
+        serialized_decks: list[dict[str, Any]] = []
+        for idx, arch in enumerate(tcgp_report.archetypes, 1):
+            deck = arch.deck
+            energy_label = "/".join(ENERGY_ID_LABELS_ES.get(e, "?") for e in deck.energy_types) or "Mixta"
+            serialized_decks.append(
+                {
+                    "rank": idx,
+                    "slug": arch.slug,
+                    "name": arch.name,
+                    "title": deck.title,
+                    "entries": int(arch.entries),
+                    "wins": int(arch.wins),
+                    "losses": int(arch.losses),
+                    "ties": int(getattr(arch, "ties", 0)),
+                    "win_rate": round(float(arch.win_rate), 1),
+                    "share_pct": round(float(getattr(arch, "share_pct", 0.0)), 1),
+                    "best_note": arch.best_note,
+                    "best_url": arch.best_url or "https://play.limitlesstcg.com/tournaments/completed?game=POCKET",
+                    "energy_label": energy_label,
+                    "strategy": describe_deck_strategy(deck),
+                    "cards": deck.summary_lines(),
+                    "qr_payload": deck.qr_payload,
+                    "qr_url": build_qr_download_url(deck.qr_payload),
+                    "cover_cards": select_deck_cover_cards(deck, limit=2),
+                }
+            )
+        tcgp_block = {
+            "window_label": tcgp_report.window_label,
+            "analyzed_tournaments": int(tcgp_report.analyzed_tournaments),
+            "analyzed_entries": int(tcgp_report.analyzed_entries),
+            "decks": serialized_decks,
+        }
+
+    pogo_block = existing.get("pogo") or {"cards": []}
+    if pogo_cards:
+        pogo_block = {
+            "cards": [
+                {
+                    "title": c.title,
+                    "subtitle": c.subtitle,
+                    "primary_type": c.primary_type,
+                    "badge_label": c.badge_label,
+                    "left_heading": c.left_heading,
+                    "left_rows": list(c.left_rows),
+                    "right_heading": c.right_heading,
+                    "right_rows": list(c.right_rows),
+                    "explanation": c.explanation,
+                    "search_string": c.search_string,
+                    "info_label": c.info_label,
+                    "info_url": c.info_url,
+                }
+                for c in pogo_cards
+            ]
+        }
+
+    doc = {
+        "schema_version": 1,
+        "generated_at": now_cot.strftime("%Y-%m-%d %H:%M COT"),
+        "generated_utc": ref_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "tcgp": tcgp_block,
+        "pogo": pogo_block,
+    }
+    meta_path.parent.mkdir(parents=True, exist_ok=True)
+    meta_js_path.parent.mkdir(parents=True, exist_ok=True)
+    meta_path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    compact = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+    meta_js_path.write_text(
+        "// Meta semanal generado automáticamente por poke-alerts; no editar manualmente.\n"
+        f"window.POKE_META_DB={compact};\n",
+        encoding="utf-8",
+    )
+    return doc

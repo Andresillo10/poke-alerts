@@ -8,6 +8,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 STATE_FILE = BASE_DIR / "state.json"
 EVENTS_HISTORY_FILE = BASE_DIR / "data" / "events_history.json"
 DASHBOARD_DATA_JS = BASE_DIR / "docs" / "events_data.js"
+WEEKLY_META_FILE = BASE_DIR / "data" / "weekly_meta.json"
+DASHBOARD_META_JS = BASE_DIR / "docs" / "meta_data.js"
 DEFAULT_OUTPUT_DIR = BASE_DIR / "out"
 
 REQUEST_TIMEOUT_SEC = 15

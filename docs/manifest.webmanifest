@@ -1,0 +1,57 @@
+{
+  "name": "Estado CK10 • Centro Pokémon",
+  "short_name": "Centro Pokémon",
+  "description": "Radar en vivo de eventos, códigos de regalo, infografías Shiny, Meta semanal, mazos QR de TCG Pocket y filtros copiables de Pokémon GO.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F1A",
+  "theme_color": "#0F172A",
+  "lang": "es-CO",
+  "categories": ["games", "entertainment", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pokémon GO",
+      "short_name": "GO",
+      "description": "Eventos, Incursiones, Nodos y Shinies activos",
+      "url": "./index.html?game=pogo",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Pokémon TCG Pocket",
+      "short_name": "TCG Pocket",
+      "description": "Eventos, cartas promo, emblemas y mazos QR",
+      "url": "./index.html?game=tcgp",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Meta Semanal",
+      "short_name": "Meta",
+      "description": "Top Mazos Ranked TCGP + Top Ligas GO",
+      "url": "./index.html?view=meta",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Filtros Pokémon GO",
+      "short_name": "Filtros GO",
+      "description": "Herramienta interactiva de filtros copiables",
+      "url": "./filtros.html",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

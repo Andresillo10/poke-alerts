@@ -6,6 +6,7 @@ import html
 import json
 import logging
 import time
+import urllib.parse
 from pathlib import Path
 
 import requests
@@ -37,7 +38,7 @@ from src.event_guide import (
     classify_event_activities,
     extract_event_milestones,
 )
-from src.models import AlertItem, format_item_dates_es
+from src.models import AlertItem, build_topic_key, canonical_topic_signature, format_item_dates_es
 from src.pogo_intel import PogoTacticalCard
 
 LOGGER = logging.getLogger(__name__)
@@ -270,8 +271,17 @@ def build_single_deck_keyboard(
     return {"inline_keyboard": [buttons]}
 
 
+def build_event_deep_link(canon_id: str) -> str:
+    """Construye enlace directo al modal de un evento específico en el Panel Web."""
+    if not DASHBOARD_PUBLIC_URL:
+        return ""
+    if not canon_id:
+        return DASHBOARD_PUBLIC_URL
+    return f"{DASHBOARD_PUBLIC_URL}?ev={urllib.parse.quote(canon_id, safe='')}"
+
+
 def build_inline_keyboard(item: AlertItem) -> dict[str, list[list[dict[str, str]]]]:
-    """Crea botones URL directos para canje, panel web CK10 y detalle oficial."""
+    """Crea botones URL directos para canje, panel web CK10 (deep-link al evento) y detalle oficial."""
     row1: list[dict[str, str]] = []
     if item.redeem_url:
         row1.append({"text": "🎁 Canjear código", "url": item.redeem_url})
@@ -281,13 +291,84 @@ def build_inline_keyboard(item: AlertItem) -> dict[str, list[list[dict[str, str]
         row1.append({"text": "🃏 Mazos recomendados", "url": item.deck_guide_url})
     rows: list[list[dict[str, str]]] = [row1] if row1 else []
     if DASHBOARD_PUBLIC_URL:
-        dash_url = (
-            f"{DASHBOARD_PUBLIC_URL}#cd2026"
-            if (item.game == "pogo" and "comunidad" in item.title.lower() and "diciembre" in item.title.lower())
-            else DASHBOARD_PUBLIC_URL
-        )
-        rows.append([{"text": "🌐 Abrir Panel Web y Filtros", "url": dash_url}])
+        if item.game == "pogo" and "comunidad" in item.title.lower() and "diciembre" in item.title.lower():
+            dash_url = f"{DASHBOARD_PUBLIC_URL}#cd2026"
+        else:
+            tkey = build_topic_key(item)
+            cid = canonical_topic_signature(tkey) or tkey
+            dash_url = build_event_deep_link(cid)
+        rows.append([{"text": "🌐 Abrir ficha interactiva (Panel Web)", "url": dash_url}])
     return {"inline_keyboard": rows}
+
+
+def build_last_chance_message(
+    events: list[dict],
+) -> tuple[str, dict[str, list[list[dict[str, str]]]]]:
+    """Construye un único mensaje compacto de '⚠️ ¡Último día!' para códigos y eventos que vencen hoy."""
+    lines = [
+        "⏳ <b>¡ÚLTIMO DÍA HOY!</b> — No dejes vencer estas recompensas:",
+        "",
+    ]
+    row_btns: list[dict[str, str]] = []
+    for ev in events[:6]:
+        g_ico = "⚡" if ev.get("game") == "pogo" else "🃏"
+        title = html.escape(str(ev.get("title") or "Evento"))
+        if ev.get("kind") == "code" and ev.get("promo_code"):
+            code = html.escape(str(ev["promo_code"]))
+            rew = html.escape(_shorten_line(str(ev.get("rewards") or "Recompensa gratis"), 70))
+            lines.append(f"🎁 {g_ico} <b>Código:</b> <code>{code}</code> — {rew}")
+            if ev.get("redeem_url") and len(row_btns) < 2:
+                row_btns.append({"text": f"🎁 Canjear {ev['promo_code'][:12]}", "url": str(ev["redeem_url"])})
+        else:
+            extra = ""
+            if ev.get("shiny_status") == "active":
+                extra = " • ✨ Shiny activo"
+            elif ev.get("game") == "tcgp":
+                extra = " • ⚔️ Con mazos QR" if ev.get("recommended_decks") else " • ✅ Sin combates"
+            lines.append(f"🔥 {g_ico} <b>{title}</b>{extra}")
+    lines.append("")
+    lines.append("💡 <i>Toca el botón para ver guías, códigos o mazos antes de medianoche.</i>")
+    rows: list[list[dict[str, str]]] = [row_btns] if row_btns else []
+    if DASHBOARD_PUBLIC_URL:
+        rows.append([{"text": "📡 Ver Radar de Hoy en Panel Web", "url": DASHBOARD_PUBLIC_URL}])
+    return "\n".join(lines)[:3900], {"inline_keyboard": rows}
+
+
+def build_pre_event_reminder_message(
+    ev: dict,
+    *,
+    mins_left: int,
+) -> tuple[str, dict[str, list[list[dict[str, str]]]]]:
+    """Construye recordatorio ultra-corto ~1 hora antes de un evento puntual de Pokémon GO."""
+    title = html.escape(str(ev.get("title") or "Evento Pokémon GO"))
+    sched = html.escape(str(ev.get("schedule_label") or "Hoy"))
+    lines = [
+        f"⏰ <b>¡EMPIEZA EN ~{mins_left} MIN!</b> • ⚡ Pokémon GO",
+        f"🔥 <b>{title}</b>",
+        f"🗓️ <b>Horario:</b> {sched}",
+    ]
+    if ev.get("shiny_status") == "active":
+        lines.append(f"✨ <b>{html.escape(str(ev.get('shiny_note') or 'Shiny ACTIVO'))}</b>")
+    elif ev.get("shiny_status") == "unavailable":
+        lines.append("🚫 <b>Shiny:</b> NO disponible en este evento")
+    bonuses = ev.get("event_bonuses") or []
+    if bonuses:
+        lines.append("🎁 <b>Bonos:</b> " + html.escape(" • ".join(str(b) for b in bonuses[:3])))
+    megas = ev.get("recommended_megas") or []
+    if megas:
+        lines.append(f"🧬 <b>Activa Mega (+XL):</b> {html.escape(', '.join(str(m) for m in megas[:3]))}")
+    if ev.get("featured_attack"):
+        lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(str(ev['featured_attack']))}")
+    if ev.get("search_filter"):
+        lines.append(f"🔍 <b>Filtro rápido:</b> <code>{html.escape(str(ev['search_filter']))}</code>")
+
+    cid = str(ev.get("id") or "")
+    rows: list[list[dict[str, str]]] = []
+    if DASHBOARD_PUBLIC_URL:
+        rows.append([{"text": "🌐 Abrir ficha y PC 100% IV", "url": build_event_deep_link(cid)}])
+    if DASHBOARD_FILTERS_URL:
+        rows.append([{"text": "🛠️ Filtros GO Copiables", "url": DASHBOARD_FILTERS_URL}])
+    return "\n".join(lines)[:3900], {"inline_keyboard": rows}
 
 
 def _post_telegram_api(

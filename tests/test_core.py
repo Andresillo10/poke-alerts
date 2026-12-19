@@ -2369,6 +2369,170 @@ class CorePipelineTests(unittest.TestCase):
         ):
             self.assertIn(token, dash_html)
 
+    def test_v20_next_level_pwa_meta_deeplinks_and_reminders(self) -> None:
+        import json
+        import re
+        from src.catalog_store import is_weekly_meta_stale, save_weekly_meta_snapshot
+        from src.deck_qr import BuiltDeck, CardRecord
+        from src.pogo_intel import PogoTacticalCard
+        from src.state import (
+            default_state,
+            parse_schedule_start_time_cot,
+            select_last_chance_events,
+            select_pre_event_reminders,
+        )
+        from src.telegram_client import (
+            build_event_deep_link,
+            build_inline_keyboard,
+            build_last_chance_message,
+            build_pre_event_reminder_message,
+        )
+        from src.weekly_meta import WeeklyArchetypeSummary, WeeklyMetaReport
+
+        # 1. Deep-links de Telegram hacia la ficha exacta (?ev=...)
+        ev_item = AlertItem(
+            uid="ptcgpocket-gg:https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/",
+            game="tcgp",
+            kind="event",
+            title="Legend of the Silver Ocean Emblem Event",
+            summary="Emblem Event",
+            url="https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/",
+            source_name="PTCGPocket.gg",
+        )
+        kb = build_inline_keyboard(ev_item)
+        all_urls = [btn["url"] for row in kb["inline_keyboard"] for btn in row]
+        self.assertTrue(any("?ev=" in u for u in all_urls), f"Falta deep-link ?ev= en {all_urls}")
+        self.assertIn("?ev=tcgp%3Atest", build_event_deep_link("tcgp:test"))
+
+        # 2. Recordatorio 1 hora antes para eventos puntuales de Pokémon GO (ventana 25–95 min COT)
+        self.assertEqual(parse_schedule_start_time_cot("Lun 21 dic • 6:00 p. m. – 7:00 p. m."), (18, 0))
+        self.assertEqual(parse_schedule_start_time_cot("Sáb 16 ene • 2:00 p. m. – 5:00 p. m."), (14, 0))
+        self.assertIsNone(parse_schedule_start_time_cot("Sáb 19 dic • Todo el día"))
+
+        st = default_state()
+        cat_evs = [
+            {
+                "id": "pogo:max-monday-sandshrew",
+                "game": "pogo",
+                "kind": "event",
+                "status": "activo",
+                "category": "Combates Max",
+                "title": "Lunes Max: Sandshrew de Alola Dinamax",
+                "start_date": "2026-12-21",
+                "end_date": "2026-12-21",
+                "schedule_label": "Lun 21 dic • 6:00 p. m. – 7:00 p. m.",
+                "shiny_status": "active",
+                "shiny_note": "Shiny ACTIVO: Sandshrew de Alola",
+                "recommended_megas": ["Mega Lucario"],
+                "event_bonuses": ["Partículas Max gratis"],
+                "search_filter": "dinamax",
+            },
+            {
+                "id": "pogo:code-promo-today",
+                "game": "pogo",
+                "kind": "code",
+                "status": "activo",
+                "category": "Código Promo",
+                "title": "Código Duolingo",
+                "promo_code": "TESTCODE2026",
+                "redeem_url": "https://store.pokemongo.com/offer-redemption?passcode=TESTCODE2026",
+                "rewards": "Investigación Temporal",
+                "start_date": "2026-12-10",
+                "end_date": "2026-12-21",
+            },
+            {
+                "id": "tcgp:emblem-ending",
+                "game": "tcgp",
+                "kind": "event",
+                "status": "activo",
+                "category": "Combate TCG Pocket",
+                "title": "Evento de Emblemas",
+                "start_date": "2026-12-15",
+                "end_date": "2026-12-21",
+                "recommended_decks": [{"title": "Opción 1"}],
+            },
+        ]
+        # 17:23 COT = 22:23 UTC -> 37 minutos antes de las 18:00 COT
+        now_1723_cot = datetime(2026, 12, 21, 22, 23, tzinfo=timezone.utc)
+        pre = select_pre_event_reminders(st, cat_evs, now_utc=now_1723_cot)
+        self.assertEqual(len(pre), 1)
+        self.assertEqual(pre[0][1], 37)
+        pre_txt, pre_kb = build_pre_event_reminder_message(pre[0][0], mins_left=pre[0][1])
+        self.assertIn("EMPIEZA EN ~37 MIN", pre_txt)
+        self.assertIn("Mega Lucario", pre_txt)
+        self.assertTrue(any("?ev=pogo%3Amax-monday-sandshrew" in b["url"] for r in pre_kb["inline_keyboard"] for b in r))
+
+        # Deduplicación estricta: ya notificado hoy -> 0
+        st["pre_event_notified"]["pogo:max-monday-sandshrew@2026-12-21"] = "2026-12-21T22:23:00Z"
+        self.assertEqual(select_pre_event_reminders(st, cat_evs, now_utc=now_1723_cot), [])
+
+        # 3. Recordatorio Último Día (solo horario diurno 09–20 COT, excluye eventos de 1 día)
+        now_0300_cot = datetime(2026, 12, 21, 8, 0, tzinfo=timezone.utc)
+        self.assertEqual(select_last_chance_events(st, cat_evs, now_utc=now_0300_cot), [])
+        lc = select_last_chance_events(st, cat_evs, now_utc=now_1723_cot)
+        self.assertEqual([e["id"] for e in lc], ["pogo:code-promo-today", "tcgp:emblem-ending"])
+        lc_txt, _ = build_last_chance_message(lc)
+        self.assertIn("ÚLTIMO DÍA HOY", lc_txt)
+        self.assertIn("TESTCODE2026", lc_txt)
+
+        # 4. Snapshot de Meta Semanal (JSON + meta_data.js minificado)
+        c_ace = CardRecord(
+            card_id="c1-050", name="Mega Gyarados ex", set_code="c1", card_type="Pokémon", subtype="Water",
+            stage="Stage 1", evolves_from="Magikarp", rarity="4d", is_ex=True, is_mega=True, hp=210, retreat=3,
+            ability_name=None, card_text="", attacks=(("WWW", 140),), qr_id=101,
+        )
+        deck = BuiltDeck(title="Top 1: Mega Gyarados ex", mission_tag="Meta", cards=(c_ace,) * 2, energy_types=(3,), qr_payload="AQAA")
+        rep = WeeklyMetaReport(
+            window_label="12–19 dic",
+            analyzed_tournaments=5,
+            analyzed_entries=240,
+            archetypes=(
+                WeeklyArchetypeSummary(
+                    slug="mega-gyarados", name="Mega Gyarados ex", entries=30, wins=120, losses=80,
+                    win_rate=60.0, best_note="1° lugar", deck=deck, best_url="https://play.limitlesstcg.com/t/1",
+                    ties=2, share_pct=12.5,
+                ),
+            ),
+        )
+        p_card = PogoTacticalCard(
+            title="Liga Súper", subtitle="Top 5", primary_type="water", badge_label="META PvP",
+            left_heading="TOP", left_rows=("1. Azumarill",), right_heading="ATAQUES", right_rows=("Burbuja",),
+            explanation="Meta estable", search_string="pc-1500", search_label="Filtro Liga Súper",
+            context_label="Meta Semanal", info_label="PvPoke", info_url="https://pvpoke.com/",
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            mp = Path(tmp) / "weekly_meta.json"
+            mjs = Path(tmp) / "meta_data.js"
+            self.assertTrue(is_weekly_meta_stale(mp))
+            doc = save_weekly_meta_snapshot(meta_path=mp, meta_js_path=mjs, tcgp_report=rep, pogo_cards=[p_card])
+            self.assertFalse(is_weekly_meta_stale(mp))
+            self.assertEqual(doc["tcgp"]["decks"][0]["win_rate"], 60.0)
+            self.assertEqual(doc["tcgp"]["decks"][0]["cover_cards"][0]["name"], "Mega Gyarados ex")
+            self.assertIn("window.POKE_META_DB=", mjs.read_text(encoding="utf-8"))
+
+        # 5. Verificación PWA, Iconos y DOM de index.html + filtros.html
+        docs_dir = Path(__file__).resolve().parent.parent / "docs"
+        manifest = json.loads((docs_dir / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["display"], "standalone")
+        self.assertTrue((docs_dir / "sw.js").exists())
+        for ic in ("icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon-64.png"):
+            self.assertTrue((docs_dir / "icons" / ic).exists(), f"Falta icono PWA {ic}")
+
+        idx_html = (docs_dir / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(idx_html.count("`") % 2, 0)
+        self.assertEqual(len(re.findall(r"<details\b", idx_html)), len(re.findall(r"</details>", idx_html)))
+        idx_script = idx_html.split("<script>", 1)[1]
+        idx_ids = set(re.findall(r'id="([^"]+)"', idx_html))
+        missing_idx = sorted(set(re.findall(r'getElementById\("([^"]+)"\)', idx_script)) - idx_ids)
+        self.assertEqual(missing_idx, [], f"IDs faltantes en index.html: {missing_idx}")
+        for tok in ("todayRadarSection", "qrModal", "renderMetaView", "downloadEventIcs", "shareEvent", "mobileBottomNav", "serviceWorker"):
+            self.assertIn(tok, idx_html)
+
+        flt_html = (docs_dir / "filtros.html").read_text(encoding="utf-8")
+        self.assertEqual(flt_html.count("`") % 2, 0)
+        for tok in ("liveEventFilters", "renderLiveEventFilters", "manifest.webmanifest", "mobile-bottom-nav", "serviceWorker"):
+            self.assertIn(tok, flt_html)
+
 
 if __name__ == "__main__":
     unittest.main()

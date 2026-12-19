@@ -14,7 +14,9 @@ from pathlib import Path
 from src.card_renderer import render_alert_card
 from src.catalog_store import (
     _canon_event_id,
+    is_weekly_meta_stale,
     load_events_history,
+    save_weekly_meta_snapshot,
     sync_events_catalog,
 )
 from src.code_digest import (
@@ -24,6 +26,7 @@ from src.code_digest import (
 )
 from src.config import (
     DASHBOARD_DATA_JS,
+    DASHBOARD_META_JS,
     DEFAULT_OUTPUT_DIR,
     EVENTS_HISTORY_FILE,
     MAX_ALERTS_PER_RUN,
@@ -31,6 +34,7 @@ from src.config import (
     STATE_FILE,
     TELEGRAM_SEND_DELAY_SEC,
     URLS,
+    WEEKLY_META_FILE,
 )
 from src.deck_qr import (
     ENERGY_ID_LABELS_ES,
@@ -67,7 +71,9 @@ from src.state import (
     load_state,
     mark_items_processed,
     save_state,
+    select_last_chance_events,
     select_pending_alerts,
+    select_pre_event_reminders,
     should_send_dec_cd_reminder,
     should_send_one_time_ping,
     should_send_scheduled_deck_update,
@@ -78,7 +84,9 @@ from src.state import (
 )
 from src.telegram_client import (
     build_dec_cd_2026_reminder_message,
+    build_last_chance_message,
     build_pogo_tactical_caption,
+    build_pre_event_reminder_message,
     build_single_deck_caption,
     build_telegram_caption,
     send_telegram_photo,
@@ -161,6 +169,11 @@ def parse_args() -> argparse.Namespace:
         "--sync-catalog-only",
         action="store_true",
         help="Actualiza data/events_history.json y docs/events_data.js sin enviar mensajes ni alterar state.json.",
+    )
+    parser.add_argument(
+        "--sync-meta",
+        action="store_true",
+        help="Actualiza data/weekly_meta.json y docs/meta_data.js para la pestaña Meta del Panel Web sin enviar mensajes.",
     )
     parser.add_argument(
         "--resend-uid",
@@ -517,6 +530,8 @@ def _maybe_run_weekly_meta(
     tcgp_sent = False
     pogo_sent = False
 
+    report = None
+    pogo_cards: list[PogoTacticalCard] = []
     try:
         if not catalog_holder:
             catalog_holder.append(load_catalog(session))
@@ -593,11 +608,62 @@ def _maybe_run_weekly_meta(
     except Exception as exc:
         LOGGER.warning("[WeeklyMeta POGO] Fallo no bloqueante: %s", exc)
 
+    if report or pogo_cards:
+        try:
+            save_weekly_meta_snapshot(
+                meta_path=WEEKLY_META_FILE,
+                meta_js_path=DASHBOARD_META_JS,
+                tcgp_report=report,
+                pogo_cards=pogo_cards,
+            )
+            LOGGER.info("[WeeklyMeta] Guardado snapshot web en %s.", WEEKLY_META_FILE)
+        except Exception as exc:
+            LOGGER.warning("[WeeklyMeta] No se pudo guardar snapshot web: %s", exc)
+
     if args.dry_run:
         return False
     if tcgp_sent or pogo_sent:
         LOGGER.info("[WeeklyMeta] Enviado reporte semanal integral %s (TCGP=%s, POGO=%s).", week_key, tcgp_sent, pogo_sent)
     return tcgp_sent or pogo_sent
+
+
+def _refresh_weekly_meta_web_files(
+    *,
+    session,
+    catalog_holder: list[CardCatalog],
+    pogo_catalog_holder: list[PogoCatalog],
+) -> bool:
+    """Construye y guarda el Meta Semanal (Top 5 TCGP + Top Ligas/Raids GO) para el Panel Web."""
+    tcgp_report = None
+    pogo_cards: list[PogoTacticalCard] = []
+    try:
+        if not catalog_holder:
+            catalog_holder.append(load_catalog(session))
+        tcgp_report = build_weekly_ranked_report(session, catalog_holder[0], top_n=5)
+    except Exception as exc:
+        LOGGER.warning("[MetaWeb TCGP] Fallo no bloqueante: %s", exc)
+    try:
+        if not pogo_catalog_holder:
+            pogo_catalog_holder.append(load_pogo_catalog(session))
+        pogo_cards = build_pogo_weekly_meta_report(pogo_catalog_holder[0])
+    except Exception as exc:
+        LOGGER.warning("[MetaWeb POGO] Fallo no bloqueante: %s", exc)
+
+    if not tcgp_report and not pogo_cards:
+        return False
+    doc = save_weekly_meta_snapshot(
+        meta_path=WEEKLY_META_FILE,
+        meta_js_path=DASHBOARD_META_JS,
+        tcgp_report=tcgp_report,
+        pogo_cards=pogo_cards,
+    )
+    LOGGER.info(
+        "[MetaWeb] Actualizado %s | TCGP mazos=%d | GO tarjetas=%d",
+        WEEKLY_META_FILE,
+        len((doc.get("tcgp") or {}).get("decks") or []),
+        len((doc.get("pogo") or {}).get("cards") or []),
+    )
+    return True
 
 
 def _ensure_events_cache(session, events_cache: dict[str, dict]) -> None:
@@ -1050,6 +1116,13 @@ def run_pipeline(args: argparse.Namespace) -> int:
     """Ejecuta el ciclo completo de detección, renderizado y notificación."""
     state = load_state(STATE_FILE)
     session = create_session()
+    if args.sync_meta:
+        _refresh_weekly_meta_web_files(
+            session=session,
+            catalog_holder=[],
+            pogo_catalog_holder=[],
+        )
+        return 0
     results = fetch_all_sources(session)
 
     source_statuses: list[tuple[str, bool]] = []
@@ -1416,6 +1489,42 @@ def run_pipeline(args: argparse.Namespace) -> int:
         dry_run=args.dry_run,
     )
 
+    # Mantiene fresco el Meta Web (TCGP + GO) cada 72h automáticamente sin molestar en Telegram
+    if is_weekly_meta_stale(WEEKLY_META_FILE):
+        _refresh_weekly_meta_web_files(
+            session=session,
+            catalog_holder=catalog_holder,
+            pogo_catalog_holder=pogo_catalog_holder,
+        )
+
+    # Alertas inteligentes anti-olvido (1 vez por evento/día, horario diurno, cero spam)
+    smart_rem_sent = False
+    if bot_token and chat_id and state.get("initialized"):
+        try:
+            catalog_now = load_events_history(EVENTS_HISTORY_FILE)
+            cat_events = list(catalog_now.get("events") or [])
+            now_utc_rem = datetime.now(timezone.utc)
+            today_cot_iso = now_utc_rem.astimezone(timezone(timedelta(hours=-5))).date().isoformat()
+
+            pre_list = select_pre_event_reminders(state, cat_events, now_utc=now_utc_rem)
+            for ev_row, mins_left in pre_list:
+                txt, kb = build_pre_event_reminder_message(ev_row, mins_left=mins_left)
+                send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=txt, reply_markup=kb)
+                state.setdefault("pre_event_notified", {})[f"{ev_row['id']}@{today_cot_iso}"] = now_utc_rem.strftime("%Y-%m-%dT%H:%M:%SZ")
+                smart_rem_sent = True
+                time.sleep(TELEGRAM_SEND_DELAY_SEC)
+
+            last_chance_list = select_last_chance_events(state, cat_events, now_utc=now_utc_rem)
+            if last_chance_list:
+                lc_txt, lc_kb = build_last_chance_message(last_chance_list)
+                send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=lc_txt, reply_markup=lc_kb)
+                lc_map = state.setdefault("last_chance_notified", {})
+                for ev_row in last_chance_list:
+                    lc_map[str(ev_row["id"])] = today_cot_iso
+                smart_rem_sent = True
+        except Exception as exc:
+            LOGGER.warning("[SmartReminders] Fallo no bloqueante: %s", exc)
+
     processed = sent_items + to_seed_only
     if processed:
         mark_items_processed(state, processed, sent_uids={it.uid for it in sent_items})
@@ -1447,6 +1556,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
             or cd_rem_sent
             or deck_update_done
             or deck_upgrade_notified
+            or smart_rem_sent
         ),
     )
     if changed or processed:

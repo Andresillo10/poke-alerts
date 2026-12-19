@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import replace
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -33,6 +34,8 @@ def default_state() -> dict[str, Any]:
         "cd_dec_2026_reminder_sent": None,
         "seen_uids": {},
         "seen_topics": {},
+        "last_chance_notified": {},
+        "pre_event_notified": {},
         "started_notified": {},
         "sent_fingerprints": {},
         "source_failures": {},
@@ -458,3 +461,116 @@ def should_send_dec_cd_reminder(
         or (col_dt.date() == date(2026, 12, 12) and col_dt.hour < 14)
     )
     return in_window, tag
+
+
+_SCHEDULE_START_CLOCK_RE = re.compile(
+    r"(\d{1,2}):(\d{2})\s*(a\.?\s*m\.?|p\.?\s*m\.?)",
+    re.IGNORECASE,
+)
+
+
+def parse_schedule_start_time_cot(schedule_label: str) -> tuple[int, int] | None:
+    """Extrae la hora/minuto 24h de inicio de un `schedule_label` en español (ej. '6:00 p. m.' -> (18, 0))."""
+    if not schedule_label or "todo el día" in schedule_label.lower():
+        return None
+    m = _SCHEDULE_START_CLOCK_RE.search(schedule_label)
+    if not m:
+        return None
+    hour = int(m.group(1))
+    minute = int(m.group(2))
+    ampm = re.sub(r"[\s.]+", "", m.group(3).lower())
+    if ampm == "pm" and hour != 12:
+        hour += 12
+    elif ampm == "am" and hour == 12:
+        hour = 0
+    if 0 <= hour <= 23 and 0 <= minute <= 59:
+        return hour, minute
+    return None
+
+
+def select_last_chance_events(
+    state: dict[str, Any],
+    catalog_events: list[dict[str, Any]],
+    *,
+    now_utc: datetime | None = None,
+) -> list[dict[str, Any]]:
+    """Selecciona códigos y eventos multi-día que vencen HOY (ventana diurna 09:00–20:59 COT, 1 vez)."""
+    ref = now_utc or datetime.now(timezone.utc)
+    col_dt = ref.astimezone(timezone(timedelta(hours=-5)))
+    if not (9 <= col_dt.hour <= 20):
+        return []
+    today_iso = col_dt.date().isoformat()
+    notified: dict[str, str] = state.get("last_chance_notified") or {}
+
+    picked: list[dict[str, Any]] = []
+    for ev in catalog_events:
+        eid = str(ev.get("id") or "")
+        if not eid or ev.get("status") != "activo" or ev.get("end_date") != today_iso:
+            continue
+        if notified.get(eid) == today_iso:
+            continue
+        kind = ev.get("kind")
+        if kind == "code":
+            picked.append(ev)
+            continue
+        if kind != "event":
+            continue
+        # Omite eventos de 1 solo día que inician hoy mismo (esos llevan recordatorio de 1h o de inicio)
+        if ev.get("start_date") == today_iso:
+            continue
+        if ev.get("game") == "tcgp":
+            picked.append(ev)
+        elif ev.get("game") == "pogo" and ev.get("category") in (
+            "Incursiones GO",
+            "Combates Max",
+            "Día de la Comunidad",
+            "Evento Pokémon GO",
+        ):
+            picked.append(ev)
+
+    # Prioriza códigos de regalo primero y luego TCGP / GO
+    picked.sort(key=lambda e: (0 if e.get("kind") == "code" else 1, 0 if e.get("game") == "tcgp" else 1, e.get("title") or ""))
+    return picked[:6]
+
+
+def select_pre_event_reminders(
+    state: dict[str, Any],
+    catalog_events: list[dict[str, Any]],
+    *,
+    now_utc: datetime | None = None,
+) -> list[tuple[dict[str, Any], int]]:
+    """Detecta eventos puntuales de Pokémon GO que empiezan en 25–95 minutos (1 aviso por evento/día)."""
+    ref = now_utc or datetime.now(timezone.utc)
+    col_tz = timezone(timedelta(hours=-5))
+    col_dt = ref.astimezone(col_tz)
+    today_iso = col_dt.date().isoformat()
+    notified: dict[str, str] = state.get("pre_event_notified") or {}
+
+    found: list[tuple[dict[str, Any], int]] = []
+    for ev in catalog_events:
+        eid = str(ev.get("id") or "")
+        if not eid or ev.get("game") != "pogo" or ev.get("kind") != "event":
+            continue
+        if ev.get("status") not in ("activo", "proximo"):
+            continue
+        start_d = str(ev.get("start_date") or "")
+        end_d = str(ev.get("end_date") or start_d)
+        if not start_d or not (start_d <= today_iso <= end_d):
+            continue
+        # Solo eventos puntuales de ventana corta (CD, Hora Destacada, Hora Incursiones, Lunes Max, Raid Day)
+        if ev.get("category") not in ("Día de la Comunidad", "Hora Destacada", "Incursiones GO", "Combates Max"):
+            continue
+        sched = str(ev.get("schedule_label") or "")
+        hm = parse_schedule_start_time_cot(sched)
+        if not hm:
+            continue
+        dedup_key = f"{eid}@{today_iso}"
+        if dedup_key in notified:
+            continue
+        start_dt = datetime(col_dt.year, col_dt.month, col_dt.day, hm[0], hm[1], tzinfo=col_tz)
+        mins_left = int(round((start_dt - col_dt).total_seconds() / 60.0))
+        if 25 <= mins_left <= 95:
+            found.append((ev, mins_left))
+
+    found.sort(key=lambda pair: (pair[1], pair[0].get("title") or ""))
+    return found[:2]

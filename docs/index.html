@@ -2,8 +2,19 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Estado CK10 • Centro Pokémon GO &amp; TCG Pocket</title>
+  <meta name="description" content="Radar en vivo de eventos, códigos de regalo, infografías Shiny, Meta semanal, mazos QR de TCG Pocket y filtros copiables de Pokémon GO." />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Centro Pokémon" />
+  <meta property="og:title" content="Estado CK10 • Centro Pokémon GO & TCG Pocket" />
+  <meta property="og:description" content="Radar en vivo de eventos, Shinies confirmados, mazos QR del Meta y filtros copiables." />
+  <meta property="og:image" content="https://andresillo10.github.io/poke-alerts/icons/icon-512.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/favicon-64.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -1334,6 +1345,206 @@
       border: 1px solid rgba(74, 222, 128, 0.45);
       color: #BBF7D0;
     }
+
+    /* ============================================================
+       CENTRO POKÉMON 2.0: RADAR DE HOY, HUB META, QR LIGHTBOX & PWA
+       ============================================================ */
+    .radar-section {
+      background: linear-gradient(145deg, rgba(16, 26, 48, 0.94), rgba(17, 15, 34, 0.96));
+      border: 1px solid rgba(125, 211, 252, 0.3);
+      border-radius: 18px;
+      padding: 13px 15px;
+      margin-bottom: 14px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
+    }
+    .radar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .radar-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 800;
+      color: #F8FAFC;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .live-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #4ADE80;
+      box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+      animation: ckPulse 1.8s infinite;
+    }
+    @keyframes ckPulse {
+      0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+    }
+    .radar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+    }
+    .radar-card {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 11px;
+      border-radius: 13px;
+      background: rgba(11, 15, 28, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+    }
+    .radar-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(125, 211, 252, 0.55);
+      background: rgba(20, 28, 52, 0.94);
+    }
+    .radar-card.urg-red { border-color: rgba(251, 113, 133, 0.55); background: linear-gradient(135deg, rgba(64, 18, 34, 0.55), rgba(14, 17, 30, 0.9)); }
+    .radar-card.urg-live { border-color: rgba(74, 222, 128, 0.45); background: linear-gradient(135deg, rgba(16, 48, 36, 0.52), rgba(14, 17, 30, 0.9)); }
+    .radar-card.urg-soon { border-color: rgba(56, 189, 248, 0.42); }
+    .radar-thumb {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      object-fit: cover;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      flex-shrink: 0;
+    }
+    .radar-info { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+    .radar-name { font-size: 12.5px; font-weight: 800; color: #F8FAFC; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .radar-sub { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .radar-tag { font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em; }
+    .radar-tag.red { color: #FDA4AF; }
+    .radar-tag.live { color: #86EFAC; }
+    .radar-tag.soon { color: #7DD3FC; }
+
+    .meta-hub { display: flex; flex-direction: column; gap: 18px; }
+    .meta-banner {
+      background: linear-gradient(135deg, rgba(30, 22, 68, 0.95), rgba(14, 34, 62, 0.95));
+      border: 1px solid rgba(192, 132, 252, 0.42);
+      border-radius: 18px;
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .meta-decks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+      gap: 14px;
+    }
+    .meta-deck-card {
+      background: linear-gradient(160deg, rgba(28, 22, 54, 0.95), rgba(15, 19, 34, 0.98));
+      border: 1px solid rgba(192, 132, 252, 0.34);
+      border-radius: 16px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.34);
+    }
+    .meta-rank-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #F59E0B, #EAB308);
+      color: #1E1B4B;
+    }
+    .meta-stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .qr-modal-box {
+      max-width: 440px;
+      width: 94vw;
+      background: linear-gradient(160deg, #16182D, #0E101E);
+      border: 1px solid rgba(192, 132, 252, 0.5);
+      border-radius: 20px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+    }
+    .qr-white-frame {
+      background: #FFFFFF;
+      padding: 14px;
+      border-radius: 18px;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .qr-white-frame img {
+      width: 248px;
+      height: 248px;
+      display: block;
+    }
+
+    .mobile-bottom-nav {
+      display: none;
+    }
+    @media (max-width: 768px) {
+      .wrap { padding-bottom: 84px; }
+      .scroll-top-btn { bottom: 76px; }
+      .mobile-bottom-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 950;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        background: rgba(11, 15, 26, 0.94);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid rgba(125, 211, 252, 0.24);
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+        box-shadow: 0 -8px 26px rgba(0, 0, 0, 0.55);
+      }
+      .mnav-btn {
+        appearance: none;
+        background: transparent;
+        border: 0;
+        color: var(--muted);
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        padding: 4px 2px;
+        border-radius: 10px;
+        font-family: inherit;
+        font-size: 10px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .mnav-btn .mnav-ico { font-size: 18px; line-height: 1.1; }
+      .mnav-btn.active {
+        color: #7DD3FC;
+        background: rgba(56, 189, 248, 0.14);
+      }
+    }
   </style>
 </head>
 <body>
@@ -1347,6 +1558,7 @@
       <div class="sync-row">
         <span id="syncStatus" class="pill live">🟢 Cargando...</span>
         <span id="updatedAt" class="pill">⏱️ —</span>
+        <button class="btn btn-primary btn-sm" id="btnInstallPwa" style="display:none;" onclick="triggerPwaInstall()">📲 Instalar App</button>
         <button class="btn btn-primary btn-sm" id="btnCdGuide" onclick="openGuideModal('cd2026')">✨ CD Dic 2026</button>
         <a class="btn btn-accent btn-sm" href="./filtros.html">🛠️ Filtros GO Copiables</a>
         <button class="btn btn-sm" onclick="openGuideModal('filters')">📘 Manual Rápido</button>
@@ -1390,6 +1602,10 @@
           <span class="g-name">🃏 TCG Pocket</span>
           <span class="g-count" id="gCount-tcgp">0</span>
         </button>
+        <button class="game-btn" id="gBtn-meta" onclick="selectGame('meta')">
+          <span class="g-name">🏆 Meta</span>
+          <span class="g-count" id="gCount-meta">TOP</span>
+        </button>
       </div>
       <div class="quick-search-wrap">
         <input id="q" type="search" placeholder="🔍 Buscar Pokémon, Shiny, código, carta o mazo..." />
@@ -1400,6 +1616,9 @@
 
     <!-- Cinta rápida de Códigos Activos Hoy (1 toque para copiar) -->
     <section id="activeCodesRibbon" class="codes-ribbon" style="display:none;" aria-label="Códigos de regalo activos hoy"></section>
+
+    <!-- Radar de Hoy y Urgentes (vencen pronto / activos hoy / arrancan mañana) -->
+    <section id="todayRadarSection" class="radar-section" style="display:none;" aria-label="Radar de Hoy y Urgentes"></section>
 
     <!-- Resumen compacto de estado y progreso -->
     <section class="stats-grid" id="statsGrid"></section>
@@ -1538,15 +1757,36 @@
     <div class="modal-card" id="guideModalCard"></div>
   </div>
 
+  <!-- Ventana Modal QR Grande (Escaneo directo para TCG Pocket) -->
+  <div id="qrModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" onclick="if (event.target === this) closeQrModal()">
+    <div class="qr-modal-box" id="qrModalBox"></div>
+  </div>
+
+  <!-- Barra de Navegación Inferior Nativa (Solo Móvil <= 768px) -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navegación móvil">
+    <button class="mnav-btn active" id="mnav-all" onclick="selectGame('all')"><span class="mnav-ico">🏠</span><span>Todo</span></button>
+    <button class="mnav-btn" id="mnav-pogo" onclick="selectGame('pogo')"><span class="mnav-ico">⚡</span><span>GO</span></button>
+    <button class="mnav-btn" id="mnav-tcgp" onclick="selectGame('tcgp')"><span class="mnav-ico">🃏</span><span>TCGP</span></button>
+    <button class="mnav-btn" id="mnav-meta" onclick="selectGame('meta')"><span class="mnav-ico">🏆</span><span>Meta</span></button>
+    <a class="mnav-btn" href="./filtros.html"><span class="mnav-ico">🔍</span><span>Filtros</span></a>
+  </nav>
+
   <!-- Respaldo local automático + recarga viva desde GitHub -->
   <script src="./events_data.js"></script>
+  <script src="./meta_data.js"></script>
   <script>
     const RAW_GITHUB_JSON = "https://raw.githubusercontent.com/Andresillo10/poke-alerts/main/data/events_history.json";
     const LOCAL_JSON = "../data/events_history.json";
+    const RAW_GITHUB_META_JSON = "https://raw.githubusercontent.com/Andresillo10/poke-alerts/main/data/weekly_meta.json";
+    const LOCAL_META_JSON = "../data/weekly_meta.json";
     const MARKS_KEY = "poke_alerts_ck10_marks_v1";
     const OLD_MARKS_KEY = "poke_alerts_user_marks_v1";
 
     let db = window.POKE_ALERTS_DB || { generated_at: "", stats: {}, events: [] };
+    let metaDb = window.POKE_META_DB || { generated_at: "", tcgp: { decks: [] }, pogo: { cards: [] } };
+    let qrRegistry = [];
+    let pendingDeepLinkId = new URLSearchParams(location.search).get("ev") || "";
+    let deferredPwaPrompt = null;
     let marks = loadMarks();
     let selectedGame = "all"; // Inicia mostrando todo (GO + TCG Pocket)
     let selectedSlice = "all"; // "all" | "kind:event" | "kind:code" | "kind:news" | "cat:<Nombre>"
@@ -1822,6 +2062,27 @@
       const sources = location.hostname.endsWith("github.io")
         ? [RAW_GITHUB_JSON]
         : [LOCAL_JSON, RAW_GITHUB_JSON];
+      const metaSources = location.hostname.endsWith("github.io")
+        ? [RAW_GITHUB_META_JSON]
+        : [LOCAL_META_JSON, RAW_GITHUB_META_JSON];
+
+      // Refresca Meta Semanal en paralelo (no bloqueante)
+      (async () => {
+        for (const mb of metaSources) {
+          try {
+            const mr = await fetch(`${mb}?t=${Date.now()}`, { cache: "no-store" });
+            if (!mr.ok) continue;
+            const liveMeta = await mr.json();
+            if (liveMeta && (liveMeta.tcgp || liveMeta.pogo)) {
+              metaDb = liveMeta;
+              if (selectedGame === "meta") render();
+              else renderGameHeader(scopeMode === "current" ? getEventsWithStatus().filter(ev => isInCurrentView(ev, getTodayCol())) : getEventsWithStatus());
+              return;
+            }
+          } catch {}
+        }
+      })();
+
       for (const base of sources) {
         try {
           const r = await fetch(`${base}?t=${Date.now()}`, { cache: "no-store" });
@@ -1832,6 +2093,7 @@
             st.className = "pill live";
             st.textContent = base === RAW_GITHUB_JSON ? "🟢 En vivo (GitHub)" : "🟢 Conectado local";
             render();
+            tryOpenDeepLink();
             return;
           }
         } catch {}
@@ -1839,6 +2101,7 @@
       st.className = db.events.length ? "pill info" : "pill err";
       st.textContent = db.events.length ? "📦 Respaldo local" : "❌ Sin datos";
       render();
+      tryOpenDeepLink();
     }
 
     function getEventsWithStatus() {
@@ -1955,11 +2218,17 @@
     function renderGameHeader(all) {
       const pogoCnt = all.filter(e => e.game === "pogo").length;
       const tcgpCnt = all.filter(e => e.game === "tcgp").length;
+      const metaCnt = ((metaDb && metaDb.tcgp && metaDb.tcgp.decks) || []).length + ((metaDb && metaDb.pogo && metaDb.pogo.cards) || []).length;
       document.getElementById("gCount-pogo").textContent = pogoCnt;
       document.getElementById("gCount-tcgp").textContent = tcgpCnt;
       document.getElementById("gCount-all").textContent = all.length;
-      for (const g of ["all", "pogo", "tcgp"]) {
-        document.getElementById(`gBtn-${g}`).classList.toggle("active", selectedGame === g);
+      const metaEl = document.getElementById("gCount-meta");
+      if (metaEl) metaEl.textContent = metaCnt > 0 ? String(metaCnt) : "TOP";
+      for (const g of ["all", "pogo", "tcgp", "meta"]) {
+        const b = document.getElementById(`gBtn-${g}`);
+        if (b) b.classList.toggle("active", selectedGame === g);
+        const mb = document.getElementById(`mnav-${g}`);
+        if (mb) mb.classList.toggle("active", selectedGame === g);
       }
     }
 
@@ -2397,6 +2666,366 @@
       document.body.removeChild(ta);
     }
 
+    function registerQr(deckObj) {
+      const idx = qrRegistry.length;
+      qrRegistry.push(deckObj);
+      return idx;
+    }
+
+    function openQrModal(idx) {
+      const d = qrRegistry[idx];
+      if (!d || !d.qr_url) return;
+      const copyIdx = registerCopy(`${d.title || d.name} (${d.energy_label || "Mixta"})\n` + (d.cards || []).join("\n"));
+      const covers = (d.cover_cards || []).slice(0, 2);
+      const coversHtml = covers.length
+        ? `<div class="deck-covers-row" style="justify-content:center;">${covers.map(c => `<img class="deck-cover-img" style="height:68px;" src="${esc(c.image_url)}" alt="${esc(c.name)}" onerror="this.remove()" />`).join("")}</div>`
+        : "";
+      const box = document.getElementById("qrModalBox");
+      box.innerHTML = `
+        <div style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <span class="pill warn">⚡ ${esc(d.energy_label || "Mixta")}</span>
+          <button class="btn btn-danger btn-sm" onclick="closeQrModal()">✕ Cerrar</button>
+        </div>
+        <h3 id="qrModalTitle" style="margin:0;font-size:16px;color:#F8FAFC;">${esc(d.title || d.name || "Mazo TCG Pocket")}</h3>
+        ${coversHtml}
+        <div class="qr-white-frame">
+          <img src="${esc(d.qr_url)}" alt="Código QR ${esc(d.title || d.name || "")}" />
+        </div>
+        <div style="font-size:12px;color:var(--muted);line-height:1.4;">
+          📲 En TCG Pocket ve a <strong>Barajas → + Crear nueva → Leer QR</strong> y escanea este código (o toma captura de pantalla).
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+          <a class="btn btn-primary btn-sm" href="${esc(d.qr_url)}" target="_blank" rel="noopener">📥 Descargar PNG</a>
+          <button class="btn btn-secondary btn-sm" onclick="copyTxt(this, ${copyIdx})">📋 Copiar 20 cartas</button>
+        </div>
+      `;
+      document.getElementById("qrModal").classList.add("open");
+      document.body.classList.add("modal-open");
+    }
+
+    function closeQrModal() {
+      document.getElementById("qrModal").classList.remove("open");
+      if (!activeModalId && !document.getElementById("guideModal").classList.contains("open")) {
+        document.body.classList.remove("modal-open");
+      }
+    }
+
+    function renderUrgencyPill(ev, todayCol) {
+      if (ev._status === "activo" && ev.end_date) {
+        const left = daysBetweenIso(todayCol, ev.end_date);
+        if (left === 0) return `<span class="pill err">⏳ VENCE HOY</span>`;
+        if (left === 1) return `<span class="pill warn">⏳ QUEDA 1 DÍA</span>`;
+        if (left === 2) return `<span class="pill warn">⏳ 2 DÍAS</span>`;
+      }
+      if (ev._status === "proximo" && ev.start_date) {
+        const until = daysBetweenIso(todayCol, ev.start_date);
+        if (until === 1) return `<span class="pill blue">🚀 MAÑANA</span>`;
+      }
+      return "";
+    }
+
+    function renderTodayRadar(all, todayCol) {
+      const box = document.getElementById("todayRadarSection");
+      if (!box) return;
+      if (selectedGame === "meta") {
+        box.style.display = "none";
+        box.innerHTML = "";
+        return;
+      }
+      const pool = selectedGame === "all" ? all : all.filter(e => e.game === selectedGame);
+      const scored = [];
+      for (const ev of pool) {
+        if (ev.kind === "news") continue;
+        let prio = 99, urgClass = "urg-soon", tagTxt = "", tagCls = "soon";
+        if (ev._status === "activo" && ev.end_date) {
+          const left = daysBetweenIso(todayCol, ev.end_date);
+          if (left === 0) {
+            prio = ev.kind === "code" ? 0 : 1;
+            urgClass = "urg-red"; tagCls = "red";
+            tagTxt = ev.kind === "code" ? "🎁 CÓDIGO VENCE HOY" : "⏳ ÚLTIMO DÍA HOY";
+          } else if (left === 1) {
+            prio = 2; urgClass = "urg-red"; tagCls = "red";
+            tagTxt = "⏳ TERMINA MAÑANA";
+          } else if (left === 2) {
+            prio = 4; urgClass = "urg-soon"; tagCls = "soon";
+            tagTxt = "⏳ QUEDAN 2 DÍAS";
+          }
+        }
+        if (prio > 3 && ev._status === "activo" && ev.start_date === todayCol && ev.kind === "event") {
+          prio = 2; urgClass = "urg-live"; tagCls = "live";
+          tagTxt = "🔥 EN CURSO HOY";
+        }
+        if (prio > 5 && ev._status === "proximo" && ev.start_date) {
+          const until = daysBetweenIso(todayCol, ev.start_date);
+          if (until >= 1 && until <= 2) {
+            prio = 5 + until; urgClass = "urg-soon"; tagCls = "soon";
+            tagTxt = until === 1 ? "🚀 ARRANCA MAÑANA" : "🚀 EN 2 DÍAS";
+          }
+        }
+        if (prio < 99) scored.push({ ev, prio, urgClass, tagTxt, tagCls });
+      }
+      scored.sort((a, b) => a.prio - b.prio || (a.ev.end_date || "9999").localeCompare(b.ev.end_date || "9999"));
+      const top = scored.slice(0, 4);
+      if (!top.length) {
+        box.style.display = "none";
+        box.innerHTML = "";
+        return;
+      }
+      box.style.display = "block";
+      box.innerHTML = `
+        <div class="radar-head">
+          <h2 class="radar-title"><span class="live-dot"></span> 📡 Radar de Hoy &amp; Urgentes</h2>
+          <span class="pill blue">Toca cualquier alerta para abrir su ficha</span>
+        </div>
+        <div class="radar-grid">
+          ${top.map(({ ev, urgClass, tagTxt, tagCls }) => {
+            const safeEid = encodeURIComponent(ev.id);
+            const thumb = (ev.featured_pokemon && ev.featured_pokemon[0] && ev.featured_pokemon[0].image_url) || ev.banner_image_url || "";
+            const gIco = ev.game === "pogo" ? "⚡" : "🃏";
+            const sub = ev.schedule_label || ev.date_range_label || "";
+            return `
+              <div class="radar-card ${urgClass}" onclick="openEventModal(decodeURIComponent('${safeEid}'))">
+                ${thumb ? `<img class="radar-thumb" src="${esc(thumb)}" alt="" loading="lazy" onerror="this.remove()" />` : `<div class="radar-thumb" style="display:flex;align-items:center;justify-content:center;font-size:22px;">${gIco}</div>`}
+                <div class="radar-info">
+                  <span class="radar-tag ${tagCls}">${tagTxt}</span>
+                  <div class="radar-name">${gIco} ${esc(polishText(ev.title))}</div>
+                  <div class="radar-sub">${esc(sub)}</div>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    function getEventShareUrl(evId) {
+      const base = `${location.origin}${location.pathname}`;
+      return `${base}?ev=${encodeURIComponent(evId)}`;
+    }
+
+    function shareEvent(evId) {
+      const ev = getEventsWithStatus().find(x => x.id === evId);
+      if (!ev) return;
+      const shareUrl = getEventShareUrl(ev.id);
+      const gName = ev.game === "pogo" ? "⚡ Pokémon GO" : "🃏 Pokémon TCG Pocket";
+      const extras = [];
+      if (ev.schedule_label || ev.date_range_label) extras.push(`⏰ ${ev.schedule_label || ev.date_range_label}`);
+      if (ev.shiny_status === "active") extras.push(`✨ ${ev.shiny_note || "Shiny ACTIVO"}`);
+      else if (ev.shiny_status === "unavailable") extras.push("🚫 Sin Shiny en este evento");
+      if (ev.promo_code) extras.push(`🎁 Código: ${ev.promo_code}`);
+      const shareText = `${gName} — ${ev.title}\n${extras.join("\n")}\n👉 ${shareUrl}`;
+      if (navigator.share) {
+        navigator.share({ title: ev.title, text: shareText, url: shareUrl }).catch(() => {});
+        return;
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(shareText).then(() => showToast("📤 ¡Enlace y resumen copiados para compartir!")).catch(() => {});
+        return;
+      }
+      showToast("📋 Enlace listo en la barra de direcciones");
+    }
+
+    function downloadEventIcs(evId) {
+      const ev = getEventsWithStatus().find(x => x.id === evId);
+      if (!ev) return;
+      const startIso = (ev.start_date || getTodayCol()).replace(/-/g, "");
+      const endIsoRaw = ev.end_date || ev.start_date || getTodayCol();
+      // Si tiene hora exacta en schedule_label (ej. 2:00 p. m. – 5:00 p. m.) crea bloque horario Colombia (-05:00)
+      const sched = ev.schedule_label || "";
+      const clocks = [...sched.matchAll(/(\d{1,2}):(\d{2})\s*(a\.?\s*m\.?|p\.?\s*m\.?)/gi)];
+      const to24 = (h, m, ap) => {
+        let hh = Number(h);
+        const isPm = /p/i.test(ap);
+        if (isPm && hh !== 12) hh += 12;
+        if (!isPm && hh === 12) hh = 0;
+        return `${String(hh).padStart(2, "0")}${String(m).padStart(2, "0")}00`;
+      };
+      let dtStartLine = `DTSTART;VALUE=DATE:${startIso}`;
+      let dtEndLine = `DTEND;VALUE=DATE:${endIsoRaw.replace(/-/g, "")}`;
+      if (clocks.length >= 2 && !/todo el d[ií]a/i.test(sched)) {
+        const sTime = to24(clocks[0][1], clocks[0][2], clocks[0][3]);
+        const eTime = to24(clocks[1][1], clocks[1][2], clocks[1][3]);
+        dtStartLine = `DTSTART;TZID=America/Bogota:${startIso}T${sTime}`;
+        dtEndLine = `DTEND;TZID=America/Bogota:${startIso}T${eTime}`;
+      } else {
+        // Evento de día completo: RFC-5545 requiere DTEND exclusivo (+1 día)
+        const dEnd = new Date(`${endIsoRaw}T00:00:00Z`);
+        dEnd.setUTCDate(dEnd.getUTCDate() + 1);
+        dtEndLine = `DTEND;VALUE=DATE:${dEnd.toISOString().slice(0, 10).replace(/-/g, "")}`;
+      }
+      const escIcs = s => String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+      const descParts = [
+        ev.action_guide ? cleanGuideText(ev.action_guide) : ev.summary,
+        ev.shiny_note ? `Shiny: ${ev.shiny_note}` : "",
+        (ev.event_bonuses || []).length ? `Bonos: ${ev.event_bonuses.join(" | ")}` : "",
+        `Ficha interactiva: ${getEventShareUrl(ev.id)}`
+      ].filter(Boolean);
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Estado CK10//Centro Pokemon//ES",
+        "BEGIN:VEVENT",
+        `UID:${ev.id}@estado-ck10`,
+        `SUMMARY:${escIcs((ev.game === "pogo" ? "[GO] " : "[TCGP] ") + ev.title)}`,
+        dtStartLine,
+        dtEndLine,
+        `DESCRIPTION:${escIcs(descParts.join("\n"))}`,
+        `URL:${getEventShareUrl(ev.id)}`,
+        "BEGIN:VALARM",
+        "ACTION:DISPLAY",
+        "TRIGGER:-PT30M",
+        `DESCRIPTION:Empieza en 30 min: ${escIcs(ev.title)}`,
+        "END:VALARM",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+      downloadBlob(`${ev.id.replace(/[^a-z0-9_-]+/gi, "_")}.ics`, ics, "text/calendar;charset=utf-8");
+      showToast("📅 ¡Evento descargado! Ábrelo para guardarlo en tu calendario");
+    }
+
+    function renderMetaView() {
+      const root = document.getElementById("content");
+      const tcgp = (metaDb && metaDb.tcgp) || { decks: [] };
+      const pogo = (metaDb && metaDb.pogo) || { cards: [] };
+      const decks = tcgp.decks || [];
+      const pCards = pogo.cards || [];
+      const updatedTxt = (metaDb && metaDb.generated_at) || "Pendiente de sincronización";
+
+      const tcgpHtml = decks.length ? `
+        <section>
+          <div class="meta-banner">
+            <div>
+              <h2 style="margin:0;font-size:clamp(17px,2.4vw,22px);color:#F8FAFC;">🃏 Top Mazos Ranked — Pokémon TCG Pocket</h2>
+              <div class="brand-sub" style="margin-top:4px;">
+                Basado en torneos reales Limitless (${esc(tcgp.window_label || "Últimos 7 días")} • ${tcgp.analyzed_tournaments || 0} torneos • ${tcgp.analyzed_entries || 0} listas).
+              </div>
+            </div>
+            <span class="pill gold">⏱️ Meta: ${esc(updatedTxt)}</span>
+          </div>
+          <div class="meta-decks-grid" style="margin-top:12px;">
+            ${decks.map(d => {
+              const copyIdx = registerCopy(`${d.title || d.name} (${d.energy_label || "Mixta"})\n` + (d.cards || []).join("\n"));
+              const qrIdx = registerQr(d);
+              const covers = (d.cover_cards || []).slice(0, 2);
+              const coversHtml = covers.length
+                ? `<div class="deck-covers-row">${covers.map(c => `<img class="deck-cover-img" style="height:70px;" src="${esc(c.image_url)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy" onerror="this.remove()" />`).join("")}</div>`
+                : "";
+              return `
+                <article class="meta-deck-card">
+                  <div class="deck-head">
+                    <div style="min-width:0;flex:1;">
+                      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+                        <span class="meta-rank-pill">🏆 TOP #${d.rank}</span>
+                        <span class="pill warn">⚡ ${esc(d.energy_label || "Mixta")}</span>
+                      </div>
+                      <div class="deck-name" style="font-size:15.5px;">${esc(d.name || d.title)}</div>
+                    </div>
+                    ${coversHtml}
+                  </div>
+                  <div class="meta-stats-row">
+                    <span class="pill live">📈 ${d.win_rate}% WR</span>
+                    <span class="pill blue">🎮 ${d.wins}W-${d.losses}L${d.ties ? `-${d.ties}T` : ""}</span>
+                    ${d.share_pct ? `<span class="pill info">📊 ${d.share_pct}% meta</span>` : ""}
+                    <span class="pill">👥 ${d.entries} listas</span>
+                  </div>
+                  ${d.best_note ? `<div class="ev-orig" style="color:#FDE68A;">🏅 ${esc(d.best_note)}</div>` : ""}
+                  <div class="deck-strategy">${esc(d.strategy)}</div>
+                  <details class="tactical-drawer" style="margin:0;">
+                    <summary><span>📋 Ver las 20 cartas del mazo</span><span class="pill">Abrir ▾</span></summary>
+                    <div class="deck-cards" style="margin-top:8px;">${(d.cards || []).map(c => `<span>• ${esc(c)}</span>`).join("")}</div>
+                  </details>
+                  <div class="deck-actions">
+                    ${d.qr_url ? `<button class="btn btn-primary btn-sm" onclick="openQrModal(${qrIdx})">📱 Ver QR grande</button>` : ""}
+                    <button class="btn btn-sm" onclick="copyTxt(this, ${copyIdx})">📋 Copiar 20 cartas</button>
+                    ${d.best_url ? `<a class="btn btn-secondary btn-sm" href="${esc(d.best_url)}" target="_blank" rel="noopener">🏆 Torneo</a>` : ""}
+                  </div>
+                </article>
+              `;
+            }).join("")}
+          </div>
+        </section>
+      ` : `
+        <div class="empty-state">
+          <h3>🃏 Meta Ranked TCG Pocket en actualización</h3>
+          <p>En la próxima sincronización automática se cargará el Top de torneos Limitless con sus QR listos.</p>
+        </div>
+      `;
+
+      const pogoHtml = pCards.length ? `
+        <section>
+          <div class="meta-banner" style="border-color:rgba(56,189,248,0.42);">
+            <div>
+              <h2 style="margin:0;font-size:clamp(17px,2.4vw,22px);color:#F8FAFC;">⚡ Meta Competitivo — Pokémon GO (PvP y Raids)</h2>
+              <div class="brand-sub" style="margin-top:4px;">Rankings vivos de PvPoke (Súper, Ultra, Máster) y filtros listos para copiar y pegar en tu bolsa.</div>
+            </div>
+            <a class="btn btn-primary btn-sm" href="./filtros.html">🛠️ Abrir Filtros GO ↗</a>
+          </div>
+          <div class="meta-decks-grid" style="margin-top:12px;">
+            ${pCards.map(c => {
+              const filterIdx = c.search_string ? registerCopy(c.search_string) : -1;
+              return `
+                <article class="deck-item" style="display:flex;flex-direction:column;gap:9px;">
+                  <div class="deck-head">
+                    <div>
+                      <div class="deck-name">${esc(c.title)}</div>
+                      <div class="ev-orig">${esc(c.subtitle)}</div>
+                    </div>
+                    <span class="pill blue">${esc(c.badge_label || "META GO")}</span>
+                  </div>
+                  <div class="pogo-cols">
+                    <div class="pogo-col">
+                      <h4>${esc(c.left_heading)}</h4>
+                      <ul>${(c.left_rows || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+                    </div>
+                    <div class="pogo-col">
+                      <h4>${esc(c.right_heading)}</h4>
+                      <ul>${(c.right_rows || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+                    </div>
+                  </div>
+                  ${c.explanation ? `<div class="deck-strategy">${esc(c.explanation)}</div>` : ""}
+                  <div class="deck-actions">
+                    ${filterIdx >= 0 ? `<button class="btn btn-primary btn-sm" onclick="copyTxt(this, ${filterIdx})">📋 Copiar filtro Top</button>` : ""}
+                    ${c.info_url ? `<a class="btn btn-secondary btn-sm" href="${esc(c.info_url)}" target="_blank" rel="noopener">${esc(c.info_label || "Ver ranking ↗")}</a>` : ""}
+                  </div>
+                </article>
+              `;
+            }).join("")}
+          </div>
+        </section>
+      ` : "";
+
+      root.innerHTML = `<div class="meta-hub">${tcgpHtml}${pogoHtml}</div>`;
+    }
+
+    function tryOpenDeepLink() {
+      if (!pendingDeepLinkId) return;
+      const target = getEventsWithStatus().find(x => x.id === pendingDeepLinkId);
+      if (!target) return;
+      const idToOpen = pendingDeepLinkId;
+      pendingDeepLinkId = "";
+      renderModalContent(idToOpen);
+    }
+
+    function triggerPwaInstall() {
+      if (!deferredPwaPrompt) {
+        showToast("📲 En tu navegador toca el menú ⋮ → «Agregar a pantalla de inicio»");
+        return;
+      }
+      deferredPwaPrompt.prompt();
+      deferredPwaPrompt.userChoice.then(() => {
+        deferredPwaPrompt = null;
+        const btn = document.getElementById("btnInstallPwa");
+        if (btn) btn.style.display = "none";
+      }).catch(() => {});
+    }
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredPwaPrompt = e;
+      const btn = document.getElementById("btnInstallPwa");
+      if (btn) btn.style.display = "inline-flex";
+    });
+
     function renderDecksDrawer(ev, inlineOpen = false) {
       const decks = ev.recommended_decks || [];
       if (!decks.length) return "";
@@ -2404,6 +3033,7 @@
         <div class="deck-stack">
           ${decks.map(d => {
             const copyIdx = registerCopy(`${d.title} (${d.energy_label || "Mixta"})\n` + (d.cards || []).join("\n"));
+            const qrIdx = registerQr(d);
             const covers = (d.cover_cards || []).slice(0, 2);
             const coversHtml = covers.length
               ? `<div class="deck-covers-row">${covers.map(c => `<img class="deck-cover-img" src="${esc(c.image_url)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy" onerror="this.remove()" />`).join("")}</div>`
@@ -2424,7 +3054,8 @@
                 <div class="deck-strategy">${esc(d.strategy)}</div>
                 <div class="deck-cards">${(d.cards || []).map(c => `<span>• ${esc(c)}</span>`).join("")}</div>
                 <div class="deck-actions">
-                  ${d.qr_url ? `<a class="btn btn-primary btn-sm" href="${esc(d.qr_url)}" target="_blank" rel="noopener">📥 Descargar QR</a>` : ""}
+                  ${d.qr_url ? `<button class="btn btn-primary btn-sm" onclick="openQrModal(${qrIdx})">📱 Ver QR grande</button>` : ""}
+                  ${d.qr_url ? `<a class="btn btn-sm" href="${esc(d.qr_url)}" target="_blank" rel="noopener">📥 Descargar</a>` : ""}
                   <button class="btn btn-sm" onclick="copyTxt(this, ${copyIdx})">📋 Copiar 20 cartas</button>
                   ${d.champion_url ? `<a class="btn btn-secondary btn-sm" href="${esc(d.champion_url)}" target="_blank" rel="noopener">🏆 Ver torneo</a>` : ""}
                 </div>
@@ -2589,6 +3220,8 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <button class="mark-btn ${mk.done ? "on" : ""}" onclick="toggleMark(decodeURIComponent('${safeEid}'),'done')">${mk.done ? "✅ Completado" : "☐ Marcar completado"}</button>
             <button class="mark-btn ${mk.star ? "star-on" : ""}" onclick="toggleMark(decodeURIComponent('${safeEid}'),'star')">${mk.star ? "★ Prioritario" : "☆ Marcar prioritario"}</button>
+            <button class="btn btn-sm" onclick="shareEvent(decodeURIComponent('${safeEid}'))">📤 Compartir</button>
+            ${ev.kind !== "news" ? `<button class="btn btn-sm" onclick="downloadEventIcs(decodeURIComponent('${safeEid}'))">📅 Agendar (.ics)</button>` : ""}
             ${ev.redeem_url ? `<a class="btn btn-primary btn-sm" href="${esc(ev.redeem_url)}" target="_blank" rel="noopener">🎁 Canjear código</a>` : ""}
             ${ev.guide_url && ev.guide_url !== ev.redeem_url ? `<a class="btn btn-secondary btn-sm" href="${esc(ev.guide_url)}" target="_blank" rel="noopener">📘 Ver guía oficial</a>` : ""}
             ${primaryUrl && primaryUrl !== ev.guide_url ? `<a class="btn btn-secondary btn-sm" href="${esc(primaryUrl)}" target="_blank" rel="noopener">🌐 Fuente del evento</a>` : ""}
@@ -2643,6 +3276,7 @@
 
     function render() {
       copyRegistry = [];
+      qrRegistry = [];
       const all = getEventsWithStatus();
       const todayCol = getTodayCol();
       const currentPool = all.filter(ev => isInCurrentView(ev, todayCol));
@@ -2652,7 +3286,20 @@
       renderYearOptions(all);
       syncStatusControls(currentPool.length, all.length);
       renderGameHeader(scopedAll);
+
+      const isMeta = selectedGame === "meta";
+      document.getElementById("statsGrid").style.display = isMeta ? "none" : "";
+      document.getElementById("advancedFilters").style.display = isMeta ? "none" : "";
+      document.getElementById("archiveBanner").style.display = isMeta ? "none" : "flex";
+      if (isMeta) {
+        renderActiveCodesRibbon([]);
+        renderTodayRadar([], todayCol);
+        renderMetaView();
+        return;
+      }
+
       renderActiveCodesRibbon(all);
+      renderTodayRadar(all, todayCol);
       const calWin = getActiveCalendarWindow();
       const gameEvents = selectedGame === "all" ? scopedAll : scopedAll.filter(e => e.game === selectedGame);
       const calEvents = calWin ? gameEvents.filter(e => matchesCalendarWindow(e, calWin, todayCol)) : gameEvents;
@@ -2864,6 +3511,7 @@
               <div class="badges">
                 ${selectedGame === "all" ? `<span class="pill ${ev.game === "tcgp" ? "info" : "blue"}">${gBadge}</span>` : ""}
                 ${statusPill(ev._status)}
+                ${renderUrgencyPill(ev, todayCol)}
                 ${renderShinyPill(ev)}
                 <span class="pill ${ev.kind === "code" ? "gold" : "info"}">${esc(categoryIcon(ev.category))} ${esc(ev.category)}</span>
               </div>
@@ -2900,6 +3548,7 @@
             <div class="ev-foot">
               <span class="ev-sources">📡 ${esc((ev.sources || []).join(" + "))}</span>
               <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button class="btn btn-sm" onclick="shareEvent(decodeURIComponent('${safeEid}'))" title="Compartir evento">📤</button>
                 ${ev.redeem_url ? `<a class="btn btn-primary btn-sm" href="${esc(ev.redeem_url)}" target="_blank" rel="noopener">🎁 Canjear</a>` : ""}
                 <button class="btn btn-secondary btn-sm" onclick="openEventModal(decodeURIComponent('${safeEid}'))">📖 Ver detalle</button>
               </div>
@@ -3284,16 +3933,29 @@
 
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {
-        if (document.getElementById("guideModal").classList.contains("open")) closeGuideModal();
+        if (document.getElementById("qrModal").classList.contains("open")) closeQrModal();
+        else if (document.getElementById("guideModal").classList.contains("open")) closeGuideModal();
       }
     });
+
+    // Lectura de accesos directos PWA y enlaces profundos (?game=pogo|tcgp, ?view=meta, ?ev=<id>)
+    const _initParams = new URLSearchParams(location.search);
+    const _initGame = _initParams.get("game");
+    if (_initGame === "pogo" || _initGame === "tcgp") selectedGame = _initGame;
+    if (_initParams.get("view") === "meta") selectedGame = "meta";
 
     updateCdSpotlightVisibility();
     if (location.hash === "#cd2026") openGuideModal("cd2026");
     else if (location.hash === "#filtros") openGuideModal("filters");
 
     render();
+    tryOpenDeepLink();
     fetchLiveCatalog();
+
+    // Registro del Service Worker PWA (carga instantánea + modo offline)
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
   </script>
 </body>
 </html>

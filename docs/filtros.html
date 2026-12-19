@@ -2,8 +2,13 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Estado CK10 • Herramienta de Filtros Pokémon GO (Copiar y Pegar)</title>
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/favicon-64.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -246,6 +251,35 @@
       margin-top: 26px; text-align: center; font-size: 11.5px; font-style: italic; color: var(--subtle);
       border-top: 1px solid var(--border-soft); padding-top: 14px;
     }
+    .live-ev-filters {
+      background: linear-gradient(145deg, rgba(14, 34, 58, 0.94), rgba(16, 20, 38, 0.96));
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      border-radius: 16px; padding: 14px 16px; margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
+    }
+    .live-ev-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+      gap: 10px; margin-top: 8px;
+    }
+    .mobile-bottom-nav { display: none; }
+    @media (max-width: 768px) {
+      .wrap { padding-bottom: 84px; }
+      .mobile-bottom-nav {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 950;
+        display: grid; grid-template-columns: repeat(5, 1fr);
+        background: rgba(11, 15, 26, 0.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid rgba(125, 211, 252, 0.24);
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+        box-shadow: 0 -8px 26px rgba(0, 0, 0, 0.55);
+      }
+      .mnav-btn {
+        color: var(--muted); text-decoration: none;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 2px; padding: 4px 2px; border-radius: 10px; font-size: 10px; font-weight: 700;
+      }
+      .mnav-btn .mnav-ico { font-size: 18px; line-height: 1.1; }
+      .mnav-btn.active { color: #7DD3FC; background: rgba(56, 189, 248, 0.14); }
+    }
   </style>
 </head>
 <body>
@@ -268,6 +302,9 @@
       (2) Abre Pokémon GO, ve a tu bolsa de Pokémon y toca la <strong>lupa 🔍</strong> →
       (3) <strong>Pega</strong>. <em>Truco:</em> mantén presionado el filtro en «Recientes» dentro del juego para guardarlo en tus <strong>Favoritos</strong> con nombre propio.
     </div>
+
+    <!-- Filtros automáticos de los Eventos de Pokémon GO Activos HOY -->
+    <section id="liveEventFilters" class="live-ev-filters" style="display:none;" aria-label="Filtros de eventos activos hoy"></section>
 
     <!-- Constructor Interactivo: Arma tu propio filtro y pégalo -->
     <section class="builder-panel" aria-label="Constructor interactivo de filtros">
@@ -333,6 +370,15 @@
 
   <div class="toast" id="toast">✅ ¡Filtro copiado! Pégalo en la lupa 🔍 de Pokémon GO</div>
 
+  <nav class="mobile-bottom-nav" aria-label="Navegación móvil">
+    <a class="mnav-btn" href="./index.html"><span class="mnav-ico">🏠</span><span>Todo</span></a>
+    <a class="mnav-btn" href="./index.html?game=pogo"><span class="mnav-ico">⚡</span><span>GO</span></a>
+    <a class="mnav-btn" href="./index.html?game=tcgp"><span class="mnav-ico">🃏</span><span>TCGP</span></a>
+    <a class="mnav-btn" href="./index.html?view=meta"><span class="mnav-ico">🏆</span><span>Meta</span></a>
+    <a class="mnav-btn active" href="./filtros.html"><span class="mnav-ico">🔍</span><span>Filtros</span></a>
+  </nav>
+
+  <script src="./events_data.js"></script>
   <script>
     const CD_2026_BASE = "37,393-394,443-444,570,624-625,633-634,810-811,813-814,816-817,827,915,957-958,996-997&!hisui";
     const SAVED_KEY = "poke_alerts_ck10_saved_filters_v1";
@@ -892,8 +938,60 @@
       showToast("📄 Guía .txt descargada");
     }
 
+    let liveEventFilterList = [];
+    function renderLiveEventFilters() {
+      const box = document.getElementById("liveEventFilters");
+      const dbObj = window.POKE_ALERTS_DB;
+      if (!box || !dbObj || !Array.isArray(dbObj.events)) return;
+      const todayIso = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);
+      const seen = new Set();
+      liveEventFilterList = [];
+      for (const ev of dbObj.events) {
+        if (ev.game !== "pogo" || ev.kind !== "event" || !ev.search_filter) continue;
+        if (ev.end_date && ev.end_date < todayIso) continue;
+        if (ev.start_date && ev.start_date > todayIso) continue;
+        const flt = String(ev.search_filter).trim();
+        if (!flt || seen.has(flt)) continue;
+        seen.add(flt);
+        liveEventFilterList.push({ id: ev.id, title: ev.title, category: ev.category, code: flt, sched: ev.schedule_label || ev.date_range_label || "" });
+        if (liveEventFilterList.length >= 6) break;
+      }
+      if (!liveEventFilterList.length) {
+        box.style.display = "none";
+        return;
+      }
+      box.style.display = "block";
+      box.innerHTML = `
+        <h2 class="sec-title" style="margin-bottom:4px;">
+          <span>⚡ Filtros automáticos de eventos activos hoy (${liveEventFilterList.length})</span>
+          <span class="pill ok">🟢 Auto-actualizado</span>
+        </h2>
+        <div class="live-ev-grid">
+          ${liveEventFilterList.map((item, idx) => `
+            <article class="f-card">
+              <div class="f-top">
+                <h3 class="f-title" style="font-size:13.5px;">${esc(item.title)}</h3>
+                <span class="pill blue">${esc(item.category || "GO")}</span>
+              </div>
+              ${item.sched ? `<div class="f-desc">⏰ ${esc(item.sched)}</div>` : ""}
+              <div class="f-code">${esc(localizeFilterCode(item.code))}</div>
+              <div class="f-actions">
+                <button class="btn btn-primary btn-sm" onclick="copyText(localizeFilterCode(liveEventFilterList[${idx}].code), this)">📋 Copiar</button>
+                <a class="btn btn-secondary btn-sm" href="./index.html?ev=${encodeURIComponent(item.id)}">📖 Ver ficha</a>
+              </div>
+            </article>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    renderLiveEventFilters();
     renderBuilder();
     renderCatalog();
+
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
   </script>
 </body>
 </html>
