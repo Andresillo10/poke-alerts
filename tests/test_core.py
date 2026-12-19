@@ -2135,6 +2135,90 @@ class CorePipelineTests(unittest.TestCase):
         for token in ("renderShinyPill", "renderShinyBar", "renderPokemonShowcase", "renderBannerHtml", "pkmn-chip"):
             self.assertIn(token, dash_html)
 
+    def test_v18_normal_shiny_schedule_bonuses_attack_and_megas(self) -> None:
+        from bs4 import BeautifulSoup
+        from PIL import Image
+        from src.enricher import derive_leekduck_shiny_url, extract_leekduck_bonuses_and_attack
+        from src.models import FeaturedPokemon
+        from src.pogo_intel import PogoCatalog, compute_recommended_megas
+        from src.scrapers import format_scrapedduck_schedule_es
+
+        # 1. Derivación automática de sprites Shiny en LeekDuck (Dinamax + Spotlight)
+        self.assertEqual(
+            derive_leekduck_shiny_url("https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png"),
+            "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
+        )
+        self.assertEqual(
+            derive_leekduck_shiny_url("https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png"),
+            "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.s.icon.png",
+        )
+
+        # 2. Horarios locales exactos
+        self.assertIn("2:00 p. m. – 5:00 p. m.", format_scrapedduck_schedule_es("2027-01-16T14:00:00.000", "2027-01-16T17:00:00.000", "community-day") or "")
+        self.assertIn("6:00 p. m. – 7:00 p. m.", format_scrapedduck_schedule_es("2026-12-21T06:00:00.000", "2026-12-21T21:00:00.000", "max-mondays") or "")
+        self.assertIn("Todo el día", format_scrapedduck_schedule_es("2026-12-19T00:00:00.000", "2026-12-19T23:59:00.000", "raid-day") or "")
+
+        # 3. Extracción de bonos + ataque exclusivo desde [H2] Moves -> sub-H2 Psystrike
+        html_moves = """
+        <div class="bonus-list">
+          <div class="bonus-text">3x Catch Stardust</div>
+          <div class="bonus-text">2x Catch Candy</div>
+        </div>
+        <h2>Moves</h2>
+        <h2>Psystrike</h2>
+        <p>Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike.</p>
+        <h2>Shiny</h2>
+        """
+        bonuses, atk = extract_leekduck_bonuses_and_attack(BeautifulSoup(html_moves, "html.parser"))
+        self.assertEqual(bonuses, ["3x Catch Stardust", "2x Catch Candy"])
+        self.assertEqual(atk, "Armored Mewtwo: Psystrike")
+
+        # 4. Megas recomendadas +XL por tipo + renderizado con fichas de bonos y metadata en Telegram/Web
+        cat = PogoCatalog(
+            raw_pokemon=[
+                {"dex": 935, "speciesId": "charcadet", "speciesName": "Charcadet", "baseStats": {"atk": 92, "def": 74, "hp": 120}, "types": ["fire", "none"], "fastMoves": [], "chargedMoves": [], "released": True},
+                {"dex": 257, "speciesId": "blaziken_mega", "speciesName": "Blaziken (Mega)", "baseStats": {"atk": 329, "def": 168, "hp": 190}, "types": ["fire", "fighting"], "tags": ["mega"], "fastMoves": [], "chargedMoves": [], "released": True},
+            ],
+            raw_moves=[],
+        )
+        megas = compute_recommended_megas([FeaturedPokemon(name="Charcadet", image_url="", can_be_shiny=True)], cat)
+        self.assertEqual(megas, ("Mega Blaziken",))
+
+        cd_ev = AlertItem(
+            uid="scrapedduck:cd-test",
+            game="pogo",
+            kind="event",
+            title="Charcadet Día de la Comunidad",
+            summary="Evento CD",
+            url="https://leekduck.com/events/cd/",
+            source_name="ScrapedDuck JSON",
+            starts_on="2027-01-16",
+            expires_at="2027-01-16",
+            language="es",
+            featured_pokemon=(FeaturedPokemon(name="Charcadet", image_url="", can_be_shiny=True, role="Salvaje", cp_normal=627, cp_boosted=680),),
+            shiny_status="active",
+            shiny_note="Shiny ACTIVO (prob. aumentada): Charcadet",
+            schedule_label="Sáb 16 ene • 2:00 p. m. – 5:00 p. m.",
+            event_bonuses=("3× Polvo Estelar por captura", "2× Caramelos por captura", "Incienso de 3 horas"),
+            featured_attack="Armarouge: Cañón Armadura",
+            recommended_megas=megas,
+        )
+        cap = build_telegram_caption(cd_ev)
+        self.assertIn("⏰ <b>Horario:</b>", cap)
+        self.assertIn("💥 <b>Ataque exclusivo:</b>", cap)
+        self.assertIn("🧬 <b>Megas (+XL):</b> Mega Blaziken", cap)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_png = Path(tmp) / "cd_v18.png"
+            render_alert_card(cd_ev, out_png)
+            with Image.open(out_png) as im:
+                self.assertEqual(im.width, 1080)
+                self.assertGreater(im.height, 880)
+
+        dash_html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text(encoding="utf-8")
+        for token in ("renderEventBonuses", "pk-noshiny-tag", "pkmn-pair", "bonuses-strip"):
+            self.assertIn(token, dash_html)
+
 
 if __name__ == "__main__":
     unittest.main()

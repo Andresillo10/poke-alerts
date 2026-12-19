@@ -151,10 +151,10 @@ def build_telegram_caption(item: AlertItem) -> str:
     if activities and item.kind != "code":
         lines.append(" • ".join(html.escape(a) for a in activities[:2]))
 
-    pretty_dates = format_item_dates_es(item.starts_on, item.expires_at)
+    pretty_dates = item.schedule_label or format_item_dates_es(item.starts_on, item.expires_at)
     if pretty_dates:
-        date_ico = "⏳" if item.kind == "code" else "🗓️"
-        date_label = "Válido hasta" if item.kind == "code" else "Vigencia"
+        date_ico = "⏳" if item.kind == "code" else ("⏰" if item.schedule_label and "•" in item.schedule_label else "🗓️")
+        date_label = "Válido hasta" if item.kind == "code" else ("Horario" if item.schedule_label and "•" in item.schedule_label else "Vigencia")
         lines.append(f"{date_ico} <b>{date_label}:</b> {html.escape(pretty_dates)}")
 
     if item.game == "pogo" and item.kind != "code":
@@ -163,6 +163,10 @@ def build_telegram_caption(item: AlertItem) -> str:
             lines.append(f"✨ <b>Shiny ACTIVO:</b> {html.escape(_shorten_line(sh_detail or 'Disponible en este evento', 95))}")
         elif item.shiny_status == "unavailable":
             lines.append("🚫 <b>Shiny:</b> NO disponible en este evento (confirmado)")
+        if item.featured_attack:
+            lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(_shorten_line(item.featured_attack, 85))}")
+        if item.recommended_megas:
+            lines.append(f"🧬 <b>Megas (+XL):</b> {html.escape(', '.join(item.recommended_megas[:3]))}")
 
     if item.promo_code:
         if item.rewards:

@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-19 02:23 COT",
+  "generated_at": "2026-12-19 02:26 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -48,6 +48,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -59,7 +63,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXENCHANTING",
@@ -97,6 +101,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -108,7 +116,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXMELODY",
@@ -146,6 +154,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -157,7 +169,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXELECTRIFYING",
@@ -195,6 +207,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -206,7 +222,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:clone-raid-special",
@@ -233,8 +249,8 @@ window.POKE_ALERTS_DB = {
         "🔥 Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local",
         "🔥 Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios",
         "🔥 Mayor probabilidad de obtener Rare Candy XL en Incursiones",
-        "🔥 Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
-        "🔥 Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios from 12:00 a.m. to 11:59 p.m. hora local"
+        "🔥 Límite de 20 pases de incursión remota",
+        "🔥 Hasta 6 pases de incursión gratis en Gimnasios"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
@@ -242,8 +258,9 @@ window.POKE_ALERTS_DB = {
       "highlights": [
         "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
         "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local; Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios; Mayor probabilidad de obtener Rare Candy XL en Incursiones",
-        "Bonificaciones: Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST; Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios from 12:00 a.m. to 11:59 p.m. hora local; Receive up to 14 Raid Passes from spinning Fotodiscos de Gimnasios; Mayor probabilidad de conseguir Rare Candy XL from Incursiones",
-        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local; Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios; Mayor probabilidad de obtener Caramelos Raros XL de Incursiones"
+        "Bonificaciones: Límite de 20 pases de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios; Hasta 14 pases de incursión en Gimnasios; Mayor probabilidad de conseguir Rare Candy XL from Incursiones",
+        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local; Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios; Mayor probabilidad de obtener Caramelos Raros XL de Incursiones",
+        "Bonificaciones: Límite de 20 pases de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios; Hasta 14 pases de incursión en Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL from Incursiones"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -331,6 +348,21 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unavailable",
       "shiny_note": "Shiny NO disponible en este evento (confirmado)",
+      "schedule_label": "Sáb 19 dic • Todo el día",
+      "event_bonuses": [
+        "Límite de 20 pases de incursión remota",
+        "Hasta 6 pases de incursión gratis en Gimnasios",
+        "Hasta 14 pases de incursión en Gimnasios",
+        "Mayor probabilidad de conseguir Caramelos Raros XL from Incursiones",
+        "50% more XP from Incursiones",
+        "2× Polvo Estelar from Incursiones"
+      ],
+      "featured_attack": "Armored Mewtwo: Onda Mental",
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Mega Latios",
+        "Mega Gallade"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -342,7 +374,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T06:01:21Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-19T06:01:21Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -405,6 +437,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -416,7 +452,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-22T09:23:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:15-2026-choose-daydream-december-destinations-path",
@@ -485,6 +521,14 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 15 dic al 21 dic 2026",
+      "event_bonuses": [
+        "Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos",
+        "Capturar (Caramelos) — Additional Candy al capturar Pokémon with Buenos Lanzamientos or better",
+        "Battle (Team GO Rocket) — Extra Mysterious Components from Reclutas del Team GO Rocket"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -496,7 +540,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:ho-oh-raid",
@@ -610,6 +654,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Ho-Oh",
+      "schedule_label": "Del 16 dic al 22 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Charizard Y",
+        "Mega Rayquaza",
+        "Groudon Primigenio"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -622,7 +674,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -717,9 +769,27 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 15 dic al 22 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -731,7 +801,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -820,6 +890,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Skarmory",
+      "schedule_label": "Del 16 dic al 22 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Charizard Y",
+        "Mega Lucario"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -831,7 +909,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:card-holidays-promo-themed-winter",
@@ -894,6 +972,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -907,7 +989,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -971,7 +1053,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pikachu",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 402,
           "cp_boosted": null
@@ -980,7 +1062,7 @@ window.POKE_ALERTS_DB = {
           "name": "Meowth",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 320,
           "cp_boosted": null
@@ -989,7 +1071,7 @@ window.POKE_ALERTS_DB = {
           "name": "Chatot",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_441_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_441_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 767,
           "cp_boosted": null
@@ -998,7 +1080,7 @@ window.POKE_ALERTS_DB = {
           "name": "Lucario",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_448_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_448_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 1158,
           "cp_boosted": null
@@ -1006,6 +1088,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Pikachu, Meowth, Chatot (+1)",
+      "schedule_label": "Del 17 nov al 31 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Ampharos",
+        "Mega Manectric",
+        "Mega Lopunny"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1017,7 +1107,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:earn-every-xp",
@@ -1078,6 +1168,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 15 dic al 03 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1089,7 +1183,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:dialga-raid-shadow",
@@ -1177,6 +1271,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Dialga",
+      "schedule_label": "Del 02 dic al 05 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Garchomp",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1188,7 +1290,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:december-go-pass",
@@ -1197,9 +1299,9 @@ window.POKE_ALERTS_DB = {
       "kind": "event",
       "kind_label": "Evento",
       "category": "Evento Pokémon GO",
-      "title": "Pase GO: diciembre",
+      "title": "GO Pass: December",
       "title_original": "GO Pass: December",
-      "summary": "¡Encuentra a Kyurem y eclosiona huevos con la incubadora cronometrada en GO Pass: diciembre! El GO Pass y GO Pass Deluxe para diciembre estarán disponibles desde el 1 de diciembre de 2026 a las 10:00 a. m. hasta el 5 de enero de 2027 a las 10:00 a. m. hora local.",
+      "summary": "Encounter Kyurem and hatch Eggs with the Timed Incubator in GO Pass: December! The GO Pass and GO Pass Deluxe for December will be available from December 1, 2026 at 10:00 am to January 5, 2027 at 10:00 am hora local.",
       "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
       "requires_battles": false,
       "activities": [
@@ -1215,15 +1317,17 @@ window.POKE_ALERTS_DB = {
         "🔥 1.5× XP from increasing Friendship levels",
         "🔥 2× Friendship bonus damage in raids",
         "🔥 Abre hasta 40 regalos al día",
-        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
+      "rewards": "Bonificaciones: 1.5× XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios",
       "highlights": [
         "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
         "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
-        "Bonificaciones: 1.5× XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
+        "Bonificaciones: 1.5× XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+        "Bonificaciones: 1.5× XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1263,6 +1367,17 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 01 dic al 05 ene 2027",
+      "event_bonuses": [
+        "1.5× XP from increasing Friendship levels",
+        "2× Friendship bonus damage in raids",
+        "Abre hasta 40 regalos al día",
+        "Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios",
+        "Guarda 10 regalos extra en tu Bolsa",
+        "2× Daily Adventure Incense duration"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1274,7 +1389,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:adidas",
@@ -1337,6 +1452,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 25 sep al 15 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1348,7 +1467,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:daydream-destinations",
@@ -1424,7 +1543,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Sandshrew",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
           "role": "Dinamax",
           "cp_normal": 739,
           "cp_boosted": 924
@@ -1433,7 +1552,7 @@ window.POKE_ALERTS_DB = {
           "name": "Slowpoke",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_079_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_079_00_shiny.png",
           "role": "Dinamax",
           "cp_normal": 700,
           "cp_boosted": 876
@@ -1442,7 +1561,7 @@ window.POKE_ALERTS_DB = {
           "name": "Corphish",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_341_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_341_00_shiny.png",
           "role": "Dinamax",
           "cp_normal": 703,
           "cp_boosted": 879
@@ -1451,7 +1570,7 @@ window.POKE_ALERTS_DB = {
           "name": "Gigantamax Inteleon",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/818.png",
           "role": "Dinamax",
           "cp_normal": 1693,
           "cp_boosted": 2117
@@ -1460,7 +1579,7 @@ window.POKE_ALERTS_DB = {
           "name": "Gigantamax Toxtricity",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm849.fGIGANTAMAX.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm849.fGIGANTAMAX.s.icon.png",
           "role": "Dinamax",
           "cp_normal": 1486,
           "cp_boosted": 1858
@@ -1469,7 +1588,7 @@ window.POKE_ALERTS_DB = {
           "name": "Vulpix",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00_shiny.png",
           "role": "Huevos",
           "cp_normal": 504,
           "cp_boosted": 631
@@ -1478,7 +1597,7 @@ window.POKE_ALERTS_DB = {
           "name": "Elekid",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00_shiny.png",
           "role": "Huevos",
           "cp_normal": 689,
           "cp_boosted": 861
@@ -1487,7 +1606,7 @@ window.POKE_ALERTS_DB = {
           "name": "Magby",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00_shiny.png",
           "role": "Huevos",
           "cp_normal": 756,
           "cp_boosted": 945
@@ -1495,6 +1614,20 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Alolan Sandshrew, Slowpoke, Corphish (+5)",
+      "schedule_label": "Del 01 dic al 01 mar 2027",
+      "event_bonuses": [
+        "Increased XP from going up a Friendship level",
+        "2× Friendship bonus damage in raids",
+        "Increased limits on opening Gifts, receiving Gifts from PokéStop and Fotodiscos de Gimnasios, and storing Gifts",
+        "2× Daily Adventure Incense duration",
+        "Increased XP and Polvo Estelar from hatching Eggs"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Metagross",
+        "Mega Alakazam",
+        "Kyogre Primigenio"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1506,7 +1639,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:pika-pikachu",
@@ -1560,6 +1693,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1571,7 +1708,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -1629,6 +1766,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1640,7 +1781,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T14:23:24Z",
       "first_seen_at": "2026-12-17T14:23:24Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -1699,6 +1840,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1710,7 +1855,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T15:23:28Z",
       "first_seen_at": "2026-12-18T15:23:28Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -1841,6 +1986,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
@@ -1852,7 +2001,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T09:23:54Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:2-pack-promo-series-vol",
@@ -1982,6 +2131,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -1993,7 +2146,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T09:24:12Z",
       "first_seen_at": "2026-12-18T09:24:12Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -2054,6 +2207,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2065,7 +2222,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-clasicos-community-january-treecko",
@@ -2084,7 +2241,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2138,6 +2295,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Sceptile",
+        "Mega Venusaur",
+        "Mega Abomasnow"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2149,7 +2314,60 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-19T06:01:21Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
+    },
+    {
+      "id": "tcgp:2027-deluxe-january-mega-pack-rerun",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Deluxe Pack: Mega (B4b) enero de 2027 Rerun",
+      "title_original": "Deluxe Pack: Mega (B4b) January 2027 Rerun",
+      "summary": "The Deluxe Pack: ex (B4b) - Limited Time Availability",
+      "action_guide": "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Novedad / Expansión",
+        "✅ Sin combates"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-19",
+      "end_date": null,
+      "date_range_label": "Desde 19 dic 2026 (sin fecha fin publicada)",
+      "status": "activo",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "banner_image_url": null,
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/"
+      ],
+      "published_at": "2026-12-19T07:26:10Z",
+      "first_seen_at": "2026-12-19T07:26:10Z",
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-charcadet-community-january",
@@ -2168,7 +2386,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2226,6 +2444,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Blaziken",
+        "Mega Charizard Y"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2237,56 +2463,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-19T06:01:21Z"
-    },
-    {
-      "id": "tcgp:2027-deluxe-january-mega-pack-rerun",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "Paquete Deluxe: Mega (B4b) enero de 2027 Repetición",
-      "title_original": "Deluxe Pack: Mega (B4b) January 2027 Rerun",
-      "summary": "El paquete Deluxe: ex (B4b) - Disponibilidad por tiempo limitado",
-      "action_guide": "SÍ toca hacer combates (con restricción). Entra a Partidas ➔ Versus ➔ Encuentro de evento usando solo cartas de Fusión Dual (C1) y Promo-C Vol. 1: toca jugar y ganar combates para llevarte todos los premios. Abajo te propongo 3 mazos con sinergia listos para importar por QR.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Novedad / Expansión",
-        "✅ Sin combates"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-19",
-      "end_date": null,
-      "date_range_label": "Desde 19 dic 2026 (sin fecha fin publicada)",
-      "status": "activo",
-      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/"
-      ],
-      "published_at": "2026-12-19T07:23:50Z",
-      "first_seen_at": "2026-12-19T07:23:50Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -2347,6 +2524,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2358,7 +2539,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-07T18:23:28Z",
       "first_seen_at": "2026-12-07T18:23:28Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
@@ -2377,7 +2558,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2429,6 +2610,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Lopunny",
+        "Mega Pidgeot",
+        "Mega Kangaskhan"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2440,7 +2629,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T06:01:21Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -2501,6 +2690,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2512,7 +2705,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:debut-equipo-pesca-reunan-wishiwashi",
@@ -2583,6 +2776,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gyarados",
+        "Mega Sharpedo"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2594,7 +2795,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T21:23:24Z",
       "first_seen_at": "2026-12-18T21:23:24Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una",
@@ -2675,6 +2876,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Gengar",
+        "Mega Banette",
+        "Mega Glalie"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2686,7 +2895,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T18:23:36Z",
       "first_seen_at": "2026-12-17T18:23:36Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:alolan-dynamax-max-monday-sandshrew",
@@ -2759,7 +2968,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Sandshrew",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
           "role": "Dinamax",
           "cp_normal": 739,
           "cp_boosted": 924
@@ -2767,6 +2976,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Alolan Sandshrew",
+      "schedule_label": "Lun 21 dic • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Lucario",
+        "Mega Metagross",
+        "Mega Scizor"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2778,7 +2995,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:delibird-spotlight",
@@ -2872,7 +3089,7 @@ window.POKE_ALERTS_DB = {
           "name": "Delibird",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 938,
           "cp_boosted": 1016
@@ -2880,6 +3097,16 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Delibird",
+      "schedule_label": "Jue 24 dic • 6:00 p. m. – 7:00 p. m.",
+      "event_bonuses": [
+        "2× PX por captura"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Charizard Y",
+        "Mega Salamence"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -2891,7 +3118,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:chingling-hatch",
@@ -2999,6 +3226,20 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Chingling, Chimecho",
+      "schedule_label": "Sáb 26 dic • 11:00 a. m. – 5:00 p. m.",
+      "event_bonuses": [
+        "2× Candy from hatching Eggs*",
+        "1/2 distancia para eclosionar Huevos*",
+        "Increased chance of hatching Chingling Variocolor",
+        "Increased chance of receiving 2 km Eggs from spinning PokéStops",
+        "1/4 distancia para eclosionar Huevos*"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Mega Latios",
+        "Mega Gallade"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3010,7 +3251,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-04T07:23:32Z",
       "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:hatch",
@@ -3150,7 +3391,7 @@ window.POKE_ALERTS_DB = {
           "name": "Magikarp",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00_shiny.png",
           "role": "Dinamax",
           "cp_normal": 157,
           "cp_boosted": 196
@@ -3158,6 +3399,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Magikarp",
+      "schedule_label": "Lun 28 dic • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gyarados",
+        "Mega Sharpedo"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3169,7 +3418,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:gift-holiday",
@@ -3230,6 +3479,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 25 dic al 28 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3241,7 +3494,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2026-holiday-winter",
@@ -3315,13 +3568,13 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Vacaciones de invierno"
         }
       ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
+      "banner_image_url": "https://www.serebii.net/pokemongo/winterholiday2026.jpg",
       "featured_pokemon": [
         {
           "name": "Tangela",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/114-holiday2026.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/114.png",
           "role": "Destacado",
           "cp_normal": 1918,
           "cp_boosted": 2078
@@ -3330,7 +3583,7 @@ window.POKE_ALERTS_DB = {
           "name": "Wooper",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/194-holiday2026.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/194.png",
           "role": "Destacado",
           "cp_normal": 550,
           "cp_boosted": 596
@@ -3339,7 +3592,7 @@ window.POKE_ALERTS_DB = {
           "name": "Delibird",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/225-holiday2020.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/225.png",
           "role": "Destacado",
           "cp_normal": 938,
           "cp_boosted": 1016
@@ -3348,7 +3601,7 @@ window.POKE_ALERTS_DB = {
           "name": "Vanillite",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/582.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/582.png",
           "role": "Destacado",
           "cp_normal": 886,
           "cp_boosted": 959
@@ -3357,7 +3610,7 @@ window.POKE_ALERTS_DB = {
           "name": "Cryogonal",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/615.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/615.png",
           "role": "Destacado",
           "cp_normal": 2398,
           "cp_boosted": 2598
@@ -3384,7 +3637,7 @@ window.POKE_ALERTS_DB = {
           "name": "Rolycoly",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/shiny/837.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/837.png",
           "role": "Destacado",
           "cp_normal": 524,
           "cp_boosted": 568
@@ -3392,6 +3645,19 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Tangela, Wooper, Delibird (+4)",
+      "schedule_label": "Del 22 dic al 28 dic 2026",
+      "event_bonuses": [
+        "Incubator Distance (50% (GO Pass))",
+        "Gift Polvo Estelar (*2 (GO Pass Deluxe))",
+        "Raid Experience (+50% (GO Pass))",
+        "Raid Pass from Gyms a day (+1 (GO Pass Deluxe))"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Swampert",
+        "Groudon Primigenio",
+        "Kyogre Primigenio"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3405,7 +3671,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
@@ -3500,9 +3766,27 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 22 dic al 29 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3514,7 +3798,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:lugia-raid",
@@ -3629,6 +3913,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Lugia",
+      "schedule_label": "Del 23 dic al 29 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Alakazam",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3641,7 +3933,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3757,6 +4049,13 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Glalie",
+      "schedule_label": "Del 23 dic al 29 dic 2026",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Glalie",
+        "Mega Abomasnow"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3768,7 +4067,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -3887,7 +4186,7 @@ window.POKE_ALERTS_DB = {
           "name": "Plusle",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 1524,
           "cp_boosted": 1651
@@ -3896,7 +4195,7 @@ window.POKE_ALERTS_DB = {
           "name": "Minun",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 1452,
           "cp_boosted": 1573
@@ -3904,6 +4203,15 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Plusle, Minun",
+      "schedule_label": "Jue 31 dic • 6:00 p. m. – 7:00 p. m.",
+      "event_bonuses": [
+        "2× Caramelos por captura"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Ampharos",
+        "Mega Manectric"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -3915,7 +4223,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:classic-community-january",
@@ -3994,9 +4302,9 @@ window.POKE_ALERTS_DB = {
       "kind": "event",
       "kind_label": "Evento",
       "category": "Día de la Comunidad",
-      "title": "Treecko Día de la Comunidad Clásico",
+      "title": "Treecko Día de la Comunidad Classic",
       "title_original": "Treecko Community Day Classic",
-      "summary": "¡Treecko, el Pokémon Wood Gecko, aparecerá durante Día de la Comunidad de Enero Classic! El evento se llevará a cabo el sábado 2 de enero de 2027, de 14:00 a 21:00 horas. a 5:00 p.m. hora local.",
+      "summary": "Treecko, the Wood Gecko Pokémon, will be featured during Día de la Comunidad de Enero Classic! The event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. hora local .",
       "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
       "requires_battles": false,
       "activities": [
@@ -4006,17 +4314,19 @@ window.POKE_ALERTS_DB = {
       "milestones": [
         "🔥 Mayor aparición salvaje",
         "🔥 3x Catch XP",
-        "🔥 Incienso de 3 horas*",
+        "🔥 Incienso de 3 horas",
         "🌿 Pokémon destacados: Treecko",
-        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile"
+        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile",
+        "🔥 3× PX por captura"
       ],
       "deck_intro": "",
       "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
-      "rewards": "Bonificaciones: Mayor aparición salvaje; 3x Catch XP; Incienso de 3 horas* | Pokémon destacados: Treecko | Variocolor disponibles: Treecko, Grovyle, Sceptile",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas | Pokémon destacados: Treecko | Variocolor disponibles: Treecko, Grovyle, Sceptile",
       "highlights": [
-        "Bonificaciones: Mayor aparición salvaje; 3x Catch XP; Incienso de 3 horas*",
+        "Bonificaciones: Mayor aparición salvaje; 3x Catch XP; Incienso de 3 horas",
         "Pokémon destacados: Treecko",
-        "Variocolor disponibles: Treecko, Grovyle, Sceptile"
+        "Variocolor disponibles: Treecko, Grovyle, Sceptile",
+        "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -4118,6 +4428,18 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO (prob. aumentada): Treecko, Grovyle, Sceptile",
+      "schedule_label": "Sáb 02 ene • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [
+        "3× PX por captura",
+        "Incienso de 3 horas",
+        "Módulos Cebo de 1 hora"
+      ],
+      "featured_attack": "Sceptile: Planta Feroz",
+      "recommended_megas": [
+        "Mega Sceptile",
+        "Mega Venusaur",
+        "Mega Abomasnow"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4129,7 +4451,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:dynamax-max-monday-roggenrola",
@@ -4203,7 +4525,7 @@ window.POKE_ALERTS_DB = {
           "name": "Roggenrola",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00_shiny.png",
           "role": "Dinamax",
           "cp_normal": 688,
           "cp_boosted": 860
@@ -4211,6 +4533,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Roggenrola",
+      "schedule_label": "Lun 04 ene • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Diancie",
+        "Mega Tyranitar",
+        "Mega Aerodactyl"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4222,7 +4552,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-new-year",
@@ -4292,13 +4622,13 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Año nuevo 2027"
         }
       ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
+      "banner_image_url": "https://www.serebii.net/pokemongo/newyears2027.jpg",
       "featured_pokemon": [
         {
           "name": "Pichu",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/172.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/172.png",
           "role": "Destacado",
           "cp_normal": 406,
           "cp_boosted": 440
@@ -4307,7 +4637,7 @@ window.POKE_ALERTS_DB = {
           "name": "Cleffa",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/173.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/173.png",
           "role": "Destacado",
           "cp_normal": 575,
           "cp_boosted": 623
@@ -4316,7 +4646,7 @@ window.POKE_ALERTS_DB = {
           "name": "Igglybuff",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/174.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/174.png",
           "role": "Destacado",
           "cp_normal": 459,
           "cp_boosted": 497
@@ -4325,7 +4655,7 @@ window.POKE_ALERTS_DB = {
           "name": "Togepi",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/175.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/175.png",
           "role": "Destacado",
           "cp_normal": 564,
           "cp_boosted": 611
@@ -4334,7 +4664,7 @@ window.POKE_ALERTS_DB = {
           "name": "Tyrogue",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/236.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/236.png",
           "role": "Destacado",
           "cp_normal": 421,
           "cp_boosted": 457
@@ -4343,7 +4673,7 @@ window.POKE_ALERTS_DB = {
           "name": "Smoochum",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/238.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/238.png",
           "role": "Destacado",
           "cp_normal": 1107,
           "cp_boosted": 1199
@@ -4352,7 +4682,7 @@ window.POKE_ALERTS_DB = {
           "name": "Elekid",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/239.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/239.png",
           "role": "Destacado",
           "cp_normal": 1034,
           "cp_boosted": 1120
@@ -4361,7 +4691,7 @@ window.POKE_ALERTS_DB = {
           "name": "Magby",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/240.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/240.png",
           "role": "Destacado",
           "cp_normal": 1134,
           "cp_boosted": 1229
@@ -4369,6 +4699,16 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Pichu, Cleffa, Igglybuff (+6)",
+      "schedule_label": "Del 29 dic al 04 ene 2027",
+      "event_bonuses": [
+        "Chance Variocolor: Aipom, Abra, Popplio (Increased)"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Diancie",
+        "Mega Gardevoir",
+        "Mega Ampharos"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4382,7 +4722,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -4496,6 +4836,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Falinks",
+      "schedule_label": "Del 30 dic al 05 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Heracross",
+        "Mega Blaziken",
+        "Mega Gallade"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4507,7 +4855,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:landorus-raid-therian-thundurus-tornadus",
@@ -4676,6 +5024,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Tornadus (Therian), Thundurus (Therian), Landorus (Therian)",
+      "schedule_label": "Del 30 dic al 05 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Charizard Y",
+        "Mega Salamence"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4688,7 +5044,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4790,7 +5146,7 @@ window.POKE_ALERTS_DB = {
           "name": "Machop",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 1096,
           "cp_boosted": 1187
@@ -4798,6 +5154,16 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Machop",
+      "schedule_label": "Jue 07 ene • 6:00 p. m. – 7:00 p. m.",
+      "event_bonuses": [
+        "2× Transfer Candy"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Heracross",
+        "Mega Blaziken",
+        "Mega Gallade"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4809,7 +5175,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:froslass-mega-raid-super",
@@ -4832,8 +5198,8 @@ window.POKE_ALERTS_DB = {
         "🔥 Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios",
         "🔥 Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado",
         "🔥 Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
-        "🔥 Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST",
-        "🔥 Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios",
+        "🔥 Límite de 20 pases de incursión remota",
+        "🔥 Hasta 6 pases de incursión gratis en Gimnasios",
         "🔥 Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked",
         "🔥 Increased chance of encountering Froslass Variocolor from Super Megaincursiones"
       ],
@@ -4842,7 +5208,7 @@ window.POKE_ALERTS_DB = {
       "rewards": "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
       "highlights": [
         "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
-        "Bonificaciones: Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST; Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios; Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked; Increased chance of encountering Froslass Variocolor from Super Megaincursiones"
+        "Bonificaciones: Límite de 20 pases de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios; Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked; Increased chance of encountering Froslass Variocolor from Super Megaincursiones"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -4927,6 +5293,21 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO (prob. aumentada): Froslass",
+      "schedule_label": "Sáb 09 ene • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [
+        "Límite de 20 pases de incursión remota",
+        "Hasta 6 pases de incursión gratis en Gimnasios",
+        "Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked",
+        "Increased chance of encountering Froslass Variocolor from Super Megaincursiones",
+        "Hasta 14 pases de incursión en Gimnasios",
+        "Mayor probabilidad de conseguir Caramelos Raros XL from Incursiones"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Gengar",
+        "Mega Banette",
+        "Mega Glalie"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -4938,7 +5319,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T22:23:24Z",
       "first_seen_at": "2026-12-17T22:23:24Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -5012,7 +5393,7 @@ window.POKE_ALERTS_DB = {
           "name": "Slowpoke",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_079_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_079_00_shiny.png",
           "role": "Dinamax",
           "cp_normal": 700,
           "cp_boosted": 876
@@ -5020,6 +5401,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Slowpoke",
+      "schedule_label": "Lun 11 ene • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Kyogre Primigenio",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5031,7 +5420,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:marathon-up-warming-winter",
@@ -5102,7 +5491,7 @@ window.POKE_ALERTS_DB = {
           "name": "Mankey",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 499,
           "cp_boosted": null
@@ -5111,7 +5500,7 @@ window.POKE_ALERTS_DB = {
           "name": "Machop",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 548,
           "cp_boosted": null
@@ -5120,7 +5509,7 @@ window.POKE_ALERTS_DB = {
           "name": "Scraggy",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00_shiny.png",
           "role": "Misiones",
           "cp_normal": 588,
           "cp_boosted": null
@@ -5129,7 +5518,7 @@ window.POKE_ALERTS_DB = {
           "name": "Galarian Farfetch'd",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_083_31.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_083_31_shiny.png",
           "role": "Huevos",
           "cp_normal": 956,
           "cp_boosted": 1196
@@ -5138,7 +5527,7 @@ window.POKE_ALERTS_DB = {
           "name": "Tyrogue",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00_shiny.png",
           "role": "Huevos",
           "cp_normal": 281,
           "cp_boosted": 351
@@ -5147,7 +5536,7 @@ window.POKE_ALERTS_DB = {
           "name": "Riolu",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00_shiny.png",
           "role": "Huevos",
           "cp_normal": 567,
           "cp_boosted": 709
@@ -5165,7 +5554,7 @@ window.POKE_ALERTS_DB = {
           "name": "Crabrawler",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.s.icon.png",
           "role": "Misiones",
           "cp_normal": 584,
           "cp_boosted": null
@@ -5173,6 +5562,20 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mankey, Machop, Scraggy (+6)",
+      "schedule_label": "Del 05 ene al 11 ene 2027",
+      "event_bonuses": [
+        "Boosted Shiny odds for Machop and Scraggy",
+        "2× XP for spinning PokéStops with the free GO Pass",
+        "3× XP for spinning PokéStops with GO Pass Deluxe",
+        "½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+        "¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Deluxe"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Heracross",
+        "Mega Blaziken",
+        "Mega Gallade"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5184,7 +5587,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -5249,9 +5652,27 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 05 ene al 12 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5263,7 +5684,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:latios-mega-raid",
@@ -5378,6 +5799,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Latios",
+      "schedule_label": "Del 06 ene al 12 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Latios",
+        "Mega Latias",
+        "Mega Rayquaza"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5390,7 +5819,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5486,7 +5915,7 @@ window.POKE_ALERTS_DB = {
           "name": "Shroomish",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 694,
           "cp_boosted": 752
@@ -5494,6 +5923,16 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Shroomish",
+      "schedule_label": "Jue 14 ene • 6:00 p. m. – 7:00 p. m.",
+      "event_bonuses": [
+        "2× Polvo Estelar por captura"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Sceptile",
+        "Mega Venusaur",
+        "Mega Abomasnow"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5505,7 +5944,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:charcadet-community",
@@ -5516,7 +5955,7 @@ window.POKE_ALERTS_DB = {
       "category": "Día de la Comunidad",
       "title": "Charcadet Día de la Comunidad",
       "title_original": "Charcadet Community Day",
-      "summary": "Charcadet, el Pokémon Niño Fuego, es el Pokémon destacados de Día de la Comunidad de Enero. El evento se llevará a cabo el sábado 16 de enero de 2027, de 14:00 a 21:00 horas. a 5:00 p.m. hora local.",
+      "summary": "Charcadet, the Fire Child Pokémon, is the Pokémon destacados for Día de la Comunidad de Enero. The event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. hora local .",
       "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
       "requires_battles": false,
       "activities": [
@@ -5528,15 +5967,18 @@ window.POKE_ALERTS_DB = {
         "🔥 3x Catch Polvo Estelar",
         "🔥 2x Caramelos por captura",
         "🌿 Pokémon destacados: Charcadet",
-        "✨ Variocolor disponibles: Charcadet, Armarouge, Ceruledge"
+        "✨ Variocolor disponibles: Charcadet, Armarouge, Ceruledge",
+        "🔥 3× Polvo Estelar por captura",
+        "🔥 2× Caramelos por captura"
       ],
       "deck_intro": "",
       "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
-      "rewards": "Bonificaciones: Mayor aparición salvaje; 3x Catch Polvo Estelar; 2x Caramelos por captura | Pokémon destacados: Charcadet | Variocolor disponibles: Charcadet, Armarouge, Ceruledge",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; 3× Polvo Estelar por captura; 2× Caramelos por captura | Pokémon destacados: Charcadet | Variocolor disponibles: Charcadet, Armarouge, Ceruledge",
       "highlights": [
         "Bonificaciones: Mayor aparición salvaje; 3x Catch Polvo Estelar; 2x Caramelos por captura",
         "Pokémon destacados: Charcadet",
-        "Variocolor disponibles: Charcadet, Armarouge, Ceruledge"
+        "Variocolor disponibles: Charcadet, Armarouge, Ceruledge",
+        "Bonificaciones: Mayor aparición salvaje; 3× Polvo Estelar por captura; 2× Caramelos por captura"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -5642,6 +6084,21 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO (prob. aumentada): Charcadet, Armarouge, Ceruledge",
+      "schedule_label": "Sáb 16 ene • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [
+        "3× Polvo Estelar por captura",
+        "2× Caramelos por captura",
+        "2× prob. Caramelo XL al capturar (Nv.31+)",
+        "Incienso de 3 horas",
+        "Módulos Cebo de 1 hora",
+        "One additional Special Trade for a maximum of two for the day*"
+      ],
+      "featured_attack": "Armarouge: Cañón Armadura / Ceruledge: Espada Lamento",
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Blaziken",
+        "Mega Charizard Y"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5653,7 +6110,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:community-january",
@@ -5829,7 +6286,7 @@ window.POKE_ALERTS_DB = {
           "name": "Gigantamax Inteleon",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/818.png",
           "role": "Dinamax",
           "cp_normal": 1693,
           "cp_boosted": 2117
@@ -5837,6 +6294,21 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Gigantamax Inteleon",
+      "schedule_label": "Dom 17 ene • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [
+        "Collect up to 1,600 Partículas Max",
+        "All Nodos Energéticos will host Gigantamax Partidas",
+        "Nodos Energéticos will refresh more frequently",
+        "More Nodos Energéticos will be active",
+        "8× Partículas Max from Nodos Energéticos",
+        "Up to three Special Trades for the day"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gyarados",
+        "Mega Sharpedo"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5848,7 +6320,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T07:23:42Z",
       "first_seen_at": "2026-12-18T07:23:42Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:dynamax-mareanie-max-monday",
@@ -5921,7 +6393,7 @@ window.POKE_ALERTS_DB = {
           "name": "Mareanie",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pm747.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pm747.s.icon.png",
           "role": "Dinamax",
           "cp_normal": 555,
           "cp_boosted": 694
@@ -5929,6 +6401,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mareanie",
+      "schedule_label": "Lun 18 ene • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gengar",
+        "Mega Gyarados"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -5940,7 +6420,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:12-2027-choose-daydream-destinations-january-path",
@@ -6001,6 +6481,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 12 ene al 18 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6012,7 +6496,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-jungle-league-mega-ultra",
@@ -6107,9 +6591,27 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 12 ene al 19 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6121,7 +6623,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:latias-mega-raid",
@@ -6236,6 +6738,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Latias",
+      "schedule_label": "Del 13 ene al 19 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Latios",
+        "Mega Latias",
+        "Mega Rayquaza"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6248,7 +6758,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -6371,7 +6881,7 @@ window.POKE_ALERTS_DB = {
           "name": "Goldeen",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 987,
           "cp_boosted": 1070
@@ -6380,7 +6890,7 @@ window.POKE_ALERTS_DB = {
           "name": "Remoraid",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 782,
           "cp_boosted": 847
@@ -6389,7 +6899,7 @@ window.POKE_ALERTS_DB = {
           "name": "Finneon",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 833,
           "cp_boosted": 902
@@ -6397,6 +6907,16 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Goldeen, Remoraid, Finneon",
+      "schedule_label": "Jue 21 ene • 6:00 p. m. – 7:00 p. m.",
+      "event_bonuses": [
+        "2× PX al evolucionar"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gyarados",
+        "Mega Sharpedo"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6408,7 +6928,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:max",
@@ -6469,6 +6989,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Sáb 23 ene • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6481,7 +7005,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:fishing-gone",
@@ -6505,7 +7029,7 @@ window.POKE_ALERTS_DB = {
         "🔥 2× XP for Buenos Lanzamientos or better"
       ],
       "deck_intro": "",
-      "search_aliases": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos or better",
       "highlights": [
         "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos or better"
@@ -6614,7 +7138,7 @@ window.POKE_ALERTS_DB = {
           "name": "Goldeen",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 987,
           "cp_boosted": 1070
@@ -6622,6 +7146,18 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Tatsugiri (Curly), Tatsugiri (Droopy), Tatsugiri (Stretchy) (+1)",
+      "schedule_label": "Del 19 ene al 25 ene 2027",
+      "event_bonuses": [
+        "Rainy Lure Modules activated during the event will last twice as long",
+        "GO Pass Deluxe: 2× XP for winning Incursiones",
+        "2× XP for Buenos Lanzamientos or better"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Kyogre Primigenio",
+        "Mega Garchomp"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6633,7 +7169,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:dynamax-max-monday-trapinch",
@@ -6706,7 +7242,7 @@ window.POKE_ALERTS_DB = {
           "name": "Trapinch",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_328_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_328_00_shiny.png",
           "role": "Dinamax",
           "cp_normal": 728,
           "cp_boosted": 910
@@ -6714,6 +7250,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Trapinch",
+      "schedule_label": "Lun 25 ene • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Swampert"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6725,7 +7269,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-league-master-mega",
@@ -6793,6 +7337,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 19 ene al 26 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6804,7 +7352,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:mawile-mega-raid",
@@ -6917,6 +7465,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Mawile",
+      "schedule_label": "Del 20 ene al 26 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Mawile",
+        "Mega Diancie",
+        "Mega Gardevoir"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -6928,7 +7484,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:entei-raid-raikou-suicune",
@@ -7096,6 +7652,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Raikou, Entei, Suicune",
+      "schedule_label": "Del 20 ene al 26 ene 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Blaziken",
+        "Mega Charizard Y"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7108,7 +7672,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -7206,7 +7770,7 @@ window.POKE_ALERTS_DB = {
           "name": "Stunky",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00_shiny.png",
           "role": "Salvaje",
           "cp_normal": 987,
           "cp_boosted": 1069
@@ -7214,6 +7778,16 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Stunky",
+      "schedule_label": "Jue 28 ene • 6:00 p. m. – 7:00 p. m.",
+      "event_bonuses": [
+        "2× PX por captura"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Gengar",
+        "Mega Absol",
+        "Mega Tyranitar"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7225,7 +7799,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:mega-raid-super",
@@ -7288,6 +7862,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Sáb 30 ene • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7300,7 +7878,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -7361,6 +7939,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 26 ene al 01 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7372,7 +7954,105 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
+    },
+    {
+      "id": "pogo:go-january-pass",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "GO Pass: January",
+      "title_original": "GO Pass: January",
+      "summary": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January! The GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am hora local.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "requires_battles": false,
+      "activities": [
+        "🤝 Intercambios con Suerte",
+        "🌿 Capturas destacadas"
+      ],
+      "milestones": [
+        "🔥 XP aumentado al aumentar los niveles de amistad",
+        "🔥 2× daño adicional de amistad en incursiones",
+        "🔥 Abre hasta 40 regalos por día",
+        "🔥 Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
+        "🔥 Increased XP from increasing Friendship levels",
+        "🔥 2× Friendship bonus damage in raids",
+        "🔥 Abre hasta 40 regalos al día",
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Increased XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios",
+      "highlights": [
+        "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
+        "Bonificaciones: Increased XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+        "Bonificaciones: Increased XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-05",
+      "end_date": "2027-02-02",
+      "date_range_label": "05 ene 2027 → 02 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "intercambiar&!favorito",
+      "guide_url": "https://leekduck.com/events/go-pass-january-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Increased XP from increasing Friendship levels; 2×",
+            "Friendship bonus damage in raids; Open up to 40 Gifts per day;"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Aprovecha probabilidad aumentada de Intercambio con Suerte",
+            "Combina Huevo Suerte al subir amistad o completar misiones",
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "Pase GO: enero: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro rápido de candidatos para intercambio:",
+          "search_string": "intercambiar&!favorito",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/go-pass-january-2027/",
+          "context_label": "Evento GO: Pase GO: enero"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 05 ene al 02 feb 2027",
+      "event_bonuses": [
+        "Increased XP from increasing Friendship levels",
+        "2× Friendship bonus damage in raids",
+        "Abre hasta 40 regalos al día",
+        "Recibe hasta 125 regalos al día en Poképaradas y Gimnasios from spinning PokéStop and Fotodiscos de Gimnasios",
+        "Guarda 10 regalos extra en tu Bolsa",
+        "2× Daily Adventure Incense duration"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/go-pass-january-2027/"
+      ],
+      "published_at": "2026-12-18T22:23:43Z",
+      "first_seen_at": "2026-12-18T22:23:43Z",
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:mega-raid-steelix",
@@ -7487,6 +8167,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Mega Steelix",
+      "schedule_label": "Del 27 ene al 02 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Steelix",
+        "Groudon Primigenio",
+        "Mega Garchomp"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7498,92 +8186,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
-    },
-    {
-      "id": "pogo:go-january-pass",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Pase GO: enero",
-      "title_original": "GO Pass: January",
-      "summary": "Reshiram y Lucky Trinket reciben el año nuevo en GO Pass: ¡enero! El GO Pass y GO Pass Deluxe de enero estarán disponibles desde el 5 de enero de 2027 a las 10:00 a. m. hasta el 2 de febrero de 2027 a las 10:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
-      "requires_battles": false,
-      "activities": [
-        "🤝 Intercambios con Suerte",
-        "🌿 Capturas destacadas"
-      ],
-      "milestones": [
-        "🔥 XP aumentado al aumentar los niveles de amistad",
-        "🔥 2× daño adicional de amistad en incursiones",
-        "🔥 Abre hasta 40 regalos por día",
-        "🔥 Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
-        "🔥 Increased XP from increasing Friendship levels",
-        "🔥 2× Friendship bonus damage in raids",
-        "🔥 Abre hasta 40 regalos al día",
-        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
-      "highlights": [
-        "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
-        "Bonificaciones: Increased XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2027-01-05",
-      "end_date": "2027-02-02",
-      "date_range_label": "05 ene 2027 → 02 feb 2027",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "intercambiar&!favorito",
-      "guide_url": "https://leekduck.com/events/go-pass-january-2027/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Increased XP from increasing Friendship levels; 2×",
-            "Friendship bonus damage in raids; Open up to 40 Gifts per day;"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Aprovecha probabilidad aumentada de Intercambio con Suerte",
-            "Combina Huevo Suerte al subir amistad o completar misiones",
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "Pase GO: enero: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro rápido de candidatos para intercambio:",
-          "search_string": "intercambiar&!favorito",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/go-pass-january-2027/",
-          "context_label": "Evento GO: Pase GO: enero"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/go-pass-january-2027/"
-      ],
-      "published_at": "2026-12-18T22:23:43Z",
-      "first_seen_at": "2026-12-18T22:23:43Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:raid-reshiram",
@@ -7697,6 +8300,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Reshiram",
+      "schedule_label": "Del 27 ene al 02 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Charizard X",
+        "Mega Rayquaza",
+        "Groudon Primigenio"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7709,7 +8320,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7820,6 +8431,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unavailable",
       "shiny_note": "Shiny NO disponible en este evento (confirmado)",
+      "schedule_label": "Del 06 ene al 02 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Kyogre Primigenio",
+        "Mega Garchomp"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7831,7 +8450,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:community-february",
@@ -7894,6 +8513,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Sáb 06 feb • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -7905,7 +8528,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-great-league-master-mega",
@@ -8000,9 +8623,27 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 02 feb al 09 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8014,7 +8655,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:raid",
@@ -8077,6 +8718,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Sáb 13 feb • 2:00 p. m. – 5:00 p. m.",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8089,7 +8734,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-cup-edition-euic-go-great-league-love-mega-ultra",
@@ -8260,6 +8905,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 09 feb al 16 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Mega Gengar",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8271,7 +8924,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:16-2027-choose-daydream-destinations-february-path",
@@ -8332,6 +8985,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 16 feb al 21 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8343,7 +9000,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-tour",
@@ -8424,7 +9081,7 @@ window.POKE_ALERTS_DB = {
           "name": "Solgaleo",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 2310,
           "cp_boosted": 2887
@@ -8433,7 +9090,7 @@ window.POKE_ALERTS_DB = {
           "name": "Lunala",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 2310,
           "cp_boosted": 2887
@@ -8442,7 +9099,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pyukumuku",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.s.icon.png",
           "role": "Raid 3★",
           "cp_normal": 784,
           "cp_boosted": 980
@@ -8451,7 +9108,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Grimer",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61_shiny.png",
           "role": "Huevos",
           "cp_normal": 785,
           "cp_boosted": 981
@@ -8460,7 +9117,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Geodude",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61_shiny.png",
           "role": "Huevos",
           "cp_normal": 739,
           "cp_boosted": 923
@@ -8469,7 +9126,7 @@ window.POKE_ALERTS_DB = {
           "name": "Rockruff",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.s.icon.png",
           "role": "Huevos",
           "cp_normal": 543,
           "cp_boosted": 679
@@ -8478,7 +9135,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Sandshrew",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61_shiny.png",
           "role": "Huevos",
           "cp_normal": 739,
           "cp_boosted": 924
@@ -8486,6 +9143,20 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Type: Null, Solgaleo, Lunala (+7)",
+      "schedule_label": "Del 19 feb al 21 feb 2027",
+      "event_bonuses": [
+        "Increased chance of encountering Shiny Pokémon",
+        "1/2 Hatch Distance for Eggs placed in Incubators during the event",
+        "Up to 6 Special Trades per day",
+        "1/2 Polvo Estelar cost for trades",
+        "Up to 9 daily Raid Passes from spinning Fotodiscos de Gimnasios"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Metagross",
+        "Mega Alakazam",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8497,7 +9168,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-night-tour-ultra",
@@ -8567,7 +9238,7 @@ window.POKE_ALERTS_DB = {
           "name": "Nihilego",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.s.icon.png",
           "role": "Incursión",
           "cp_normal": 2256,
           "cp_boosted": 2821
@@ -8576,7 +9247,7 @@ window.POKE_ALERTS_DB = {
           "name": "Buzzwole",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1977,
           "cp_boosted": 2472
@@ -8585,7 +9256,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pheromosa",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1624,
           "cp_boosted": 2030
@@ -8594,7 +9265,7 @@ window.POKE_ALERTS_DB = {
           "name": "Xurkitree",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.s.icon.png",
           "role": "Incursión",
           "cp_normal": 2249,
           "cp_boosted": 2812
@@ -8603,7 +9274,7 @@ window.POKE_ALERTS_DB = {
           "name": "Celesteela",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1772,
           "cp_boosted": 2216
@@ -8612,7 +9283,7 @@ window.POKE_ALERTS_DB = {
           "name": "Kartana",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.s.icon.png",
           "role": "Incursión",
           "cp_normal": 2101,
           "cp_boosted": 2626
@@ -8621,7 +9292,7 @@ window.POKE_ALERTS_DB = {
           "name": "Guzzlord",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1650,
           "cp_boosted": 2062
@@ -8630,7 +9301,7 @@ window.POKE_ALERTS_DB = {
           "name": "Stakataka",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1882,
           "cp_boosted": 2353
@@ -8638,6 +9309,17 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Nihilego, Buzzwole, Pheromosa (+5)",
+      "schedule_label": "Del 19 feb al 21 feb 2027",
+      "event_bonuses": [
+        "Additional 5,000 XP from completed raids",
+        "2× Candy al capturar Pokémon"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Heracross",
+        "Mega Gengar",
+        "Mega Diancie"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8649,7 +9331,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-tour",
@@ -8730,7 +9412,7 @@ window.POKE_ALERTS_DB = {
           "name": "Solgaleo",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 2310,
           "cp_boosted": 2887
@@ -8739,7 +9421,7 @@ window.POKE_ALERTS_DB = {
           "name": "Lunala",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 2310,
           "cp_boosted": 2887
@@ -8748,7 +9430,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pyukumuku",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.s.icon.png",
           "role": "Raid 3★",
           "cp_normal": 784,
           "cp_boosted": 980
@@ -8757,7 +9439,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Grimer",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61_shiny.png",
           "role": "Huevos",
           "cp_normal": 785,
           "cp_boosted": 981
@@ -8766,7 +9448,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Geodude",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61_shiny.png",
           "role": "Huevos",
           "cp_normal": 739,
           "cp_boosted": 923
@@ -8775,7 +9457,7 @@ window.POKE_ALERTS_DB = {
           "name": "Rockruff",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.s.icon.png",
           "role": "Huevos",
           "cp_normal": 543,
           "cp_boosted": 679
@@ -8784,7 +9466,7 @@ window.POKE_ALERTS_DB = {
           "name": "Alolan Sandshrew",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61_shiny.png",
           "role": "Huevos",
           "cp_normal": 739,
           "cp_boosted": 924
@@ -8792,6 +9474,20 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Type: Null, Solgaleo, Lunala (+7)",
+      "schedule_label": "Del 19 feb al 22 feb 2027",
+      "event_bonuses": [
+        "Increased chance of encountering Shiny Pokémon",
+        "1/2 Hatch Distance for Eggs placed in Incubators during the event",
+        "Up to 6 Special Trades per day",
+        "1/2 Polvo Estelar cost for trades",
+        "Up to 9 daily Raid Passes from spinning Fotodiscos de Gimnasios"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Metagross",
+        "Mega Alakazam",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8803,7 +9499,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-night-tour-ultra",
@@ -8873,7 +9569,7 @@ window.POKE_ALERTS_DB = {
           "name": "Nihilego",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.s.icon.png",
           "role": "Incursión",
           "cp_normal": 2256,
           "cp_boosted": 2821
@@ -8882,7 +9578,7 @@ window.POKE_ALERTS_DB = {
           "name": "Buzzwole",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1977,
           "cp_boosted": 2472
@@ -8891,7 +9587,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pheromosa",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1624,
           "cp_boosted": 2030
@@ -8900,7 +9596,7 @@ window.POKE_ALERTS_DB = {
           "name": "Xurkitree",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.s.icon.png",
           "role": "Incursión",
           "cp_normal": 2249,
           "cp_boosted": 2812
@@ -8909,7 +9605,7 @@ window.POKE_ALERTS_DB = {
           "name": "Celesteela",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1772,
           "cp_boosted": 2216
@@ -8918,7 +9614,7 @@ window.POKE_ALERTS_DB = {
           "name": "Kartana",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.s.icon.png",
           "role": "Incursión",
           "cp_normal": 2101,
           "cp_boosted": 2626
@@ -8927,7 +9623,7 @@ window.POKE_ALERTS_DB = {
           "name": "Guzzlord",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1650,
           "cp_boosted": 2062
@@ -8936,7 +9632,7 @@ window.POKE_ALERTS_DB = {
           "name": "Stakataka",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.s.icon.png",
           "role": "Incursión",
           "cp_normal": 1882,
           "cp_boosted": 2353
@@ -8944,6 +9640,17 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Nihilego, Buzzwole, Pheromosa (+5)",
+      "schedule_label": "Del 20 feb al 22 feb 2027",
+      "event_bonuses": [
+        "Additional 5,000 XP from completed raids",
+        "2× Candy al capturar Pokémon"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Heracross",
+        "Mega Gengar",
+        "Mega Diancie"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -8955,7 +9662,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-catch-cup-edition-go-great-league-master-mega",
@@ -9126,6 +9833,14 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 16 feb al 23 feb 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Mega Gengar",
+        "Mega Latios"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -9137,7 +9852,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-alola-global-go-tour",
@@ -9209,7 +9924,7 @@ window.POKE_ALERTS_DB = {
           "name": "Tapu Koko",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 1810,
           "cp_boosted": 2263
@@ -9218,7 +9933,7 @@ window.POKE_ALERTS_DB = {
           "name": "Tapu Lele",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 1996,
           "cp_boosted": 2496
@@ -9227,7 +9942,7 @@ window.POKE_ALERTS_DB = {
           "name": "Tapu Bulu",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 1953,
           "cp_boosted": 2442
@@ -9236,7 +9951,7 @@ window.POKE_ALERTS_DB = {
           "name": "Tapu Fini",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.s.icon.png",
           "role": "Raid 5★",
           "cp_normal": 1632,
           "cp_boosted": 2041
@@ -9254,7 +9969,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pikachu wearing Elio's cap",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp_shiny.png",
           "role": "Raid 1★",
           "cp_normal": 536,
           "cp_boosted": 670
@@ -9263,7 +9978,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pikachu wearing Selene's beanie",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp_shiny.png",
           "role": "Raid 1★",
           "cp_normal": 536,
           "cp_boosted": 670
@@ -9272,7 +9987,7 @@ window.POKE_ALERTS_DB = {
           "name": "Pikachu wearing Elio's hat",
           "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp_shiny.png",
           "role": "Raid 1★",
           "cp_normal": 536,
           "cp_boosted": 670
@@ -9280,6 +9995,21 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Tapu Koko, Tapu Lele, Tapu Bulu (+12)",
+      "schedule_label": "Del 27 feb al 28 feb 2027",
+      "event_bonuses": [
+        "Up to 6 Special Trades per day",
+        "1/2 Polvo Estelar cost for trades",
+        "Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place",
+        "Increased chance of encountering Shiny Pokémon during event hours",
+        "Double Incense duration during event hours",
+        "Up to 9 daily Raid Passes from spinning Photo Discs at Gyms"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Gardevoir",
+        "Mega Alakazam",
+        "Mega Diancie"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -9291,7 +10021,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:alola-global-go-tour",
@@ -9423,7 +10153,7 @@ window.POKE_ALERTS_DB = {
           "name": "Sandshrew",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/027-a.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/27.png",
           "role": "Destacado",
           "cp_normal": 1081,
           "cp_boosted": 1171
@@ -9432,7 +10162,7 @@ window.POKE_ALERTS_DB = {
           "name": "Vulpix",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/037-a.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/37.png",
           "role": "Destacado",
           "cp_normal": 757,
           "cp_boosted": 820
@@ -9441,7 +10171,7 @@ window.POKE_ALERTS_DB = {
           "name": "Diglett",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/050-a.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/50.png",
           "role": "Destacado",
           "cp_normal": 579,
           "cp_boosted": 628
@@ -9450,7 +10180,7 @@ window.POKE_ALERTS_DB = {
           "name": "Meowth",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/052-a.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/52.png",
           "role": "Destacado",
           "cp_normal": 641,
           "cp_boosted": 695
@@ -9459,7 +10189,7 @@ window.POKE_ALERTS_DB = {
           "name": "Geodude",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/074-a.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/74.png",
           "role": "Destacado",
           "cp_normal": 1108,
           "cp_boosted": 1201
@@ -9468,7 +10198,7 @@ window.POKE_ALERTS_DB = {
           "name": "Grimer",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/088-a.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/88.png",
           "role": "Destacado",
           "cp_normal": 1178,
           "cp_boosted": 1276
@@ -9477,7 +10207,7 @@ window.POKE_ALERTS_DB = {
           "name": "Exeggcute",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/102.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/102.png",
           "role": "Destacado",
           "cp_normal": 1007,
           "cp_boosted": 1091
@@ -9486,7 +10216,7 @@ window.POKE_ALERTS_DB = {
           "name": "Cubone",
           "image_url": "https://www.serebii.net/pokemongo/pokemon/104.png",
           "can_be_shiny": true,
-          "shiny_image_url": null,
+          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/104.png",
           "role": "Destacado",
           "cp_normal": 873,
           "cp_boosted": 946
@@ -9494,6 +10224,20 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "active",
       "shiny_note": "Shiny ACTIVO: Sandshrew, Vulpix, Diglett (+12)",
+      "schedule_label": null,
+      "event_bonuses": [
+        "Special Trades a Day (6)",
+        "Trade Polvo Estelar Cost (50%)",
+        "Buddy Hearts from playing, snapshots, new places and routes (3)",
+        "Chance Variocolor (Increased (Ticket))",
+        "Incense Duration (*2 (Ticket))"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Camerupt",
+        "Mega Garchomp"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -9505,7 +10249,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-03T09:23:33Z",
       "first_seen_at": "2026-12-03T09:23:33Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:edition-great-league-master-mega-ultra",
@@ -9630,9 +10374,27 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 23 feb al 02 mar 2027",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -9647,7 +10409,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:23:50Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -9811,6 +10573,13 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 03 may al 08 may 2027",
+      "event_bonuses": [
+        "Más Polvo Estelar al capturar Minior",
+        "Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -9822,7 +10591,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-aquariids-delta-minior-showers-southern",
@@ -9986,6 +10755,13 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 28 jul al 02 ago 2027",
+      "event_bonuses": [
+        "Más Polvo Estelar al capturar Minior",
+        "Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -9997,7 +10773,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2027-minior-perseids-showers",
@@ -10161,6 +10937,13 @@ window.POKE_ALERTS_DB = {
       ],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": "Del 10 ago al 15 ago 2027",
+      "event_bonuses": [
+        "Más Polvo Estelar al capturar Minior",
+        "Mayor probabilidad de encontrar Minior from 5:00 p.m. to 9:00 p.m. hora local cada día"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -10172,7 +10955,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:grookey-scorbunny-sobble-spotlight",
@@ -12603,6 +13386,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-03T05:10:11Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -12616,7 +13403,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:spotlight-wimpod",
@@ -14475,6 +15262,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -14486,7 +15277,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T00:16:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
@@ -14608,6 +15399,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -14619,7 +15414,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:dual-emblem-fusion",
@@ -14924,6 +15719,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -14935,7 +15734,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:appears-kecleon",
@@ -15025,6 +15824,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -15036,7 +15839,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:4-card-collection-deck-elite-gift-handy",
@@ -15146,6 +15949,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-03T05:10:11Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -15157,7 +15964,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "tcgp:2026-drop-promo-reissue",
@@ -15481,6 +16288,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "2026-12-03T05:10:11Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -15493,7 +16304,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T04:23:48Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:2026-contenido-december-update",
@@ -15959,6 +16770,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -15970,7 +16785,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T12:23:20Z",
       "first_seen_at": "2026-12-02T12:23:20Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:destinos-ensueno-go-league-novedades-sobre",
@@ -16658,6 +17473,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -16669,7 +17488,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-02T18:23:30Z",
       "first_seen_at": "2026-12-02T18:23:30Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:agua-disfruten-hemisferio-sur-tipo-verano",
@@ -16731,6 +17550,10 @@ window.POKE_ALERTS_DB = {
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
       "decks_checked_at": "",
       "decks_updated_at": "",
       "decks_updated_label": "",
@@ -16742,7 +17565,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-04T14:58:42Z",
       "first_seen_at": "2026-12-04T14:58:42Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:december-emocionantes-go-pass-recompensas",

@@ -153,6 +153,10 @@ class AlertItem:
     featured_pokemon: tuple[FeaturedPokemon, ...] = ()
     shiny_status: ShinyStatus = "unknown"
     shiny_note: str | None = None
+    schedule_label: str | None = None
+    event_bonuses: tuple[str, ...] = ()
+    featured_attack: str | None = None
+    recommended_megas: tuple[str, ...] = ()
 
     def with_spanish_copy(
         self,
@@ -163,6 +167,8 @@ class AlertItem:
         expires_at: str | None = None,
         guide_bullets: tuple[str, ...] | None = None,
         deck_guide_title: str | None = None,
+        event_bonuses: tuple[str, ...] | None = None,
+        featured_attack: str | None = None,
     ) -> "AlertItem":
         """Devuelve una copia del item conservando intactos código y URLs."""
         return replace(
@@ -174,6 +180,10 @@ class AlertItem:
             guide_bullets=guide_bullets if guide_bullets is not None else self.guide_bullets,
             deck_guide_title=(
                 deck_guide_title if deck_guide_title is not None else self.deck_guide_title
+            ),
+            event_bonuses=event_bonuses if event_bonuses is not None else self.event_bonuses,
+            featured_attack=(
+                featured_attack if featured_attack is not None else self.featured_attack
             ),
             language="es",
         )

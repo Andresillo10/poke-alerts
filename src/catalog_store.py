@@ -260,6 +260,14 @@ def _merge_existing_rows(a: dict[str, Any], b: dict[str, Any], canon_id: str) ->
     if (not merged.get("shiny_status") or merged.get("shiny_status") == "unknown") and secondary.get("shiny_status") in ("active", "unavailable"):
         merged["shiny_status"] = secondary["shiny_status"]
         merged["shiny_note"] = secondary.get("shiny_note")
+    if not merged.get("schedule_label") and secondary.get("schedule_label"):
+        merged["schedule_label"] = secondary["schedule_label"]
+    if not merged.get("event_bonuses") and secondary.get("event_bonuses"):
+        merged["event_bonuses"] = list(secondary["event_bonuses"])
+    if not merged.get("featured_attack") and secondary.get("featured_attack"):
+        merged["featured_attack"] = secondary["featured_attack"]
+    if not merged.get("recommended_megas") and secondary.get("recommended_megas"):
+        merged["recommended_megas"] = list(secondary["recommended_megas"])
     fs_vals = [x for x in (primary.get("first_seen_at"), secondary.get("first_seen_at")) if x]
     if fs_vals:
         merged["first_seen_at"] = min(fs_vals)
@@ -477,6 +485,20 @@ def sync_events_catalog(
             final_shiny_status = prev_shiny
             final_shiny_note = prev.get("shiny_note")
 
+        final_schedule = str(
+            loc_item.schedule_label
+            or raw_item.schedule_label
+            or prev.get("schedule_label")
+            or ""
+        ).strip() or None
+        raw_bonuses = [apply_post_translation_fixes(b) for b in (loc_item.event_bonuses or raw_item.event_bonuses) if b]
+        final_bonuses = raw_bonuses if raw_bonuses else list(prev.get("event_bonuses") or [])
+        final_attack = apply_post_translation_fixes(
+            str(loc_item.featured_attack or raw_item.featured_attack or prev.get("featured_attack") or "")
+        ).strip() or None
+        raw_megas = list(loc_item.recommended_megas or raw_item.recommended_megas)
+        final_megas = raw_megas if raw_megas else list(prev.get("recommended_megas") or [])
+
         enriched_loc = loc_item.with_spanish_copy(
             title=final_title,
             summary=final_summary,
@@ -560,6 +582,10 @@ def sync_events_catalog(
             "featured_pokemon": final_featured_pokemon,
             "shiny_status": final_shiny_status,
             "shiny_note": final_shiny_note,
+            "schedule_label": final_schedule,
+            "event_bonuses": final_bonuses,
+            "featured_attack": final_attack,
+            "recommended_megas": final_megas,
             "decks_checked_at": decks_checked_at,
             "decks_updated_at": decks_updated_at,
             "decks_updated_label": decks_updated_label,

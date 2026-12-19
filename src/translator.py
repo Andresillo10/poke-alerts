@@ -162,6 +162,15 @@ def localize_alert_item(item: AlertItem, *, enable_remote: bool = True) -> Alert
         if item.deck_guide_title
         else None
     )
+    bonuses_es = tuple(
+        translate_en_to_es(b, protected_tokens=protected, enable_remote=enable_remote)
+        for b in item.event_bonuses
+    )
+    attack_es = (
+        translate_en_to_es(item.featured_attack, protected_tokens=protected, enable_remote=enable_remote)
+        if item.featured_attack
+        else None
+    )
     return item.with_spanish_copy(
         title=title_es,
         summary=summary_es,
@@ -169,4 +178,6 @@ def localize_alert_item(item: AlertItem, *, enable_remote: bool = True) -> Alert
         expires_at=expires_es,
         guide_bullets=bullets_es,
         deck_guide_title=deck_title_es,
+        event_bonuses=bonuses_es,
+        featured_attack=attack_es,
     )

@@ -337,27 +337,80 @@ def _build_gradient_scrim(width: int, height: int, *, top_alpha: int, bottom_alp
     return scrim
 
 
+def _fetch_shiny_sprite_with_fallback(
+    fp: FeaturedPokemon,
+    *,
+    session: requests.Session | None = None,
+) -> Image.Image | None:
+    """Descarga el sprite Shiny probando rutas alternas de LeekDuck antes de rendirse."""
+    cand_urls: list[str] = []
+    if fp.shiny_image_url:
+        cand_urls.append(fp.shiny_image_url)
+        if "/pokemon_icons_crop_dmax/" in fp.shiny_image_url:
+            cand_urls.append(fp.shiny_image_url.replace("/pokemon_icons_crop_dmax/", "/pokemon_icons/"))
+        if "/pokemon_icons_crop/" in fp.shiny_image_url:
+            cand_urls.append(fp.shiny_image_url.replace("/pokemon_icons_crop/", "/pokemon_icons/"))
+    for u in cand_urls:
+        img = _fetch_remote_image(u, session=session)
+        if img is not None:
+            return img
+    return None
+
+
+def _pogo_event_badge_label(item: AlertItem) -> str:
+    """Etiqueta visual clara del tipo de evento Pokémon GO (Comunidad, Incursiones, Nodos, etc.)."""
+    if item.is_launch_reminder:
+        return "¡YA ACTIVO HOY!"
+    low = item.title.lower()
+    if "comunidad" in low or "community day" in low:
+        return "DÍA DE LA COMUNIDAD"
+    if any(k in low for k in ("dinamax", "dynamax", "gigamax", "gigantamax", "lunes max", "combates max", "max battle", "max monday")):
+        return "COMBATES MAX • NODOS"
+    if any(k in low for k in ("incurs", "raid", "megaincurs")):
+        return "INCURSIONES GO"
+    if any(k in low for k in ("destacad", "spotlight")):
+        return "HORA DESTACADA"
+    if any(k in low for k in ("eclosi", "hatch")):
+        return "DÍA DE ECLOSIONES"
+    return KIND_LABELS[item.kind]
+
+
 def _render_pogo_infographic_card(
     item: AlertItem,
     output_path: Path,
     *,
     session: requests.Session | None = None,
 ) -> Path:
-    """Renderiza una infografía moderna Pokémon GO con banner oficial, sprites y estado Shiny."""
+    """Renderiza una infografía moderna Pokémon GO con banner, Normal+Shiny, bonos, ataque y Megas."""
     theme = _THEMES.get((item.game, item.kind), _THEMES[("pogo", "event")])
     bg_rgb = (11, 16, 32)  # #0B1020
 
     shown_mons: list[FeaturedPokemon] = list(item.featured_pokemon[:5])
     has_mons = len(shown_mons) > 0
     has_shiny_bar = item.shiny_status in ("active", "unavailable")
+    shown_bonuses = [_clean_for_pillow(b) for b in item.event_bonuses[:4] if _clean_for_pillow(b)]
+    has_bonuses_grid = len(shown_bonuses) > 0
+    has_meta_strip = bool(item.featured_attack or item.recommended_megas) and len(shown_mons) != 1
 
-    hero_h = 336
-    shiny_h = 62 if has_shiny_bar else 0
+    hero_h = 326
+    shiny_h = 60 if has_shiny_bar else 0
     showcase_h = 286 if has_mons else 0
-    guide_h = 232
-    footer_h = 62
+    bonus_rows = (len(shown_bonuses) + 1) // 2 if has_bonuses_grid else 0
+    bonuses_h = (32 + bonus_rows * 74) if has_bonuses_grid else 0
+    meta_strip_h = 56 if has_meta_strip else 0
+    guide_h = 136 if has_bonuses_grid else 222
+    footer_h = 58
 
-    total_h = hero_h + (shiny_h + 14 if has_shiny_bar else 0) + (showcase_h + 14 if has_mons else 0) + guide_h + footer_h + 24
+    total_h = (
+        hero_h
+        + (shiny_h + 12 if has_shiny_bar else 0)
+        + (showcase_h + 12 if has_mons else 0)
+        + (bonuses_h + 12 if has_bonuses_grid else 0)
+        + (meta_strip_h + 12 if has_meta_strip else 0)
+        + guide_h
+        + footer_h
+        + 22
+    )
 
     canvas = Image.new("RGBA", (CARD_WIDTH, total_h), (*bg_rgb, 255))
     draw = ImageDraw.Draw(canvas)
@@ -372,52 +425,52 @@ def _render_pogo_infographic_card(
         canvas.alpha_composite(top_scrim, (0, 0))
         canvas.alpha_composite(bot_scrim, (0, hero_h - 200))
     else:
-        # Degradado espacial elegante si el evento no tiene banner fotográfico
         draw.rectangle((0, 0, CARD_WIDTH, hero_h), fill="#121E3A")
         _draw_pokeball_watermark(draw, cx=CARD_WIDTH - 150, cy=165, radius=165, ring_color="#1D3058", panel_color="#121E3A")
         bot_scrim = _build_gradient_scrim(CARD_WIDTH, 140, top_alpha=0, bottom_alpha=255, rgb=bg_rgb)
         canvas.alpha_composite(bot_scrim, (0, hero_h - 140))
 
     draw = ImageDraw.Draw(canvas)
-    # Barra superior de acento fino
     draw.rectangle((0, 0, CARD_WIDTH, 6), fill=theme["accent"])
 
-    badge_font = _load_font("bold", 19)
-    date_pill_font = _load_font("bold", 18)
-    title_font = _load_font("bold", 40)
-    shiny_font = _load_font("bold", 22)
-    sec_font = _load_font("bold", 17)
+    badge_font = _load_font("bold", 18)
+    date_pill_font = _load_font("bold", 17)
+    title_font = _load_font("bold", 39)
+    shiny_font = _load_font("bold", 21)
+    sec_font = _load_font("bold", 16)
     mon_name_font = _load_font("bold", 17)
     mon_cp_font = _load_font("bold", 16)
     mon_role_font = _load_font("bold", 13)
-    body_font = _load_font("regular", 22)
-    footer_font = _load_font("regular", 19)
+    bonus_font = _load_font("bold", 17)
+    body_font = _load_font("regular", 21)
+    footer_font = _load_font("regular", 18)
 
-    # Top-left: Poké Ball + badge de juego/tipo
+    # Top-left: Poké Ball + badge contextual del evento
     _draw_header_emblem(draw, "pogo", 34, 24, theme["highlight"])
-    kind_badge = "¡YA ACTIVO HOY!" if item.is_launch_reminder else KIND_LABELS[item.kind]
-    badge_text = _clean_for_pillow(f"POKÉMON GO • {kind_badge}")
+    badge_text = _clean_for_pillow(f"POKÉMON GO • {_pogo_event_badge_label(item)}")
     bx = 88
-    bw = int(draw.textlength(badge_text, font=badge_font)) + 30
-    draw.rounded_rectangle((bx, 27, bx + bw, 65), radius=18, fill=(11, 19, 36, 220), outline=theme["accent"], width=2)
-    draw.text((bx + 15, 35), badge_text, font=badge_font, fill="#F8FAFC")
+    bw = int(draw.textlength(badge_text, font=badge_font)) + 28
+    draw.rounded_rectangle((bx, 27, bx + bw, 65), radius=18, fill=(11, 19, 36, 225), outline=theme["accent"], width=2)
+    draw.text((bx + 14, 36), badge_text, font=badge_font, fill="#F8FAFC")
 
-    # Top-right: Pill de fecha destacada
+    # Top-right: Pill de horario real (fecha + horas locales)
     pretty_dates = format_item_dates_es(item.starts_on, item.expires_at)
-    if pretty_dates:
-        d_txt = _clean_for_pillow(pretty_dates)
-        dw = int(draw.textlength(d_txt, font=date_pill_font)) + 28
+    sched_text = _clean_for_pillow(item.schedule_label or pretty_dates)
+    if sched_text:
+        max_sched_w = max(210, CARD_WIDTH - (bx + bw) - 52)
+        sched_fit = _wrap_text(draw, sched_text, date_pill_font, max_sched_w - 26, 1)[0]
+        dw = int(draw.textlength(sched_fit, font=date_pill_font)) + 26
         dx0 = CARD_WIDTH - 34 - dw
-        draw.rounded_rectangle((dx0, 27, CARD_WIDTH - 34, 65), radius=18, fill=(11, 19, 36, 225), outline="#FACC15", width=2)
-        draw.text((dx0 + 14, 36), d_txt, font=date_pill_font, fill="#FDE047")
+        draw.rounded_rectangle((dx0, 27, CARD_WIDTH - 34, 65), radius=18, fill=(11, 19, 36, 230), outline="#FACC15", width=2)
+        draw.text((dx0 + 13, 36), sched_fit, font=date_pill_font, fill="#FDE047")
 
     # Título principal en la parte baja del Hero
     clean_title = _clean_for_pillow(item.title)
     t_lines = _wrap_text(draw, clean_title, title_font, CARD_WIDTH - 76, max_lines=2)
-    ty = hero_h - (len(t_lines) * 48) - 18
+    ty = hero_h - (len(t_lines) * 46) - 16
     for line in t_lines:
         _draw_text_shadow(draw, (38, ty), line, title_font, "#FFFFFF")
-        ty += 48
+        ty += 46
 
     cur_y = hero_h + 12
 
@@ -426,7 +479,7 @@ def _render_pogo_infographic_card(
         bar_box = (36, cur_y, CARD_WIDTH - 36, cur_y + shiny_h)
         if item.shiny_status == "active":
             draw.rounded_rectangle(bar_box, radius=16, fill="#2A1F08", outline="#FACC15", width=3)
-            _draw_shiny_sparkles(draw, 72, cur_y + shiny_h // 2, scale=1.15, fill="#FACC15")
+            _draw_shiny_sparkles(draw, 72, cur_y + shiny_h // 2, scale=1.12, fill="#FACC15")
             sh_label = _clean_for_pillow(item.shiny_note or "SHINY ACTIVO EN ESTE EVENTO")
             sh_lines = _wrap_text(draw, sh_label, shiny_font, CARD_WIDTH - 165, max_lines=1)
             if sh_lines:
@@ -438,9 +491,9 @@ def _render_pogo_infographic_card(
             sh_lines = _wrap_text(draw, sh_label, shiny_font, CARD_WIDTH - 165, max_lines=1)
             if sh_lines:
                 draw.text((104, cur_y + 18), sh_lines[0], font=shiny_font, fill="#FECDD3")
-        cur_y += shiny_h + 14
+        cur_y += shiny_h + 12
 
-    # 3) VITRINA DE POKÉMON DEL EVENTO (SPRITES REALES + SHINY + PC 100%)
+    # 3) VITRINA DE POKÉMON DEL EVENTO (NORMAL + SHINY + PC 100% + ATAQUE + MEGAS)
     if has_mons:
         draw.text((40, cur_y), "POKÉMON DESTACADOS DEL EVENTO", font=sec_font, fill="#7DD3FC")
         extra_cnt = max(0, len(item.featured_pokemon) - len(shown_mons))
@@ -452,79 +505,93 @@ def _render_pogo_infographic_card(
         rh_w = int(draw.textlength(right_hint, font=mon_role_font))
         draw.text((CARD_WIDTH - 40 - rh_w, cur_y + 2), right_hint, font=mon_role_font, fill="#FDE047")
 
-        grid_top = cur_y + 28
-        grid_h = showcase_h - 28
+        grid_top = cur_y + 26
+        grid_h = showcase_h - 26
         grid_w = CARD_WIDTH - 72
 
         if len(shown_mons) == 1:
-            # Vista Héroe para evento de 1 Pokémon protagonista (ej. Ho-Oh, Mega Skarmory, Dinamax, Hora Destacada)
+            # Vista Héroe: SIEMPRE muestra Normal + Shiny lado a lado si Shiny está activo
             fp = shown_mons[0]
             card_box = (36, grid_top, CARD_WIDTH - 36, grid_top + grid_h)
             border_c = "#FACC15" if fp.can_be_shiny is True else "#38BDF8"
             draw.rounded_rectangle(card_box, radius=20, fill="#131E38", outline=border_c, width=2)
 
             sp_main = _fetch_remote_image(fp.image_url, session=session)
-            sp_shiny = _fetch_remote_image(fp.shiny_image_url, session=session) if fp.shiny_image_url else None
+            sp_shiny = _fetch_shiny_sprite_with_fallback(fp, session=session) if fp.can_be_shiny is True else None
 
             if sp_shiny is not None:
-                # Muestra Normal + Shiny lado a lado con etiquetas limpias debajo de cada círculo
-                draw.ellipse((84, grid_top + 14, 274, grid_top + 204), fill="#1B2A4D")
-                draw.ellipse((326, grid_top + 14, 516, grid_top + 204), fill="#2E2511", outline="#FACC15", width=2)
+                draw.ellipse((78, grid_top + 14, 268, grid_top + 204), fill="#1B2A4D")
+                draw.ellipse((312, grid_top + 14, 502, grid_top + 204), fill="#2E2511", outline="#FACC15", width=2)
                 if sp_main is not None:
-                    _paste_sprite_centered(canvas, sp_main, (96, grid_top + 20, 262, grid_top + 194))
-                _paste_sprite_centered(canvas, sp_shiny, (338, grid_top + 20, 504, grid_top + 194))
+                    _paste_sprite_centered(canvas, sp_main, (90, grid_top + 20, 256, grid_top + 194))
+                _paste_sprite_centered(canvas, sp_shiny, (324, grid_top + 20, 490, grid_top + 194))
                 draw = ImageDraw.Draw(canvas)
-                _draw_shiny_sparkles(draw, 492, grid_top + 38, scale=1.0, fill="#FACC15")
-                draw.rounded_rectangle((132, grid_top + 214, 226, grid_top + 240), radius=10, fill="#1E293B", outline="#475569", width=1)
-                draw.text((150, grid_top + 219), "NORMAL", font=mon_role_font, fill="#CBD5E1")
-                draw.rounded_rectangle((378, grid_top + 214, 464, grid_top + 240), radius=10, fill="#3A2807", outline="#FACC15", width=1)
-                draw.text((399, grid_top + 219), "SHINY", font=mon_role_font, fill="#FEF08A")
-                info_x = 556
+                _draw_shiny_sparkles(draw, 478, grid_top + 38, scale=1.0, fill="#FACC15")
+                draw.rounded_rectangle((126, grid_top + 214, 220, grid_top + 240), radius=10, fill="#1E293B", outline="#475569", width=1)
+                draw.text((144, grid_top + 219), "NORMAL", font=mon_role_font, fill="#CBD5E1")
+                draw.rounded_rectangle((364, grid_top + 214, 450, grid_top + 240), radius=10, fill="#3A2807", outline="#FACC15", width=1)
+                draw.text((385, grid_top + 219), "SHINY", font=mon_role_font, fill="#FEF08A")
+                info_x = 538
             else:
-                draw.ellipse((78, grid_top + 24, 294, grid_top + 240), fill="#1B2A4D")
+                draw.ellipse((78, grid_top + 22, 290, grid_top + 234), fill="#1B2A4D")
                 if sp_main is not None:
-                    _paste_sprite_centered(canvas, sp_main, (86, grid_top + 22, 286, grid_top + 222))
+                    _paste_sprite_centered(canvas, sp_main, (88, grid_top + 22, 280, grid_top + 224))
                 draw = ImageDraw.Draw(canvas)
                 if fp.can_be_shiny is True:
-                    _draw_shiny_sparkles(draw, 272, grid_top + 48, scale=1.1, fill="#FACC15")
-                info_x = 336
+                    _draw_shiny_sparkles(draw, 268, grid_top + 46, scale=1.08, fill="#FACC15")
+                elif fp.can_be_shiny is False:
+                    _draw_no_shiny_icon(draw, 268, grid_top + 46, radius=13)
+                info_x = 328
 
-            info_w = (CARD_WIDTH - 64) - info_x
-            iy = grid_top + 26
+            info_w = (CARD_WIDTH - 58) - info_x
+            iy = grid_top + 18
+            # Fila superior de badges: Rol + Shiny
+            rx = info_x
             if fp.role:
                 r_txt = _clean_for_pillow(fp.role.upper())
-                rw = int(draw.textlength(r_txt, font=mon_role_font)) + 22
-                draw.rounded_rectangle((info_x, iy, info_x + rw, iy + 26), radius=11, fill="#1E3A5F", outline="#38BDF8", width=1)
-                draw.text((info_x + 11, iy + 5), r_txt, font=mon_role_font, fill="#E0F2FE")
-                iy += 38
+                rw = int(draw.textlength(r_txt, font=mon_role_font)) + 20
+                draw.rounded_rectangle((rx, iy, rx + rw, iy + 26), radius=10, fill="#1E3A5F", outline="#38BDF8", width=1)
+                draw.text((rx + 10, iy + 5), r_txt, font=mon_role_font, fill="#E0F2FE")
+                rx += rw + 10
+            if fp.can_be_shiny is True:
+                draw.rounded_rectangle((rx, iy, rx + 154, iy + 26), radius=10, fill="#3A2807", outline="#FACC15", width=1)
+                _draw_shiny_sparkles(draw, rx + 16, iy + 13, scale=0.56, fill="#FACC15")
+                draw.text((rx + 31, iy + 5), "SHINY ACTIVO", font=mon_role_font, fill="#FEF08A")
+            elif fp.can_be_shiny is False:
+                draw.rounded_rectangle((rx, iy, rx + 148, iy + 26), radius=10, fill="#2B1220", outline="#FB7185", width=1)
+                _draw_no_shiny_icon(draw, rx + 16, iy + 13, radius=8)
+                draw.text((rx + 30, iy + 5), "SIN SHINY", font=mon_role_font, fill="#FECDD3")
+            iy += 36
 
-            big_mon_font = _load_font("bold", 34)
+            big_mon_font = _load_font("bold", 33)
             for ln in _wrap_text(draw, _clean_for_pillow(fp.name), big_mon_font, info_w, max_lines=1):
                 draw.text((info_x, iy), ln, font=big_mon_font, fill="#FFFFFF")
-                iy += 46
-
-            if fp.can_be_shiny is True:
-                draw.rounded_rectangle((info_x, iy, info_x + 215, iy + 32), radius=12, fill="#3A2807", outline="#FACC15", width=2)
-                _draw_shiny_sparkles(draw, info_x + 22, iy + 16, scale=0.72, fill="#FACC15")
-                draw.text((info_x + 42, iy + 7), "SHINY ACTIVO", font=sec_font, fill="#FEF08A")
-                iy += 44
-            elif fp.can_be_shiny is False:
-                draw.rounded_rectangle((info_x, iy, info_x + 230, iy + 32), radius=12, fill="#2B1220", outline="#FB7185", width=2)
-                _draw_no_shiny_icon(draw, info_x + 22, iy + 16, radius=9)
-                draw.text((info_x + 42, iy + 7), "SIN SHINY ACTIVO", font=sec_font, fill="#FECDD3")
-                iy += 44
+                iy += 42
 
             if fp.cp_normal:
                 cp_txt = (
-                    f"PC 100% IV:  {fp.cp_normal} (Normal)  •  {fp.cp_boosted} (Clima)"
+                    f"PC 100% IV: {fp.cp_normal} (Normal)  •  {fp.cp_boosted} (Clima)"
                     if fp.cp_boosted
-                    else f"PC 100% IV:  {fp.cp_normal}"
+                    else f"PC 100% IV: {fp.cp_normal}"
                 )
-                for ln in _wrap_text(draw, cp_txt, body_font, info_w, max_lines=2):
-                    draw.text((info_x, iy), ln, font=body_font, fill="#FDE047")
+                for ln in _wrap_text(draw, cp_txt, bonus_font, info_w, max_lines=1):
+                    draw.text((info_x, iy), ln, font=bonus_font, fill="#FDE047")
                     iy += 30
+
+            if item.featured_attack:
+                atk_txt = _clean_for_pillow(f"Ataque exclusivo: {item.featured_attack}")
+                for ln in _wrap_text(draw, atk_txt, footer_font, info_w, max_lines=2):
+                    draw.text((info_x, iy), ln, font=footer_font, fill="#7DD3FC")
+                    iy += 25
+
+            if item.recommended_megas and iy <= grid_top + grid_h - 26:
+                mega_txt = _clean_for_pillow(f"Megas +XL: {', '.join(item.recommended_megas[:3])}")
+                for ln in _wrap_text(draw, mega_txt, footer_font, info_w, max_lines=2):
+                    if iy <= grid_top + grid_h - 22:
+                        draw.text((info_x, iy), ln, font=footer_font, fill="#C4B5FD")
+                        iy += 24
         else:
-            # Cuadrícula equilibrada para 2 a 5 Pokémon destacados
+            # Cuadrícula equilibrada para 2 a 5 Pokémon destacados (con ícono Shiny o No-Shiny en cada ficha)
             n = len(shown_mons)
             gap = 14
             cell_w = (grid_w - gap * (n - 1)) // n
@@ -534,11 +601,11 @@ def _render_pogo_infographic_card(
                 cy0 = grid_top
                 cy1 = grid_top + grid_h
                 is_sh = fp.can_be_shiny is True
-                border_c = "#FACC15" if is_sh else "#334155"
+                is_no_sh = fp.can_be_shiny is False
+                border_c = "#FACC15" if is_sh else ("#643448" if is_no_sh else "#334155")
                 fill_c = "#17213B" if is_sh else "#131D34"
                 draw.rounded_rectangle((cx0, cy0, cx1, cy1), radius=16, fill=fill_c, outline=border_c, width=2)
 
-                # Etiqueta de rol arriba-izquierda
                 if fp.role:
                     r_txt = _clean_for_pillow(fp.role)
                     rw = min(cell_w - 50, int(draw.textlength(r_txt, font=mon_role_font)) + 16)
@@ -546,12 +613,14 @@ def _render_pogo_infographic_card(
                     r_fit = _wrap_text(draw, r_txt, mon_role_font, rw - 10, 1)[0]
                     draw.text((cx0 + 16, cy0 + 14), r_fit, font=mon_role_font, fill="#BAE6FD")
 
-                # Destello Shiny arriba-derecha si aplica
+                # Esquina superior derecha: destello Shiny o círculo tachado No-Shiny (estilo LEGENDS)
                 if is_sh:
                     draw.ellipse((cx1 - 38, cy0 + 8, cx1 - 8, cy0 + 38), fill="#3A2807", outline="#FACC15", width=2)
                     _draw_shiny_sparkles(draw, cx1 - 24, cy0 + 23, scale=0.68, fill="#FACC15")
+                elif is_no_sh:
+                    draw.ellipse((cx1 - 36, cy0 + 8, cx1 - 8, cy0 + 36), fill="#2B1220")
+                    _draw_no_shiny_icon(draw, cx1 - 22, cy0 + 22, radius=11)
 
-                # Halo circular + Sprite centrado
                 halo_r = min(56, (cell_w - 34) // 2)
                 hcx = (cx0 + cx1) // 2
                 hcy = cy0 + 104
@@ -564,7 +633,6 @@ def _render_pogo_infographic_card(
                     _paste_sprite_centered(canvas, sp, (cx0 + 14, cy0 + 38, cx1 - 14, cy0 + 168))
                     draw = ImageDraw.Draw(canvas)
 
-                # Nombre del Pokémon (hasta 2 líneas centradas)
                 nm_lines = _wrap_text(draw, _clean_for_pillow(fp.name), mon_name_font, cell_w - 18, max_lines=2)
                 ny = cy0 + 174 if len(nm_lines) > 1 else cy0 + 184
                 for ln in nm_lines:
@@ -572,62 +640,120 @@ def _render_pogo_infographic_card(
                     draw.text((hcx - lw // 2, ny), ln, font=mon_name_font, fill="#F8FAFC")
                     ny += 20
 
-                # PC 100% IV en dorado
                 if fp.cp_normal:
                     cp_str = f"100%: {fp.cp_normal} / {fp.cp_boosted}" if fp.cp_boosted else f"100%: {fp.cp_normal}"
                     cp_fit = _wrap_text(draw, cp_str, mon_cp_font, cell_w - 16, 1)[0]
                     cw = int(draw.textlength(cp_fit, font=mon_cp_font))
                     draw.text((hcx - cw // 2, cy1 - 30), cp_fit, font=mon_cp_font, fill="#FDE047")
 
-        cur_y += showcase_h + 14
+        cur_y += showcase_h + 12
 
-    # 4) CAJA DE QUÉ HACER + BONIFICACIONES / HITOS
+    # 4) FICHAS VISUALES DE BONIFICACIONES (ESTILO INFOGRAFÍA)
+    if has_bonuses_grid:
+        draw.text((40, cur_y), "BONIFICACIONES ACTIVAS DEL EVENTO", font=sec_font, fill="#FACC15")
+        b_top = cur_y + 26
+        col_gap = 14
+        row_gap = 10
+        col_w = (CARD_WIDTH - 72 - col_gap) // 2
+        chip_h = 64
+        for idx, b_txt in enumerate(shown_bonuses):
+            if b_txt and b_txt[0].islower():
+                b_txt = b_txt[0].upper() + b_txt[1:]
+            col = idx % 2
+            row = idx // 2
+            bx0 = 36 + col * (col_w + col_gap)
+            # Si es el último y quedó impar en su fila, se expande al ancho completo
+            is_last_odd = (idx == len(shown_bonuses) - 1) and (len(shown_bonuses) % 2 == 1)
+            bx1 = (CARD_WIDTH - 36) if is_last_odd else (bx0 + col_w)
+            by0 = b_top + row * (chip_h + row_gap)
+            by1 = by0 + chip_h
+            draw.rounded_rectangle((bx0, by0, bx1, by1), radius=13, fill="#131E38", outline="#2E426B", width=2)
+            draw.rounded_rectangle((bx0, by0 + 10, bx0 + 6, by1 - 10), radius=3, fill="#FACC15")
+            b_lines = _wrap_text(draw, b_txt, bonus_font, (bx1 - bx0) - 34, max_lines=2)
+            text_y = by0 + (11 if len(b_lines) > 1 else 21)
+            for ln in b_lines:
+                draw.text((bx0 + 20, text_y), ln, font=bonus_font, fill="#F8FAFC")
+                text_y += 22
+        cur_y += bonuses_h + 12
+
+    # 4b) FRANJA DE ATAQUE EXCLUSIVO Y MEGAS +XL (para eventos multi-Pokémon)
+    if has_meta_strip:
+        parts: list[tuple[str, str]] = []
+        if item.featured_attack:
+            parts.append(("ATAQUE EXCLUSIVO: ", _clean_for_pillow(item.featured_attack)))
+        if item.recommended_megas:
+            parts.append(("MEGAS +XL: ", _clean_for_pillow(", ".join(item.recommended_megas[:3]))))
+        if len(parts) == 2:
+            half_w = (CARD_WIDTH - 72 - 14) // 2
+            for idx, (lbl, val) in enumerate(parts):
+                mx0 = 36 + idx * (half_w + 14)
+                mx1 = mx0 + half_w
+                col_out = "#38BDF8" if idx == 0 else "#A78BFA"
+                draw.rounded_rectangle((mx0, cur_y, mx1, cur_y + meta_strip_h), radius=13, fill="#111A30", outline=col_out, width=2)
+                full_t = _wrap_text(draw, f"{lbl}{val}", footer_font, half_w - 28, max_lines=1)[0]
+                draw.text((mx0 + 14, cur_y + 17), full_t, font=footer_font, fill="#E0F2FE" if idx == 0 else "#DDD6FE")
+        elif parts:
+            lbl, val = parts[0]
+            col_out = "#38BDF8" if "ATAQUE" in lbl else "#A78BFA"
+            draw.rounded_rectangle((36, cur_y, CARD_WIDTH - 36, cur_y + meta_strip_h), radius=13, fill="#111A30", outline=col_out, width=2)
+            full_t = _wrap_text(draw, f"{lbl}{val}", footer_font, CARD_WIDTH - 100, max_lines=1)[0]
+            draw.text((52, cur_y + 17), full_t, font=footer_font, fill="#E0F2FE")
+        cur_y += meta_strip_h + 12
+
+    # 5) CAJA DE QUÉ HACER (COMPACTA SI YA HAY BONOS VISUALES)
     box_top = cur_y
     box_bottom = box_top + guide_h
     draw.rounded_rectangle(
         (36, box_top, CARD_WIDTH - 36, box_bottom),
-        radius=18,
+        radius=16,
         fill="#0E172C",
         outline=theme["accent"],
         width=2,
     )
-    draw.text((60, box_top + 16), "QUÉ TIENES QUE HACER Y CLAVES DEL EVENTO:", font=sec_font, fill=theme["highlight"])
-    inner_y = box_top + 46
-    content_w = CARD_WIDTH - 120
+    draw.text(
+        (56, box_top + 14),
+        "QUÉ TIENES QUE HACER:" if has_bonuses_grid else "QUÉ TIENES QUE HACER Y CLAVES DEL EVENTO:",
+        font=sec_font,
+        fill=theme["highlight"],
+    )
+    inner_y = box_top + 42
+    content_w = CARD_WIDTH - 112
 
     milestones = extract_event_milestones(item)
     raw_tip = _clean_for_pillow(build_event_action_guide(item, milestones=milestones, compact=True))
     for dup_pref in ("Qué tienes que hacer:", "De qué trata:"):
         if raw_tip.lower().startswith(dup_pref.lower()):
             raw_tip = raw_tip[len(dup_pref) :].strip()
-    for line in _wrap_text(draw, raw_tip or _clean_for_pillow(item.summary), body_font, content_w, max_lines=2):
-        draw.text((60, inner_y), line, font=body_font, fill="#F8FAFC")
-        inner_y += 29
+    max_tip_lines = 3 if has_bonuses_grid else 2
+    for line in _wrap_text(draw, raw_tip or _clean_for_pillow(item.summary), body_font, content_w, max_lines=max_tip_lines):
+        draw.text((56, inner_y), line, font=body_font, fill="#F8FAFC")
+        inner_y += 28
 
-    inner_y += 8
-    extra_lines: list[str] = []
-    if milestones:
-        extra_lines = [_clean_for_pillow(m) for m in milestones[:3]]
-    elif item.guide_bullets:
-        extra_lines = [_clean_for_pillow(b.split(" | ")[0]) for b in item.guide_bullets[:3]]
-    for bullet in extra_lines:
-        if bullet and bullet[0].islower():
-            bullet = bullet[0].upper() + bullet[1:]
-        for line in _wrap_text(draw, f"• {bullet}", footer_font, content_w, max_lines=1):
-            if inner_y <= box_bottom - 24:
-                draw.text((60, inner_y), line, font=footer_font, fill="#CBD5E1")
-                inner_y += 28
+    if not has_bonuses_grid:
+        inner_y += 6
+        extra_lines: list[str] = []
+        if milestones:
+            extra_lines = [_clean_for_pillow(m) for m in milestones[:3]]
+        elif item.guide_bullets:
+            extra_lines = [_clean_for_pillow(b.split(" | ")[0]) for b in item.guide_bullets[:3]]
+        for bullet in extra_lines:
+            if bullet and bullet[0].islower():
+                bullet = bullet[0].upper() + bullet[1:]
+            for line in _wrap_text(draw, f"• {bullet}", footer_font, content_w, max_lines=1):
+                if inner_y <= box_bottom - 22:
+                    draw.text((56, inner_y), line, font=footer_font, fill="#CBD5E1")
+                    inner_y += 27
 
-    # 5) PIE INFORMATIVO
-    foot_y = box_bottom + 16
+    # 6) PIE INFORMATIVO
+    foot_y = box_bottom + 14
     draw.line((36, foot_y, CARD_WIDTH - 36, foot_y), fill="#334155", width=2)
-    left_footer = f"Fechas: {pretty_dates}" if pretty_dates else "Estado: Activo ahora"
+    left_footer = f"Horario: {sched_text}" if sched_text else "Estado: Activo ahora"
     right_footer = f"Fuente: {item.source_name}  •  Estado CK10"
     if draw.textlength(left_footer, font=footer_font) > content_w - 300:
         left_footer = _wrap_text(draw, left_footer, footer_font, content_w - 300, 1)[0]
-    draw.text((38, foot_y + 14), _clean_for_pillow(left_footer), font=footer_font, fill="#94A3B8")
+    draw.text((38, foot_y + 13), _clean_for_pillow(left_footer), font=footer_font, fill="#94A3B8")
     right_w = int(draw.textlength(right_footer, font=footer_font))
-    draw.text((CARD_WIDTH - 38 - right_w, foot_y + 14), _clean_for_pillow(right_footer), font=footer_font, fill="#94A3B8")
+    draw.text((CARD_WIDTH - 38 - right_w, foot_y + 13), _clean_for_pillow(right_footer), font=footer_font, fill="#94A3B8")
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     canvas.convert("RGB").save(output_path, format="PNG", optimize=True)

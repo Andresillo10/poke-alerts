@@ -55,6 +55,7 @@ from src.pogo_intel import (
     build_fallback_featured_pokemon,
     build_pogo_event_cards,
     build_pogo_weekly_meta_report,
+    compute_recommended_megas,
     enrich_featured_pokemon_cp,
     is_december_2026_community_day,
     load_pogo_catalog,
@@ -790,7 +791,7 @@ def _sync_unified_catalog(
                 not prev
                 or (
                     prev.get("status") in ("activo", "proximo")
-                    and "shiny_status" not in prev
+                    and ("shiny_status" not in prev or "event_bonuses" not in prev)
                     and (
                         item.uid.startswith("scrapedduck:")
                         or "serebii.net" in item.url
@@ -871,6 +872,10 @@ def _sync_unified_catalog(
                         fb_mons = build_fallback_featured_pokemon(enriched, pogo_catalog_holder[0])
                         if fb_mons:
                             enriched = replace(enriched, featured_pokemon=fb_mons)
+                    if enriched.featured_pokemon and not enriched.recommended_megas:
+                        megas = compute_recommended_megas(enriched.featured_pokemon, pogo_catalog_holder[0])
+                        if megas:
+                            enriched = replace(enriched, recommended_megas=megas)
                 except Exception as exc:
                     LOGGER.warning("[VisualCP] Sin PC 100%%/fallback para %s: %s", enriched.uid, exc)
             loc = localize_alert_item(enriched, enable_remote=enable_remote and not has_basic_cache)
@@ -1146,6 +1151,10 @@ def run_pipeline(args: argparse.Namespace) -> int:
                     fb_mons = build_fallback_featured_pokemon(enriched, pogo_catalog_holder[0])
                     if fb_mons:
                         enriched = replace(enriched, featured_pokemon=fb_mons)
+                if enriched.featured_pokemon and not enriched.recommended_megas:
+                    megas = compute_recommended_megas(enriched.featured_pokemon, pogo_catalog_holder[0])
+                    if megas:
+                        enriched = replace(enriched, recommended_megas=megas)
             except Exception as exc:
                 LOGGER.warning("[VisualCP] Sin PC 100%%/fallback para %s: %s", enriched.uid, exc)
         localized = localize_alert_item(enriched, enable_remote=not args.no_translate)

@@ -252,6 +252,44 @@ def parse_leekduck_promos_html(
     return FetchResult(source, items, ok=True)
 
 
+_DOW_ES = ("Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom")
+_MON_ES = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+
+
+def _fmt_time_es(dt: datetime) -> str:
+    h = dt.hour % 12 or 12
+    ampm = "a. m." if dt.hour < 12 else "p. m."
+    return f"{h}:{dt.minute:02d} {ampm}"
+
+
+def format_scrapedduck_schedule_es(start_iso: str | None, end_iso: str | None, event_type: str = "") -> str | None:
+    """Formatea horario real en español (ej. 'Sáb 16 ene • 2:00 p. m. – 5:00 p. m.')."""
+    if not start_iso:
+        return None
+    try:
+        s_dt = datetime.fromisoformat(start_iso.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    e_dt: datetime | None = None
+    if end_iso:
+        try:
+            e_dt = datetime.fromisoformat(end_iso.replace("Z", "+00:00"))
+        except ValueError:
+            e_dt = None
+
+    day_tag = f"{_DOW_ES[s_dt.weekday()]} {s_dt.day:02d} {_MON_ES[s_dt.month - 1]}"
+    if event_type.lower() == "max-mondays":
+        return f"{day_tag} • 6:00 p. m. – 7:00 p. m. (hora local)"
+    if e_dt and s_dt.date() == e_dt.date():
+        if s_dt.hour == 0 and s_dt.minute == 0 and e_dt.hour == 23 and e_dt.minute >= 55:
+            return f"{day_tag} • Todo el día"
+        return f"{day_tag} • {_fmt_time_es(s_dt)} – {_fmt_time_es(e_dt)}"
+    if e_dt:
+        end_tag = f"{e_dt.day:02d} {_MON_ES[e_dt.month - 1]} {e_dt.year}"
+        return f"Del {s_dt.day:02d} {_MON_ES[s_dt.month - 1]} al {end_tag}"
+    return f"{day_tag} • {_fmt_time_es(s_dt)}"
+
+
 def fetch_scrapedduck_events(session: requests.Session, now_utc: datetime | None = None) -> FetchResult:
     """Extrae eventos activos y próximos de Pokémon GO desde ScrapedDuck JSON."""
     source = "ScrapedDuck JSON"
@@ -275,6 +313,11 @@ def fetch_scrapedduck_events(session: requests.Session, now_utc: datetime | None
             end = (ev.get("end") or "")[:10]
             window = f"{start} al {end}".strip(" al") if (start or end) else None
             starts_on = start if len(start) == 10 and start[4] == "-" else None
+            sched = format_scrapedduck_schedule_es(
+                ev.get("start"),
+                ev.get("end"),
+                str(ev.get("eventType") or ""),
+            )
 
             items.append(
                 AlertItem(
@@ -291,6 +334,7 @@ def fetch_scrapedduck_events(session: requests.Session, now_utc: datetime | None
                     language="en",
                     starts_on=starts_on,
                     banner_image_url=(ev.get("image") or "").strip() or None,
+                    schedule_label=sched,
                 )
             )
         return FetchResult(source, items, ok=True)

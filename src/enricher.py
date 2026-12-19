@@ -304,6 +304,91 @@ def _norm_pkmn_key(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", (name or "").lower())
 
 
+def derive_leekduck_shiny_url(img_url: str | None) -> str | None:
+    """Deriva la URL oficial del sprite Shiny en LeekDuck CDN (incl. Dinamax/formas) sin llamadas extra."""
+    if not img_url or "cdn.leekduck.com" not in img_url:
+        return None
+    low = img_url.lower()
+    if "_shiny." in low or ".s.icon." in low or "/shiny%20" in low:
+        return img_url
+    if low.endswith(".icon.png"):
+        return img_url[:-9] + ".s.icon.png"
+    if "pokemon_icon_" in low and low.endswith(".png"):
+        return img_url[:-4] + "_shiny.png"
+    return None
+
+
+_ATTACK_PAIR_RE = re.compile(
+    r"\b(?:get\s+(?:a|an)\s+)?([A-Z][A-Za-z'-]+(?:\s+[A-Z][A-Za-z'-]+)?)\s+"
+    r"(?:(?:caught|encountered)\s+(?:from|in)\s+[^.]*?\s+)?"
+    r"(?:that\s+knows|will\s+know)\s+the\s+(?:Charged|Fast)\s+Attack\s+([A-Z][A-Za-z'-]+(?:\s+[A-Z][A-Za-z'-]+){0,2})",
+)
+
+
+def extract_leekduck_bonuses_and_attack(
+    soup: BeautifulSoup | None,
+    ev_data: dict[str, Any] | None = None,
+) -> tuple[list[str], str | None]:
+    """Extrae bonificaciones limpias y ataque destacado/exclusivo (Legacy) desde LeekDuck + ScrapedDuck."""
+    raw_bonuses: list[str] = []
+    extra = (ev_data or {}).get("extraData") or {}
+
+    spotlight = extra.get("spotlight") or {}
+    if spotlight.get("bonus"):
+        raw_bonuses.append(str(spotlight["bonus"]).strip())
+    cday = extra.get("communityday") or {}
+    for b in cday.get("bonuses") or []:
+        if b.get("text"):
+            raw_bonuses.append(str(b["text"]).strip())
+
+    featured_attack: str | None = None
+    if soup is not None:
+        for el in soup.select(".bonus-list .bonus-text"):
+            txt = _unescape_clean(el.get_text(" ", strip=True))
+            if txt:
+                raw_bonuses.append(txt)
+
+        # Extrae ataque exclusivo desde [H2/H3] Featured Attack(s) o Moves (incluye sub-H2 de nombre de ataque)
+        attack_texts: list[str] = []
+        for h in soup.select("h2, h3"):
+            ht = h.get_text(" ", strip=True).lower()
+            if any(k in ht for k in ("featured attack", "moves", "exclusive move")):
+                sib = h.find_next_sibling()
+                steps = 0
+                while sib and steps < 8:
+                    if sib.name == "h2":
+                        sub_ht = sib.get_text(" ", strip=True).lower()
+                        if any(stop in sub_ht for stop in ("shiny", "sales", "graphic", "bonus", "research", "ticket", "raid", "spawn", "feature")):
+                            break
+                    txt = _unescape_clean(sib.get_text(" ", strip=True))
+                    if txt:
+                        attack_texts.append(txt)
+                    sib = sib.find_next_sibling()
+                    steps += 1
+        blob = " ".join(attack_texts)
+        pairs = _ATTACK_PAIR_RE.findall(blob)
+        if pairs:
+            cleaned_pairs: list[str] = []
+            for mon_nm, mv_nm in pairs:
+                mon_clean = re.sub(r"^(?:Armored\s+)?", lambda m: m.group(0), mon_nm).strip()
+                mv_clean = mv_nm.strip(" .,;:")
+                entry = f"{mon_clean}: {mv_clean}"
+                if entry not in cleaned_pairs:
+                    cleaned_pairs.append(entry)
+            featured_attack = " / ".join(cleaned_pairs[:2])
+        elif attack_texts:
+            # Respaldo si el párrafo nombra "Charged Attack X" sin el patrón anterior
+            m_mv = re.search(r"(?:Charged|Fast)\s+Attack\s+([A-Z][A-Za-z'-]+(?:\s+[A-Z][A-Za-z'-]+){0,2})", blob)
+            if m_mv:
+                featured_attack = m_mv.group(1).strip(" .,;:")
+
+    dedup = _dedupe_keep_order(raw_bonuses, 8)
+    # Si hay bonificaciones más concretas, omite el genérico "Increased Spawns" para aprovechar los 4 cuadros
+    rich = [b for b in dedup if b.lower() not in ("increased spawns", "mayor aparición salvaje")]
+    final_bonuses = (rich or dedup)[:6]
+    return final_bonuses, featured_attack
+
+
 def _infer_leekduck_role(heading_text: str, parent_classes: list[str] | None = None) -> str:
     """Mapea encabezados de sección de LeekDuck a etiquetas cortas en español."""
     h = (heading_text or "").lower()
@@ -426,20 +511,25 @@ def extract_scrapedduck_visuals(
                 img = _normalize_img_url(p.get("image"))
                 can_sh = p.get("canBeShiny") if "canBeShiny" in p else sp_can
                 if nm and img:
+                    is_sh = bool(can_sh) if can_sh is not None else None
                     mon_list.append(
                         FeaturedPokemon(
                             name=nm,
                             image_url=img,
-                            can_be_shiny=bool(can_sh) if can_sh is not None else None,
+                            can_be_shiny=is_sh,
+                            shiny_image_url=derive_leekduck_shiny_url(img) if is_sh is True else None,
                             role="Hora Destacada",
                         )
                     )
         elif spotlight.get("name") and spotlight.get("image"):
+            sp_img = _normalize_img_url(spotlight["image"])
+            is_sh = bool(sp_can) if sp_can is not None else None
             mon_list.append(
                 FeaturedPokemon(
                     name=str(spotlight["name"]).strip(),
-                    image_url=_normalize_img_url(spotlight["image"]),
-                    can_be_shiny=bool(sp_can) if sp_can is not None else None,
+                    image_url=sp_img,
+                    can_be_shiny=is_sh,
+                    shiny_image_url=derive_leekduck_shiny_url(sp_img) if is_sh is True else None,
                     role="Hora Destacada",
                 )
             )
@@ -607,6 +697,8 @@ def parse_leekduck_visuals_html(
         elif any_shiny_icon_present and can_sh is None:
             # En páginas donde LeekDuck marca .shiny-icon activamente, los sin ícono no tienen shiny activo
             can_sh = False
+        if can_sh is True and not s_img:
+            s_img = derive_leekduck_shiny_url(fp.image_url)
         final_mons.append(replace(fp, can_be_shiny=can_sh, shiny_image_url=s_img))
 
     # Ordena priorizando Jefes Raid 5★ / Mega / Dinamax / Debuts y Pokémon con Shiny activo
@@ -747,7 +839,7 @@ def _enrich_scrapedduck(
     session: requests.Session,
     item: AlertItem,
     events_cache: dict[str, dict[str, Any]],
-) -> tuple[str | None, list[str], str | None, tuple[FeaturedPokemon, ...], ShinyStatus, str | None]:
+) -> tuple[str | None, list[str], str | None, tuple[FeaturedPokemon, ...], ShinyStatus, str | None, tuple[str, ...], str | None]:
     """Enriquece eventos de ScrapedDuck usando events.json y página HTML de LeekDuck."""
     intro: str | None = None
 
@@ -770,6 +862,7 @@ def _enrich_scrapedduck(
     html_mons: list[FeaturedPokemon] = []
     html_status: ShinyStatus = "unknown"
     html_note: str | None = None
+    soup: BeautifulSoup | None = None
 
     if "leekduck.com" in item.url:
         try:
@@ -799,6 +892,8 @@ def _enrich_scrapedduck(
         except Exception as exc:
             LOGGER.warning("[Enricher LeekDuck] Sin detalle extra (%s).", exc)
 
+    ev_bonuses, feat_attack = extract_leekduck_bonuses_and_attack(soup, ev_data)
+
     banner, mons, shiny_status, shiny_note = _merge_visual_metadata(
         html_banner,
         html_mons,
@@ -809,7 +904,7 @@ def _enrich_scrapedduck(
         sd_status,
         sd_note,
     )
-    return intro, bullets, banner, mons, shiny_status, shiny_note
+    return intro, bullets, banner, mons, shiny_status, shiny_note, tuple(ev_bonuses), feat_attack
 
 
 def _enrich_pogolive_es(session: requests.Session, item: AlertItem) -> tuple[str | None, str | None]:
@@ -851,6 +946,8 @@ def enrich_alert_item(
     featured_mons: tuple[FeaturedPokemon, ...] = item.featured_pokemon
     shiny_status: ShinyStatus = item.shiny_status
     shiny_note: str | None = item.shiny_note
+    event_bonuses: tuple[str, ...] = item.event_bonuses
+    featured_attack: str | None = item.featured_attack
 
     try:
         if "serebii.net" in item.url:
@@ -861,8 +958,14 @@ def enrich_alert_item(
                 banner_url, featured_mons, shiny_status, shiny_note = _merge_visual_metadata(
                     sb, sm, ss, sn, banner_url, list(featured_mons), shiny_status, shiny_note
                 )
+                for b in bullets:
+                    if b.startswith("Bonuses:"):
+                        event_bonuses = tuple(
+                            seg.strip() for seg in b.split(":", 1)[1].split(";") if seg.strip()
+                        )[:6]
+                        break
         elif item.uid.startswith("scrapedduck:"):
-            intro, bullets, banner_url, featured_mons, shiny_status, shiny_note = _enrich_scrapedduck(
+            intro, bullets, banner_url, featured_mons, shiny_status, shiny_note, event_bonuses, featured_attack = _enrich_scrapedduck(
                 session, item, cache
             )
         elif "ptcgpocket.gg" in item.url:
@@ -888,4 +991,6 @@ def enrich_alert_item(
         featured_pokemon=featured_mons,
         shiny_status=shiny_status,
         shiny_note=shiny_note,
+        event_bonuses=event_bonuses,
+        featured_attack=featured_attack,
     )

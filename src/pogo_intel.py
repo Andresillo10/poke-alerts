@@ -1497,15 +1497,18 @@ def enrich_featured_pokemon_cp(
     featured: tuple[FeaturedPokemon, ...] | list[FeaturedPokemon],
     catalog: PogoCatalog,
 ) -> tuple[FeaturedPokemon, ...]:
-    """Completa el PC 100% IV (normal y potenciado por clima) para cada Pokémon destacado."""
+    """Completa PC 100% IV (normal/clima) y sprite Shiny de respaldo (PokéAPI) por Pokémon."""
     out: list[FeaturedPokemon] = []
     for fp in featured:
-        if fp.cp_normal and fp.cp_boosted:
-            out.append(fp)
-            continue
         mon = catalog.resolve_pokemon(fp.name)
         if not mon:
             out.append(fp)
+            continue
+        shiny_url = fp.shiny_image_url
+        if fp.can_be_shiny is True and not shiny_url and mon.dex > 0:
+            shiny_url = f"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/{mon.dex}.png"
+        if fp.cp_normal and fp.cp_boosted:
+            out.append(replace(fp, shiny_image_url=shiny_url) if shiny_url != fp.shiny_image_url else fp)
             continue
         catch_mon = catalog.resolve_catch_form(mon)
         role_low = (fp.role or "").lower()
@@ -1527,9 +1530,49 @@ def enrich_featured_pokemon_cp(
                 fp,
                 cp_normal=fp.cp_normal or cp_n,
                 cp_boosted=fp.cp_boosted or cp_b,
+                shiny_image_url=shiny_url,
             )
         )
     return tuple(out)
+
+
+def compute_recommended_megas(
+    featured: tuple[FeaturedPokemon, ...] | list[FeaturedPokemon],
+    catalog: PogoCatalog,
+    *,
+    limit: int = 3,
+) -> tuple[str, ...]:
+    """Devuelve hasta 3 Megas/Primigenios recomendados que comparten tipo para sumar Caramelos XL."""
+    if not featured:
+        return ()
+    target_types: set[str] = set()
+    for fp in featured[:2]:
+        mon = catalog.resolve_pokemon(fp.name)
+        if mon:
+            target_types.update(t.lower() for t in mon.types if t and t.lower() != "none")
+    if not target_types:
+        return ()
+
+    candidates: list[tuple[int, int, str]] = []
+    seen_names: set[str] = set()
+    for mon in catalog.all_pokemon:
+        if not mon.released or "supermega" in mon.tags:
+            continue
+        is_primal = mon.species_id.endswith("_primal") or "primal" in mon.tags
+        if not (mon.is_mega or is_primal):
+            continue
+        overlap = sum(1 for t in mon.types if t.lower() in target_types)
+        if overlap <= 0:
+            continue
+        label = format_species_es(mon.species_name)
+        if label in seen_names:
+            continue
+        seen_names.add(label)
+        # Prioriza coincidencia doble de tipo + mayor ataque base (Megas útiles también en combate)
+        candidates.append((overlap, mon.atk, label))
+
+    candidates.sort(key=lambda row: (-row[0], -row[1], row[2]))
+    return tuple(lbl for _, _, lbl in candidates[:limit])
 
 
 def build_fallback_featured_pokemon(
