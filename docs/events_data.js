@@ -1,15 +1,15 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-18 23:23 COT",
+  "generated_at": "2026-12-19 00:23 COT",
   "stats": {
     "total": 170,
     "pogo": 151,
     "tcgp": 19,
     "codes_active": 4,
-    "active": 29,
-    "upcoming": 63,
-    "ended": 78
+    "active": 30,
+    "upcoming": 61,
+    "ended": 79
   },
   "events": [
     {
@@ -191,6 +191,87 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
+    },
+    {
+      "id": "pogo:clone-raid-special",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Clonar especial Día de Incursiones",
+      "title_original": "Clone Special Raid Day",
+      "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios"
+      ],
+      "milestones": [
+        "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
+        "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
+        "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
+        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones",
+        "🔥 el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST",
+        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local",
+        "🔥 Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio",
+        "🔥 Mayor probabilidad de obtener Rare Candy XL en Raid Partidas"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
+      "highlights": [
+        "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
+        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local; Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio; Mayor probabilidad de obtener Rare Candy XL en Raid Partidas"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_range_label": "19 dic 2026 → 19 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "megaevolucion1-3,4*,3*",
+      "guide_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Ho-Oh: PC 100% 2207 / 2759",
+            "Mega Skarmory: PC 100% 1204 / 1506",
+            "Shadow Dialga: PC 100% 2307 / 2884"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "megaevolucion1-3,4*,3*",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+          "context_label": "Evento GO: Clon especial Día de Incursiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/clone-special-raid-day-2026/"
+      ],
+      "published_at": "2026-12-19T00:23:33Z",
+      "first_seen_at": "2026-11-30T23:23:24Z",
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -1903,16 +1984,16 @@ window.POKE_ALERTS_DB = {
       "last_updated_at": "2026-12-18T02:23:33Z"
     },
     {
-      "id": "pogo:agua-disfruten-hemisferio-sur-tipo-verano",
+      "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
       "game": "pogo",
       "game_label": "Pokémon GO",
       "kind": "news",
       "kind_label": "Noticia",
       "category": "Noticia Oficial",
-      "title": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!",
-      "title_original": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!",
-      "summary": "¿Sabían que, mientras en el hemisferio norte hace frío y es invierno, en el hemisferio sur se disfruta de un verano cálido y soleado? En Australia, Nueva Zelanda y gran parte de Sudamérica, las vacaciones de fin de año coinciden con la época más calurosa del año.",
-      "action_guide": "¿Sabían que, mientras en el hemisferio norte hace frío y es invierno, en el hemisferio sur se disfruta de un verano cálido y soleado? En Australia, Nueva Zelanda y gran parte de Sudamérica, las vacaciones de fin de...",
+      "title": "¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!",
+      "title_original": "¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!",
+      "summary": "¡Código Cero y Silvally, los Pokémon Multigénicos, debutarán en Pokémon GO durante el Tour de Pokémon GO: Alola, que tendrá lugar en febrero de 2027! Durante los eventos del Tour de GO de este año, podrán enfrentarse a Código Cero en incursiones de cinco estrellas. Una vez que evolucionen a Silvally, este Pokémon podrá cambiar a distintos tipos mediante el uso de discos de memoria.",
+      "action_guide": "¡Código Cero y Silvally, los Pokémon Multigénicos, debutarán en Pokémon GO durante el Tour de Pokémon GO: Alola, que tendrá lugar en febrero de 2027! Durante los eventos del Tour de GO de este año, podrán enfrentarse...",
       "requires_battles": false,
       "activities": [
         "📢 Anuncio oficial"
@@ -1924,38 +2005,37 @@ window.POKE_ALERTS_DB = {
       "highlights": [],
       "promo_code": null,
       "redeem_url": null,
-      "start_date": "2026-12-04",
+      "start_date": "2026-12-19",
       "end_date": null,
-      "date_range_label": "04 dic 2026 → 04 dic 2026",
+      "date_range_label": "19 dic 2026 → 19 dic 2026",
       "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026",
+      "tactical_summary": "Silvally (Tipos: Normal • Salvaje Hundo Nv.30/35: 2529 / 2740)",
+      "search_filter": "+Silvally&4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/type-null-and-silvally",
       "recommended_decks": [],
       "tactical_cards": [
         {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
+          "title": "Silvally",
+          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 2529 / 2740",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
           "left_rows": [
-            "¿Sabían que, mientras en el hemisferio norte hace frío y es",
-            "invierno, en el hemisferio sur se disfruta de un verano cálido",
-            "y soleado? En Australia, Nueva Zelanda y gran parte de"
+            "Base: Silvally (PC 100%)",
+            "• Salvaje máx Nv.30: 2529",
+            "• Clima máx Nv.35:  2740",
+            "• Misión / Huevo:   1264 / 1686"
           ],
-          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
+            "PvE Raids (Normal): Tackle + Tri Attack"
           ],
-          "explanation": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026",
-          "context_label": "Noticia GO: ¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!"
+          "explanation": "Familia Silvally: revisa 2529 (Nv.30) y 2740 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Tackle + Tri Attack.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Silvally&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/silvally/",
+          "context_label": "Evento GO: ¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!"
         }
       ],
       "decks_checked_at": "",
@@ -1965,11 +2045,11 @@ window.POKE_ALERTS_DB = {
         "Pokémon GO Live (ES)"
       ],
       "urls": [
-        "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026"
+        "https://pokemongolive.com/es_MX/news/type-null-and-silvally"
       ],
-      "published_at": "2026-12-04T14:58:42Z",
-      "first_seen_at": "2026-12-04T14:58:42Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "published_at": "2026-12-19T00:23:33Z",
+      "first_seen_at": "2026-12-19T00:23:33Z",
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -2184,87 +2264,6 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-17T18:23:36Z",
       "first_seen_at": "2026-12-17T18:23:36Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
-    },
-    {
-      "id": "pogo:clone-raid-special",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Clonar especial Día de Incursiones",
-      "title_original": "Clone Special Raid Day",
-      "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios"
-      ],
-      "milestones": [
-        "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
-        "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
-        "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
-        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones",
-        "🔥 el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST",
-        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local",
-        "🔥 Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio",
-        "🔥 Mayor probabilidad de obtener Rare Candy XL en Raid Partidas"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
-      "highlights": [
-        "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
-        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local; Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio; Mayor probabilidad de obtener Rare Candy XL en Raid Partidas"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "date_range_label": "19 dic 2026 → 19 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "megaevolucion1-3,4*,3*",
-      "guide_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Ho-Oh: PC 100% 2207 / 2759",
-            "Mega Skarmory: PC 100% 1204 / 1506",
-            "Shadow Dialga: PC 100% 2307 / 2884"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "megaevolucion1-3,4*,3*",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-          "context_label": "Evento GO: Clon especial Día de Incursiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/clone-special-raid-day-2026/"
-      ],
-      "published_at": "2026-12-19T00:23:33Z",
-      "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:alolan-dynamax-max-monday-sandshrew",
@@ -3053,7 +3052,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3905,7 +3904,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4456,7 +4455,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5231,7 +5230,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5908,7 +5907,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6450,7 +6449,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7705,7 +7704,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T04:23:48Z"
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -8000,74 +7999,6 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
-    },
-    {
-      "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!",
-      "title_original": "¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!",
-      "summary": "¡Código Cero y Silvally, los Pokémon Multigénicos, debutarán en Pokémon GO durante el Tour de Pokémon GO: Alola, que tendrá lugar en febrero de 2027! Durante los eventos del Tour de GO de este año, podrán enfrentarse a Código Cero en incursiones de cinco estrellas. Una vez que evolucionen a Silvally, este Pokémon podrá cambiar a distintos tipos mediante el uso de discos de memoria.",
-      "action_guide": "¡Código Cero y Silvally, los Pokémon Multigénicos, debutarán en Pokémon GO durante el Tour de Pokémon GO: Alola, que tendrá lugar en febrero de 2027! Durante los eventos del Tour de GO de este año, podrán enfrentarse...",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-19",
-      "end_date": null,
-      "date_range_label": "19 dic 2026 → 19 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Silvally (Tipos: Normal • Salvaje Hundo Nv.30/35: 2529 / 2740)",
-      "search_filter": "+Silvally&4*,3*",
-      "guide_url": "https://pokemongolive.com/es_MX/news/type-null-and-silvally",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Silvally",
-          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 2529 / 2740",
-          "primary_type": "normal",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Silvally (PC 100%)",
-            "• Salvaje máx Nv.30: 2529",
-            "• Clima máx Nv.35:  2740",
-            "• Misión / Huevo:   1264 / 1686"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Normal): Tackle + Tri Attack"
-          ],
-          "explanation": "Familia Silvally: revisa 2529 (Nv.30) y 2740 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Tackle + Tri Attack.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Silvally&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/silvally/",
-          "context_label": "Evento GO: ¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/type-null-and-silvally"
-      ],
-      "published_at": "2026-12-19T00:23:33Z",
-      "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:grookey-scorbunny-sobble-spotlight",
@@ -14529,6 +14460,75 @@ window.POKE_ALERTS_DB = {
       "published_at": "2026-12-02T18:23:30Z",
       "first_seen_at": "2026-12-02T18:23:30Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
+    },
+    {
+      "id": "pogo:agua-disfruten-hemisferio-sur-tipo-verano",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!",
+      "title_original": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!",
+      "summary": "¿Sabían que, mientras en el hemisferio norte hace frío y es invierno, en el hemisferio sur se disfruta de un verano cálido y soleado? En Australia, Nueva Zelanda y gran parte de Sudamérica, las vacaciones de fin de año coinciden con la época más calurosa del año.",
+      "action_guide": "¿Sabían que, mientras en el hemisferio norte hace frío y es invierno, en el hemisferio sur se disfruta de un verano cálido y soleado? En Australia, Nueva Zelanda y gran parte de Sudamérica, las vacaciones de fin de...",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-04",
+      "end_date": null,
+      "date_range_label": "04 dic 2026 → 04 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "¿Sabían que, mientras en el hemisferio norte hace frío y es",
+            "invierno, en el hemisferio sur se disfruta de un verano cálido",
+            "y soleado? En Australia, Nueva Zelanda y gran parte de"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia / Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026",
+          "context_label": "Noticia GO: ¡Disfruten el verano en el hemisferio sur con Pokémon de tipo Agua!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/pokemon-go-summer-splash-2026"
+      ],
+      "published_at": "2026-12-04T14:58:42Z",
+      "first_seen_at": "2026-12-04T14:58:42Z",
+      "last_updated_at": "2026-12-19T05:23:17Z"
     },
     {
       "id": "pogo:december-emocionantes-go-pass-recompensas",
