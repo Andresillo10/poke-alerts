@@ -99,6 +99,11 @@ jobs:
           fi
           if [ -n "${{ inputs.resend_uid }}" ]; then
             EXTRA_ARGS="$EXTRA_ARGS --resend-uid ${{ inputs.resend_uid }}"
+          elif [ "${{ github.event_name }}" = "push" ] && [ -f .github/manual_run.txt ]; then
+            RESEND_FROM_FILE=$(sed -n 's/.*resend:[[:space:]]*//p' .github/manual_run.txt | head -n 1 | tr -d '\r\n')
+            if [ -n "$RESEND_FROM_FILE" ]; then
+              EXTRA_ARGS="$EXTRA_ARGS --resend-uid $RESEND_FROM_FILE"
+            fi
           fi
           python -m src.main $EXTRA_ARGS
 

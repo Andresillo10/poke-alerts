@@ -105,7 +105,7 @@ def translate_en_to_es(
         replacements[token] = original_or_es
         return token
 
-    working = clean
+    working = apply_post_translation_fixes(clean)
     for raw_code in protected_tokens or []:
         if raw_code:
             working = working.replace(raw_code, make_token(raw_code))
