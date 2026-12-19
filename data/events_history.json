@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 02:49 COT",
+  "generated_at": "2026-12-19 03:23 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -463,7 +463,7 @@
       "title": "Elige tu camino: Destinos de ensueño (Diciembre 15, 2026)",
       "title_original": "Choose Your Path: Daydream Destinations (December 15, 2026)",
       "summary": "Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar para determinar tus tareas y bonificaciones de Investigación Temporal.",
-      "action_guide": "De qué trata: Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar para determinar tu... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -478,7 +478,7 @@
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Battle (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket",
+      "rewards": "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket",
       "highlights": [
         "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos): caramelos extra para atrapar Pokémon con Buenos Lanzamientos o mejores; Batalla (Team GO Rocket): componentes extra misteriosos de Reclutas del Team GO Rocket",
         "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
@@ -539,7 +539,7 @@
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:ho-oh-raid",
@@ -1329,7 +1329,7 @@
       "title": "Pase de GO: Diciembre",
       "title_original": "GO Pass: December",
       "summary": "¡Encuentra a Kyurem y eclosiona huevos con la Incubadora Temporal en Pase de GO: Diciembre! El Pase de GO y Pase de GO Deluxe para Diciembre estarán disponibles desde el 1 de Diciembre de 2026 a las 10:00 am hasta el 5 de Enero de 2027 a las 10:00 am hora local.",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ Pase de GO dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
       "requires_battles": false,
       "activities": [
         "🎟️ Subir niveles del Pase",
@@ -1349,7 +1349,7 @@
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: 1.5× PX al subir niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios al girar Poképaradas y Gimnasios",
+      "rewards": "Bonificaciones: 1.5× PX al subir niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios",
       "highlights": [
         "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
         "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
@@ -1416,7 +1416,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:adidas",
@@ -1912,7 +1912,6 @@
       ],
       "milestones": [
         "Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36",
-        "Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36",
         "Recoge 3 Cartas Promo diferentes de este evento → 12× Sobre Promo",
         "Inicia sesión (Día 1) → 1",
         "Inicia sesión (Día 2) → 2× Sobre Promoción",
@@ -1926,7 +1925,8 @@
         "Elección Mágica 5 veces → 12× Sobre Promo",
         "Recoge 30 cartas → 1× Sobre Promo",
         "Recoge 60 cartas → 12× Sobre Promo",
-        "Recoge 3 Cartas Promo diferentes de este evento → 12 × Sobre Promo"
+        "Haz 1 Elección Mágica → 1× Sobre Promo",
+        "Consigue 25 cartas → 1× Sobre Promo"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -2020,7 +2020,7 @@
       ],
       "published_at": "2026-12-18T15:23:28Z",
       "first_seen_at": "2026-12-18T15:23:28Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -2280,7 +2280,7 @@
         "Termine 2 Misiones en la tabla anterior → 3",
         "Termina 3 Misiones en la tabla anterior → 4× Sobre Promo",
         "Termina 4 Misiones en la tabla anterior → 1× Cupón de evento",
-        "Dificultad → Posibilidad de caída del Sobre Promo C Series Vol.2",
+        "Dificultad → Posibilidad de lanzamiento de Sobre Promo C Series Vol.2",
         "Principiante → ?",
         "Intermedio → ?",
         "Avanzado → ?",
@@ -2484,7 +2484,7 @@
       ],
       "published_at": "2026-12-18T09:24:12Z",
       "first_seen_at": "2026-12-18T09:24:12Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -2655,59 +2655,6 @@
       "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
-      "id": "tcgp:2027-deluxe-january-mega-pack-rerun",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "Sobre Deluxe: Mega (B4b) enero de 2027 Regreso",
-      "title_original": "Deluxe Pack: Mega (B4b) January 2027 Rerun",
-      "summary": "The Sobre Deluxe: ex (B4b) - Disponibilidad por tiempo limitado",
-      "action_guide": "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena.",
-      "requires_battles": false,
-      "activities": [
-        "📢 Novedad / Expansión",
-        "✅ Sin combates"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-19",
-      "end_date": null,
-      "date_range_label": "Desde 19 dic 2026 (sin fecha fin publicada)",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/deluxe-b4b-no-date.webp",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": null,
-      "event_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/"
-      ],
-      "published_at": "2026-12-19T07:26:10Z",
-      "first_seen_at": "2026-12-19T07:26:10Z",
-      "last_updated_at": "2026-12-19T07:43:39Z"
-    },
-    {
       "id": "pogo:2027-charcadet-community-january",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -2802,6 +2749,59 @@
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
       "last_updated_at": "2026-12-19T07:39:47Z"
+    },
+    {
+      "id": "tcgp:2027-deluxe-january-mega-pack-rerun",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "Sobre Deluxe: Mega (B4b) enero de 2027 Regreso",
+      "title_original": "Deluxe Pack: Mega (B4b) January 2027 Rerun",
+      "summary": "The Sobre Deluxe: ex (B4b) - Disponibilidad por tiempo limitado",
+      "action_guide": "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena.",
+      "requires_battles": false,
+      "activities": [
+        "📢 Novedad / Expansión",
+        "✅ Sin combates"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-19",
+      "end_date": null,
+      "date_range_label": "Desde 19 dic 2026 (sin fecha fin publicada)",
+      "status": "activo",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/deluxe-b4b-no-date.webp",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/"
+      ],
+      "published_at": "2026-12-19T07:26:10Z",
+      "first_seen_at": "2026-12-19T07:26:10Z",
+      "last_updated_at": "2026-12-19T07:43:39Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -3478,9 +3478,7 @@
         "🔥 1/2 distancia para eclosionar Huevos*",
         "🔥 Mayor probabilidad de que eclosione Chingling Variocolor",
         "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
-        "🔥 2× Dulces de huevos para incubar*",
-        "🔥 Mayor probabilidad de eclosión de Chingling Variocolor",
-        "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
+        "🔥 Mayor probabilidad de eclosión de Chingling Variocolor"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -3589,7 +3587,7 @@
       ],
       "published_at": "2026-12-04T07:23:32Z",
       "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:hatch",
@@ -3844,7 +3842,7 @@
       "title": "Winter Holiday 2026",
       "title_original": "Winter Holiday 2026",
       "summary": "¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece recompensas y bonificaciones por hitos. El evento se extiende desde el 22 de Diciembre de 2026 a las 10 am hasta el 28 de Diciembre de 2026 a las 8 pm hora local.",
-      "action_guide": "De qué se trata: ¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece recompensas e hitos... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: ¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -3857,10 +3855,10 @@
         "🔥 Pase de incursión en gimnasios al día (+1 (Pase de GO Deluxe))",
         "🌿 Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
         "🔥 1/2 distancia para eclosionar Huevos cuando los Huevos se colocan en una Incubadora durante el evento",
-        "🔥 Pase de GO Deluxe: Un Raid Pass adicional gratis por día de Fotodiscos de Gimnasios giratorios",
-        "🔥 1.5× XP en Incursiones",
-        "🔥 Incubator Distance (50% (Pase de GO))",
-        "🔥 Gift Polvo Estelar (*2 (Pase de GO Deluxe))"
+        "🔥 Pase de GO Deluxe: Un Raid Pass adicional gratis por día desde Fotodiscos de Gimnasios giratorios",
+        "🔥 1,5× XP en Incursiones",
+        "🔥 Distancia Incubadora (50% (Pase de GO))",
+        "🔥 Experiencia de incursión (+50% (Pase de GO))"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -4009,7 +4007,7 @@
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:39:47Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
@@ -4271,7 +4269,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4654,8 +4652,7 @@
         "🔥 3× PX por captura",
         "🔥 Incienso de 3 horas",
         "🌿 Pokémon destacados: Treecko",
-        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile",
-        "🔥 3× PX por captura"
+        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile"
       ],
       "deck_intro": "",
       "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
@@ -4663,8 +4660,7 @@
       "highlights": [
         "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas",
         "Pokémon destacados: Treecko",
-        "Variocolor disponibles: Treecko, Grovyle, Sceptile",
-        "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas"
+        "Variocolor disponibles: Treecko, Grovyle, Sceptile"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -4789,108 +4785,7 @@
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
-    },
-    {
-      "id": "pogo:dynamax-max-monday-roggenrola",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Roggenrola durante Lunes Max",
-      "title_original": "Dynamax Roggenrola during Max Monday",
-      "summary": "Dynamax Roggenrola podrá aparecer en Combates Max desde el 4 de enero de 2027 hasta el 10 de enero de 2027. Durante Destinos de ensueño, Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana. Combates Max rotará para presentar diferentes Pokémon Dynamax. Roggenrola",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2027-01-04",
-      "end_date": "2027-01-04",
-      "date_range_label": "04 ene 2027 → 04 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Roggenrola (PC 100%: 688 (Nv.20) • 860 (Nv.25))",
-      "search_filter": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
-      "guide_url": "https://leekduck.com/events/max-mondays-2027-01-04/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Roggenrola",
-          "subtitle": "PC 100%: 688 (Nv.20) • 860 (Nv.25)",
-          "primary_type": "rock",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Roca",
-            "PC 100% Nv.20: 688",
-            "PC 100% Clima Nv.25: 860",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Agua (×1.6)",
-            "• Lucha (×1.6)",
-            "• Planta (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Kyogre Primigenio (Cascada + Pulso Primigenio)",
-            "2. Groudon Oscuro (Disparo Lodo + Filo del Abismo)",
-            "3. Zamazenta (Escudo Supremo) (Garra Metal + Embate Supremo)",
-            "4. Necrozma Melena Crepuscular (Garra Metal + Meteoimpacto)",
-            "5. Mamoswine Oscuro (Mud Slap + Fuerza Equina)",
-            "6. Ursaluna Oscuro (Golpe Roca + Fuerza Equina)"
-          ],
-          "explanation": "Vulnerable a Acero, Agua, Lucha. Lidera tu equipo con Kyogre Primigenio y verifica el 100% IV al capturar: 688 (normal) o 860 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Roggenrola durante Lunes Max"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Roggenrola",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00_shiny.png",
-          "role": "Dinamax",
-          "cp_normal": 688,
-          "cp_boosted": 860
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Roggenrola",
-      "schedule_label": "Lun 04 ene • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Diancie",
-        "Mega Tyranitar",
-        "Mega Aerodactyl"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2027-01-04/"
-      ],
-      "published_at": "2026-12-15T15:24:25Z",
-      "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:2027-new-year",
@@ -4913,8 +4808,8 @@
         "🌿 Pokémon salvajes: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby",
         "🔥 Mayor probabilidad de encontrar Abra Variocolor",
         "🔥 Aipom Variocolor",
-        "🔥 y Popplio Variocolor de Investigación de Campo Investigación y Temporal",
-        "🔥 Chance Variocolor: Aipom, Abra, Popplio (aumentado)"
+        "🔥 y Popplio Variocolor de Investigación de Campo e Investigación Temporal",
+        "🔥 Chance Variocolor: Aipom, Abra, Popplio (Aumentado)"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -5060,7 +4955,108 @@
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:39:47Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
+    },
+    {
+      "id": "pogo:dynamax-max-monday-roggenrola",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Roggenrola durante Lunes Max",
+      "title_original": "Dynamax Roggenrola during Max Monday",
+      "summary": "Dynamax Roggenrola podrá aparecer en Combates Max desde el 4 de enero de 2027 hasta el 10 de enero de 2027. Durante Destinos de ensueño, Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana. Combates Max rotará para presentar diferentes Pokémon Dynamax. Roggenrola",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "date_range_label": "04 ene 2027 → 04 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Roggenrola (PC 100%: 688 (Nv.20) • 860 (Nv.25))",
+      "search_filter": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
+      "guide_url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Roggenrola",
+          "subtitle": "PC 100%: 688 (Nv.20) • 860 (Nv.25)",
+          "primary_type": "rock",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Roca",
+            "PC 100% Nv.20: 688",
+            "PC 100% Clima Nv.25: 860",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Agua (×1.6)",
+            "• Lucha (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyogre Primigenio (Cascada + Pulso Primigenio)",
+            "2. Groudon Oscuro (Disparo Lodo + Filo del Abismo)",
+            "3. Zamazenta (Escudo Supremo) (Garra Metal + Embate Supremo)",
+            "4. Necrozma Melena Crepuscular (Garra Metal + Meteoimpacto)",
+            "5. Mamoswine Oscuro (Mud Slap + Fuerza Equina)",
+            "6. Ursaluna Oscuro (Golpe Roca + Fuerza Equina)"
+          ],
+          "explanation": "Vulnerable a Acero, Agua, Lucha. Lidera tu equipo con Kyogre Primigenio y verifica el 100% IV al capturar: 688 (normal) o 860 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyogre,Groudon,Zamazenta,Necrozma,Mamoswine,Ursaluna",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Roggenrola durante Lunes Max"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Roggenrola",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00_shiny.png",
+          "role": "Dinamax",
+          "cp_normal": 688,
+          "cp_boosted": 860
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Roggenrola",
+      "schedule_label": "Lun 04 ene • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Diancie",
+        "Mega Tyranitar",
+        "Mega Aerodactyl"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+      ],
+      "published_at": "2026-12-15T15:24:25Z",
+      "first_seen_at": "2026-12-15T15:24:25Z",
+      "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -5382,7 +5378,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5536,9 +5532,8 @@
         "🔥 Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios",
         "🔥 Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado",
         "🔥 Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
-        "🔥 Límite de 20 pases de incursión remota",
+        "🔥 Límite de 20 pasos de incursión remota",
         "🔥 Hasta 6 pases de incursión gratis en Gimnasios",
-        "🔥 Froslass capturado de Super Megaincursiones tendrá Mega Nivel 1 desbloqueado",
         "🔥 Mayor probabilidad de encontrarte con Froslass Variocolor de Super Megaincursiones"
       ],
       "deck_intro": "",
@@ -5657,7 +5652,7 @@
       ],
       "published_at": "2026-12-17T22:23:24Z",
       "first_seen_at": "2026-12-17T22:23:24Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -5770,17 +5765,17 @@
       "title": "Winter Marathon: Warming Up",
       "title_original": "Winter Marathon: Warming Up",
       "summary": "Incuba huevos de 5 km con temas de eventos, desbloquea bonificaciones a través del pase de GO del maratón de invierno y completa la Investigación Temporal gratuita para encontrarte con Pikachu con una visera de maratón. Maratón de Invierno: Calentamiento se ejecuta desde el martes 5 de enero a las 10:00 a. m. hasta el lunes 11 de enero de 2027 a las 8:00 p. m. hora local.",
-      "action_guide": "De qué se trata: Incubar huevos de 5 km con el tema del evento, desbloquear Bonificaciones a través del Pase de GO del Maratón de Invierno y completar la Investigación Temporal gratuita para encontrar a Pikachu con una visera de maratón. Winter Marathon: Warming Up se ejecuta desde el martes,... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: Incuba huevos de 5 km con temas de eventos, desbloquea bonificaciones a través del pase de GO del maratón de invierno y completa la Investigación Temporal gratuita para encontrarte con Pikachu con una visera de maratón.... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
         "🌿 Capturas y bonus"
       ],
       "milestones": [
-        "🔥 Boosted Shiny odds for Machop and Scraggy",
-        "🔥 2× XP por girar PokéParadas con el Pase de GO gratuito",
+        "🔥 Probabilidades mejoradas de Shiny para Machop y Scraggy",
+        "🔥 2× XP por girar PokéStops con el Pase de GO gratuito",
         "🔥 3× XP por girar PokéParadas con Pase de GO Deluxe",
-        "🔥 ½ Distancia de Eclosión de Huevos incubados durante el evento con el Pase de GO gratuito"
+        "🔥 ½ Distancia de Eclosión de Huevos para Huevos incubados durante el evento con el Pase de GO gratuito"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -5925,7 +5920,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -6157,7 +6152,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6536,14 +6531,12 @@
         "🌀 Combates Max en Nodos"
       ],
       "milestones": [
-        "🔥 Recoge hasta 1600 Partículas Max",
+        "🔥 Recoge hasta 1,600 Partículas Max",
         "🔥 Todo Nodos Energéticos albergará batallas Gigantamax",
         "🔥 Nodos Energéticos se actualizará con más frecuencia",
         "🔥 Más Nodos Energéticos estarán activos",
-        "🔥 Recoge hasta 1600 partículas como máximo",
         "🔥 Todos los Nodos Energéticos albergarán Gigantamax Partidas",
-        "🔥 Nodos Energéticos se refrescará con mayor frecuencia",
-        "🔥 Más Nodos Energéticos estarán activos"
+        "🔥 Nodos Energéticos se actualizará con mayor frecuencia"
       ],
       "deck_intro": "",
       "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
@@ -6658,7 +6651,7 @@
       ],
       "published_at": "2026-12-18T07:23:42Z",
       "first_seen_at": "2026-12-18T07:23:42Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:dynamax-mareanie-max-monday",
@@ -7096,7 +7089,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7355,7 +7348,7 @@
       "title": "Gone Fishing",
       "title_original": "Gone Fishing",
       "summary": "Wishiwashi hace su debut en Pokémon GO en encuentros Party Play, ¡y Tatsugiri Variocolor se puede encontrar por primera vez! Los módulos Rainy Lure atraen Pokémon del evento, Dondozo y Pyukumuku aparecen en Incursiones, y un evento Pase de GO ofrece recompensas y bonificaciones por hitos. El evento se extiende desde el 19 de enero de 2027 a las 10 am hasta el 25 de enero de 2027 a las 8 pm hora local.",
-      "action_guide": "De qué trata: Wishiwashi hace su debut Pokémon GO en encuentros de Party Play, ¡y Tatsugiri Variocolor se puede encontrar por primera vez! Los módulos Rainy Lure atraen Pokémon del evento, Dondozo y Pyukumuku aparecen en Incursiones, y un evento... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: Wishiwashi hace su debut en Pokémon GO en encuentros Party Play, ¡y Tatsugiri Variocolor se puede encontrar por primera vez! Los módulos Rainy Lure atraen Pokémon del evento, Dondozo y Pyukumuku aparecen en Incursiones, y un... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -7363,8 +7356,8 @@
       ],
       "milestones": [
         "🔥 Los módulos Rainy Lure activados durante el evento durarán el doble",
-        "🔥 Pase de GO Deluxe: 2× XP for winning Incursiones",
-        "🔥 2× XP for Buenos Lanzamientos o mejores"
+        "🔥 Pase de GO Deluxe: 2× XP por ganar Incursiones",
+        "🔥 2× XP para Buenos Lanzamientos o mejores"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -7507,7 +7500,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:39:47Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:dynamax-max-monday-trapinch",
@@ -8010,7 +8003,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -8295,104 +8288,6 @@
       "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
-      "id": "pogo:go-january-pass",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Pase de GO: Enero",
-      "title_original": "GO Pass: January",
-      "summary": "Reshiram y Lucky Trinket reciben el año nuevo en Pase de GO: Enero! El Pase de GO y Pase de GO Deluxe de Enero estarán disponibles desde el 5 de enero de 2027 a las 10:00 am hasta el 2 de febrero de 2027 a las 10:00 am hora local.",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ Pase de GO dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
-      "requires_battles": false,
-      "activities": [
-        "🤝 Intercambios con Suerte",
-        "🌿 Capturas destacadas"
-      ],
-      "milestones": [
-        "🔥 XP aumentado al aumentar los niveles de amistad",
-        "🔥 2× daño adicional de amistad en incursiones",
-        "🔥 Abre hasta 40 regalos por día",
-        "🔥 Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
-        "🔥 Aumento de XP al aumentar los niveles de Amistad",
-        "🔥 2× daño extra por Amistad en Incursiones",
-        "🔥 Abre hasta 40 regalos al día",
-        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
-        "🔥 Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: XP aumentado al aumentar los niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios al girar Poképaradas y Gimnasios",
-      "highlights": [
-        "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
-        "Bonificaciones: XP aumentado al aumentar los niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
-        "Bonificaciones: XP aumentado al aumentar los niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2027-01-05",
-      "end_date": "2027-02-02",
-      "date_range_label": "05 ene 2027 → 02 feb 2027",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "intercambiar&!favorito",
-      "guide_url": "https://leekduck.com/events/go-pass-january-2027/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Increased XP from increasing Friendship levels; 2×",
-            "Friendship bonus damage en Incursiones; Abre hasta 40 regalos al día;"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Aprovecha probabilidad aumentada de Intercambio con Suerte",
-            "Combina Huevo Suerte al subir amistad o completar misiones",
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "Pase GO: enero: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro rápido de candidatos para intercambio:",
-          "search_string": "intercambiar&!favorito",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/go-pass-january-2027/",
-          "context_label": "Evento GO: Pase GO: enero"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 05 ene al 02 feb 2027",
-      "event_bonuses": [
-        "Aumento de XP al aumentar los niveles de Amistad.",
-        "2× daño extra por Amistad en Incursiones",
-        "Abre hasta 40 regalos al día",
-        "Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios",
-        "Guarda 10 regalos extra en tu Bolsa",
-        "2× duración del Incienso de Aventura Diario"
-      ],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/go-pass-january-2027/"
-      ],
-      "published_at": "2026-12-18T22:23:43Z",
-      "first_seen_at": "2026-12-18T22:23:43Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
-    },
-    {
       "id": "pogo:mega-raid-steelix",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -8527,6 +8422,103 @@
       "last_updated_at": "2026-12-19T07:26:10Z"
     },
     {
+      "id": "pogo:go-january-pass",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Pase de GO: Enero",
+      "title_original": "GO Pass: January",
+      "summary": "Reshiram y Lucky Trinket reciben el año nuevo en Pase de GO: Enero! El Pase de GO y Pase de GO Deluxe de Enero estarán disponibles desde el 5 de enero de 2027 a las 10:00 am hasta el 2 de febrero de 2027 a las 10:00 am hora local.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "requires_battles": false,
+      "activities": [
+        "🤝 Intercambios con Suerte",
+        "🌿 Capturas destacadas"
+      ],
+      "milestones": [
+        "🔥 XP aumentado al aumentar los niveles de amistad",
+        "🔥 2× daño adicional de amistad en incursiones",
+        "🔥 Abre hasta 40 regalos por día",
+        "🔥 Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
+        "🔥 2× daño extra por Amistad en Incursiones",
+        "🔥 Abre hasta 40 regalos al día",
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+        "🔥 Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: XP aumentado al aumentar los niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios",
+      "highlights": [
+        "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
+        "Bonificaciones: XP aumentado al aumentar los niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+        "Bonificaciones: XP aumentado al aumentar los niveles de Amistad; 2× daño extra por Amistad en Incursiones; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-05",
+      "end_date": "2027-02-02",
+      "date_range_label": "05 ene 2027 → 02 feb 2027",
+      "status": "proximo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "intercambiar&!favorito",
+      "guide_url": "https://leekduck.com/events/go-pass-january-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Increased XP from increasing Friendship levels; 2×",
+            "Friendship bonus damage en Incursiones; Abre hasta 40 regalos al día;"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Aprovecha probabilidad aumentada de Intercambio con Suerte",
+            "Combina Huevo Suerte al subir amistad o completar misiones",
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "Pase GO: enero: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro rápido de candidatos para intercambio:",
+          "search_string": "intercambiar&!favorito",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/go-pass-january-2027/",
+          "context_label": "Evento GO: Pase GO: enero"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 05 ene al 02 feb 2027",
+      "event_bonuses": [
+        "Aumento de XP al aumentar los niveles de Amistad.",
+        "2× daño extra por Amistad en Incursiones",
+        "Abre hasta 40 regalos al día",
+        "Recibe hasta 125 regalos al día al girar Poképaradas y Gimnasios",
+        "Guarda 10 regalos extra en tu Bolsa",
+        "2× duración del Incienso de Aventura Diario"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/go-pass-january-2027/"
+      ],
+      "published_at": "2026-12-18T22:23:43Z",
+      "first_seen_at": "2026-12-18T22:23:43Z",
+      "last_updated_at": "2026-12-19T08:23:46Z"
+    },
+    {
       "id": "pogo:raid-reshiram",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -8658,7 +8650,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -9350,7 +9342,7 @@
       "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
       "title_original": "Pokémon GO Tour: Alola - Kaohsiung 2027",
       "summary": "Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. Fechas: 19 al 21 de febrero de 2027 Ubicación: Love River Bay y Pier-2 Art Center, Kaohsiung, Taiwán Horario del evento: 9:00 a. m. – 5:00 p. m. GMT+8 cada día Precio de la entrada: NT$818 Se requiere una entrada en persona para jugar al evento durante el día. El boleto proporciona un día de evento seleccionado.",
-      "action_guide": "De qué se trata: Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. Fechas: 19 al 21 de febrero de 2027 Ubicación: Love River Bay y Pier-2 Art Center, Kaohsiung, Taiwán... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. Fechas: 19 al 21 de febrero de 2027 Ubicación: Love River Bay y Pier-2 Art Center, Kaohsiung,... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -9359,8 +9351,8 @@
       "milestones": [
         "🔥 Mayor probabilidad de encontrar Pokémon Shiny",
         "🔥 1/2 distancia de eclosión para huevos colocados en incubadoras durante el evento",
-        "🔥 Hasta 6 operaciones especiales por día",
-        "🔥 1/2 Polvo Estelar cost for trades"
+        "🔥 Hasta 6 Operaciones Especiales por día",
+        "🔥 1/2 Polvo Estelar costo para intercambios"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -9506,7 +9498,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-night-tour-ultra",
@@ -9527,8 +9519,7 @@
       "milestones": [
         "🔥 5000 XP adicionales por incursiones completadas",
         "🔥 2× Caramelos por atrapar Pokémon",
-        "🔥 5000 XP adicionales por incursiones completadas",
-        "🔥 2× Candy al capturar Pokémon"
+        "🔥 2× Caramelos al capturar Pokémon"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -9669,7 +9660,7 @@
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-tour",
@@ -9681,7 +9672,7 @@
       "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
       "title_original": "Pokémon GO Tour: Alola - Los Angeles 2027",
       "summary": "Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. Fechas: 19 al 21 de febrero de 2027 Ubicación: Estadio Rose Bowl y campo de golf Brookside, Los Ángeles, California Horario del evento: 9:00 a. m. – 5:00 p. m. PST cada día Precio del boleto: US$30 Se requiere un boleto en persona para jugar al evento durante el día. El boleto proporciona un día de evento seleccionado.",
-      "action_guide": "De qué se trata: Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. Fechas: 19 al 21 de febrero de 2027 Ubicación: Rose Bowl Stadium y Brookside Golf Course, Los Ángeles,... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. Fechas: 19 al 21 de febrero de 2027 Ubicación: Estadio Rose Bowl y campo de golf Brookside, Los... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
@@ -9690,8 +9681,8 @@
       "milestones": [
         "🔥 Mayor probabilidad de encontrar Pokémon Shiny",
         "🔥 1/2 distancia de eclosión para huevos colocados en incubadoras durante el evento",
-        "🔥 Hasta 6 operaciones especiales por día",
-        "🔥 1/2 Polvo Estelar cost for trades"
+        "🔥 Hasta 6 Operaciones Especiales por día",
+        "🔥 1/2 Polvo Estelar costo para intercambios"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -9837,7 +9828,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-night-tour-ultra",
@@ -9858,8 +9849,7 @@
       "milestones": [
         "🔥 5000 XP adicionales por incursiones completadas",
         "🔥 2× Caramelos por atrapar Pokémon",
-        "🔥 5000 XP adicionales por incursiones completadas",
-        "🔥 2× Candy al capturar Pokémon"
+        "🔥 2× Caramelos al capturar Pokémon"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -10000,7 +9990,7 @@
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:2027-catch-cup-edition-go-great-league-master-mega",
@@ -10202,17 +10192,17 @@
       "title": "Pokémon GO Tour: Alola - Global 2027",
       "title_original": "Pokémon GO Tour: Alola - Global 2027",
       "summary": "Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. El evento global incluye juego gratuito y una entrada paga opcional. Fechas: 27 y 28 de febrero de 2027 Ubicación: mundial Horario del evento: 10:00 a. m. a 6:00 p. m. hora local cada día",
-      "action_guide": "De qué se trata: Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. El evento global incluye juego gratuito y una entrada paga opcional. Fechas: 27–28 de febrero de 2027... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "De qué trata: Pokémon GO Tour regresa para celebrar la región de Alola de Pokémon Sol, Pokémon Luna, Pokémon Ultra Sol y Pokémon Ultra Luna. El evento global incluye juego gratuito y una entrada paga opcional. Fechas: 27 y 28 de febrero de... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
       "requires_battles": false,
       "activities": [
         "🎯 Pestaña Hoy / Eventos",
         "🌿 Capturas y bonus"
       ],
       "milestones": [
-        "🔥 Hasta 6 operaciones especiales por día",
-        "🔥 1/2 Polvo Estelar cost for trades",
+        "🔥 Hasta 6 Operaciones Especiales por día",
+        "🔥 1/2 Polvo Estelar costo para oficios",
         "🔥 Hasta 3 corazones de amigos por día cada uno para jugar, tomar instantáneas, seguir una ruta y visitar un lugar nuevo",
-        "🔥 Mayor probabilidad de encontrar Pokémon Shiny durante el horario del evento"
+        "🔥 Mayor probabilidad de encontrar Pokémon Shiny durante las horas del evento"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -10359,7 +10349,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:alola-global-go-tour",
@@ -10384,9 +10374,8 @@
         "🔥 Oportunidad brillante (aumentada (boleto))",
         "🔥 Duración del Incienso (*2 (Boleto))",
         "🌿 Pokémon salvajes: Sandshrew, Vulpix, Diglett, Meowth, Geodude, Grimer, Exeggcute, Cubone",
-        "🔥 Special Trades a Day (6)",
-        "🔥 Trade Polvo Estelar Cost (50%)",
-        "🔥 Buddy Hearts de juego, instantáneas, nuevos lugares y rutas (3)",
+        "🔥 Operaciones Especiales al Día (6)",
+        "🔥 Comercio Polvo Estelar Costo (50%)",
         "🔥 Chance Variocolor (Aumentado (Boleto))"
       ],
       "deck_intro": "",
@@ -10587,7 +10576,7 @@
       ],
       "published_at": "2026-12-03T09:23:33Z",
       "first_seen_at": "2026-12-03T09:23:33Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:edition-great-league-master-mega-ultra",
@@ -10747,7 +10736,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:49:35Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -13115,80 +13104,6 @@
       "last_updated_at": "2026-11-25T18:23:25Z"
     },
     {
-      "id": "pogo:go-november-pass",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Pase de GO: Noviembre",
-      "title_original": "GO Pass: November",
-      "summary": "¡Consigue Pokémonedas y enfréntate a Groudon en el Pase de GO: noviembre! El Pase de GO y el Pase de GO Deluxe de noviembre estarán disponibles desde el 3 de noviembre de 2026 a las 10:00 hasta el 1 de diciembre de 2026 a las 10:00, hora local.",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ Pase de GO dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
-      "requires_battles": false,
-      "activities": [
-        "🎟️ Subir niveles del Pase",
-        "🎯 Tareas diarias"
-      ],
-      "milestones": [
-        "🔥 +1 Caramelo extra al intercambiar",
-        "🔥 Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar",
-        "🔥 Abre hasta 40 regalos al día",
-        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
-      "highlights": [
-        "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-03",
-      "end_date": "2026-12-01",
-      "date_range_label": "03 nov 2026 -> 01 dic 2026",
-      "status": "finalizado",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/go-pass-november-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: +1 Caramelo extra al intercambiar; Trainers",
-            "level 31 and above will receive one guaranteed Candy XL when"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "GO Pass: November: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/go-pass-november-2026/",
-          "context_label": "Evento GO: GO Pass: November"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/go-pass-november-2026/"
-      ],
-      "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-23T15:39:49Z"
-    },
-    {
       "id": "pogo:catch-cup-edition-great-league-master-mega-trails-twilight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -13404,6 +13319,80 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-11-25T15:23:15Z"
+    },
+    {
+      "id": "pogo:go-november-pass",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Pase de GO: Noviembre",
+      "title_original": "GO Pass: November",
+      "summary": "¡Consigue Pokémonedas y enfréntate a Groudon en el Pase de GO: noviembre! El Pase de GO y el Pase de GO Deluxe de noviembre estarán disponibles desde el 3 de noviembre de 2026 a las 10:00 hasta el 1 de diciembre de 2026 a las 10:00, hora local.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "requires_battles": false,
+      "activities": [
+        "🎟️ Subir niveles del Pase",
+        "🎯 Tareas diarias"
+      ],
+      "milestones": [
+        "🔥 +1 Caramelo extra al intercambiar",
+        "🔥 Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar",
+        "🔥 Abre hasta 40 regalos al día",
+        "🔥 Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios",
+      "highlights": [
+        "Bonificaciones: +1 Caramelo extra al intercambiar; Entrenadores Nv.31+ reciben 1 Caramelo XL garantizado al intercambiar; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-03",
+      "end_date": "2026-12-01",
+      "date_range_label": "03 nov 2026 -> 01 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/go-pass-november-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: +1 Caramelo extra al intercambiar; Trainers",
+            "level 31 and above will receive one guaranteed Candy XL when"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "GO Pass: November: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/go-pass-november-2026/",
+          "context_label": "Evento GO: GO Pass: November"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+      ],
+      "published_at": "2026-11-18T16:29:39Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-23T15:39:49Z"
     },
     {
       "id": "pogo:incarnate-raid-shadow-tornadus",
@@ -13642,7 +13631,7 @@
       "end_date": "2026-12-02",
       "date_range_label": "18 nov 2026 → 02 dic 2026",
       "status": "finalizado",
-      "tactical_summary": "3 mazos QR: Raboot Lopunny, Paldean Clodsire, Mew ex Mega Mewtwo ex",
+      "tactical_summary": "3 mazos QR: Raboot Lopunny, Clodsire de Paldea, Mew ex Mega Mewtwo ex",
       "search_filter": "",
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [
@@ -13741,7 +13730,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "pogo:spotlight-wimpod",
@@ -14951,7 +14940,7 @@
       ],
       "milestones": [
         "Inicia sesión (Día 1) → 1× Sobre Deluxe Mega Booster",
-        "Inicia sesión (Día 2) → Paquete Deluxe Booster ex",
+        "Inicia sesión (Día 2) → 1× Sobre Deluxe ex Booster",
         "Inicia sesión (Día 3) → 1× Sobre Deluxe Mega Booster",
         "Inicia sesión (Día 4) → 1× Sobre Deluxe ex Booster",
         "Inicia sesión (Día 5) → 1× Polvo Iris",
@@ -15635,8 +15624,7 @@
       ],
       "milestones": [
         "🔥 PX por captura (*2)",
-        "🌿 Pokémon salvajes: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna, Bunnelby",
-        "🔥 PX por captura (*2)"
+        "🌿 Pokémon salvajes: Clefairy, Jigglypuff, Teddiursa, Skitty, Munna, Bunnelby"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -15752,7 +15740,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T08:23:46Z"
     },
     {
       "id": "tcgp:dual-emblem-fusion",
@@ -17915,7 +17903,7 @@
       "title": "¡El Pase de GO: diciembre los espera con emocionantes recompensas!",
       "title_original": "¡El Pase de GO: diciembre los espera con emocionantes recompensas!",
       "summary": "Desde el martes 1 de diciembre de 2026 a las 10:00 hasta el martes 5 de enero de 2027 a las 10:00 (hora local), ¡el Pase de GO y el Pase de GO Deluxe: diciembre estarán disponibles en Pokémon GO!",
-      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ Pase de GO dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
+      "action_guide": "Qué tienes que hacer: abre la pestaña Eventos ➔ GO Pass dentro de Pokémon GO y cumple los objetivos diarios (capturar, girar paradas, incursiones) para subir de rango y desbloquear las recompensas antes de fin de mes.",
       "requires_battles": false,
       "activities": [
         "📢 Anuncio oficial"
