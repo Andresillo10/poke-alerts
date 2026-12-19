@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 10:02 COT",
+  "generated_at": "2026-12-19 10:21 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -50,6 +50,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -64,7 +65,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXENCHANTING",
@@ -105,6 +106,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -119,7 +121,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXMELODY",
@@ -160,6 +162,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -174,7 +177,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:code:POKEMONGOXCROCSXELECTRIFYING",
@@ -215,6 +218,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -229,7 +233,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:clone-raid-special",
@@ -248,7 +252,7 @@
         "🚫 Sin Shiny"
       ],
       "milestones": [
-        "🔥 Límite de 20 pases de incursión remota",
+        "🔥 Límite de 20 pasos de incursión remota",
         "🔥 Hasta 6 pases de incursión gratis en Gimnasios",
         "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
         "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
@@ -259,7 +263,7 @@
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
       "highlights": [
-        "Bonificaciones: Límite de 20 pases de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios"
+        "Bonificaciones: Límite de 20 pasos de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -279,13 +283,13 @@
           "badge_label": "GUÍA RAIDS GO",
           "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
           "left_rows": [
-            "Ho-Oh: PC 100% 2207/2759",
-            "Mega Skarmory: PC 100% 1204/1506",
-            "Dialga: PC 100% 2307/2884 Oscuro"
+            "Ho-Oh: PC 100% 2207 / 2759",
+            "Mega Skarmory: PC 100% 1204 / 1506",
+            "Dialga Oscuro: PC 100% 2307 / 2884"
           ],
           "right_heading": "PREPARACIÓN RECOMENDADA",
           "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
             "Arma equipo predefinido antes de entrar al lobby",
             "Combina Huevo Suerte si encadenas varias incursiones"
           ],
@@ -349,15 +353,16 @@
       "shiny_note": "Shiny NO disponible en este evento (confirmado)",
       "schedule_label": "Sáb 19 dic 2026 • Todo el día (12:00 a. m. – 11:59 p. m.)",
       "event_bonuses": [
-        "Límite de 20 pases de incursión remota",
+        "Límite de 20 pasos de incursión remota",
         "Hasta 6 pases de incursión gratis en Gimnasios"
       ],
       "paid_ticket_price": "US$4.99",
+      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)",
       "paid_ticket_bonuses": [
         "Hasta 14 pases de incursión en Gimnasios",
-        "Mayor prob. de Caramelo Raro XL en Incursiones",
+        "Mayor probabilidad de conseguir Caramelos Raros XL de Incursiones",
         "+50% PX en Incursiones",
-        "2× Polvo Estelar en Incursiones"
+        "2× Polvo Estelar de Incursiones"
       ],
       "featured_attack": "Mewtwo Acorazado: Onda Mental",
       "recommended_megas": [
@@ -374,10 +379,9 @@
       "urls": [
         "https://leekduck.com/events/clone-special-raid-day-2026/"
       ],
-      "published_at": "2026-12-19T06:01:21Z",
+      "published_at": "2026-12-19T15:21:35Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -443,6 +447,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -457,7 +462,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-22T09:23:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:15-2026-choose-daydream-december-destinations-path",
@@ -530,6 +535,7 @@
         "Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -544,7 +550,7 @@
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:ho-oh-raid",
@@ -661,6 +667,7 @@
       "schedule_label": "Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -680,7 +687,7 @@
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
@@ -791,6 +798,7 @@
       "schedule_label": "Del 15 dic 2026 (9:00 p. m.) al 22 dic 2026 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -809,7 +817,7 @@
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:mega-raid-skarmory",
@@ -901,6 +909,7 @@
       "schedule_label": "Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -919,7 +928,7 @@
       ],
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:card-holidays-promo-themed-winter",
@@ -1014,6 +1023,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -1030,7 +1040,7 @@
       ],
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -1132,6 +1142,7 @@
       "schedule_label": "Del 17 nov 2026 (1:00 a. m.) al 31 dic 2026",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -1150,7 +1161,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:earn-every-xp",
@@ -1214,6 +1225,7 @@
       "schedule_label": "Del 15 dic 2026 (10:00 a. m.) al 03 ene 2027 (10:00 a. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -1228,7 +1240,7 @@
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:dialga-raid-shadow",
@@ -1319,6 +1331,7 @@
       "schedule_label": "Del 02 dic 2026 (6:00 a. m.) al 05 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -1337,7 +1350,7 @@
       ],
       "published_at": "2026-12-02T00:23:46Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:december-go-pass",
@@ -1415,6 +1428,7 @@
         "2× Incienso de Aventura Diario duration"
       ],
       "paid_ticket_price": "US$7.99",
+      "paid_ticket_price_cop": "~$29.900 COP aprox. (ref. US$7.99)",
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -1429,8 +1443,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$29.900 COP aprox. (ref. US$7.99)"
+      "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
       "id": "pogo:adidas",
@@ -1496,6 +1509,7 @@
       "schedule_label": "Del 25 sep 2026 (10:00 a. m.) al 15 ene 2027 (8:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -1510,7 +1524,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:daydream-destinations",
@@ -1665,6 +1679,7 @@
         "Más PX y Polvo Estelar al eclosionar Huevos"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -1683,7 +1698,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:pika-pikachu",
@@ -1768,6 +1783,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -1782,7 +1798,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -1846,6 +1862,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -1860,7 +1877,7 @@
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-clasicos-community-january-treecko",
@@ -1879,7 +1896,7 @@
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -1936,6 +1953,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -1954,7 +1972,7 @@
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-charcadet-community-january",
@@ -1973,7 +1991,7 @@
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2034,6 +2052,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2052,7 +2071,7 @@
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:2027-deluxe-january-mega-pack-rerun",
@@ -2093,6 +2112,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -2107,7 +2127,7 @@
       ],
       "published_at": "2026-12-19T07:26:10Z",
       "first_seen_at": "2026-12-19T07:26:10Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -2171,6 +2191,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -2185,7 +2206,7 @@
       ],
       "published_at": "2026-12-07T18:23:28Z",
       "first_seen_at": "2026-12-07T18:23:28Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
@@ -2204,7 +2225,7 @@
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2259,6 +2280,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2277,7 +2299,7 @@
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -2341,6 +2363,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -2355,7 +2378,7 @@
       ],
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:debut-equipo-pesca-reunan-wishiwashi",
@@ -2429,6 +2452,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2447,7 +2471,7 @@
       ],
       "published_at": "2026-12-18T21:23:24Z",
       "first_seen_at": "2026-12-18T21:23:24Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una",
@@ -2531,6 +2555,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2549,7 +2574,7 @@
       ],
       "published_at": "2026-12-17T18:23:36Z",
       "first_seen_at": "2026-12-17T18:23:36Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:alolan-dynamax-max-monday-sandshrew",
@@ -2633,6 +2658,7 @@
       "schedule_label": "Lun 21 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2651,7 +2677,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:delibird-spotlight",
@@ -2758,6 +2784,7 @@
         "2× PX por captura"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2776,7 +2803,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:chingling-hatch",
@@ -2892,6 +2919,7 @@
         "1/4 distancia para eclosionar Huevos*"
       ],
       "paid_ticket_price": "US$1.99",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -2910,8 +2938,7 @@
       ],
       "published_at": "2026-12-04T07:23:32Z",
       "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)"
+      "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
       "id": "pogo:hatch",
@@ -3062,6 +3089,7 @@
       "schedule_label": "Lun 28 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -3080,7 +3108,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:gift-holiday",
@@ -3144,6 +3172,7 @@
       "schedule_label": "Del 25 dic 2026 al 28 dic 2026 (8:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -3158,7 +3187,7 @@
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2026-holiday-winter",
@@ -3228,7 +3257,7 @@
           "context_label": "Evento GO: Vacaciones de invierno"
         }
       ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/winterholiday2026.jpg",
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
       "featured_pokemon": [
         {
           "name": "Tangela",
@@ -3313,6 +3342,7 @@
         "Pase de Raid de Gimnasios al día (+1 (Pase de GO Deluxe))"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -3333,7 +3363,7 @@
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
@@ -3444,6 +3474,7 @@
       "schedule_label": "Del 22 dic 2026 (9:00 p. m.) al 29 dic 2026 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -3462,7 +3493,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:lugia-raid",
@@ -3580,6 +3611,7 @@
       "schedule_label": "Del 23 dic 2026 (6:00 a. m.) al 29 dic 2026 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -3599,7 +3631,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3718,6 +3750,7 @@
       "schedule_label": "Del 23 dic 2026 (6:00 a. m.) al 29 dic 2026 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -3735,7 +3768,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -3951,6 +3984,7 @@
       "schedule_label": "Del 20 dic 2026 al 31 dic 2026",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -3965,7 +3999,7 @@
       ],
       "published_at": "2026-12-17T09:23:54Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -4106,6 +4140,7 @@
         "2× Caramelos por captura"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -4123,7 +4158,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:classic-community-january",
@@ -4333,6 +4368,7 @@
         "Módulos Cebo de 1 hora"
       ],
       "paid_ticket_price": "US$1.99",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
       "paid_ticket_bonuses": [],
       "featured_attack": "Sceptile: Planta Feroz",
       "recommended_megas": [
@@ -4351,8 +4387,7 @@
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)"
+      "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
       "id": "pogo:dynamax-max-monday-roggenrola",
@@ -4437,6 +4472,7 @@
       "schedule_label": "Lun 04 ene 2027 • 6:00 p. m. – 7:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -4455,7 +4491,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-new-year",
@@ -4522,7 +4558,7 @@
           "context_label": "Evento GO: Año nuevo 2027"
         }
       ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/newyears2027.jpg",
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
       "featured_pokemon": [
         {
           "name": "Pichu",
@@ -4604,6 +4640,7 @@
         "Chance Variocolor: Aipom, Abra, Popplio (Increased)"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -4624,7 +4661,7 @@
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -4741,6 +4778,7 @@
       "schedule_label": "Del 30 dic 2026 (6:00 a. m.) al 05 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -4759,7 +4797,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:landorus-raid-therian-thundurus-tornadus",
@@ -4931,6 +4969,7 @@
       "schedule_label": "Del 30 dic 2026 (6:00 a. m.) al 05 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -4950,7 +4989,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5064,6 +5103,7 @@
         "2× Transfer Candy"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -5082,7 +5122,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:froslass-mega-raid-super",
@@ -5207,6 +5247,7 @@
         "Mayor probabilidad de encontrarte con Froslass Variocolor de Super Megaincursiones"
       ],
       "paid_ticket_price": "US$4.99",
+      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)",
       "paid_ticket_bonuses": [
         "Hasta 14 pases de incursión en Gimnasios",
         "Mayor prob. de Caramelo Raro XL en Incursiones",
@@ -5230,8 +5271,7 @@
       ],
       "published_at": "2026-12-17T22:23:24Z",
       "first_seen_at": "2026-12-17T22:23:24Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)"
+      "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -5316,6 +5356,7 @@
       "schedule_label": "Lun 11 ene 2027 • 6:00 p. m. – 7:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -5334,7 +5375,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:marathon-up-warming-winter",
@@ -5489,6 +5530,7 @@
         "¼ Egg Hatch Distance for Eggs incubated during the event with Pase de GO Deluxe"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -5507,7 +5549,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-fighting-great-league-mega",
@@ -5588,6 +5630,7 @@
       "schedule_label": "Del 05 ene 2027 (9:00 p. m.) al 12 ene 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -5606,7 +5649,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:latios-mega-raid",
@@ -5724,6 +5767,7 @@
       "schedule_label": "Del 06 ene 2027 (6:00 a. m.) al 12 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -5743,7 +5787,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5859,6 +5903,7 @@
       "schedule_label": "Del 25 dic 2026 al 14 ene 2027",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -5873,7 +5918,7 @@
       ],
       "published_at": "2026-12-17T14:23:24Z",
       "first_seen_at": "2026-12-17T14:23:24Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5982,6 +6027,7 @@
         "2× Polvo Estelar por captura"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -6000,7 +6046,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:charcadet-community",
@@ -6147,6 +6193,7 @@
         "Una operación especial adicional por un máximo de dos por día*"
       ],
       "paid_ticket_price": "US$1.99",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
       "paid_ticket_bonuses": [],
       "featured_attack": "Armarouge: Cañón Armadura / Ceruledge: Espada Lamento",
       "recommended_megas": [
@@ -6165,8 +6212,7 @@
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)"
+      "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
       "id": "pogo:community-january",
@@ -6359,6 +6405,7 @@
         "Up to three Special Trades for the day"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -6377,7 +6424,7 @@
       ],
       "published_at": "2026-12-18T07:23:42Z",
       "first_seen_at": "2026-12-18T07:23:42Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:dynamax-mareanie-max-monday",
@@ -6461,6 +6508,7 @@
       "schedule_label": "Lun 18 ene 2027 • 6:00 p. m. – 7:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -6479,7 +6527,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:12-2027-choose-daydream-destinations-january-path",
@@ -6543,6 +6591,7 @@
       "schedule_label": "Del 12 ene 2027 (10:00 a. m.) al 18 ene 2027 (8:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -6557,7 +6606,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-jungle-league-mega-ultra",
@@ -6668,6 +6717,7 @@
       "schedule_label": "Del 12 ene 2027 (9:00 p. m.) al 19 ene 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -6686,7 +6736,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:latias-mega-raid",
@@ -6804,6 +6854,7 @@
       "schedule_label": "Del 13 ene 2027 (6:00 a. m.) al 19 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -6823,7 +6874,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -6977,6 +7028,7 @@
         "2× PX al evolucionar"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -6995,7 +7047,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:2-pack-promo-series-vol",
@@ -7220,6 +7272,7 @@
       "schedule_label": "Del 01 ene 2027 al 22 ene 2027",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -7234,7 +7287,7 @@
       ],
       "published_at": "2026-12-18T09:24:12Z",
       "first_seen_at": "2026-12-18T09:24:12Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:max",
@@ -7298,6 +7351,7 @@
       "schedule_label": "Sáb 23 ene 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -7313,7 +7367,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:fishing-gone",
@@ -7337,7 +7391,7 @@
         "🔥 2× XP for Buenos Lanzamientos o mejores"
       ],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; Pase de GO Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos o mejores",
       "highlights": [
         "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; Pase de GO Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos o mejores"
@@ -7461,6 +7515,7 @@
         "2× XP for Buenos Lanzamientos o mejores"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -7479,7 +7534,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:dynamax-max-monday-trapinch",
@@ -7563,6 +7618,7 @@
       "schedule_label": "Lun 25 ene 2027 • 6:00 p. m. – 7:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -7581,7 +7637,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-league-master-mega",
@@ -7652,6 +7708,7 @@
       "schedule_label": "Del 19 ene 2027 (9:00 p. m.) al 26 ene 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -7666,7 +7723,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:mawile-mega-raid",
@@ -7782,6 +7839,7 @@
       "schedule_label": "Del 20 ene 2027 (6:00 a. m.) al 26 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -7800,7 +7858,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:entei-raid-raikou-suicune",
@@ -7971,6 +8029,7 @@
       "schedule_label": "Del 20 ene 2027 (6:00 a. m.) al 26 ene 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -7990,7 +8049,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8108,6 +8167,7 @@
       "schedule_label": "Del 08 ene 2027 al 28 ene 2027",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -8122,7 +8182,7 @@
       ],
       "published_at": "2026-12-18T15:23:28Z",
       "first_seen_at": "2026-12-18T15:23:28Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -8233,6 +8293,7 @@
         "2× PX por captura"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -8251,7 +8312,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:mega-raid-super",
@@ -8317,6 +8378,7 @@
       "schedule_label": "Sáb 30 ene 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -8332,7 +8394,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-26-choose-daydream-destinations-january-path",
@@ -8396,6 +8458,7 @@
       "schedule_label": "Del 26 ene 2027 (10:00 a. m.) al 01 feb 2027 (8:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -8410,7 +8473,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:mega-raid-steelix",
@@ -8528,6 +8591,7 @@
       "schedule_label": "Del 27 ene 2027 (6:00 a. m.) al 02 feb 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -8546,7 +8610,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:go-january-pass",
@@ -8625,6 +8689,7 @@
         "2× Incienso de Aventura Diario duration"
       ],
       "paid_ticket_price": "US$7.99",
+      "paid_ticket_price_cop": "~$29.900 COP aprox. (ref. US$7.99)",
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -8639,8 +8704,7 @@
       ],
       "published_at": "2026-12-18T22:23:43Z",
       "first_seen_at": "2026-12-18T22:23:43Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$29.900 COP aprox. (ref. US$7.99)"
+      "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
       "id": "pogo:raid-reshiram",
@@ -8757,6 +8821,7 @@
       "schedule_label": "Del 27 ene 2027 (6:00 a. m.) al 02 feb 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -8776,7 +8841,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8890,6 +8955,7 @@
       "schedule_label": "Del 06 ene 2027 (6:00 a. m.) al 02 feb 2027 (10:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -8908,7 +8974,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:community-february",
@@ -8974,6 +9040,7 @@
       "schedule_label": "Sáb 06 feb 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -8988,7 +9055,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:daydream-destinations-edition-great-league-master-mega",
@@ -9099,6 +9166,7 @@
       "schedule_label": "Del 02 feb 2027 (9:00 p. m.) al 09 feb 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -9117,7 +9185,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:raid",
@@ -9183,6 +9251,7 @@
       "schedule_label": "Sáb 13 feb 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -9198,7 +9267,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-cup-edition-euic-go-great-league-love-mega-ultra",
@@ -9372,6 +9441,7 @@
       "schedule_label": "Del 09 feb 2027 (9:00 p. m.) al 16 feb 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -9390,7 +9460,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:16-2027-choose-daydream-destinations-february-path",
@@ -9454,6 +9524,7 @@
       "schedule_label": "Del 16 feb 2027 (10:00 a. m.) al 21 feb 2027 (8:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -9468,7 +9539,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-tour",
@@ -9614,6 +9685,7 @@
       "schedule_label": "Del 19 feb 2027 (1:00 a. m.) al 21 feb 2027 (9:00 a. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [
         "Mayor prob. de encontrar Pokémon Shiny",
         "1/2 Hatch Distance for Eggs placed in Incubators during the event",
@@ -9638,7 +9710,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-alola-go-kaohsiung-night-tour-ultra",
@@ -9781,6 +9853,7 @@
       "schedule_label": "Del 19 feb 2027 (9:00 a. m.) al 21 feb 2027 (11:00 a. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [
         "5000 XP adicionales por incursiones completadas",
         "2× Candy al capturar Pokémon"
@@ -9802,7 +9875,7 @@
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-tour",
@@ -9948,6 +10021,7 @@
       "schedule_label": "Del 19 feb 2027 (5:00 p. m.) al 22 feb 2027 (1:00 a. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [
         "Mayor prob. de encontrar Pokémon Shiny",
         "1/2 Hatch Distance for Eggs placed in Incubators during the event",
@@ -9972,7 +10046,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-alola-angeles-go-night-tour-ultra",
@@ -10115,6 +10189,7 @@
       "schedule_label": "Del 20 feb 2027 (2:00 a. m.) al 22 feb 2027 (4:00 a. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [
         "5000 XP adicionales por incursiones completadas",
         "2× Candy al capturar Pokémon"
@@ -10136,7 +10211,7 @@
       ],
       "published_at": "2026-12-03T11:23:42Z",
       "first_seen_at": "2026-12-03T11:23:42Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-catch-cup-edition-go-great-league-master-mega",
@@ -10310,6 +10385,7 @@
       "schedule_label": "Del 16 feb 2027 (9:00 p. m.) al 23 feb 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -10328,7 +10404,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-alola-global-go-tour",
@@ -10347,8 +10423,8 @@
         "🌿 Capturas y bonus"
       ],
       "milestones": [
-        "🔥 Up to 6 Special Trades per day",
-        "🔥 1/2 Polvo Estelar cost for trades",
+        "🔥 Hasta 6 Intercambios Especiales al día",
+        "🔥 Mitad de costo en Polvo Estelar al intercambiar",
         "🔥 Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place",
         "🔥 Hasta 6 Operaciones Especiales por día",
         "🔥 1/2 Polvo Estelar costo para oficios",
@@ -10359,7 +10435,7 @@
       "search_aliases": "",
       "rewards": "Bonificaciones: Hasta 6 Operaciones Especiales por día; 1/2 Polvo Estelar costo para oficios; Hasta 3 corazones de amigos por día cada uno para jugar, tomar instantáneas, seguir una ruta y visitar un lugar nuevo; Mayor probabilidad de encontrar Pokémon Shiny durante las horas del evento",
       "highlights": [
-        "Bonificaciones: Up to 6 Special Trades per day; 1/2 Polvo Estelar cost for trades; Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place"
+        "Bonificaciones: Hasta 6 Intercambios Especiales al día; Mitad de costo en Polvo Estelar al intercambiar; Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -10481,6 +10557,7 @@
         "Hasta 3 corazones de amigos por día cada uno para jugar, tomar instantáneas, seguir una ruta y visitar un lugar nuevo."
       ],
       "paid_ticket_price": "US$14.99",
+      "paid_ticket_price_cop": "~$56.000 COP aprox. (ref. US$14.99)",
       "paid_ticket_bonuses": [
         "Mayor prob. de encontrar Pokémon Shiny durante el evento",
         "Doble duración de Incienso durante el evento",
@@ -10503,8 +10580,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z",
-      "paid_ticket_price_cop": "~$56.000 COP aprox. (ref. US$14.99)"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:alola-global-go-tour",
@@ -10715,6 +10791,7 @@
         "Incense Duration (*2 (Ticket))"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -10733,7 +10810,7 @@
       ],
       "published_at": "2026-12-03T09:23:33Z",
       "first_seen_at": "2026-12-03T09:23:33Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:edition-great-league-master-mega-ultra",
@@ -10874,6 +10951,7 @@
       "schedule_label": "Del 23 feb 2027 (9:00 p. m.) al 02 mar 2027 (9:00 p. m.)",
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
@@ -10895,7 +10973,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -11065,6 +11143,7 @@
         "Mayor probabilidad de encontrar Minior de 5:00 p.m. a 9:00 p.m. hora local cada día"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -11079,7 +11158,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-aquariids-delta-minior-showers-southern",
@@ -11249,6 +11328,7 @@
         "Mayor probabilidad de encontrar Minior de 5:00 p.m. a 9:00 p.m. hora local cada día"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -11263,7 +11343,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2027-minior-perseids-showers",
@@ -11433,6 +11513,7 @@
         "Mayor probabilidad de encontrar Minior de 5:00 p.m. a 9:00 p.m. hora local cada día"
       ],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -11447,7 +11528,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:grookey-scorbunny-sobble-spotlight",
@@ -13881,6 +13962,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -13897,7 +13979,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:spotlight-wimpod",
@@ -15895,6 +15977,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -15909,7 +15992,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:dual-emblem-fusion",
@@ -16217,6 +16300,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -16231,7 +16315,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:appears-kecleon",
@@ -16324,6 +16408,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -16338,7 +16423,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:4-card-collection-deck-elite-gift-handy",
@@ -16451,6 +16536,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -16466,7 +16552,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "tcgp:2026-drop-promo-reissue",
@@ -16793,6 +16879,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -16808,7 +16895,7 @@
       ],
       "published_at": "2026-12-19T04:23:48Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2026-contenido-december-update",
@@ -17277,6 +17364,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -17291,7 +17379,7 @@
       ],
       "published_at": "2026-12-02T12:23:20Z",
       "first_seen_at": "2026-12-02T12:23:20Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:destinos-ensueno-go-league-novedades-sobre",
@@ -17982,6 +18070,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -17996,7 +18085,7 @@
       ],
       "published_at": "2026-12-02T18:23:30Z",
       "first_seen_at": "2026-12-02T18:23:30Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:agua-disfruten-hemisferio-sur-tipo-verano",
@@ -18061,6 +18150,7 @@
       "schedule_label": null,
       "event_bonuses": [],
       "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
@@ -18075,7 +18165,7 @@
       ],
       "published_at": "2026-12-04T14:58:42Z",
       "first_seen_at": "2026-12-04T14:58:42Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:december-emocionantes-go-pass-recompensas",
