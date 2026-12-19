@@ -2595,6 +2595,22 @@ class CorePipelineTests(unittest.TestCase):
             "Úsalo en tu celular u computador",
         )
 
+        # 5. Regresión: noticia TCGP "por tiempo limitado" nunca debe clasificarse como Partida Limitada de combate
+        from src.event_guide import build_event_action_guide
+        news_lim = AlertItem(
+            uid="ptcgpocket-gg:deluxe-rerun",
+            game="tcgp",
+            kind="news",
+            title="Sobre Deluxe: Mega (B4b) enero de 2027 Regreso",
+            summary="Regresa por tiempo limitado el Sobre Deluxe.",
+            url="https://ptcgpocket.gg/deluxe-pack/",
+            source_name="PTCGPocket.gg",
+            language="es",
+        )
+        g_news = build_event_action_guide(news_lim, compact=True)
+        self.assertIn("sin combates", g_news.lower())
+        self.assertNotIn("SÍ toca combatir", g_news)
+
 
 if __name__ == "__main__":
     unittest.main()

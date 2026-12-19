@@ -303,7 +303,14 @@ def build_event_action_guide(
         )
 
     if item.game == "tcgp":
-        if "limited battle" in hay or "partidas limitadas" in hay or "combate limitado" in hay or "limitado" in hay or "limitada" in hay:
+        if item.kind == "news":
+            return (
+                "Anuncio oficial de expansión o actualización (sin combates): revisa las novedades y ahorra tus Relojes de Arena."
+                if compact
+                else "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena."
+            )
+
+        if "limited battle" in hay or "partidas limitadas" in hay or "combate limitado" in hay or "combates limitados" in hay:
             meta_txt = f"toca {goal}" if goal else "toca jugar y ganar combates"
             extra_tasks: list[str] = []
             if _LOGIN_TASK_RE.search(ms_text):
@@ -353,13 +360,6 @@ def build_event_action_guide(
             return (
                 "SÍ toca hacer combates competitivos. Entra a Partidas ➔ Versus ➔ Encuentro clasificatorio y usa los mazos del meta con mejor sinergia "
                 "para subir de liga y cobrar Relojes de Arena e insignia al terminar la temporada."
-            )
-
-        if item.kind == "news":
-            return (
-                "Anuncio oficial de expansión o actualización (sin combates): revisa las novedades y ahorra tus Relojes de Arena."
-                if compact
-                else "Anuncio informativo oficial de Pokémon TCG Pocket (no requiere combates). Revisa qué cartas o cambios llegan para planificar tus Relojes de Arena."
             )
 
         # Evento de misiones TCG Pocket: distingue explícitamente si exige combates o solo login/sobres
