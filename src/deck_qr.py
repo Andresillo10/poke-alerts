@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 
 from src.ai_helper import call_gemini_text
 from src.config import REQUEST_TIMEOUT_SEC
+from src.glossary import translate_tcgp_ability_es, translate_tcgp_card_es
 
 LOGGER = logging.getLogger(__name__)
 
@@ -343,10 +344,13 @@ class BuiltDeck:
     qr_payload: str
 
     def summary_lines(self) -> list[str]:
-        """Devuelve líneas compactas `2× Carta` ordenadas (Pokémon primero)."""
+        """Devuelve líneas compactas `2× Carta` ordenadas (Pokémon primero) en español LATAM."""
         counts = Counter((c.is_pokemon, c.name) for c in self.cards)
         ordered = sorted(counts.items(), key=lambda kv: (not kv[0][0], -kv[1], kv[0][1]))
-        return [f"{qty}× {name}" for (_, name), qty in ordered]
+        return [
+            f"{qty}× {name if is_pk else translate_tcgp_card_es(name)}"
+            for (is_pk, name), qty in ordered
+        ]
 
 
 def encode_deck_payload(
@@ -422,11 +426,11 @@ def describe_deck_strategy(deck: BuiltDeck) -> str:
         )
         extra_p = f" junto a {partner}" if partner else ""
         return (
-            f"Control en energía {energy_txt}: {unlocker_rec.name} habilita Blue's Provocation para "
+            f"Control en energía {energy_txt}: {unlocker_rec.name} habilita Provocación de Azul para "
             f"arrastrar amenazas de la banca rival{extra_p}."
         )
     if "mew ex" in pk_names and any("mega mewtwo" in n for n in pk_names):
-        stadium_note = " y Abandoned Station aporta +40 de daño y robo" if "abandoned station" in tr_low else ""
+        stadium_note = " y Estación Abandonada aporta +40 de daño y robo" if "abandoned station" in tr_low else ""
         return (
             f"Motor Psíquico en energía {energy_txt}: Mew ex acelera energías hacia Mega Mewtwo "
             f"desde el inicio{stadium_note}."
@@ -435,13 +439,13 @@ def describe_deck_strategy(deck: BuiltDeck) -> str:
     lead = ordered_pks[0]
     best_dmg = max((dmg for _, dmg in lead.attacks), default=0)
     supporters = [c for c in ordered_pks[1:3]]
-    lead_stats = f"{lead.hp} HP" + (f", hasta {best_dmg} daño" if best_dmg > 0 else "")
+    lead_stats = f"{lead.hp} PS" + (f", hasta {best_dmg} daño" if best_dmg > 0 else "")
     if lead.ability_name:
-        lead_stats += f", hab. {lead.ability_name}"
+        lead_stats += f", hab. {translate_tcgp_ability_es(lead.ability_name)}"
 
     support_notes = []
     for sup in supporters:
-        note = f"{sup.name} ({sup.ability_name})" if sup.ability_name else sup.name
+        note = f"{sup.name} ({translate_tcgp_ability_es(sup.ability_name)})" if sup.ability_name else sup.name
         support_notes.append(note)
     extra = f" con apoyo de {', '.join(support_notes)}" if support_notes else ""
 

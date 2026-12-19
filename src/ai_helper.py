@@ -121,7 +121,8 @@ def polish_short_tip_es(
 
     bullets_ctx = "; ".join(h for h in highlights[:4] if h)
     prompt = (
-        "Reescribe en ESPAÑOL natural y MUY CORTO (1 sola frase, máximo 145 caracteres, sin emojis ni comillas) "
+        "Reescribe en ESPAÑOL LATINOAMERICANO natural (Colombia/LATAM, nunca modismos de España como 'móvil' u 'ordenador') "
+        "y MUY CORTO (1 sola frase, máximo 145 caracteres, sin emojis ni comillas) "
         "qué debe hacer el jugador para aprovechar este evento. NO inventes fechas, premios ni códigos. "
         "Conserva cualquier advertencia crítica (como 'NO 2025', 'Bisharp', 'sin Frustración' o 'sin combates').\n"
         f"Juego: {game_label}\n"

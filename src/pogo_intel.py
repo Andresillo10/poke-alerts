@@ -11,6 +11,7 @@ from typing import Any
 import requests
 
 from src.config import REQUEST_TIMEOUT_SEC, URLS
+from src.glossary import format_pokemon_name_es, translate_pogo_move_es
 from src.models import AlertItem, FeaturedPokemon
 
 LOGGER = logging.getLogger(__name__)
@@ -82,7 +83,7 @@ _TYPE_DEFENSE_RULES: dict[str, tuple[tuple[str, ...], tuple[str, ...], tuple[str
 _LEAGUE_CONFIG: dict[str, tuple[str, str, str, str]] = {
     "great": ("Liga Súper (1500 PC)", "1500", "great", "https://pvpoke.com/rankings/all/1500/overall/"),
     "ultra": ("Liga Ultra (2500 PC)", "2500", "ultra", "https://pvpoke.com/rankings/all/2500/overall/"),
-    "ultra_mega": ("Liga Ultra: Mega Edition", "2500", "ultra_mega", "https://pvpoke.com/rankings/mega/2500/overall/"),
+    "ultra_mega": ("Liga Ultra: Edición Mega", "2500", "ultra_mega", "https://pvpoke.com/rankings/mega/2500/overall/"),
     "master": ("Liga Master (Sin límite)", "10000", "master", "https://pvpoke.com/rankings/all/10000/overall/"),
 }
 
@@ -132,22 +133,8 @@ def compute_weaknesses(defender_types: tuple[str, ...]) -> list[tuple[str, float
 
 
 def format_species_es(name: str) -> str:
-    """Formatea nombres especiales al estilo natural en español (ej. Mega X, X Oscuro)."""
-    if name.endswith(" (Mega)"):
-        return f"Mega {name[:-7]}"
-    if name.endswith(" (Mega X)"):
-        return f"Mega {name[:-9]} X"
-    if name.endswith(" (Mega Y)"):
-        return f"Mega {name[:-9]} Y"
-    if name.endswith(" (Shadow)"):
-        return f"{name[:-9]} Oscuro"
-    if name.endswith(" (Primal)"):
-        return f"{name[:-9]} Primigenio"
-    if "(Dawn Wings)" in name:
-        return name.replace("(Dawn Wings)", "Alas del Alba")
-    if "(Dusk Mane)" in name:
-        return name.replace("(Dusk Mane)", "Melena Crepuscular")
-    return name
+    """Formatea nombres especiales al estilo natural en español latinoamericano."""
+    return format_pokemon_name_es(name)
 
 
 def search_token_for_species(name: str) -> str:
@@ -331,7 +318,7 @@ class PogoCatalog:
                 pve_dps = (pwr / (turns * 0.5)) * 1.15 if int(mv.get("energyGain") or 0) > 0 else (pwr * 0.45)
             self.moves[mid] = PogoMoveStats(
                 move_id=mid,
-                name=mname,
+                name=translate_pogo_move_es(mname),
                 move_type=str(mv.get("type") or "normal").lower(),
                 pvp_power=pwr,
                 pvp_energy=int(mv.get("energy") or 0),
@@ -859,7 +846,7 @@ def build_gbl_league_card(
 
     return PogoTacticalCard(
         title=title,
-        subtitle=f"#1 Actual: {format_species_es(top1.species_name)} • Score {top1.score:.1f} (PvPoke)",
+        subtitle=f"#1 Actual: {format_species_es(top1.species_name)} • Puntaje {top1.score:.1f} (PvPoke)",
         primary_type=primary_type,
         badge_label=badge_label,
         left_heading="TOP 6 META Y IV IDEAL",
@@ -960,7 +947,7 @@ def _build_weekly_active_raids_card(catalog: PogoCatalog) -> PogoTacticalCard | 
         badge_label="INCURSIONES ACTIVAS",
         left_heading="JEFES Y PC 100% IV",
         left_rows=tuple(left_rows),
-        right_heading="DEBILIDAD Y COUNTERS TOP",
+        right_heading="DEBILIDADES Y MEJORES COUNTERS",
         right_rows=tuple(right_rows),
         explanation=(
             "Jefes principales activos esta semana con su PC 100% IV exacto (Nv.20/25) "

@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw
 
 from src.card_renderer import _fetch_remote_image, _load_font, _paste_sprite_centered, _wrap_text
 from src.deck_qr import ENERGY_ID_LABELS_ES, BuiltDeck, select_deck_cover_cards
+from src.glossary import translate_tcgp_card_es
 
 CARD_WIDTH = 1080
 CARD_HEIGHT = 720
@@ -27,10 +28,13 @@ _ENERGY_COLORS = {
 
 
 def _ordered_card_entries(deck: BuiltDeck) -> list[tuple[bool, str]]:
-    """Devuelve todas las cartas únicas ordenadas (Pokémon primero) con su cantidad."""
+    """Devuelve todas las cartas únicas ordenadas (Pokémon primero) en español latinoamericano."""
     counts = Counter((c.is_pokemon, c.name) for c in deck.cards)
     ordered = sorted(counts.items(), key=lambda kv: (not kv[0][0], -kv[1], kv[0][1]))
-    return [(is_pk, f"{qty}× {name}") for (is_pk, name), qty in ordered]
+    return [
+        (is_pk, f"{qty}× {name if is_pk else translate_tcgp_card_es(name)}")
+        for (is_pk, name), qty in ordered
+    ]
 
 
 def render_single_deck_card(

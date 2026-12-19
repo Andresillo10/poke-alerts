@@ -2533,6 +2533,68 @@ class CorePipelineTests(unittest.TestCase):
         for tok in ("liveEventFilters", "renderLiveEventFilters", "manifest.webmanifest", "mobile-bottom-nav", "serviceWorker"):
             self.assertIn(tok, flt_html)
 
+    def test_v21_latam_spanish_moves_cards_forms_and_cleanups(self) -> None:
+        from src.deck_qr import BuiltDeck, CardRecord, describe_deck_strategy
+        from src.glossary import (
+            apply_post_translation_fixes,
+            format_pokemon_name_es,
+            translate_pogo_move_es,
+            translate_tcgp_ability_es,
+            translate_tcgp_card_es,
+        )
+
+        # 1. Movimientos oficiales Pokémon GO en español LATAM
+        self.assertEqual(translate_pogo_move_es("Thunder Shock"), "Impactrueno")
+        self.assertEqual(translate_pogo_move_es("Double Iron Bash"), "Ferropuño Doble")
+        self.assertEqual(translate_pogo_move_es("Gigaton Hammer"), "Martillo Colosal")
+        self.assertEqual(translate_pogo_move_es("Weather Ball (Ice)"), "Meteorobola (Hielo)")
+
+        # 2. Formas regionales y legendarias en español LATAM
+        self.assertEqual(format_pokemon_name_es("Armored Mewtwo"), "Mewtwo Acorazado")
+        self.assertEqual(format_pokemon_name_es("Clone Pikachu"), "Pikachu Clon")
+        self.assertEqual(format_pokemon_name_es("Alolan Sandshrew"), "Sandshrew de Alola")
+        self.assertEqual(format_pokemon_name_es("Palkia (Origin)"), "Palkia (Origen)")
+        self.assertEqual(format_pokemon_name_es("Zacian (Crowned Sword)"), "Zacian (Espada Suprema)")
+        self.assertEqual(format_pokemon_name_es("Kyurem (White)"), "Kyurem Blanco")
+        self.assertEqual(format_pokemon_name_es("Shadow Dialga"), "Dialga Oscuro")
+
+        # 3. Cartas Entrenador/Objeto/Estadio y habilidades de TCG Pocket + PS (en vez de HP)
+        self.assertEqual(translate_tcgp_card_es("Professor's Research"), "Investigación de Profesores")
+        self.assertEqual(translate_tcgp_card_es("Copycat"), "Copiona")
+        self.assertEqual(translate_tcgp_card_es("Flame Patch"), "Parche Llama")
+        self.assertEqual(translate_tcgp_card_es("Blue's Provocation"), "Provocación de Azul")
+        self.assertEqual(translate_tcgp_ability_es("Legendary Drive"), "Impulso Legendario")
+
+        c_mon = CardRecord(
+            card_id="b3a-019", name="Miraidon ex", set_code="b3a", card_type="Pokémon", subtype="Lightning",
+            stage="Basic", evolves_from=None, rarity="4d", is_ex=True, is_mega=False, hp=140, retreat=1,
+            ability_name="Legendary Drive", card_text="", attacks=(("LL", 20),), qr_id=201,
+        )
+        c_tr = CardRecord(
+            card_id="pa-007", name="Professor's Research", set_code="pa", card_type="Trainer", subtype="Supporter",
+            stage=None, evolves_from=None, rarity="Promo", is_ex=False, is_mega=False, hp=0, retreat=0,
+            ability_name=None, card_text="", attacks=(), qr_id=7,
+        )
+        d = BuiltDeck(title="Top 1", mission_tag="Meta", cards=(c_mon, c_tr, c_tr), energy_types=(4,), qr_payload="AQAA")
+        self.assertIn("2× Investigación de Profesores", d.summary_lines())
+        strat = describe_deck_strategy(d)
+        self.assertIn("140 PS", strat)
+        self.assertIn("Impulso Legendario", strat)
+
+        # 4. Limpieza de Spanglish y modismos de España -> español latinoamericano
+        self.assertEqual(
+            apply_post_translation_fixes("50% more XP from Incursiones"),
+            "+50% PX en Incursiones",
+        )
+        self.assertEqual(
+            apply_post_translation_fixes("Battle (Team GO Rocket) — Extra"),
+            "Combate (Team GO Rocket) — Extra",
+        )
+        self.assertEqual(
+            apply_post_translation_fixes("Úsalo en tu teléfono móvil u ordenador"),
+            "Úsalo en tu celular u computador",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

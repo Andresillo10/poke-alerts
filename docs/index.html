@@ -1762,8 +1762,8 @@
     <div class="qr-modal-box" id="qrModalBox"></div>
   </div>
 
-  <!-- Barra de Navegación Inferior Nativa (Solo Móvil <= 768px) -->
-  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navegación móvil">
+  <!-- Barra de Navegación Inferior Nativa (Solo Celular <= 768px) -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navegación en celular">
     <button class="mnav-btn active" id="mnav-all" onclick="selectGame('all')"><span class="mnav-ico">🏠</span><span>Todo</span></button>
     <button class="mnav-btn" id="mnav-pogo" onclick="selectGame('pogo')"><span class="mnav-ico">⚡</span><span>GO</span></button>
     <button class="mnav-btn" id="mnav-tcgp" onclick="selectGame('tcgp')"><span class="mnav-ico">🃏</span><span>TCGP</span></button>
@@ -2915,7 +2915,7 @@
                   <div class="deck-head">
                     <div style="min-width:0;flex:1;">
                       <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
-                        <span class="meta-rank-pill">🏆 TOP #${d.rank}</span>
+                        <span class="meta-rank-pill">🏆 PUESTO #${d.rank}</span>
                         <span class="pill warn">⚡ ${esc(d.energy_label || "Mixta")}</span>
                       </div>
                       <div class="deck-name" style="font-size:15.5px;">${esc(d.name || d.title)}</div>
@@ -2923,9 +2923,9 @@
                     ${coversHtml}
                   </div>
                   <div class="meta-stats-row">
-                    <span class="pill live">📈 ${d.win_rate}% WR</span>
-                    <span class="pill blue">🎮 ${d.wins}W-${d.losses}L${d.ties ? `-${d.ties}T` : ""}</span>
-                    ${d.share_pct ? `<span class="pill info">📊 ${d.share_pct}% meta</span>` : ""}
+                    <span class="pill live">📈 ${d.win_rate}% victorias</span>
+                    <span class="pill blue">🎮 ${d.wins}G-${d.losses}P${d.ties ? `-${d.ties}E` : ""}</span>
+                    ${d.share_pct ? `<span class="pill info">📊 ${d.share_pct}% uso</span>` : ""}
                     <span class="pill">👥 ${d.entries} listas</span>
                   </div>
                   ${d.best_note ? `<div class="ev-orig" style="color:#FDE68A;">🏅 ${esc(d.best_note)}</div>` : ""}

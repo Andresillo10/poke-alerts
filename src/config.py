@@ -33,7 +33,7 @@ HTTP_HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/128.0.0.0 Safari/537.36"
     ),
-    "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
+    "Accept-Language": "es-419,es-CO;q=0.95,es-MX;q=0.9,es;q=0.8,en;q=0.7",
 }
 
 URLS = {

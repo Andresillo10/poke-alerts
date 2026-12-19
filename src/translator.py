@@ -6,10 +6,17 @@ import logging
 import re
 import time
 
+from dataclasses import replace
+
 import requests
 
 from src.config import REQUEST_TIMEOUT_SEC
-from src.glossary import GLOSSARY_PATTERN, apply_post_translation_fixes, lookup_spanish_term
+from src.glossary import (
+    GLOSSARY_PATTERN,
+    apply_post_translation_fixes,
+    format_pokemon_name_es,
+    lookup_spanish_term,
+)
 from src.models import AlertItem
 
 LOGGER = logging.getLogger(__name__)
@@ -27,10 +34,10 @@ def _needs_remote_translation(masked: str) -> bool:
 
 
 def _call_mymemory_api(text: str) -> str:
-    """Traductor de respaldo gratuito cuando Google Translate limita por IP."""
+    """Traductor de respaldo gratuito (español latinoamericano) cuando Google Translate limita por IP."""
     resp = requests.get(
         "https://api.mymemory.translated.net/get",
-        params={"q": text[:450], "langpair": "en|es"},
+        params={"q": text[:450], "langpair": "en|es-MX"},
         timeout=REQUEST_TIMEOUT_SEC,
     )
     resp.raise_for_status()
@@ -42,26 +49,13 @@ def _call_mymemory_api(text: str) -> str:
 
 
 def _call_translate_api(text: str) -> str:
-    """Traduce texto EN->ES con Google Translate y respaldo automático en MyMemory."""
+    """Traduce texto EN->ES-LATAM (`es-419`) con Google Translate y respaldo automático en MyMemory."""
     global _GOOGLE_RATE_LIMITED
     if not _GOOGLE_RATE_LIMITED:
         try:
-            from deep_translator import GoogleTranslator
-
-            translated = GoogleTranslator(source="en", target="es").translate(text)
-            if translated:
-                return translated
-        except ImportError:
-            pass
-        except Exception as exc:
-            if "429" in str(exc):
-                _GOOGLE_RATE_LIMITED = True
-            LOGGER.warning("Fallo deep-translator (%s); probando fallback HTTP.", exc)
-
-        try:
             resp = requests.get(
                 "https://translate.googleapis.com/translate_a/single",
-                params={"client": "gtx", "sl": "en", "tl": "es", "dt": "t", "q": text},
+                params={"client": "gtx", "sl": "en", "tl": "es-419", "dt": "t", "q": text},
                 timeout=REQUEST_TIMEOUT_SEC,
             )
             if resp.status_code == 429:
@@ -75,7 +69,20 @@ def _call_translate_api(text: str) -> str:
         except Exception as exc:
             if "429" in str(exc):
                 _GOOGLE_RATE_LIMITED = True
-            LOGGER.info("Google Translate no disponible (%s); usando respaldo MyMemory.", exc)
+            LOGGER.info("Google Translate es-419 no disponible (%s); probando deep-translator.", exc)
+
+        try:
+            from deep_translator import GoogleTranslator
+
+            translated = GoogleTranslator(source="en", target="es").translate(text)
+            if translated:
+                return translated
+        except ImportError:
+            pass
+        except Exception as exc:
+            if "429" in str(exc):
+                _GOOGLE_RATE_LIMITED = True
+            LOGGER.warning("Fallo deep-translator (%s); usando respaldo MyMemory.", exc)
 
     return _call_mymemory_api(text)
 
@@ -171,7 +178,16 @@ def localize_alert_item(item: AlertItem, *, enable_remote: bool = True) -> Alert
         if item.featured_attack
         else None
     )
-    return item.with_spanish_copy(
+    mons_es = tuple(
+        replace(fp, name=format_pokemon_name_es(fp.name))
+        for fp in item.featured_pokemon
+    )
+    shiny_note_es = (
+        apply_post_translation_fixes(item.shiny_note)
+        if item.shiny_note
+        else None
+    )
+    loc_item = item.with_spanish_copy(
         title=title_es,
         summary=summary_es,
         rewards=rewards_es,
@@ -181,3 +197,4 @@ def localize_alert_item(item: AlertItem, *, enable_remote: bool = True) -> Alert
         event_bonuses=bonuses_es,
         featured_attack=attack_es,
     )
+    return replace(loc_item, featured_pokemon=mons_es, shiny_note=shiny_note_es)
