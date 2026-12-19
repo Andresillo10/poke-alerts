@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-19 00:55 COT",
+  "generated_at": "2026-12-19 01:01 COT",
   "stats": {
     "total": 170,
     "pogo": 151,
@@ -242,7 +242,8 @@ window.POKE_ALERTS_DB = {
       "highlights": [
         "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
         "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local; Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios; Mayor probabilidad de obtener Rare Candy XL en Incursiones",
-        "Bonificaciones: Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST; Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios from 12:00 a.m. to 11:59 p.m. hora local; Receive up to 14 Raid Passes from spinning Fotodiscos de Gimnasios; Mayor probabilidad de conseguir Rare Candy XL from Incursiones"
+        "Bonificaciones: Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST; Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios from 12:00 a.m. to 11:59 p.m. hora local; Receive up to 14 Raid Passes from spinning Fotodiscos de Gimnasios; Mayor probabilidad de conseguir Rare Candy XL from Incursiones",
+        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local; Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios; Mayor probabilidad de obtener Caramelos Raros XL de Incursiones"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -277,7 +278,7 @@ window.POKE_ALERTS_DB = {
           "search_string": "megaevolucion1-3,4*,3*",
           "info_label": "🔎 Ver jefes en LeekDuck",
           "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-          "context_label": "Evento GO: Clon especial Día de Incursiones"
+          "context_label": "Evento GO: Día de Incursiones Especial: Clones"
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
@@ -339,9 +340,9 @@ window.POKE_ALERTS_DB = {
       "urls": [
         "https://leekduck.com/events/clone-special-raid-day-2026/"
       ],
-      "published_at": "2026-12-19T00:23:33Z",
+      "published_at": "2026-12-19T06:01:21Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-19T05:55:03Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -2083,7 +2084,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2148,7 +2149,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:2027-charcadet-community-january",
@@ -2167,7 +2168,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2236,7 +2237,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -2327,7 +2328,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2390,7 +2391,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -3591,7 +3592,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4638,7 +4639,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5340,7 +5341,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6198,7 +6199,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7058,7 +7059,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -7659,7 +7660,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -9597,7 +9598,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:55:53Z"
+      "last_updated_at": "2026-12-19T06:01:21Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
