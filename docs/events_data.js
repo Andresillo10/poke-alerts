@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-18 19:23 COT",
+  "generated_at": "2026-12-18 19:38 COT",
   "stats": {
     "total": 170,
     "pogo": 151,
@@ -3053,7 +3053,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3905,7 +3905,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4456,7 +4456,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5231,7 +5231,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5908,7 +5908,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6450,7 +6450,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7705,7 +7705,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -8018,7 +8018,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -8067,7 +8067,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T00:23:33Z"
+      "last_updated_at": "2026-12-19T00:38:09Z"
     },
     {
       "id": "pogo:grookey-scorbunny-sobble-spotlight",
