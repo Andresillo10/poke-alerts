@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-19T07:23:50Z",
-  "last_commit_heartbeat_utc": "2026-12-19T07:23:50Z",
+  "last_run_utc": "2026-12-19T09:23:34Z",
+  "last_commit_heartbeat_utc": "2026-12-19T09:23:34Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -201,7 +201,8 @@
     "pogolive:/es_MX/news/type-null-and-silvally": "2026-12-19T00:23:33Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/ranked-match-season-c2-ranking-guide-all-rewards/": "2026-12-19T04:23:48Z",
     "scrapedduck:clone-special-raid-day-2026": "2026-12-19T06:01:22Z",
-    "ptcgpocket-gg:https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/": "2026-12-19T07:23:50Z"
+    "ptcgpocket-gg:https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/": "2026-12-19T07:23:50Z",
+    "ptcgpocket-gg:https://ptcgpocket.gg/community-week-missions-8/": "2026-12-19T09:23:34Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -402,8 +403,11 @@
     "pogo:codigo-cero-silvally-llegan-pokemon-go-durante-tour-pokemon-go-alola": "2026-12-19T00:23:33Z",
     "tcgp:ranked-match-season-c2": "2026-12-19T04:23:48Z",
     "pogo:clone-special-raid-day": "2026-12-19T06:01:22Z",
-    "tcgp:deluxe-pack-mega-january-2027-rerun": "2026-12-19T07:23:50Z"
+    "tcgp:deluxe-pack-mega-january-2027-rerun": "2026-12-19T07:23:50Z",
+    "tcgp:community-week": "2026-12-19T09:23:34Z"
   },
+  "last_chance_notified": {},
+  "pre_event_notified": {},
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
     "pogo:cresselia-and-darkrai-raid-hour": "2026-11-18T12:34:10Z",
@@ -556,7 +560,8 @@
     "pogo:alola-cero-codigo-go-llegan-silvally-tour:nodate": "2026-12-19T00:23:33Z",
     "tcgp:match-ranked-season:nodate": "2026-12-19T04:23:48Z",
     "pogo:clone-raid-special:2026-12-19": "2026-12-19T06:01:22Z",
-    "tcgp:2027-deluxe-january-mega-pack-rerun:nodate": "2026-12-19T07:23:50Z"
+    "tcgp:2027-deluxe-january-mega-pack-rerun:nodate": "2026-12-19T07:23:50Z",
+    "tcgp:community-week:nodate": "2026-12-19T09:23:34Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

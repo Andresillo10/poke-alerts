@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 03:23 COT",
+  "generated_at": "2026-12-19 04:23 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -4269,7 +4269,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -5378,7 +5378,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -6152,7 +6152,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -7089,7 +7089,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -8003,7 +8003,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -8650,7 +8650,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10736,7 +10736,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T08:23:46Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16228,7 +16228,7 @@
       "category": "Misiones TCG Pocket",
       "title": "Misiones de Semana de la Comunidad",
       "title_original": "Community Week Missions",
-      "summary": "Misiones semanales: un nuevo conjunto de 12 Misiones se actualiza cada semana. Complételos para ganar recompensas exclusivas:",
+      "summary": "Misiones semanal: un nuevo conjunto de 12 actualizaciones de Misiones cada semana. Complételos para ganar recompensas exclusivas:",
       "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a reclamar las tareas diarias para llevarte gratis todos los premios listados abajo antes del cierre.",
       "requires_battles": false,
       "activities": [
@@ -16255,10 +16255,11 @@
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12 | Comparte 7 veces → 12 | Comparte 10 veces → 36 | Intercambia 1 vez → 12 | Intercambia 2 veces → 12× Sobre Promo | Intercambia 3 veces | Intercambia 4 veces | Intercambia 5 veces | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misiones del evento → 12",
+      "rewards": "Misiones: Establece tarjetas en la lista de deseos en tu perfil | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 vez → 12× Sobre Promo | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 3 veces → 12× Sobre Promo | Compartir 5 veces → 12 | Compartir 7 veces → 12 | Compartir 10 veces → 36 | Opere 1 vez → 12 | Opere 2 veces → 12× Sobre Promo | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24 | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Terminaste 1 misión de la tabla de arriba → 12",
       "highlights": [
         "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12",
-        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12 | Comparte 7 veces → 12 | Comparte 10 veces → 36 | Intercambia 1 vez → 12 | Intercambia 2 veces → 12× Sobre Promo | Intercambia 3 veces | Intercambia 4 veces | Intercambia 5 veces | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misiones del evento → 12"
+        "Misiones: Set wishlisted cards on your profile | Share a card that’s on your share partner’s wishlist or not in their card dex 1 time → 12× Sobre Promo | Share a card that’s on your share partner’s wishlist or not in their card dex 3 times → 12× Sobre Promo | Comparte 5 veces → 12 | Comparte 7 veces → 12 | Comparte 10 veces → 36 | Intercambia 1 vez → 12 | Intercambia 2 veces → 12× Sobre Promo | Intercambia 3 veces | Intercambia 4 veces | Intercambia 5 veces | Send 1 thanks → 24 | Send 3 thanks | Register 1 friend | Register 2 friends | Completa 1 misiones del evento → 12",
+        "Misiones: Establece tarjetas en la lista de deseos en tu perfil | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 1 vez → 12× Sobre Promo | Comparte una tarjeta que esté en la lista de deseos de tu socio compartido o no en su tarjeta dex 3 veces → 12× Sobre Promo | Compartir 5 veces → 12 | Compartir 7 veces → 12 | Compartir 10 veces → 36 | Opere 1 vez → 12 | Opere 2 veces → 12× Sobre Promo | Opere 3 veces | Opere 4 veces | Opere 5 veces | Enviar 1 agradecimiento → 24 | Enviar 3 gracias | Registrar 1 amigo | Registrar 2 amigos | Terminaste 1 misión de la tabla de arriba → 12"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -16266,13 +16267,32 @@
       "end_date": null,
       "date_range_label": "Desde 11 nov 2026 (sin fecha fin publicada)",
       "status": "finalizado",
-      "tactical_summary": "",
+      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
       "search_filter": "",
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/05/community.webp",
+      "featured_pokemon": [
+        {
+          "name": "Relojes de Sobres",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2025/08/PACK_CHARGER_100030.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Premio",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Relojes Mágicos",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/02/CHALLENGE_CHARGER_110030.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Premio",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
@@ -16286,11 +16306,12 @@
         "PTCGPocket.gg"
       ],
       "urls": [
-        "https://ptcgpocket.gg/community-week-missions-7/"
+        "https://ptcgpocket.gg/community-week-missions-7/",
+        "https://ptcgpocket.gg/community-week-missions-8/"
       ],
-      "published_at": "2026-11-18T16:29:39Z",
+      "published_at": "2026-12-19T09:23:33Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T09:23:33Z"
     },
     {
       "id": "tcgp:2026-drop-promo-reissue",
