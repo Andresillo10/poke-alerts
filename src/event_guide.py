@@ -8,10 +8,10 @@ from typing import Any
 from src.glossary import apply_post_translation_fixes
 from src.models import AlertItem
 
-_WIN_GOAL_RE = re.compile(r"\b(?:win|gana)\s+(\d+)\s+(?:battles?|batallas?|partidas?|wins?)\b", re.I)
+_WIN_GOAL_RE = re.compile(r"\b(?:win|gana)\s+(\d+)\s+(?:battles?|batallas?|partidas?|combates?|wins?)\b", re.I)
 _POINTS_GOAL_RE = re.compile(r"\b(?:get|consigue)\s+(\d+)\s+points?\b", re.I)
 _BATTLE_TASK_RE = re.compile(
-    r"\b(?:win|gana|participate\s+in|participa\s+en|juega|complete|completa)\s+\d+\s+(?:battles?|batallas?|partidas?)\b",
+    r"\b(?:win|gana|participate\s+in|participa\s+en|juega|complete|completa)\s+\d+\s+(?:battles?|batallas?|partidas?|combates?)\b",
     re.I,
 )
 _PACK_TASK_RE = re.compile(r"\b(?:abre|open)\s+\d*\s*(?:sobres?|booster\s+packs?)\b", re.I)
@@ -337,7 +337,9 @@ def build_event_action_guide(
                 "si pierdes o te rindes NO gastas energía de evento, así que repite Experto con los mazos recomendados para farmear Sobres Promo."
             )
 
-        if "wonder pick" in hay or "elección mágica" in hay or "mass outbreak" in hay or "aparición masiva" in hay:
+        if (not requires_battles) and (
+            "wonder pick" in hay or "elección mágica" in hay or "mass outbreak" in hay or "aparición masiva" in hay
+        ):
             if compact:
                 return "NO toca combatir: entra al menú Elección Mágica varias veces al día (rotan cada ~30 min a 1 h) para sacar las cartas promo."
             return (

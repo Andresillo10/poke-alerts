@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 02:26 COT",
+  "generated_at": "2026-12-19 02:49 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -967,8 +967,36 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/winterholidaysthemedpromocardevent.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Stantler",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/10.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Alcremie",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/11.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Delibird",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/12.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
@@ -988,7 +1016,7 @@
       ],
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:43:39Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -1688,8 +1716,36 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/pikapikapikachumissions.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Pikachu ex",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-b/103.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Pika Pika! Pikachu Pack",
+          "image_url": "https://www.serebii.net/tcgpocket/promo/pikapika!pikachupack.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Pika Pika! Pikachu Pack ex",
+          "image_url": "https://www.serebii.net/tcgpocket/promo/pikapika!pikachupackex.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
@@ -1707,7 +1763,7 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:43:39Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -1761,8 +1817,63 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/new-year-2027.webp",
+      "featured_pokemon": [
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_25_PACK_ICON_CN001_0020_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_27_PACK_ICON_CN001_0010_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_22_PACK_ICON_BN011_0010_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Moneda del evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_24_COIN_101190_POCHAMA_BattleCoin.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Fundas del evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_28_DECKSHIELD_101100_POCHAMA_DeckShield.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Tapete del evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_30_PLAYMAT_100990_POCHAMA_PlayMat.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
@@ -1780,7 +1891,7 @@
       ],
       "published_at": "2026-12-17T14:23:24Z",
       "first_seen_at": "2026-12-17T14:23:24Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:43:39Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -1792,14 +1903,16 @@
       "title": "Evento de Carta Promo temático de relé iluminado",
       "title_original": "Light-Up Relay Themed Promo Card Event",
       "summary": "¡Ya está aquí un nuevo conjunto de Misiones, repartido en tres semanas! Complétalos para recolectar:",
-      "action_guide": "NO toca hacer combates. Entra al menú Elección Mágica varias veces al día: las elecciones extra gratuitas y especiales (Chansey Pick) rotan cada ~30 min a 1 hora para sacar las cartas destacadas y cupones de tienda.",
-      "requires_battles": false,
+      "action_guide": "Evento de misiones que SÍ incluye combates (ganar 1 batalla). Entra a Inicio ➔ Misiones para revisar cada objetivo y usa cualquiera de los 3 mazos propuestos abajo.",
+      "requires_battles": true,
       "activities": [
+        "⚔️ Hacer combates",
         "✨ Elección Mágica",
-        "📅 Iniciar sesión",
-        "✅ Sin combates"
+        "📅 Iniciar sesión"
       ],
       "milestones": [
+        "Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36",
+        "Gana 1 combate Versus with 8 or more 1 cards included in your deck → 36",
         "Recoge 3 Cartas Promo diferentes de este evento → 12× Sobre Promo",
         "Inicia sesión (Día 1) → 1",
         "Inicia sesión (Día 2) → 2× Sobre Promoción",
@@ -1809,13 +1922,11 @@
         "Recoge 25 cartas → 1× Sobre Promo",
         "Recoge 50 cartas → 12× Sobre Promo",
         "Semana 2 Inicia sesión (Día 4) → 1× Sobre Promo",
-        "Gana 1 combate Versus con 8 o más 1 cartas incluidas en tu mazo → 36",
         "Elección Mágica 3 veces → 1× Sobre Promo",
         "Elección Mágica 5 veces → 12× Sobre Promo",
         "Recoge 30 cartas → 1× Sobre Promo",
         "Recoge 60 cartas → 12× Sobre Promo",
-        "Collect 3 different Cartas Promo from this event → 12× Sobre Promo",
-        "Collect 5 Lightning cards → 36"
+        "Collect 3 different Cartas Promo from this event → 12× Sobre Promo"
       ],
       "deck_intro": "",
       "search_aliases": "",
@@ -1835,8 +1946,63 @@
       "guide_url": "https://ptcgpocket.gg/eevee-grove-meta-tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/light-up-relay.webp",
+      "featured_pokemon": [
+        {
+          "name": "Mareep",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_26_cPK_90_011640_01_MERRIEP_AR.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Flaaffy",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_27_cPK_90_011650_00_MOKOKO_AR.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Ampharos",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_28_cPK_90_011660_00_DENRYU_AR.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_32_PACK_ICON_CN002_0010_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Fondo / Vitrina",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_31_ICON_BOARD_101770.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Relojes de Sobres",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/10/imgi_25_PACK_CHARGER_100030.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Premio",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
@@ -1854,7 +2020,7 @@
       ],
       "published_at": "2026-12-18T15:23:28Z",
       "first_seen_at": "2026-12-18T15:23:28Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -1866,12 +2032,15 @@
       "title": "Leyenda del Océano Plateado Evento de Emblemas",
       "title_original": "Legend of the Silver Ocean Emblem Event",
       "summary": "Los jugadores pueden dirigirse a la sección Batalla > Versus > Partido de evento del juego para seleccionar un mazo y comenzar. Obtienes emblemas según la cantidad de victorias que obtengas durante el período del evento.",
-      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
+      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta ganar 5 batallas para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
       "requires_battles": true,
       "activities": [
         "⚔️ Hacer combates"
       ],
       "milestones": [
+        "Gana 1 combate Versus → 1000 Polvo Iris",
+        "Gana 3 Combates Versus → 1500 Polvo Iris",
+        "Gana 5 Combates Versus → 2500 Polvo Iris",
         "1 victoria → Emblema del evento",
         "3 victorias → Emblema del evento",
         "5 victorias → Emblema del evento",
@@ -1880,10 +2049,7 @@
         "Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Gana 1 combate Versus → 1000 Polvo Iris",
-        "Gana 3 Combates Versus → 1500 Polvo Iris",
-        "Gana 5 Combates Versus → 2500 Polvo Iris"
+        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor). • 🔄 Revisado/actualizado: 18 dic · 17:23 COT",
       "search_aliases": "Evento de Emblemas Emblem Event Versus",
@@ -1926,7 +2092,19 @@
           "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidppidppiahpiWqJiXKpiXwJicApiaXpiWnpiWngoAM%2BoAM%2BoAA9QAA9QAM%2F4AM%2F4AR6QAR6QAHPIAHPIBBA%3D%3D",
           "champion_url": "https://play.limitlesstcg.com/tournament/6b226798d3a8bbad6366af7c/player/hi1214/decklist",
           "source_url": "https://play.limitlesstcg.com/tournament/6b226798d3a8bbad6366af7c/player/hi1214/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
+          "badge": "CAMPEÓN TORNEO + EVENTO",
+          "cover_cards": [
+            {
+              "name": "Miraidon ex",
+              "card_id": "b3a-019",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B3a/B3a_019_EN_SM.webp"
+            },
+            {
+              "name": "Magnezone",
+              "card_id": "b1a-026",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B1a/B1a_026_EN_SM.webp"
+            }
+          ]
         },
         {
           "title": "Opción 2: Entei ex Charizard",
@@ -1951,7 +2129,19 @@
           "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJidQpidQpiWqJiWqJiaXpidTJiaDpiaDpiWnpiWnpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ%2BIAJ%2BIBAg%3D%3D",
           "champion_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/coffplays/decklist",
           "source_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/coffplays/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
+          "badge": "CAMPEÓN TORNEO + EVENTO",
+          "cover_cards": [
+            {
+              "name": "Entei ex",
+              "card_id": "a4a-010",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/A4a/A4a_010_EN_SM.webp"
+            },
+            {
+              "name": "Charizard",
+              "card_id": "c1-018",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_018_EN_SM.webp"
+            }
+          ]
         },
         {
           "title": "Opción 3: Mega Altaria ex Espeon",
@@ -1977,19 +2167,77 @@
           "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
           "champion_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/luckyex888/decklist",
           "source_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/luckyex888/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO"
+          "badge": "CAMPEÓN TORNEO + EVENTO",
+          "cover_cards": [
+            {
+              "name": "Mega Altaria ex",
+              "card_id": "b1-102",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B1/B1_102_EN_SM.webp"
+            },
+            {
+              "name": "Espeon",
+              "card_id": "b3a-020",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B3a/B3a_020_EN_SM.webp"
+            }
+          ]
         }
       ],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/c2-emblem.webp",
+      "featured_pokemon": [
+        {
+          "name": "Emblema Evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_20_EMBLEM_101470_EVENT17_NOR.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Emblema Bronce",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_21_EMBLEM_101480_EVENT17_BRZ.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Emblema Plata",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_22_EMBLEM_101490_EVENT17_SIL.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Emblema Oro",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_23_EMBLEM_101500_EVENT17_GOL.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Relojes de Sobres",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2024/11/Pokemon-TCG-Pocket-Pack-Hourglass.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Premio",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
       "event_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T04:23:46Z",
+      "decks_checked_at": "2026-12-19T07:43:30Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -2000,7 +2248,7 @@
       ],
       "published_at": "2026-12-17T09:23:54Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "tcgp:2-pack-promo-series-vol",
@@ -2012,7 +2260,7 @@
       "title": "Serie Sobre Promo C vol. 2",
       "title_original": "Promo Pack C Series Vol. 2",
       "summary": "La serie Sobre Promo C vol. 2 le da al Misiones diarias una actualización, agregando Sobre Promo C Series Vol. 2 sobres de cartas para las recompensas, junto con un Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2).",
-      "action_guide": "NO toca hacer combates. Entra al menú Elección Mágica varias veces al día: las elecciones extra gratuitas y especiales (Chansey Pick) rotan cada ~30 min a 1 hora para sacar las cartas destacadas y cupones de tienda.",
+      "action_guide": "Evento de misiones que SÍ incluye combates. Entra a Inicio ➔ Misiones para revisar cada objetivo y usa cualquiera de los 3 mazos propuestos abajo.",
       "requires_battles": true,
       "activities": [
         "⚔️ Hacer combates",
@@ -2076,7 +2324,19 @@
           "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAwAWYgAWYgAWZIAWZIAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gBBQ%3D%3D",
           "champion_url": "",
           "source_url": "https://ptcgpocket.gg/tier-list/",
-          "badge": "EVENTO TCG POCKET"
+          "badge": "EVENTO TCG POCKET",
+          "cover_cards": [
+            {
+              "name": "Azumarill",
+              "card_id": "c1-059",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_059_EN_SM.webp"
+            },
+            {
+              "name": "Lopunny",
+              "card_id": "c1-116",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_116_EN_SM.webp"
+            }
+          ]
         },
         {
           "title": "Opción 2: Control Lucha",
@@ -2099,7 +2359,19 @@
           "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJidVpidVpiddJiddJiWqJiWqJiWnpiWnpidTJidTJidEJidEAgAV%2BQAV%2BQAV%2B4AV%2B4AWAwAWAwAWBYAWBYBBg%3D%3D",
           "champion_url": "",
           "source_url": "https://ptcgpocket.gg/tier-list/",
-          "badge": "EVENTO TCG POCKET"
+          "badge": "EVENTO TCG POCKET",
+          "cover_cards": [
+            {
+              "name": "Paldean Clodsire",
+              "card_id": "c1-074",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_074_EN_SM.webp"
+            },
+            {
+              "name": "Whiscash",
+              "card_id": "c1-078",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_078_EN_SM.webp"
+            }
+          ]
         },
         {
           "title": "Opción 3: Temática C1",
@@ -2122,19 +2394,86 @@
           "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidQpidQpiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAoAWTgAWTgAWFIAWFIAWQYAWQYAWRAAWRAAWRoAWRoBBw%3D%3D",
           "champion_url": "",
           "source_url": "https://ptcgpocket.gg/tier-list/",
-          "badge": "EVENTO TCG POCKET"
+          "badge": "EVENTO TCG POCKET",
+          "cover_cards": [
+            {
+              "name": "Pidgeot",
+              "card_id": "c1-104",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_104_EN_SM.webp"
+            },
+            {
+              "name": "Umbreon",
+              "card_id": "c1-084",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_084_EN_SM.webp"
+            }
+          ]
         }
       ],
       "tactical_cards": [],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/promo-vol-2.webp",
+      "featured_pokemon": [
+        {
+          "name": "Bellsprout",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_3_cPK_90_023010_00_MADATSUBOMI_C.57fe3024.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Weepinbell",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_4_cPK_90_023020_00_UTSUDON_C.753391d1.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Heracross",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_5_cPK_90_023040_00_HERACROS_C.18c9acee.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Fennekin",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_6_cPK_90_023060_00_FOKKO_C.45ac6a62.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Bouffalant",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_7_cPK_90_023070_00_BUFFRON_C.b5dfb4d1.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Gourton",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_8_cPK_90_023080_00_GOURTON_C.11d9b068.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "schedule_label": null,
       "event_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T04:23:46Z",
+      "decks_checked_at": "2026-12-19T07:43:30Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2145,7 +2484,7 @@
       ],
       "published_at": "2026-12-18T09:24:12Z",
       "first_seen_at": "2026-12-18T09:24:12Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:actualizaciones-calidad-contenido-january-juego-update-vida",
@@ -2240,7 +2579,7 @@
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2313,7 +2652,7 @@
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
       "id": "tcgp:2027-deluxe-january-mega-pack-rerun",
@@ -2347,7 +2686,7 @@
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "banner_image_url": null,
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/deluxe-b4b-no-date.webp",
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
@@ -2366,7 +2705,7 @@
       ],
       "published_at": "2026-12-19T07:26:10Z",
       "first_seen_at": "2026-12-19T07:26:10Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:43:39Z"
     },
     {
       "id": "pogo:2027-charcadet-community-january",
@@ -2385,7 +2724,7 @@
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2462,7 +2801,7 @@
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -2557,7 +2896,7 @@
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2628,7 +2967,7 @@
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -3567,7 +3906,7 @@
           "context_label": "Evento GO: Vacaciones de invierno"
         }
       ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/winterholiday2026.jpg",
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
       "featured_pokemon": [
         {
           "name": "Tangela",
@@ -3670,7 +4009,7 @@
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
@@ -3932,7 +4271,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4621,7 +4960,7 @@
           "context_label": "Evento GO: Año nuevo 2027"
         }
       ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/newyears2027.jpg",
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
       "featured_pokemon": [
         {
           "name": "Pichu",
@@ -4721,7 +5060,7 @@
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -5043,7 +5382,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5818,7 +6157,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6757,7 +7096,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7028,7 +7367,7 @@
         "🔥 2× XP for Buenos Lanzamientos or better"
       ],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "search_aliases": "",
       "rewards": "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos or better",
       "highlights": [
         "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos or better"
@@ -7168,7 +7507,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:39:47Z"
     },
     {
       "id": "pogo:dynamax-max-monday-trapinch",
@@ -7671,7 +8010,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -8319,7 +8658,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10408,7 +10747,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T07:26:10Z"
+      "last_updated_at": "2026-12-19T07:49:35Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -15425,12 +15764,15 @@
       "title": "Fusión Dual Evento de Emblemas",
       "title_original": "Dual Fusion Emblem Event",
       "summary": "Players can head to the Battle > Versus > Event Match section of the game to select a deck and start. You gain Emblems based on the amount of wins you gain during the event period.",
-      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta completar los hitos de victorias para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
+      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta ganar 5 batallas para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
       "requires_battles": true,
       "activities": [
         "⚔️ Hacer combates"
       ],
       "milestones": [
+        "Gana 1 combate Versus → 1000 Polvo Iris",
+        "Gana 3 combates Versus → 1500 Polvo Iris",
+        "Gana 5 combates Versus → 2500 Polvo Iris",
         "1 victoria → Emblema del evento",
         "3 victorias → Emblema del evento",
         "5 victorias → Emblema del evento",
@@ -15439,10 +15781,7 @@
         "Participa en 3 Combates Versus → 3 Reloj de Arena de Sobres",
         "Participa en 5 Combates Versus → 6 Reloj de Arena de Sobres",
         "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres",
-        "Gana 1 combate Versus → 1000 Polvo Iris",
-        "Gana 3 combates Versus → 1500 Polvo Iris",
-        "Gana 5 combates Versus → 2500 Polvo Iris"
+        "Participa en 15 Combates Versus → 15 Reloj de Arena de Sobres"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
       "search_aliases": "Fusión Dual Dual Fusion C1 Evento de Emblemas Emblem Event Versus",

@@ -42,6 +42,7 @@ from src.deck_qr import (
     extract_event_constraints,
     extract_ptcgpocket_event_decks,
     load_catalog,
+    select_deck_cover_cards,
 )
 from src.deck_sheet_renderer import render_single_deck_card
 from src.enricher import enrich_alert_item
@@ -460,6 +461,7 @@ def _serialize_tcgp_decks(
                 "champion_url": c_url if (c_url and "limitlesstcg.com" in c_url) else "",
                 "source_url": c_url or fallback_url,
                 "badge": _deck_badge_label(c_url),
+                "cover_cards": select_deck_cover_cards(deck, limit=2),
             }
         )
     return items
@@ -495,6 +497,7 @@ def _maybe_build_tcgp_decks(
             card_path,
             context_label=f"Evento: {localized_item.title}",
             badge_label=_deck_badge_label(c_url),
+            session=session,
         )
         built.append((deck, card_path, c_url))
     return built
@@ -526,6 +529,7 @@ def _maybe_run_weekly_meta(
                     card_path,
                     context_label=f"Torneos: {report.window_label} • {report.analyzed_entries} listas",
                     badge_label="TOP RANKED SEMANAL",
+                    session=session,
                 )
                 info_url = arch.best_url or "https://play.limitlesstcg.com/tournaments/completed?game=POCKET"
                 extra_note = f"{report.window_label} | {arch.best_note}"
@@ -785,18 +789,24 @@ def _sync_unified_catalog(
             and "milestones" not in prev
         )
         needs_visuals = bool(
-            item.game == "pogo"
-            and item.kind != "code"
+            item.kind != "code"
             and (
                 not prev
                 or (
-                    prev.get("status") in ("activo", "proximo")
+                    item.game == "pogo"
+                    and prev.get("status") in ("activo", "proximo")
                     and ("shiny_status" not in prev or "event_bonuses" not in prev)
                     and (
                         item.uid.startswith("scrapedduck:")
                         or "serebii.net" in item.url
                         or "pokemongolive.com" in item.url
                     )
+                )
+                or (
+                    item.game == "tcgp"
+                    and prev.get("status") in ("activo", "proximo")
+                    and "banner_image_url" not in prev
+                    and ("ptcgpocket.gg" in item.url or "serebii.net" in item.url)
                 )
             )
         )
@@ -815,6 +825,7 @@ def _sync_unified_catalog(
         needs_decks = is_active_tcgp_event and (
             not prev
             or "recommended_decks" not in prev
+            or any(not d.get("cover_cards") for d in (prev.get("recommended_decks") or []))
             or _should_recheck_active_decks(prev, now_utc)
         )
         is_dec_cd = item.game == "pogo" and is_december_2026_community_day(item)
@@ -970,6 +981,7 @@ def _sync_unified_catalog(
                                             card_path,
                                             context_label=f"Mejor mazo encontrado • {loc.title}",
                                             badge_label="MEJOR MAZO ACTIVO",
+                                            session=session,
                                         )
                                         send_telegram_single_deck(
                                             bot_token=bot_token,
@@ -986,6 +998,21 @@ def _sync_unified_catalog(
                                         upgrade_notified = True
                                     except Exception as exc:
                                         LOGGER.warning("[DeckMonitor] Fallo no bloqueante al avisar mejora: %s", exc)
+                    elif any(not d.get("cover_cards") for d in prev_decks):
+                        # Enriquece mazos existentes con arte de cartas estrella sin re-notificar por Telegram
+                        by_title = {
+                            d.get("title"): d.get("cover_cards")
+                            for d in candidate_decks
+                            if d.get("cover_cards")
+                        }
+                        merged_decks: list[dict] = []
+                        for idx_d, old_d in enumerate(prev_decks):
+                            cov = old_d.get("cover_cards") or by_title.get(old_d.get("title"))
+                            if not cov and idx_d < len(candidate_decks):
+                                cov = candidate_decks[idx_d].get("cover_cards") or []
+                            merged_decks.append({**old_d, "cover_cards": cov or []})
+                        force_replace_decks = True
+                        rec_decks = merged_decks
 
         records_input.append(
             {

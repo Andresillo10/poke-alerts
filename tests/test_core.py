@@ -2219,6 +2219,156 @@ class CorePipelineTests(unittest.TestCase):
         for token in ("renderEventBonuses", "pk-noshiny-tag", "pkmn-pair", "bonuses-strip"):
             self.assertIn(token, dash_html)
 
+    def test_v19_tcgp_visuals_deck_art_and_modern_dashboard(self) -> None:
+        import re
+        from PIL import Image
+        from src.deck_qr import BuiltDeck, CardRecord, limitless_card_image_url, select_deck_cover_cards
+        from src.deck_sheet_renderer import render_single_deck_card
+        from src.enricher import extract_ptcgpocket_visuals_html, extract_serebii_tcgp_visuals_html
+        from src.event_guide import build_event_action_guide, classify_event_activities
+        from src.models import FeaturedPokemon
+
+        # 1. URLs verificadas Limitless CDN (respetando mayúsculas/minúsculas de expansiones) + cover_cards
+        self.assertEqual(
+            limitless_card_image_url("b4a-019", "B4a"),
+            "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B4a/B4a_019_EN_SM.webp",
+        )
+        self.assertEqual(
+            limitless_card_image_url("pc-010", "P-C"),
+            "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_010_EN_SM.webp",
+        )
+        self.assertEqual(
+            limitless_card_image_url("sp1-002", "SP1"),
+            "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_002_EN_SM.webp",
+        )
+
+        c_ace = CardRecord(
+            card_id="c1-050", name="Mega Gyarados ex", set_code="c1", card_type="Pokémon", subtype="Water",
+            stage="Stage 1", evolves_from="Magikarp", rarity="4d", is_ex=True, is_mega=True, hp=210, retreat=3,
+            ability_name=None, card_text="", attacks=(("WWW", 140),), qr_id=101,
+        )
+        c_sup = CardRecord(
+            card_id="a1-089", name="Greninja", set_code="a1", card_type="Pokémon", subtype="Water",
+            stage="Stage 2", evolves_from="Frogadier", rarity="3d", is_ex=False, is_mega=False, hp=120, retreat=1,
+            ability_name="Water Shuriken", card_text="", attacks=(("WW", 60),), qr_id=102,
+        )
+        c_tr = CardRecord(
+            card_id="pa-007", name="Professor's Research", set_code="pa", card_type="Trainer", subtype="Supporter",
+            stage=None, evolves_from=None, rarity="Promo", is_ex=False, is_mega=False, hp=0, retreat=0,
+            ability_name=None, card_text="", attacks=(), qr_id=7,
+        )
+        sample_deck = BuiltDeck(
+            title="Opción 1: Mega Gyarados ex",
+            mission_tag="Meta",
+            cards=(c_ace, c_ace, c_sup, c_sup, c_tr, c_tr),
+            energy_types=(3,),
+            qr_payload="AQAA",
+        )
+        covers = select_deck_cover_cards(sample_deck, limit=2)
+        self.assertEqual([c["name"] for c in covers], ["Mega Gyarados ex", "Greninja"])
+        self.assertTrue(covers[0]["image_url"].endswith("/C1/C1_050_EN_SM.webp"))
+
+        # 2. Extracción visual PTCGPocket.gg (mapeo romaji japonés + emblemas) y Serebii TCGP (sin 'Promo-C')
+        ptcg_html = """
+        <html><head><meta property="og:image" content="https://ptcgpocket.gg/wp-content/uploads/banner-c2.webp"></head>
+        <body><div class="entry-content">
+          <img src="https://ptcgpocket.gg/wp-content/uploads/imgi_3_cPK_90_023010_00_MADATSUBOMI_C.57fe3024.webp" alt="imgi_3_cPK_90_023010_00_MADATSUBOMI_C.57fe3024">
+          <img src="https://ptcgpocket.gg/wp-content/uploads/imgi_26_cPK_90_011640_01_MERRIEP_AR.webp" alt="">
+          <img src="https://ptcgpocket.gg/wp-content/uploads/imgi_23_EMBLEM_101500_EVENT17_GOL.webp" alt="">
+          <img src="https://ptcgpocket.gg/wp-content/uploads/Pokemon-TCG-Pocket-Pack-Hourglass.webp" alt="">
+        </div></body></html>
+        """
+        banner, assets = extract_ptcgpocket_visuals_html(ptcg_html)
+        self.assertEqual(banner, "https://ptcgpocket.gg/wp-content/uploads/banner-c2.webp")
+        self.assertEqual([(a.role, a.name) for a in assets], [
+            ("Carta Promo", "Bellsprout"),
+            ("Carta Promo", "Mareep"),
+            ("Emblema", "Emblema Oro"),
+            ("Premio", "Relojes de Sobres"),
+        ])
+
+        serebii_html = """
+        <html><head><meta property="og:image" content="https://www.serebii.net/tcgpocket/events/holidays.jpg"></head>
+        <body><main>
+          <table><tr>
+            <td><img src="/tcgpocket/th/promo-c/12.jpg" alt="Promo-C"></td>
+            <td><a href="/tcgpocket/promo-c/">Promo-C</a><a href="/tcgpocket/promo-c/012.shtml">Delibird</a></td>
+          </tr></table>
+          <img src="/tcgpocket/promo/pikapika!pikachupack.png" alt="Pika Pika! Pikachu Pack">
+        </main></body></html>
+        """
+        s_banner, s_assets = extract_serebii_tcgp_visuals_html(serebii_html)
+        self.assertEqual(s_banner, "https://www.serebii.net/tcgpocket/events/holidays.jpg")
+        self.assertEqual([(a.role, a.name) for a in s_assets], [
+            ("Carta Promo", "Delibird"),
+            ("Sobre", "Pika Pika! Pikachu Pack"),
+        ])
+
+        # 3. Coherencia combate vs Elección Mágica: evento con combates + Elección Mágica NO debe decir "NO toca combatir"
+        mixed_ev = AlertItem(
+            uid="ptcgpocket-gg:promo-c-vol-2",
+            game="tcgp",
+            kind="event",
+            title="Serie Sobre Promo C vol. 2",
+            summary="Misiones con combates y Elección Mágica.",
+            url="https://ptcgpocket.gg/promo-pack-c-series-vol-2/",
+            source_name="PTCGPocket.gg",
+            language="es",
+            guide_bullets=("Misiones: Participa en 1 combate → 1× Sobre Promo | Elección Mágica 1 vez → 1× Cupón",),
+            featured_pokemon=tuple(assets[:3]),
+            banner_image_url="https://ptcgpocket.gg/wp-content/uploads/banner-c2.webp",
+        )
+        req_b, _ = classify_event_activities(mixed_ev, milestones=["Participa en 1 combate → 1× Sobre Promo", "Elección Mágica 1 vez"])
+        self.assertTrue(req_b)
+        guide_txt = build_event_action_guide(mixed_ev, requires_battles=True, compact=True)
+        self.assertIn("SÍ", guide_txt)
+        self.assertNotIn("NO toca combatir", guide_txt)
+
+        # 4. Captions de Telegram con modo explícito + renderizado de infografía TCGP y tarjeta Deck QR offline
+        cap_combat = build_telegram_caption(mixed_ev)
+        self.assertIn("⚔️ <b>Modo:</b> Requiere combates", cap_combat)
+        nocombat_ev = AlertItem(
+            uid="ptcgpocket-gg:new-year-2027",
+            game="tcgp",
+            kind="event",
+            title="Año nuevo 2027 Misiones",
+            summary="Inicia sesión cada día.",
+            url="https://ptcgpocket.gg/new-year-2027/",
+            source_name="PTCGPocket.gg",
+            language="es",
+            guide_bullets=("Misiones: Inicia sesión (Día 1) → 1× Moneda",),
+            featured_pokemon=(FeaturedPokemon(name="Sobre Promo", image_url="", role="Sobre"),),
+        )
+        cap_nocombat = build_telegram_caption(nocombat_ev)
+        self.assertIn("✅ <b>Modo:</b> Sin combates", cap_nocombat)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tcgp_png = Path(tmp) / "tcgp_infographic.png"
+            render_alert_card(mixed_ev, tcgp_png)
+            with Image.open(tcgp_png) as im:
+                self.assertEqual(im.width, 1080)
+                self.assertGreater(im.height, 750)
+
+            deck_png = Path(tmp) / "deck_qr_art.png"
+            render_single_deck_card(sample_deck, deck_png, context_label="Test TCGP", session=None)
+            with Image.open(deck_png) as im:
+                self.assertEqual((im.width, im.height), (1080, 720))
+
+        # 5. Rediseño visual-first del dashboard web (balance de tags y hooks TCGP)
+        dash_html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(dash_html.count("`") % 2, 0)
+        self.assertEqual(len(re.findall(r"<details\b", dash_html)), len(re.findall(r"</details>", dash_html)))
+        for token in (
+            "activeCodesRibbon",
+            "advancedFilters",
+            "renderActiveCodesRibbon",
+            "renderTcgpModeBar",
+            "deck-cover-img",
+            "tcgp-card-chip",
+            "archiveBanner",
+        ):
+            self.assertIn(token, dash_html)
+
 
 if __name__ == "__main__":
     unittest.main()

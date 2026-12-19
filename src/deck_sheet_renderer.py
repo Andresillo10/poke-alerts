@@ -5,10 +5,11 @@ from __future__ import annotations
 from collections import Counter
 from pathlib import Path
 import qrcode
+import requests
 from PIL import Image, ImageDraw
 
-from src.card_renderer import _load_font, _wrap_text
-from src.deck_qr import ENERGY_ID_LABELS_ES, BuiltDeck
+from src.card_renderer import _fetch_remote_image, _load_font, _paste_sprite_centered, _wrap_text
+from src.deck_qr import ENERGY_ID_LABELS_ES, BuiltDeck, select_deck_cover_cards
 
 CARD_WIDTH = 1080
 CARD_HEIGHT = 720
@@ -38,10 +39,11 @@ def render_single_deck_card(
     *,
     context_label: str,
     badge_label: str = "EVENTO TCG POCKET",
+    session: requests.Session | None = None,
 ) -> Path:
-    """Dibuja una tarjeta PNG individual con título, lista completa y UN solo QR."""
+    """Dibuja una tarjeta PNG individual con arte de cartas insignia, lista de 20 cartas y UN solo QR."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    img = Image.new("RGB", (CARD_WIDTH, CARD_HEIGHT), "#100B24")
+    img = Image.new("RGBA", (CARD_WIDTH, CARD_HEIGHT), (16, 11, 36, 255))
     draw = ImageDraw.Draw(img)
 
     title_font = _load_font("bold", 28)
@@ -54,9 +56,16 @@ def render_single_deck_card(
     accent, badge_fg = _ENERGY_COLORS.get(primary_energy, ("#A78BFA", "#2E1065"))
     energy_label = "/".join(ENERGY_ID_LABELS_ES.get(e, "?") for e in deck.energy_types)
 
-    # Cabecera superior con energía, insignia, nombre del mazo y misión/stats
+    # Descarga las 1–2 cartas Pokémon insignia del mazo para la cabecera visual (fallback silencioso)
+    cover_imgs: list[Image.Image] = []
+    for cc in select_deck_cover_cards(deck, limit=2):
+        cim = _fetch_remote_image(cc["image_url"], session=session, timeout=4.5)
+        if cim is not None:
+            cover_imgs.append(cim)
+
+    # Cabecera superior con energía, insignia, nombre del mazo y arte de cartas insignia
     draw.rounded_rectangle(
-        (24, 20, CARD_WIDTH - 24, 140),
+        (24, 20, CARD_WIDTH - 24, 144),
         radius=20,
         fill="#1E163F",
         outline=accent,
@@ -67,15 +76,23 @@ def render_single_deck_card(
     draw.rounded_rectangle((44, 34, 44 + pw, 62), radius=12, fill=accent)
     draw.text((57, 39), pill_text, font=badge_font, fill=badge_fg)
 
+    header_right_x = (CARD_WIDTH - 208) if cover_imgs else (CARD_WIDTH - 44)
     rw = int(draw.textlength(badge_label, font=badge_font)) + 26
-    draw.rounded_rectangle((CARD_WIDTH - 44 - rw, 34, CARD_WIDTH - 44, 62), radius=12, fill="#312E81")
-    draw.text((CARD_WIDTH - 44 - rw + 13, 39), badge_label, font=badge_font, fill="#E0E7FF")
+    draw.rounded_rectangle((header_right_x - rw, 34, header_right_x, 62), radius=12, fill="#312E81")
+    draw.text((header_right_x - rw + 13, 39), badge_label, font=badge_font, fill="#E0E7FF")
 
-    title_lines = _wrap_text(draw, deck.title, title_font, CARD_WIDTH - 96, 1)
+    if cover_imgs:
+        for idx_c, cim in enumerate(cover_imgs[:2]):
+            cx0 = CARD_WIDTH - 190 + (idx_c * 78)
+            _paste_sprite_centered(img, cim, (cx0, 28, cx0 + 72, 136))
+        draw = ImageDraw.Draw(img)
+
+    text_max_w = (CARD_WIDTH - 260) if cover_imgs else (CARD_WIDTH - 96)
+    title_lines = _wrap_text(draw, deck.title, title_font, text_max_w, 1)
     if title_lines:
         draw.text((44, 72), title_lines[0], font=title_font, fill="#F8FAFC")
 
-    tag_lines = _wrap_text(draw, deck.mission_tag, sub_font, CARD_WIDTH - 96, 1)
+    tag_lines = _wrap_text(draw, deck.mission_tag, sub_font, text_max_w, 1)
     if tag_lines:
         draw.text((44, 108), tag_lines[0], font=sub_font, fill="#FDE047")
 
@@ -151,5 +168,5 @@ def render_single_deck_card(
     if footer:
         draw.text((28, 682), footer[0], font=sub_font, fill="#94A3B8")
 
-    img.save(output_path, format="PNG", optimize=True)
+    img.convert("RGB").save(output_path, format="PNG", optimize=True)
     return output_path

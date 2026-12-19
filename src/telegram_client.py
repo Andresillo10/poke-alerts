@@ -167,6 +167,11 @@ def build_telegram_caption(item: AlertItem) -> str:
             lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(_shorten_line(item.featured_attack, 85))}")
         if item.recommended_megas:
             lines.append(f"🧬 <b>Megas (+XL):</b> {html.escape(', '.join(item.recommended_megas[:3]))}")
+    elif item.game == "tcgp" and item.kind == "event":
+        if requires_battles:
+            lines.append("⚔️ <b>Modo:</b> Requiere combates (revisa los mazos con QR abajo)")
+        else:
+            lines.append("✅ <b>Modo:</b> Sin combates (solo misiones / login / sobres)")
 
     if item.promo_code:
         if item.rewards:

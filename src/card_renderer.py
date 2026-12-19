@@ -10,7 +10,11 @@ import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from src.config import GAME_LABELS, HTTP_HEADERS, KIND_LABELS
-from src.event_guide import build_event_action_guide, extract_event_milestones
+from src.event_guide import (
+    build_event_action_guide,
+    classify_event_activities,
+    extract_event_milestones,
+)
 from src.models import AlertItem, FeaturedPokemon, format_item_dates_es
 
 LOGGER = logging.getLogger(__name__)
@@ -760,22 +764,278 @@ def _render_pogo_infographic_card(
     return output_path
 
 
+def _tcgp_event_badge_label(item: AlertItem) -> str:
+    """Etiqueta visual contextual para eventos y novedades de Pokémon TCG Pocket."""
+    if item.is_launch_reminder:
+        return "¡YA ACTIVO HOY!"
+    if item.kind == "news":
+        return "NOVEDAD / EXPANSIÓN"
+    low = item.title.lower()
+    if any(k in low for k in ("emblema", "emblem")):
+        return "EVENTO DE EMBLEMAS"
+    if any(k in low for k in ("botín", "drop event", "combate individual", "solo battle")):
+        return "EVENTO DE BOTÍN"
+    if any(k in low for k in ("elección mágica", "wonder pick", "aparición masiva", "mass outbreak")):
+        return "ELECCIÓN MÁGICA"
+    if any(k in low for k in ("limitad", "limited battle")):
+        return "COMBATES LIMITADOS"
+    if any(k in low for k in ("promo", "sobre promo")):
+        return "CARTAS PROMO"
+    if any(k in low for k in ("mision", "mission")):
+        return "MISIONES DE EVENTO"
+    return KIND_LABELS[item.kind]
+
+
+def _render_tcgp_infographic_card(
+    item: AlertItem,
+    output_path: Path,
+    *,
+    session: requests.Session | None = None,
+) -> Path:
+    """Renderiza una infografía moderna de Pokémon TCG Pocket con banner, cartas/emblemas y premios."""
+    bg_rgb = (18, 11, 38)  # #120B26
+    accent = "#A78BFA"
+    highlight = "#FBBF24"
+
+    milestones = extract_event_milestones(item)
+    requires_battles, _ = classify_event_activities(item, milestones=milestones)
+    shown_assets: list[FeaturedPokemon] = list(item.featured_pokemon[:5])
+    has_assets = len(shown_assets) > 0
+    shown_chips = [_clean_for_pillow(m) for m in milestones[:4] if _clean_for_pillow(m)]
+    has_chips = len(shown_chips) > 0
+
+    hero_h = 318
+    mode_h = 56
+    showcase_h = 276 if has_assets else 0
+    chip_rows = (len(shown_chips) + 1) // 2 if has_chips else 0
+    chips_h = (32 + chip_rows * 74) if has_chips else 0
+    guide_h = 136 if has_chips else 210
+    footer_h = 58
+
+    total_h = (
+        hero_h
+        + (mode_h + 12)
+        + (showcase_h + 12 if has_assets else 0)
+        + (chips_h + 12 if has_chips else 0)
+        + guide_h
+        + footer_h
+        + 22
+    )
+
+    canvas = Image.new("RGBA", (CARD_WIDTH, total_h), (*bg_rgb, 255))
+    draw = ImageDraw.Draw(canvas)
+
+    # 1) HERO BANNER OFICIAL TCG POCKET
+    banner_img = _fetch_remote_image(item.banner_image_url, session=session)
+    if banner_img is not None:
+        hero_fit = ImageOps.fit(banner_img, (CARD_WIDTH, hero_h), method=Image.Resampling.LANCZOS).convert("RGBA")
+        canvas.paste(hero_fit, (0, 0))
+        top_scrim = _build_gradient_scrim(CARD_WIDTH, 110, top_alpha=185, bottom_alpha=0, rgb=bg_rgb)
+        bot_scrim = _build_gradient_scrim(CARD_WIDTH, 195, top_alpha=0, bottom_alpha=255, rgb=bg_rgb)
+        canvas.alpha_composite(top_scrim, (0, 0))
+        canvas.alpha_composite(bot_scrim, (0, hero_h - 195))
+    else:
+        draw.rectangle((0, 0, CARD_WIDTH, hero_h), fill="#1E1442")
+        _draw_pokeball_watermark(draw, cx=CARD_WIDTH - 150, cy=160, radius=165, ring_color="#2E1F63", panel_color="#1E1442")
+        bot_scrim = _build_gradient_scrim(CARD_WIDTH, 140, top_alpha=0, bottom_alpha=255, rgb=bg_rgb)
+        canvas.alpha_composite(bot_scrim, (0, hero_h - 140))
+
+    draw = ImageDraw.Draw(canvas)
+    draw.rectangle((0, 0, CARD_WIDTH, 6), fill=accent)
+
+    badge_font = _load_font("bold", 18)
+    date_pill_font = _load_font("bold", 17)
+    title_font = _load_font("bold", 38)
+    mode_font = _load_font("bold", 20)
+    sec_font = _load_font("bold", 16)
+    asset_name_font = _load_font("bold", 16)
+    asset_role_font = _load_font("bold", 13)
+    chip_font = _load_font("bold", 17)
+    body_font = _load_font("regular", 21)
+    footer_font = _load_font("regular", 18)
+
+    # Cabecera superior izquierda: Carta Dorada + tipo evento
+    _draw_header_emblem(draw, "tcgp", 34, 24, highlight)
+    badge_text = _clean_for_pillow(f"TCG POCKET • {_tcgp_event_badge_label(item)}")
+    bx = 84
+    bw = int(draw.textlength(badge_text, font=badge_font)) + 28
+    draw.rounded_rectangle((bx, 27, bx + bw, 65), radius=18, fill=(18, 11, 38, 228), outline=accent, width=2)
+    draw.text((bx + 14, 36), badge_text, font=badge_font, fill="#FAF5FF")
+
+    # Cabecera superior derecha: Vigencia
+    pretty_dates = format_item_dates_es(item.starts_on, item.expires_at)
+    sched_text = _clean_for_pillow(item.schedule_label or pretty_dates)
+    if sched_text:
+        max_sched_w = max(200, CARD_WIDTH - (bx + bw) - 52)
+        sched_fit = _wrap_text(draw, sched_text, date_pill_font, max_sched_w - 26, 1)[0]
+        dw = int(draw.textlength(sched_fit, font=date_pill_font)) + 26
+        dx0 = CARD_WIDTH - 34 - dw
+        draw.rounded_rectangle((dx0, 27, CARD_WIDTH - 34, 65), radius=18, fill=(18, 11, 38, 232), outline=highlight, width=2)
+        draw.text((dx0 + 13, 36), sched_fit, font=date_pill_font, fill="#FDE047")
+
+    # Título en parte baja del Hero
+    clean_title = _clean_for_pillow(item.title)
+    t_lines = _wrap_text(draw, clean_title, title_font, CARD_WIDTH - 76, max_lines=2)
+    ty = hero_h - (len(t_lines) * 46) - 16
+    for line in t_lines:
+        _draw_text_shadow(draw, (38, ty), line, title_font, "#FFFFFF")
+        ty += 46
+
+    cur_y = hero_h + 12
+
+    # 2) BARRA DE MODO DE JUEGO (SIN COMBATES vs REQUIERE COMBATES)
+    mode_box = (36, cur_y, CARD_WIDTH - 36, cur_y + mode_h)
+    if requires_battles:
+        draw.rounded_rectangle(mode_box, radius=15, fill="#2E2009", outline="#FBBF24", width=3)
+        _draw_shiny_sparkles(draw, 70, cur_y + mode_h // 2, scale=0.95, fill="#FBBF24")
+        mode_txt = "REQUIERE COMBATES — REVISA LOS MAZOS CON QR LISTOS PARA IMPORTAR"
+        m_lines = _wrap_text(draw, mode_txt, mode_font, CARD_WIDTH - 155, max_lines=1)
+        if m_lines:
+            draw.text((100, cur_y + 17), m_lines[0], font=mode_font, fill="#FEF08A")
+    else:
+        draw.rounded_rectangle(mode_box, radius=15, fill="#0D2B1D", outline="#4ADE80", width=2)
+        draw.ellipse((57, cur_y + 15, 83, cur_y + 41), fill="#16A34A", outline="#86EFAC", width=2)
+        draw.line((64, cur_y + 28, 69, cur_y + 33, 77, cur_y + 22), fill="#FFFFFF", width=3)
+        mode_txt = (
+            "NOVEDAD OFICIAL — REVISA CARTAS Y PLANIFICA TUS RELOJES DE ARENA"
+            if item.kind == "news"
+            else "SIN COMBATES — SOLO MISIONES, INICIAR SESIÓN, SOBRES O ELECCIÓN MÁGICA"
+        )
+        m_lines = _wrap_text(draw, mode_txt, mode_font, CARD_WIDTH - 155, max_lines=1)
+        if m_lines:
+            draw.text((100, cur_y + 17), m_lines[0], font=mode_font, fill="#BBF7D0")
+    cur_y += mode_h + 12
+
+    # 3) VITRINA DE CARTAS PROMO, EMBLEMAS, SOBRES Y RECOMPENSAS VISUALES
+    if has_assets:
+        draw.text((40, cur_y), "CARTAS, EMBLEMAS Y PREMIOS DESTACADOS", font=sec_font, fill="#C4B5FD")
+        grid_top = cur_y + 26
+        grid_h = showcase_h - 26
+        grid_w = CARD_WIDTH - 72
+        n = len(shown_assets)
+        gap = 14
+        cell_w = min(280, (grid_w - gap * (n - 1)) // max(1, n))
+        total_row_w = n * cell_w + gap * (n - 1)
+        start_x = 36 + (grid_w - total_row_w) // 2
+
+        for idx, asset in enumerate(shown_assets):
+            cx0 = start_x + idx * (cell_w + gap)
+            cx1 = cx0 + cell_w
+            cy0 = grid_top
+            cy1 = grid_top + grid_h
+            is_card = asset.role in ("Carta Promo", "Emblema")
+            border_c = "#FBBF24" if is_card else "#5B4394"
+            draw.rounded_rectangle((cx0, cy0, cx1, cy1), radius=16, fill="#1E153E", outline=border_c, width=2)
+
+            if asset.role:
+                r_txt = _clean_for_pillow(asset.role.upper())
+                rw = min(cell_w - 24, int(draw.textlength(r_txt, font=asset_role_font)) + 16)
+                draw.rounded_rectangle((cx0 + 10, cy0 + 10, cx0 + 10 + rw, cy0 + 31), radius=9, fill="#120B26", outline=accent, width=1)
+                r_fit = _wrap_text(draw, r_txt, asset_role_font, rw - 10, 1)[0]
+                draw.text((cx0 + 16, cy0 + 14), r_fit, font=asset_role_font, fill="#DDD6FE")
+
+            sp = _fetch_remote_image(asset.image_url, session=session)
+            if sp is not None:
+                _paste_sprite_centered(canvas, sp, (cx0 + 14, cy0 + 38, cx1 - 14, cy1 - 52))
+                draw = ImageDraw.Draw(canvas)
+
+            hcx = (cx0 + cx1) // 2
+            nm_lines = _wrap_text(draw, _clean_for_pillow(asset.name), asset_name_font, cell_w - 18, max_lines=2)
+            ny = cy1 - (len(nm_lines) * 20) - 8
+            for ln in nm_lines:
+                lw = int(draw.textlength(ln, font=asset_name_font))
+                draw.text((hcx - lw // 2, ny), ln, font=asset_name_font, fill="#FAF5FF")
+                ny += 20
+        cur_y += showcase_h + 12
+
+    # 4) FICHAS VISUALES DE PREMIOS Y MISIONES PASO A PASO
+    if has_chips:
+        draw.text((40, cur_y), "MISIONES Y PREMIOS CLAVE", font=sec_font, fill=highlight)
+        b_top = cur_y + 26
+        col_gap = 14
+        row_gap = 10
+        col_w = (CARD_WIDTH - 72 - col_gap) // 2
+        chip_h = 64
+        for idx, c_txt in enumerate(shown_chips):
+            if c_txt and c_txt[0].islower():
+                c_txt = c_txt[0].upper() + c_txt[1:]
+            col = idx % 2
+            row = idx // 2
+            bx0 = 36 + col * (col_w + col_gap)
+            is_last_odd = (idx == len(shown_chips) - 1) and (len(shown_chips) % 2 == 1)
+            bx1 = (CARD_WIDTH - 36) if is_last_odd else (bx0 + col_w)
+            by0 = b_top + row * (chip_h + row_gap)
+            by1 = by0 + chip_h
+            draw.rounded_rectangle((bx0, by0, bx1, by1), radius=13, fill="#1E153E", outline="#4C3580", width=2)
+            draw.rounded_rectangle((bx0, by0 + 10, bx0 + 6, by1 - 10), radius=3, fill=highlight)
+            b_lines = _wrap_text(draw, c_txt, chip_font, (bx1 - bx0) - 34, max_lines=2)
+            text_y = by0 + (11 if len(b_lines) > 1 else 21)
+            for ln in b_lines:
+                draw.text((bx0 + 20, text_y), ln, font=chip_font, fill="#FAF5FF")
+                text_y += 22
+        cur_y += chips_h + 12
+
+    # 5) CAJA DE QUÉ HACER
+    box_top = cur_y
+    box_bottom = box_top + guide_h
+    draw.rounded_rectangle(
+        (36, box_top, CARD_WIDTH - 36, box_bottom),
+        radius=16,
+        fill="#160F31",
+        outline=accent,
+        width=2,
+    )
+    draw.text((56, box_top + 14), "QUÉ TIENES QUE HACER:", font=sec_font, fill=highlight)
+    inner_y = box_top + 42
+    content_w = CARD_WIDTH - 112
+    raw_tip = _clean_for_pillow(build_event_action_guide(item, milestones=milestones, requires_battles=requires_battles, compact=True))
+    for dup_pref in ("Qué tienes que hacer:", "De qué trata:"):
+        if raw_tip.lower().startswith(dup_pref.lower()):
+            raw_tip = raw_tip[len(dup_pref) :].strip()
+    for line in _wrap_text(draw, raw_tip or _clean_for_pillow(item.summary), body_font, content_w, max_lines=3):
+        draw.text((56, inner_y), line, font=body_font, fill="#FAF5FF")
+        inner_y += 28
+
+    # 6) PIE INFORMATIVO
+    foot_y = box_bottom + 14
+    draw.line((36, foot_y, CARD_WIDTH - 36, foot_y), fill="#3B2A66", width=2)
+    left_footer = f"Vigencia: {sched_text}" if sched_text else "Estado: Activo ahora"
+    right_footer = f"Fuente: {item.source_name}  •  Estado CK10"
+    if draw.textlength(left_footer, font=footer_font) > content_w - 300:
+        left_footer = _wrap_text(draw, left_footer, footer_font, content_w - 300, 1)[0]
+    draw.text((38, foot_y + 13), _clean_for_pillow(left_footer), font=footer_font, fill="#C4B5FD")
+    right_w = int(draw.textlength(right_footer, font=footer_font))
+    draw.text((CARD_WIDTH - 38 - right_w, foot_y + 13), _clean_for_pillow(right_footer), font=footer_font, fill="#C4B5FD")
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.convert("RGB").save(output_path, format="PNG", optimize=True)
+    return output_path
+
+
 def render_alert_card(
     item: AlertItem,
     output_path: Path,
     *,
     session: requests.Session | None = None,
 ) -> Path:
-    """Renderiza una tarjeta PNG temática Pokémon (infografía visual GO o tarjeta clásica)."""
+    """Renderiza una tarjeta PNG temática Pokémon (infografía visual GO/TCGP o tarjeta clásica)."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Eventos/noticias de Pokémon GO con sprites o banner oficial usan la nueva infografía visual
+    # Eventos/noticias de Pokémon GO con sprites o banner oficial usan la infografía visual GO
     if (
         item.game == "pogo"
         and item.kind != "code"
         and (item.featured_pokemon or item.banner_image_url or item.shiny_status != "unknown")
     ):
         return _render_pogo_infographic_card(item, output_path, session=session)
+
+    # Eventos/noticias de Pokémon TCG Pocket con banner o cartas/emblemas usan la infografía visual TCGP
+    if (
+        item.game == "tcgp"
+        and item.kind != "code"
+        and (item.featured_pokemon or item.banner_image_url)
+    ):
+        return _render_tcgp_infographic_card(item, output_path, session=session)
 
     theme = _THEMES.get((item.game, item.kind), _THEMES[("tcgp", "event")])
 

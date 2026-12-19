@@ -716,6 +716,207 @@ def parse_leekduck_visuals_html(
     return banner, sorted_mons, status, note
 
 
+_JP_ROMAJI_TO_PKMN: dict[str, str] = {
+    "MADATSUBOMI": "Bellsprout",
+    "UTSUDON": "Weepinbell",
+    "UTSUBOT": "Victreebel",
+    "HERACROS": "Heracross",
+    "FOKKO": "Fennekin",
+    "TERUNA": "Braixen",
+    "MAFOXY": "Delphox",
+    "BUFFRON": "Bouffalant",
+    "MERRIEP": "Mareep",
+    "MOKOKO": "Flaaffy",
+    "DENRYU": "Ampharos",
+    "POCHAMA": "Piplup",
+    "POTTAISHI": "Prinplup",
+    "EMPERTE": "Empoleon",
+    "EIEVUI": "Eevee",
+    "LIZARDON": "Charizard",
+    "KAMEX": "Blastoise",
+    "FUSHIGIBANA": "Venusaur",
+    "HOUOU": "Ho-Oh",
+    "GEKKOUGA": "Greninja",
+    "KAIROS": "Pinsir",
+    "KAIRYU": "Dragonite",
+    "YUKIMENO": "Froslass",
+    "NYASPER": "Espurr",
+    "CHIRAMII": "Minccino",
+    "DELIBIRD": "Delibird",
+    "PURIN": "Jigglypuff",
+    "NYARTH": "Meowth",
+    "KODUCK": "Psyduck",
+    "KOIKING": "Magikarp",
+    "KABIGON": "Snorlax",
+    "SIRNIGHT": "Gardevoir",
+    "GABURIAS": "Garchomp",
+    "BANGIRAS": "Tyranitar",
+    "HASSAM": "Scizor",
+    "BLACKY": "Umbreon",
+    "EIFIE": "Espeon",
+    "NINFIA": "Sylveon",
+    "GLACIA": "Glaceon",
+    "LEAFIA": "Leafeon",
+    "THUNDERS": "Jolteon",
+    "SHOWERS": "Vaporeon",
+    "BOOSTER": "Flareon",
+}
+
+_CPK_TOKEN_RE = re.compile(r"cPK_\d+_\d+_\d+_([A-Za-z0-9]+?)(?:_(?:C|U|R|RR|AR|SR|SAR|UR|IM|EX))?(?:\.[0-9a-f]+)?\.", re.I)
+
+
+def _tcgp_asset_label_and_role(src: str, alt: str = "") -> tuple[str, str]:
+    """Deduce nombre limpio en español y rol para imágenes de cartas/premios TCG Pocket."""
+    low = f"{alt} {src}".lower()
+    if "cpk_" in low or "/th/promo" in low or "/card/" in low:
+        # Intenta leer el nombre del Pokémon desde alt o desde el token interno cPK_..._NOMBRE_
+        clean_alt = re.sub(r"^imgi_\d+_|_c\.[0-9a-f]+$|cPK_\d+_\d+_\d+_", "", alt, flags=re.I).strip(" _-")
+        cand = clean_alt if (clean_alt and not clean_alt.isdigit() and len(clean_alt) >= 3 and "imgi" not in clean_alt.lower()) else ""
+        if not cand:
+            m_tok = _CPK_TOKEN_RE.search(src)
+            if m_tok:
+                cand = m_tok.group(1).strip(" _-")
+        if cand:
+            key = re.sub(r"[^A-Z0-9]+", "", cand.upper())
+            mapped = _JP_ROMAJI_TO_PKMN.get(key)
+            if mapped:
+                return mapped, "Carta Promo"
+            if key not in ("PROMO", "CARD", "CPK", "PACK"):
+                return cand.replace("_", " ").title(), "Carta Promo"
+        return "Carta Promo", "Carta Promo"
+    if "emblem" in low:
+        if "_gol" in low or "gold" in low:
+            return "Emblema Oro", "Emblema"
+        if "_sil" in low or "silver" in low:
+            return "Emblema Plata", "Emblema"
+        if "_brz" in low or "bronze" in low:
+            return "Emblema Bronce", "Emblema"
+        if "_nor" in low or "part" in low:
+            return "Emblema Evento", "Emblema"
+        return "Emblema", "Emblema"
+    if "deckshield" in low or "sleeve" in low:
+        return "Fundas del evento", "Accesorio"
+    if "battlecoin" in low or "_coin_" in low:
+        return "Moneda del evento", "Accesorio"
+    if "playmat" in low:
+        return "Tapete del evento", "Accesorio"
+    if "icon_board" in low or "backdrop" in low:
+        return "Fondo / Vitrina", "Accesorio"
+    if "pack_icon" in low or "/promo/" in low:
+        clean_alt = _unescape_clean(alt)
+        if clean_alt and len(clean_alt) <= 32:
+            return clean_alt, "Sobre"
+        return "Sobre Promo", "Sobre"
+    if "packhourglass" in low or "pack_charger" in low or "pack-hourglass" in low:
+        return "Relojes de Sobres", "Premio"
+    if "challenge_charger" in low or "wonder" in low:
+        return "Relojes Mágicos", "Premio"
+    if "shopticket" in low or "ticket" in low:
+        return "Cupón de evento", "Cupón"
+    return "", ""
+
+
+def extract_ptcgpocket_visuals_html(
+    detail_html: str,
+    *,
+    base_url: str = "https://ptcgpocket.gg/",
+) -> tuple[str | None, list[FeaturedPokemon]]:
+    """Extrae banner oficial y cartas promo / emblemas / premios visuales desde PTCGPocket.gg."""
+    soup = BeautifulSoup(detail_html, "html.parser")
+    og = soup.select_one('meta[property="og:image"]')
+    banner = _normalize_img_url(og.get("content") if og else None, base_url=base_url) or None
+    content = soup.select_one(".entry-content") or soup
+
+    assets: list[FeaturedPokemon] = []
+    seen_urls: set[str] = set()
+    seen_generic_labels: set[str] = set()
+    for im in content.find_all("img"):
+        raw_src = im.get("data-src") or im.get("src") or ""
+        img_url = _normalize_img_url(raw_src, base_url=base_url)
+        if not img_url or img_url == banner or img_url in seen_urls:
+            continue
+        low_u = img_url.lower()
+        if any(bad in low_u for bad in ("gravatar", "avatar", "logo", "emoji", "s.w.org")):
+            continue
+        alt = str(im.get("alt") or "")
+        label, role = _tcgp_asset_label_and_role(img_url, alt)
+        if not label:
+            continue
+        # Permite múltiples cartas promo/emblemas distintos, pero evita repetir el mismo reloj/cupón
+        if role not in ("Carta Promo", "Emblema", "Sobre") and label in seen_generic_labels:
+            continue
+        seen_urls.add(img_url)
+        seen_generic_labels.add(label)
+        assets.append(
+            FeaturedPokemon(
+                name=label,
+                image_url=img_url,
+                can_be_shiny=None,
+                role=role,
+            )
+        )
+
+    role_rank = {"Carta Promo": 0, "Emblema": 1, "Sobre": 2, "Accesorio": 3, "Premio": 4, "Cupón": 5}
+    assets.sort(key=lambda a: role_rank.get(a.role, 9))
+    return banner, assets[:6]
+
+
+def extract_serebii_tcgp_visuals_html(
+    detail_html: str,
+    *,
+    base_url: str = "https://www.serebii.net/tcgpocket/",
+) -> tuple[str | None, list[FeaturedPokemon]]:
+    """Extrae banner oficial y cartas promo / sobres desde páginas de eventos de Serebii TCGP."""
+    soup = BeautifulSoup(detail_html, "html.parser")
+    og = soup.select_one('meta[property="og:image"]')
+    banner = _normalize_img_url(og.get("content") if og else None, base_url=base_url) or None
+    root = soup.select_one("main") or soup
+
+    if not banner:
+        for im in root.find_all("img"):
+            src = str(im.get("src") or "")
+            low = src.lower()
+            if "/tcgpocket/" in low and low.endswith((".jpg", ".jpeg", ".png")) and "/image/" not in low and "/th/" not in low and "/promo/" not in low:
+                banner = _normalize_img_url(src, base_url=base_url)
+                break
+
+    assets: list[FeaturedPokemon] = []
+    seen: set[str] = set()
+    for im in root.find_all("img"):
+        src = str(im.get("src") or "")
+        low = src.lower()
+        if not any(pat in low for pat in ("/tcgpocket/th/", "/tcgpocket/promo/", "/tcgpocket/card/")):
+            continue
+        img_url = _normalize_img_url(src, base_url=base_url)
+        if not img_url or img_url in seen:
+            continue
+        seen.add(img_url)
+        alt = _unescape_clean(str(im.get("alt") or ""))
+        if "/promo/" in low:
+            role = "Sobre"
+            name = alt or "Sobre Promo"
+        else:
+            role = "Carta Promo"
+            # Intenta leer el nombre de la carta desde el enlace vecino en la misma fila
+            tr = im.find_parent("tr")
+            card_nm = ""
+            if tr:
+                a_links = [
+                    a.get_text(" ", strip=True)
+                    for a in tr.find_all("a")
+                    if a.get_text(" ", strip=True)
+                    and not re.match(r"^Promo-[A-Z0-9]+$", a.get_text(" ", strip=True), re.I)
+                ]
+                if a_links:
+                    card_nm = a_links[0]
+            clean_alt = "" if re.match(r"^Promo-[A-Z0-9]+$", alt, re.I) else alt
+            name = card_nm or clean_alt or "Carta Promo"
+        assets.append(FeaturedPokemon(name=name[:30], image_url=img_url, can_be_shiny=None, role=role))
+        if len(assets) >= 6:
+            break
+    return banner, assets
+
+
 def extract_serebii_visuals_html(
     detail_html: str,
     *,
@@ -964,12 +1165,22 @@ def enrich_alert_item(
                             seg.strip() for seg in b.split(":", 1)[1].split(";") if seg.strip()
                         )[:6]
                         break
+            elif item.game == "tcgp":
+                tb, tm = extract_serebii_tcgp_visuals_html(raw_html, base_url=item.url)
+                banner_url = tb or banner_url
+                if tm:
+                    featured_mons = tuple(tm)
         elif item.uid.startswith("scrapedduck:"):
             intro, bullets, banner_url, featured_mons, shiny_status, shiny_note, event_bonuses, featured_attack = _enrich_scrapedduck(
                 session, item, cache
             )
         elif "ptcgpocket.gg" in item.url:
-            intro, bullets = parse_ptcgpocket_detail_html(fetch_text_safe(session, item.url))
+            raw_html = fetch_text_safe(session, item.url)
+            intro, bullets = parse_ptcgpocket_detail_html(raw_html)
+            tb, tm = extract_ptcgpocket_visuals_html(raw_html, base_url=item.url)
+            banner_url = tb or banner_url
+            if tm:
+                featured_mons = tuple(tm)
         elif "pokemongolive.com" in item.url:
             intro, pg_banner = _enrich_pogolive_es(session, item)
             banner_url = pg_banner or banner_url

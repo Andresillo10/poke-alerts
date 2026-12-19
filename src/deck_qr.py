@@ -133,6 +133,52 @@ def _norm_name(text: str) -> str:
     return text.replace("\u2019", "'").replace("\u2018", "'").strip()
 
 
+def limitless_card_image_url(card_id: str, set_code: str) -> str:
+    """Construye la URL oficial del arte de carta Pokémon TCG Pocket en Limitless CDN."""
+    sc = (set_code or "").strip()
+    low = sc.lower()
+    if not sc or not card_id:
+        return ""
+    if low in ("pa", "pb", "pc", "pd"):
+        folder = f"P-{low[1].upper()}"
+    elif low.startswith("p-") and len(low) == 3:
+        folder = sc.upper()
+    elif low.startswith("sp"):
+        folder = sc.upper()
+    elif len(sc) >= 2 and sc[0].isalpha():
+        folder = sc[0].upper() + sc[1:].lower()
+    else:
+        folder = sc.upper()
+    num = card_id.split("-")[-1].zfill(3)
+    return f"https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/{folder}/{folder}_{num}_EN_SM.webp"
+
+
+def select_deck_cover_cards(deck: "BuiltDeck", limit: int = 2) -> list[dict[str, str]]:
+    """Elige las 1–2 cartas Pokémon insignia del mazo (Mega ex / ex / mayor HP) con su URL oficial."""
+    seen: set[str] = set()
+    ranked: list[tuple[int, int, int, CardRecord]] = []
+    for c in deck.cards:
+        if not c.is_pokemon or c.card_id in seen:
+            continue
+        seen.add(c.card_id)
+        tier = 3 if c.is_mega else (2 if c.is_ex else (1 if (c.stage or "").lower() in ("stage 2", "stage 1") else 0))
+        ranked.append((tier, c.hp, len(c.attacks), c))
+    ranked.sort(key=lambda row: (-row[0], -row[1], -row[2], row[3].name))
+    out: list[dict[str, str]] = []
+    seen_names: set[str] = set()
+    for _, _, _, c in ranked:
+        if c.name in seen_names:
+            continue
+        url = limitless_card_image_url(c.card_id, c.set_code)
+        if not url:
+            continue
+        seen_names.add(c.name)
+        out.append({"name": c.name, "card_id": c.card_id, "image_url": url})
+        if len(out) >= limit:
+            break
+    return out
+
+
 @dataclass(frozen=True)
 class CardRecord:
     """Carta normalizada de Pokémon TCG Pocket con datos de combate e ID QR."""

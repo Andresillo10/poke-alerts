@@ -1150,6 +1150,190 @@
       line-height: 1.45;
       color: var(--text);
     }
+    /* ============================================================
+       REDESIGN VISUAL-FIRST v1.9 — Limpio, rápido y enfocado en eventos
+       ============================================================ */
+    .quick-nav-bar {
+      position: sticky;
+      top: 10px;
+      z-index: 60;
+      background: rgba(15, 20, 34, 0.88);
+      border: 1px solid rgba(125, 211, 252, 0.28);
+      border-radius: 16px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+    .quick-nav-bar .game-switcher {
+      display: inline-flex;
+      gap: 6px;
+      margin: 0;
+      flex-wrap: wrap;
+    }
+    .quick-nav-bar .game-btn {
+      padding: 7px 12px;
+      border-radius: 999px;
+      gap: 7px;
+      box-shadow: none;
+    }
+    .quick-nav-bar .game-btn .g-desc { display: none; }
+    .quick-nav-bar .game-btn .g-name { font-size: 13px; }
+    .quick-nav-bar .game-btn .g-count {
+      font-size: 12px;
+      padding: 2px 8px;
+      min-width: 26px;
+      border-radius: 999px;
+    }
+    .quick-search-wrap {
+      flex: 1 1 220px;
+      min-width: 0;
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+    .quick-search-wrap input {
+      width: 100%;
+      height: 38px;
+      border-radius: 999px;
+      padding: 0 14px;
+      background: rgba(11, 13, 20, 0.85);
+      border: 1px solid var(--border-soft);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+    }
+    .quick-search-wrap input:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 2px rgba(125, 211, 252, 0.2);
+    }
+
+    /* Cinta rápida de Códigos de Regalo activos hoy (1 clic para copiar) */
+    .codes-ribbon {
+      background: linear-gradient(135deg, rgba(48, 36, 12, 0.9), rgba(22, 26, 42, 0.92));
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+    }
+    .codes-ribbon-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #FDE047;
+      white-space: nowrap;
+    }
+    .code-quick-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(11, 13, 20, 0.88);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      border-radius: 999px;
+      padding: 4px 6px 4px 11px;
+      font-size: 12px;
+      color: #F8FAFC;
+    }
+    .code-quick-chip code {
+      font-family: "Consolas", monospace;
+      font-weight: 800;
+      color: #FDE047;
+      letter-spacing: 0.03em;
+    }
+
+    /* Barra compacta de KPIs (horizontal y ligera) */
+    .stats-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .stat-card {
+      flex: 1 1 135px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .stat-val { font-size: 19px; }
+    .stat-lbl { font-size: 11px; margin-top: 1px; }
+    .stat-hint { display: none; }
+
+    /* Panel plegable de filtros avanzados, categorías y calendario */
+    details.advanced-filters {
+      background: rgba(20, 24, 38, 0.82);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 9px 14px;
+      margin-bottom: 12px;
+    }
+    details.advanced-filters > summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    details.advanced-filters > summary::-webkit-details-marker { display: none; }
+    details.advanced-filters[open] > summary {
+      margin-bottom: 12px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    /* Cartas TCG Pocket (formato retrato + portadas en mazos) */
+    .pkmn-chip.tcgp-card-chip img {
+      width: auto;
+      height: 76px;
+      max-width: 100%;
+      border-radius: 6px;
+    }
+    .deck-covers-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .deck-cover-img {
+      height: 62px;
+      width: auto;
+      border-radius: 6px;
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+    .tcgp-mode-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .tcgp-mode-bar.combat {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), rgba(38, 24, 62, 0.85));
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #FEF08A;
+    }
+    .tcgp-mode-bar.nocombat {
+      background: linear-gradient(135deg, rgba(34, 197, 94, 0.16), rgba(16, 36, 32, 0.85));
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      color: #BBF7D0;
+    }
   </style>
 </head>
 <body>
@@ -1191,138 +1375,135 @@
       </div>
     </section>
 
-    <!-- Selector principal de Juego (Default: Vista Unificada = Todo) -->
-    <section class="game-switcher" aria-label="Selector de juego">
-      <button class="game-btn active" id="gBtn-all" onclick="selectGame('all')">
-        <div>
-          <span class="g-name">🌐 Todos los Juegos</span>
-          <span class="g-desc">Vista unificada (GO + TCG Pocket)</span>
-        </div>
-        <span class="g-count" id="gCount-all">0</span>
-      </button>
-      <button class="game-btn" id="gBtn-pogo" onclick="selectGame('pogo')">
-        <div>
+    <!-- Barra Rápida Pegajosa: Selector de Juego + Buscador + Accesos Directos -->
+    <nav class="quick-nav-bar" aria-label="Navegación rápida">
+      <div class="game-switcher" aria-label="Selector de juego">
+        <button class="game-btn active" id="gBtn-all" onclick="selectGame('all')">
+          <span class="g-name">🌐 Todo</span>
+          <span class="g-count" id="gCount-all">0</span>
+        </button>
+        <button class="game-btn" id="gBtn-pogo" onclick="selectGame('pogo')">
           <span class="g-name">⚡ Pokémon GO</span>
-          <span class="g-desc">Eventos, códigos regalo, raids, ligas y días</span>
-        </div>
-        <span class="g-count" id="gCount-pogo">0</span>
-      </button>
-      <button class="game-btn" id="gBtn-tcgp" onclick="selectGame('tcgp')">
-        <div>
-          <span class="g-name">🃏 Pokémon TCG Pocket</span>
-          <span class="g-desc">Combates, mazos con QR, misiones y códigos</span>
-        </div>
-        <span class="g-count" id="gCount-tcgp">0</span>
-      </button>
-    </section>
+          <span class="g-count" id="gCount-pogo">0</span>
+        </button>
+        <button class="game-btn" id="gBtn-tcgp" onclick="selectGame('tcgp')">
+          <span class="g-name">🃏 TCG Pocket</span>
+          <span class="g-count" id="gCount-tcgp">0</span>
+        </button>
+      </div>
+      <div class="quick-search-wrap">
+        <input id="q" type="search" placeholder="🔍 Buscar Pokémon, Shiny, código, carta o mazo..." />
+        <button class="btn btn-sm" id="btnOnlyActive">🟢 Solo activos</button>
+        <button class="btn btn-sm" id="btnClear" title="Limpiar filtros">🧹</button>
+      </div>
+    </nav>
 
-    <!-- Stat Cards CK10 + Barra de Progreso -->
+    <!-- Cinta rápida de Códigos Activos Hoy (1 toque para copiar) -->
+    <section id="activeCodesRibbon" class="codes-ribbon" style="display:none;" aria-label="Códigos de regalo activos hoy"></section>
+
+    <!-- Resumen compacto de estado y progreso -->
     <section class="stats-grid" id="statsGrid"></section>
 
-    <!-- Desglose de Categorías (Siempre funcionales y sincronizadas) -->
-    <section class="ck-panel cat-panel">
-      <h2 class="sec-title">
-        <span id="catPanelTitle">🔬 Desglose y categorías</span>
-        <span class="pill blue" id="catSelectedHint">Mostrando todo</span>
-      </h2>
-      <div class="cat-pills" id="catPills"></div>
-    </section>
-
-    <!-- Buscador y Filtros Sincronizados -->
-    <section class="controls-bar">
-      <input id="q" type="search" placeholder="🔍 Buscar evento, premio, código, Pokémon, carta o mazo..." />
-      <select id="fStatus" aria-label="Filtrar por estado">
-        <option value="">📋 Todos los estados</option>
-        <option value="activo">🟢 Activos ahora</option>
-        <option value="proximo">🚀 Próximos</option>
-        <option value="finalizado">🏁 Finalizados</option>
-      </select>
-      <select id="fSort" aria-label="Ordenar por fecha de publicación">
-        <option value="newest">🕒 Más reciente primero</option>
-        <option value="oldest">🕰️ Más antiguo primero</option>
-        <option value="priority">🎯 Prioridad (Activos → Próximos)</option>
-        <option value="ending">⏳ Próximo a vencer</option>
-      </select>
-      <select id="fCheck" aria-label="Filtrar por seguimiento">
-        <option value="">🔖 Todo mi seguimiento</option>
-        <option value="pending">🕒 Sin completar</option>
-        <option value="done">✅ Completados</option>
-        <option value="star">⭐ Prioritarios</option>
-      </select>
-      <button class="btn" id="btnClear">🧹 Limpiar</button>
-    </section>
-
-    <!-- Barra de Historial por Año, Mes y Semana (S1..S4 / Esta semana) -->
-    <section class="calendar-bar" aria-label="Filtros por fecha">
-      <div class="cal-group">
-        <button class="btn btn-sm" id="btnThisWeek" onclick="toggleThisWeek()">📅 Esta semana</button>
-        <select class="cal-select" id="fYear" aria-label="Filtrar por año">
-          <option value="">Todos los años</option>
-        </select>
-        <select class="cal-select" id="fMonth" aria-label="Filtrar por mes">
-          <option value="">Todos los meses</option>
-          <option value="01">Enero</option>
-          <option value="02">Febrero</option>
-          <option value="03">Marzo</option>
-          <option value="04">Abril</option>
-          <option value="05">Mayo</option>
-          <option value="06">Junio</option>
-          <option value="07">Julio</option>
-          <option value="08">Agosto</option>
-          <option value="09">Septiembre</option>
-          <option value="10">Octubre</option>
-          <option value="11">Noviembre</option>
-          <option value="12">Diciembre</option>
-        </select>
-      </div>
-      <div class="cal-group">
-        <div class="week-pills" id="weekPills">
-          <button class="week-btn active" onclick="selectWeekBand('')">Todo el mes</button>
-          <button class="week-btn" onclick="selectWeekBand('1')">S1 (1–7)</button>
-          <button class="week-btn" onclick="selectWeekBand('2')">S2 (8–14)</button>
-          <button class="week-btn" onclick="selectWeekBand('3')">S3 (15–21)</button>
-          <button class="week-btn" onclick="selectWeekBand('4')">S4 (22–fin)</button>
-        </div>
-        <span class="pill blue" id="calHint" style="display:none;"></span>
-      </div>
-    </section>
-
-    <!-- Barra Principal de Vistas -->
-    <div class="toolbar">
-      <div class="toolbar-group">
-        <button class="btn btn-primary" id="scopeCurrent" onclick="setScopeMode('current')">📌 Mes actual y activos</button>
-        <button class="btn" id="scopeAll" onclick="setScopeMode('all')">🗄️ Base histórica completa</button>
-        <button class="btn btn-secondary" id="viewCards">🗂️ Tarjetas</button>
-        <button class="btn" id="viewTable">📊 Tabla</button>
-        <button class="btn" id="btnOnlyActive">🟢 Filtrar activos</button>
-        <span class="pill" id="countLabel">—</span>
-      </div>
-      <div class="toolbar-group">
-        <span class="pill info" id="statusFeedback" style="display:none;"></span>
-      </div>
-    </div>
-
-    <!-- Aviso de Alcance Visual vs. Base Histórica Permanente -->
-    <div class="archive-banner" id="archiveBanner" style="display:none;"></div>
-
-    <!-- Utilidades Plegadas con Explicación Clara -->
-    <details class="tools-drawer">
+    <!-- Panel Plegable de Categorías, Calendario, Orden, Tabla y Respaldos (limpio por defecto) -->
+    <details class="advanced-filters" id="advancedFilters">
       <summary>
-        <span>⚙️ Opciones de descarga y respaldo de tus marcas (Excel / JSON / Copia)</span>
-        <span class="pill">Toca para abrir ▾</span>
+        <span>🎛️ Categorías, calendario, orden y vista tabla</span>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+          <span class="pill blue" id="catSelectedHint">Mostrando todo</span>
+          <span class="pill" id="countLabel">—</span>
+          <span class="pill info" id="statusFeedback" style="display:none;"></span>
+          <span class="pill">Abrir ▾</span>
+        </div>
       </summary>
-      <div class="tools-body">
-        <div class="tool-box">
-          <button class="btn btn-sm" id="btnCsv">📊 Exportar Excel (CSV)</button>
-          <div class="tool-desc">Descarga la lista visible actual en formato tabla para abrirla en Excel o Google Sheets.</div>
+
+      <section class="cat-panel" style="margin:0 0 12px 0;padding:0;">
+        <h2 class="sec-title" style="margin-bottom:8px;">
+          <span id="catPanelTitle">🔬 Desglose y categorías</span>
+        </h2>
+        <div class="cat-pills" id="catPills"></div>
+      </section>
+
+      <section class="controls-bar" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:10px;">
+        <select id="fStatus" aria-label="Filtrar por estado">
+          <option value="">📋 Todos los estados</option>
+          <option value="activo">🟢 Activos ahora</option>
+          <option value="proximo">🚀 Próximos</option>
+          <option value="finalizado">🏁 Finalizados</option>
+        </select>
+        <select id="fSort" aria-label="Ordenar por fecha de publicación">
+          <option value="newest">🕒 Más reciente primero</option>
+          <option value="oldest">🕰️ Más antiguo primero</option>
+          <option value="priority">🎯 Prioridad (Activos → Próximos)</option>
+          <option value="ending">⏳ Próximo a vencer</option>
+        </select>
+        <select id="fCheck" aria-label="Filtrar por seguimiento">
+          <option value="">🔖 Todo mi seguimiento</option>
+          <option value="pending">🕒 Sin completar</option>
+          <option value="done">✅ Completados</option>
+          <option value="star">⭐ Prioritarios</option>
+        </select>
+      </section>
+
+      <section class="calendar-bar" aria-label="Filtros por fecha">
+        <div class="cal-group">
+          <button class="btn btn-sm" id="btnThisWeek" onclick="toggleThisWeek()">📅 Esta semana</button>
+          <select class="cal-select" id="fYear" aria-label="Filtrar por año">
+            <option value="">Todos los años</option>
+          </select>
+          <select class="cal-select" id="fMonth" aria-label="Filtrar por mes">
+            <option value="">Todos los meses</option>
+            <option value="01">Enero</option>
+            <option value="02">Febrero</option>
+            <option value="03">Marzo</option>
+            <option value="04">Abril</option>
+            <option value="05">Mayo</option>
+            <option value="06">Junio</option>
+            <option value="07">Julio</option>
+            <option value="08">Agosto</option>
+            <option value="09">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+          </select>
         </div>
-        <div class="tool-box">
-          <button class="btn btn-sm" id="btnJson">📄 Descargar JSON</button>
-          <div class="tool-desc">Descarga el archivo completo de eventos (`events_history.json`) por si quieres analizarlo aparte.</div>
+        <div class="cal-group">
+          <div class="week-pills" id="weekPills">
+            <button class="week-btn active" onclick="selectWeekBand('')">Todo el mes</button>
+            <button class="week-btn" onclick="selectWeekBand('1')">S1 (1–7)</button>
+            <button class="week-btn" onclick="selectWeekBand('2')">S2 (8–14)</button>
+            <button class="week-btn" onclick="selectWeekBand('3')">S3 (15–21)</button>
+            <button class="week-btn" onclick="selectWeekBand('4')">S4 (22–fin)</button>
+          </div>
+          <span class="pill blue" id="calHint" style="display:none;"></span>
         </div>
-        <div class="tool-box">
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button class="btn btn-sm" id="btnExportMarks">💾 Respaldar marcas</button>
+      </section>
+
+      <div class="toolbar" style="margin-bottom:10px;">
+        <div class="toolbar-group">
+          <button class="btn btn-primary btn-sm" id="scopeCurrent" onclick="setScopeMode('current')">📌 Mes actual y activos</button>
+          <button class="btn btn-sm" id="scopeAll" onclick="setScopeMode('all')">🗄️ Base histórica completa</button>
+          <button class="btn btn-secondary btn-sm" id="viewCards">🗂️ Tarjetas</button>
+          <button class="btn btn-sm" id="viewTable">📊 Tabla</button>
+        </div>
+      </div>
+
+      <details class="tools-drawer" style="margin-bottom:0;">
+        <summary>
+          <span>⚙️ Descargas y respaldo de tus marcas (Excel / JSON / Copia)</span>
+          <span class="pill">Abrir ▾</span>
+        </summary>
+        <div class="tools-body">
+          <div class="tool-box">
+            <button class="btn btn-sm" id="btnCsv">📊 Exportar Excel (CSV)</button>
+            <div class="tool-desc">Descarga la lista visible actual en formato tabla para abrirla en Excel o Google Sheets.</div>
+          </div>
+          <div class="tool-box">
+            <button class="btn btn-sm" id="btnJson">📄 Descargar JSON</button>
+            <div class="tool-desc">Descarga el archivo completo de eventos (events_history.json).</div>
+          </div>
+          <div class="tool-box">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn btn-sm" id="btnExportMarks">💾 Respaldar marcas</button>
             <label class="btn btn-sm" style="margin:0;">
               📂 Cargar marcas
               <input type="file" id="importMarks" accept=".json" style="display:none;" />
@@ -1332,6 +1513,9 @@
         </div>
       </div>
     </details>
+    </details>
+
+    <div class="archive-banner" id="archiveBanner" style="display:none;"></div>
 
     <main id="content"></main>
 
@@ -1698,18 +1882,18 @@
 
       const scCur = document.getElementById("scopeCurrent");
       const scAll = document.getElementById("scopeAll");
-      scCur.className = scopeMode === "current" ? "btn btn-primary" : "btn";
-      scAll.className = scopeMode === "all" ? "btn btn-secondary" : "btn";
+      scCur.className = scopeMode === "current" ? "btn btn-primary btn-sm" : "btn btn-sm";
+      scAll.className = scopeMode === "all" ? "btn btn-secondary btn-sm" : "btn btn-sm";
       scCur.textContent = `📌 Mes actual y activos (${currentCount})`;
       scAll.textContent = `🗄️ Base histórica completa (${totalCount})`;
 
       const onlyBtn = document.getElementById("btnOnlyActive");
       if (val === "activo") {
-        onlyBtn.className = "btn btn-primary";
-        onlyBtn.textContent = "🟢 Activos ahora (ON)";
+        onlyBtn.className = "btn btn-primary btn-sm";
+        onlyBtn.textContent = "🟢 Activos (ON)";
       } else {
-        onlyBtn.className = "btn";
-        onlyBtn.textContent = "🟢 Filtrar activos";
+        onlyBtn.className = "btn btn-sm";
+        onlyBtn.textContent = "🟢 Solo activos";
       }
 
       const fb = document.getElementById("statusFeedback");
@@ -2015,6 +2199,51 @@
       return "";
     }
 
+    function renderActiveCodesRibbon(all) {
+      const box = document.getElementById("activeCodesRibbon");
+      if (!box) return;
+      const codes = all.filter(ev =>
+        ev.kind === "code" &&
+        ev._status === "activo" &&
+        ev.promo_code &&
+        (selectedGame === "all" || ev.game === selectedGame)
+      );
+      if (!codes.length) {
+        box.style.display = "none";
+        box.innerHTML = "";
+        return;
+      }
+      box.style.display = "flex";
+      box.innerHTML = `
+        <span class="codes-ribbon-title">🎁 Códigos activos hoy:</span>
+        ${codes.slice(0, 6).map(ev => {
+          const idx = registerCopy(ev.promo_code);
+          const gameTag = ev.game === "tcgp" ? "🃏" : "⚡";
+          return `
+            <div class="code-quick-chip">
+              <span>${gameTag}</span>
+              <span class="cq-code">${esc(ev.promo_code)}</span>
+              <button class="btn btn-primary btn-sm" style="padding:3px 8px;font-size:11px;" onclick="copyTxt(this, ${idx})">📋 Copiar</button>
+              ${ev.redeem_url ? `<a class="btn btn-secondary btn-sm" style="padding:3px 8px;font-size:11px;" href="${esc(ev.redeem_url)}" target="_blank" rel="noopener">↗ Canjear</a>` : ""}
+            </div>
+          `;
+        }).join("")}
+      `;
+    }
+
+    function renderTcgpModeBar(ev) {
+      if (ev.game !== "tcgp" || ev.kind !== "event") return "";
+      const acts = ev.activities || [];
+      const hasDecks = (ev.recommended_decks || []).length > 0;
+      const explicitNoCombat = acts.some(a => /sin combates/i.test(a));
+      const needsCombat = hasDecks || (!explicitNoCombat && acts.some(a => /combates|batallas|emblema/i.test(a)));
+      if (needsCombat) {
+        const suffix = hasDecks ? ` — revisa los ${ev.recommended_decks.length} mazos con QR` : " — prepara tu mazo para este evento";
+        return `<div class="tcgp-mode-bar combat">⚔️ <span>Requiere combates${suffix}</span></div>`;
+      }
+      return `<div class="tcgp-mode-bar nocombat">✅ <span>Sin combates — solo misiones, login, sobres o Elección Mágica</span></div>`;
+    }
+
     function renderShinyBar(ev) {
       if (ev.game !== "pogo" || ev.kind === "code") return "";
       if (ev.shiny_status === "active") {
@@ -2038,18 +2267,20 @@
     function renderPokemonShowcase(ev, isModal = false) {
       const mons = ev.featured_pokemon || [];
       if (!mons.length) return "";
+      const isTcgp = ev.game === "tcgp";
       const limit = isModal ? 8 : 5;
       const shown = mons.slice(0, limit);
       const extra = mons.length - shown.length;
-      const singlePair = shown.length === 1 && shown[0].can_be_shiny === true && shown[0].shiny_image_url;
+      const singlePair = !isTcgp && shown.length === 1 && shown[0].can_be_shiny === true && shown[0].shiny_image_url;
       return `
         <div>
           <div class="pkmn-showcase ${isModal ? "modal-grid" : ""}" style="${singlePair ? "grid-template-columns:1fr;" : ""}">
             ${shown.map(p => {
               const cpTxt = p.cp_normal ? (p.cp_boosted ? `${p.cp_normal}/${p.cp_boosted}` : `${p.cp_normal}`) : "";
-              const badgeHtml = p.can_be_shiny === true
+              const isCardArt = isTcgp && (p.role === "Carta Promo" || p.role === "Sobre" || p.role === "Funda");
+              const badgeHtml = !isTcgp && p.can_be_shiny === true
                 ? `<span class="pk-shiny-tag" title="Shiny disponible">✨</span>`
-                : (p.can_be_shiny === false ? `<span class="pk-noshiny-tag" title="Shiny NO disponible">🚫</span>` : "");
+                : (!isTcgp && p.can_be_shiny === false ? `<span class="pk-noshiny-tag" title="Shiny NO disponible">🚫</span>` : "");
               const imgHtml = (singlePair && p.shiny_image_url)
                 ? `<div class="pkmn-pair">
                      <img src="${esc(p.image_url)}" alt="${esc(p.name)} Normal" title="Normal" loading="lazy" onerror="this.style.display='none'" />
@@ -2057,7 +2288,7 @@
                    </div>`
                 : `<img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy" onerror="this.style.display='none'" />`;
               return `
-                <div class="pkmn-chip ${p.can_be_shiny === true ? "is-shiny" : ""}" title="${esc(p.name)}${p.can_be_shiny === true ? " (Shiny activo)" : (p.can_be_shiny === false ? " (Sin Shiny)" : "")}">
+                <div class="pkmn-chip ${p.can_be_shiny === true ? "is-shiny" : ""} ${isCardArt ? "tcgp-card-chip" : ""}" title="${esc(p.name)}${p.can_be_shiny === true ? " (Shiny activo)" : (p.can_be_shiny === false ? " (Sin Shiny)" : "")}">
                   ${badgeHtml}
                   ${p.role ? `<span class="pk-role">${esc(p.role)}</span>` : ""}
                   ${imgHtml}
@@ -2067,7 +2298,7 @@
               `;
             }).join("")}
           </div>
-          ${extra > 0 ? `<div class="ms-more">+ ${extra} Pokémon destacado(s) más en «Ver detalle» ▸</div>` : ""}
+          ${extra > 0 ? `<div class="ms-more">+ ${extra} ${isTcgp ? "carta(s)/premio(s)" : "Pokémon destacado(s)"} más en «Ver detalle» ▸</div>` : ""}
         </div>
       `;
     }
@@ -2173,14 +2404,21 @@
         <div class="deck-stack">
           ${decks.map(d => {
             const copyIdx = registerCopy(`${d.title} (${d.energy_label || "Mixta"})\n` + (d.cards || []).join("\n"));
+            const covers = (d.cover_cards || []).slice(0, 2);
+            const coversHtml = covers.length
+              ? `<div class="deck-covers-row">${covers.map(c => `<img class="deck-cover-img" src="${esc(c.image_url)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy" onerror="this.remove()" />`).join("")}</div>`
+              : "";
             return `
               <div class="deck-item">
                 <div class="deck-head">
-                  <div class="deck-name">${esc(d.title)}</div>
-                  <div style="display:flex;gap:5px;flex-wrap:wrap;">
-                    <span class="pill warn">⚡ ${esc(d.energy_label || "Mixta")}</span>
-                    ${d.champion_url ? `<span class="pill live">🏆 Campeón</span>` : ""}
+                  <div style="min-width:0;flex:1;">
+                    <div class="deck-name">${esc(d.title)}</div>
+                    <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:5px;">
+                      <span class="pill warn">⚡ ${esc(d.energy_label || "Mixta")}</span>
+                      ${d.champion_url ? `<span class="pill live">🏆 Campeón</span>` : ""}
+                    </div>
                   </div>
+                  ${coversHtml}
                 </div>
                 ${d.mission_tag ? `<div class="ev-orig" style="color:var(--info);">🎯 ${esc(d.mission_tag)}</div>` : ""}
                 <div class="deck-strategy">${esc(d.strategy)}</div>
@@ -2340,9 +2578,10 @@
         <div class="modal-body">
           ${renderBannerHtml(ev, true)}
           ${renderShinyBar(ev)}
+          ${renderTcgpModeBar(ev)}
           ${(ev.featured_pokemon && ev.featured_pokemon.length) ? `
             <section>
-              <h3 class="modal-sec-title" style="color:var(--blue);">🐾 Pokémon destacados del evento y PC 100% IV</h3>
+              <h3 class="modal-sec-title" style="color:var(--blue);">${ev.game === "tcgp" ? "🃏 Cartas, emblemas y recompensas visuales del evento" : "🐾 Pokémon destacados del evento y PC 100% IV"}</h3>
               ${renderPokemonShowcase(ev, true)}
             </section>
           ` : ""}
@@ -2413,6 +2652,7 @@
       renderYearOptions(all);
       syncStatusControls(currentPool.length, all.length);
       renderGameHeader(scopedAll);
+      renderActiveCodesRibbon(all);
       const calWin = getActiveCalendarWindow();
       const gameEvents = selectedGame === "all" ? scopedAll : scopedAll.filter(e => e.game === selectedGame);
       const calEvents = calWin ? gameEvents.filter(e => matchesCalendarWindow(e, calWin, todayCol)) : gameEvents;
@@ -2574,9 +2814,23 @@
         let actionTeaser = "";
         if (deckCnt > 0) {
           const deckNames = decks.map(d => d.title.split(": ", 1).pop()).join(" • ");
+          const seenCovers = new Set();
+          const coverChips = [];
+          for (const d of decks) {
+            for (const c of (d.cover_cards || [])) {
+              if (c && c.image_url && !seenCovers.has(c.image_url) && coverChips.length < 4) {
+                seenCovers.add(c.image_url);
+                coverChips.push(c);
+              }
+            }
+          }
+          const teaserCoversHtml = coverChips.length
+            ? `<div class="deck-covers-row" style="margin:2px 0;">${coverChips.map(c => `<img class="deck-cover-img" style="height:54px;" src="${esc(c.image_url)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy" onerror="this.remove()" />`).join("")}</div>`
+            : "";
           actionTeaser = `
             <div class="deck-proposal-box">
               <div class="dp-head">⚔️ ${esc(ev.deck_intro || `Mira, te propongo estos ${deckCnt} mazos con sinergia para cumplir este evento:`)}</div>
+              ${teaserCoversHtml}
               <div class="dp-names">🃏 ${esc(deckNames)}</div>
               <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
                 <span class="ev-orig">Toca para ver cartas, estrategia y descargar QR</span>
@@ -2626,6 +2880,7 @@
               <div class="ev-pub">🕒 ${esc(pubTxt)}</div>
             </div>
             ${renderShinyBar(ev)}
+            ${renderTcgpModeBar(ev)}
             ${renderPokemonShowcase(ev, false)}
             ${renderEventBonuses(ev, false)}
             ${renderActivityPills(ev)}
@@ -2695,14 +2950,14 @@
     document.getElementById("btnOnlyActive").onclick = () => toggleStatusFilter("activo");
     document.getElementById("viewCards").onclick = () => {
       viewMode = "cards";
-      document.getElementById("viewCards").className = "btn btn-secondary";
-      document.getElementById("viewTable").className = "btn";
+      document.getElementById("viewCards").className = "btn btn-secondary btn-sm";
+      document.getElementById("viewTable").className = "btn btn-sm";
       render();
     };
     document.getElementById("viewTable").onclick = () => {
       viewMode = "table";
-      document.getElementById("viewTable").className = "btn btn-secondary";
-      document.getElementById("viewCards").className = "btn";
+      document.getElementById("viewTable").className = "btn btn-secondary btn-sm";
+      document.getElementById("viewCards").className = "btn btn-sm";
       render();
     };
     document.getElementById("btnJson").onclick = () => {
