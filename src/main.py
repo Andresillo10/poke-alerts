@@ -159,6 +159,12 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Actualiza data/events_history.json y docs/events_data.js sin enviar mensajes ni alterar state.json.",
     )
+    parser.add_argument(
+        "--resend-uid",
+        type=str,
+        default="",
+        help="Fuerza el reenvío puntual de un UID concreto (ej. scrapedduck:clone-special-raid-day-2026).",
+    )
     return parser.parse_args()
 
 
@@ -1022,6 +1028,21 @@ def run_pipeline(args: argparse.Namespace) -> int:
     if args.sync_catalog_only:
         to_notify = []
         to_seed_only = []
+        need_weekly, week_key = False, ""
+        need_codes, codes_week_key = False, ""
+        need_filters, filters_week_key = False, ""
+        need_ping, ping_tag = False, ""
+        need_deck_update, deck_update_tag = False, ""
+        need_cd_rem, cd_rem_tag = False, ""
+    elif args.resend_uid.strip():
+        target_uid = args.resend_uid.strip()
+        matched = [
+            it for it in collected
+            if it.uid == target_uid or target_uid.lower() in it.uid.lower()
+        ]
+        to_notify = matched[:1]
+        to_seed_only = []
+        LOGGER.info("Modo resend-uid (%s): %d evento(s) seleccionados.", target_uid, len(to_notify))
         need_weekly, week_key = False, ""
         need_codes, codes_week_key = False, ""
         need_filters, filters_week_key = False, ""

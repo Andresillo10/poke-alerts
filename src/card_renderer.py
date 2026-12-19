@@ -611,6 +611,8 @@ def _render_pogo_infographic_card(
     elif item.guide_bullets:
         extra_lines = [_clean_for_pillow(b.split(" | ")[0]) for b in item.guide_bullets[:3]]
     for bullet in extra_lines:
+        if bullet and bullet[0].islower():
+            bullet = bullet[0].upper() + bullet[1:]
         for line in _wrap_text(draw, f"• {bullet}", footer_font, content_w, max_lines=1):
             if inner_y <= box_bottom - 24:
                 draw.text((60, inner_y), line, font=footer_font, fill="#CBD5E1")

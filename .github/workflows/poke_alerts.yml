@@ -25,6 +25,11 @@ on:
         required: false
         type: boolean
         default: false
+      resend_uid:
+        description: "Reenviar un evento específico por UID (ej. scrapedduck:clone-special-raid-day-2026)"
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -78,6 +83,9 @@ jobs:
           fi
           if [ "${{ inputs.weekly_filters }}" = "true" ]; then
             EXTRA_ARGS="$EXTRA_ARGS --weekly-filters"
+          fi
+          if [ -n "${{ inputs.resend_uid }}" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --resend-uid ${{ inputs.resend_uid }}"
           fi
           python -m src.main $EXTRA_ARGS
 
