@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 17:23 COT",
+  "generated_at": "2026-12-18 19:23 COT",
   "stats": {
-    "total": 169,
-    "pogo": 150,
+    "total": 170,
+    "pogo": 151,
     "tcgp": 19,
     "codes_active": 4,
     "active": 29,
-    "upcoming": 62,
+    "upcoming": 63,
     "ended": 78
   },
   "events": [
@@ -2203,13 +2203,18 @@
         "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
         "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
         "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
-        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones"
+        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones",
+        "🔥 el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST",
+        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local",
+        "🔥 Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio",
+        "🔥 Mayor probabilidad de obtener Rare Candy XL en Raid Partidas"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
       "highlights": [
-        "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;"
+        "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
+        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local; Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio; Mayor probabilidad de obtener Rare Candy XL en Raid Partidas"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -2229,10 +2234,9 @@
           "badge_label": "GUÍA RAIDS GO",
           "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
           "left_rows": [
-            "Deoxys (Normal): PC 100% 1806 / 2257",
-            "Deoxys (Defense): PC 100% 1299 / 1624",
-            "Deoxys (Attack): PC 100% 1474 / 1842",
-            "Deoxys (Speed): PC 100% 1645 / 2056"
+            "Ho-Oh: PC 100% 2207 / 2759",
+            "Mega Skarmory: PC 100% 1204 / 1506",
+            "Shadow Dialga: PC 100% 2307 / 2884"
           ],
           "right_heading": "PREPARACIÓN RECOMENDADA",
           "right_rows": [
@@ -2245,7 +2249,7 @@
           "search_string": "megaevolucion1-3,4*,3*",
           "info_label": "🔎 Ver jefes en LeekDuck",
           "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-          "context_label": "Evento GO: Clonar especial Día de Incursiones"
+          "context_label": "Evento GO: Clon especial Día de Incursiones"
         }
       ],
       "decks_checked_at": "",
@@ -2257,9 +2261,9 @@
       "urls": [
         "https://leekduck.com/events/clone-special-raid-day-2026/"
       ],
-      "published_at": "2026-11-30T23:23:24Z",
+      "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:alolan-dynamax-max-monday-sandshrew",
@@ -3048,7 +3052,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3900,7 +3904,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4451,7 +4455,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5226,7 +5230,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5903,7 +5907,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6445,7 +6449,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7700,7 +7704,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-18T22:23:43Z"
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -7995,6 +7999,74 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-18T02:23:33Z"
+    },
+    {
+      "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!",
+      "title_original": "¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!",
+      "summary": "¡Código Cero y Silvally, los Pokémon Multigénicos, debutarán en Pokémon GO durante el Tour de Pokémon GO: Alola, que tendrá lugar en febrero de 2027! Durante los eventos del Tour de GO de este año, podrán enfrentarse a Código Cero en incursiones de cinco estrellas. Una vez que evolucionen a Silvally, este Pokémon podrá cambiar a distintos tipos mediante el uso de discos de memoria.",
+      "action_guide": "¡Código Cero y Silvally, los Pokémon Multigénicos, debutarán en Pokémon GO durante el Tour de Pokémon GO: Alola, que tendrá lugar en febrero de 2027! Durante los eventos del Tour de GO de este año, podrán enfrentarse...",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-19",
+      "end_date": null,
+      "date_range_label": "19 dic 2026 → 19 dic 2026",
+      "status": "proximo",
+      "tactical_summary": "Silvally (Tipos: Normal • Salvaje Hundo Nv.30/35: 2529 / 2740)",
+      "search_filter": "+Silvally&4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/type-null-and-silvally",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Silvally",
+          "subtitle": "Tipos: Normal • Salvaje Hundo Nv.30/35: 2529 / 2740",
+          "primary_type": "normal",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Silvally (PC 100%)",
+            "• Salvaje máx Nv.30: 2529",
+            "• Clima máx Nv.35:  2740",
+            "• Misión / Huevo:   1264 / 1686"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Normal): Tackle + Tri Attack"
+          ],
+          "explanation": "Familia Silvally: revisa 2529 (Nv.30) y 2740 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Tackle + Tri Attack.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Silvally&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/silvally/",
+          "context_label": "Evento GO: ¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/type-null-and-silvally"
+      ],
+      "published_at": "2026-12-19T00:23:33Z",
+      "first_seen_at": "2026-12-19T00:23:33Z",
+      "last_updated_at": "2026-12-19T00:23:33Z"
     },
     {
       "id": "pogo:grookey-scorbunny-sobble-spotlight",

@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-18T22:23:44Z",
-  "last_commit_heartbeat_utc": "2026-12-18T22:23:44Z",
+  "last_run_utc": "2026-12-19T00:23:33Z",
+  "last_commit_heartbeat_utc": "2026-12-19T00:23:33Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -154,7 +154,7 @@
     "scrapedduck:gigantamax-inteleon-max-battle-day-2026": "2026-12-05T00:23:26Z",
     "pogolive:/es_MX/news/clone-special-raid-day-2026": "2026-11-30T18:23:47Z",
     "serebii-go:https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml": "2026-12-11T00:23:40Z",
-    "scrapedduck:clone-special-raid-day-2026": "2026-11-30T23:23:25Z",
+    "scrapedduck:clone-special-raid-day-2026": "2026-12-19T00:23:33Z",
     "pogolive:/es_MX/news/live-events-ticketing-improvements-2026": "2026-12-01T22:23:29Z",
     "pogolive:/es_MX/news/winter-holiday-2026": "2026-12-02T18:23:30Z",
     "serebii-go:https://www.serebii.net/pokemongo/events/gotouralolaglobal.shtml": "2026-12-03T09:23:33Z",
@@ -198,7 +198,8 @@
     "ptcgpocket-gg:https://ptcgpocket.gg/promo-pack-c-series-vol-2/": "2026-12-18T09:24:12Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/light-up-relay-themed-promo-card-event/": "2026-12-18T15:23:29Z",
     "pogolive:/es_MX/news/gone-fishing-2027": "2026-12-18T21:23:24Z",
-    "scrapedduck:go-pass-january-2027": "2026-12-18T22:23:44Z"
+    "scrapedduck:go-pass-january-2027": "2026-12-18T22:23:44Z",
+    "pogolive:/es_MX/news/type-null-and-silvally": "2026-12-19T00:23:33Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -345,7 +346,7 @@
     "pogo:gigantamax-inteleon-max-battle-day": "2026-12-05T00:23:26Z",
     "pogo:clones-pokemon-contraatacan-durante-dia-incursiones-especial-clones": "2026-11-30T18:23:47Z",
     "pogo:minior-showers-geminids": "2026-12-11T00:23:40Z",
-    "pogo:clone-special-raid-day": "2026-11-30T23:23:25Z",
+    "pogo:clone-special-raid-day": "2026-12-19T00:23:33Z",
     "pogo:great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition": "2026-12-01T00:24:07Z",
     "pogo:llega-una-experiencia-renovada-comprar-boletos-justo-tiempo-tour-pokemon-go-alola": "2026-12-01T22:23:29Z",
     "pogo:mega-slowbro-mega-raids": "2026-12-02T00:23:47Z",
@@ -396,7 +397,8 @@
     "tcgp:promo-pack-series-vol-2": "2026-12-18T09:24:12Z",
     "tcgp:light-up-relay-themed-promo-card": "2026-12-18T15:23:29Z",
     "pogo:reunan-equipo-debut-wishiwashi-durante-pesca": "2026-12-18T21:23:24Z",
-    "pogo:go-pass-january": "2026-12-18T22:23:44Z"
+    "pogo:go-pass-january": "2026-12-18T22:23:44Z",
+    "pogo:codigo-cero-silvally-llegan-pokemon-go-durante-tour-pokemon-go-alola": "2026-12-19T00:23:33Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -492,7 +494,9 @@
     "scrapedduck:earn-xp-every-day": "2026-12-16T08:23:28Z",
     "pogo:earn-xp-every-day": "2026-12-16T08:23:28Z",
     "scrapedduck:pokemonspotlighthour2026-12-17": "2026-12-17T00:16:28Z",
-    "pogo:bergmite-spotlight-hour": "2026-12-17T00:16:28Z"
+    "pogo:bergmite-spotlight-hour": "2026-12-17T00:16:28Z",
+    "scrapedduck:clone-special-raid-day-2026": "2026-12-19T00:23:33Z",
+    "pogo:clone-special-raid-day": "2026-12-19T00:23:33Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -544,7 +548,9 @@
     "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una:nodate": "2026-12-17T18:23:36Z",
     "tcgp:2-pack-promo-series-vol:nodate": "2026-12-18T09:24:12Z",
     "tcgp:card-light-promo-relay-themed-up:nodate": "2026-12-18T15:23:29Z",
-    "pogo:debut-equipo-pesca-reunan-wishiwashi:nodate": "2026-12-18T21:23:24Z"
+    "pogo:debut-equipo-pesca-reunan-wishiwashi:nodate": "2026-12-18T21:23:24Z",
+    "pogo:clone-raid-special:2026-12-19": "2026-12-19T00:23:33Z",
+    "pogo:alola-cero-codigo-go-llegan-silvally-tour:nodate": "2026-12-19T00:23:33Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
