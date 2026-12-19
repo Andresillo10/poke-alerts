@@ -8,3 +8,4 @@ preview/
 .pytest_cache/
 *.png
 !assets/*.png
+!docs/icons/*.png
