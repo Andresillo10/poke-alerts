@@ -2613,12 +2613,17 @@
       if (ev.featured_attack) extras.push(`<span class="pill blue">💥 Ataque: ${esc(polishText(ev.featured_attack))}</span>`);
       if (ev.recommended_megas && ev.recommended_megas.length) extras.push(`<span class="pill info">🧬 Megas +XL: ${esc(ev.recommended_megas.slice(0, 3).join(", "))}</span>`);
       if (!bonuses.length && !paid.length && !extras.length) return "";
-      const paidPrice = ev.paid_ticket_price ? ` (${esc(ev.paid_ticket_price)} en tienda)` : " (opcional en tienda)";
+      const paidPrice = ev.paid_ticket_price_cop
+        ? ` (${esc(ev.paid_ticket_price_cop)} — Bogotá, CO)`
+        : (ev.paid_ticket_price ? ` (${esc(ev.paid_ticket_price)} en tienda)` : " (opcional en tienda)");
       return `
         ${bonuses.length ? `<div class="bonuses-strip">${bonuses.slice(0, limit).map(b => `<div class="bonus-chip">🆓 ${esc(polishText(b))}</div>`).join("")}</div>` : ""}
         ${paid.length ? `
           <div class="paid-ticket-box">
-            <div class="paid-ticket-head">🎟️ Solo con boleto de pago${paidPrice} — NO es gratis</div>
+            <div class="paid-ticket-head" style="justify-content:space-between;">
+              <span>🎟️ Solo con boleto de pago${paidPrice} — NO es gratis</span>
+              <a class="pill blue" style="text-decoration:none;" href="https://store.pokemongo.com/" target="_blank" rel="noopener">🛒 Tienda Web oficial (+bono extra)</a>
+            </div>
             <div class="paid-ticket-list">${paid.slice(0, limit).map(b => `<div class="paid-ticket-chip">• ${esc(polishText(b))}</div>`).join("")}</div>
           </div>
         ` : ""}

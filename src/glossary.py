@@ -921,3 +921,39 @@ def format_pokemon_name_es(name: str) -> str:
     s = re.sub(r"^Clone\s+", "", s) + (" Clon" if s.startswith("Clone ") else "")
     s = re.sub(r"^Armored\s+", "", s) + (" Acorazado" if s.startswith("Armored ") else "")
     return " ".join(s.split())
+
+
+# Tramos oficiales aproximados de tiendas Colombia (Bogotá — Google Play / App Store / Pokémon GO Web Store)
+_COLOMBIA_COP_TIERS: dict[str, int] = {
+    "0.99": 3900,
+    "1.99": 7900,
+    "2.00": 7900,
+    "2.99": 11900,
+    "4.99": 19000,
+    "5.00": 19000,
+    "7.99": 29900,
+    "9.99": 38000,
+    "11.99": 45000,
+    "14.99": 56000,
+    "19.99": 74900,
+}
+_USD_AMOUNT_RE = re.compile(r"(\d+(?:\.\d{1,2})?)")
+
+
+def format_usd_to_cop_colombia(price_raw: str | None, *, include_usd_ref: bool = True) -> str:
+    """Convierte un precio USD de tienda de juegos a valor aproximado en pesos colombianos (COP, Bogotá)."""
+    if not price_raw:
+        return ""
+    m = _USD_AMOUNT_RE.search(str(price_raw))
+    if not m:
+        return str(price_raw).strip()
+    usd_val = float(m.group(1))
+    key = f"{usd_val:.2f}"
+    cop = _COLOMBIA_COP_TIERS.get(key)
+    if cop is None:
+        # Factor conservador (TRM + redondeo regional tienda Colombia), redondeado a $500 COP
+        cop = max(1000, int(round((usd_val * 3750.0) / 500.0) * 500))
+    cop_fmt = f"${cop:,}".replace(",", ".")
+    if include_usd_ref:
+        return f"~{cop_fmt} COP aprox. (ref. US${usd_val:.2f})"
+    return f"~{cop_fmt} COP aprox."

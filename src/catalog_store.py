@@ -16,7 +16,7 @@ from src.event_guide import (
     classify_event_activities,
     extract_event_milestones,
 )
-from src.glossary import apply_post_translation_fixes
+from src.glossary import apply_post_translation_fixes, format_usd_to_cop_colombia
 from src.models import AlertItem, FeaturedPokemon, build_topic_key, canonical_topic_signature
 from src.scrapers import parse_serebii_end_date, parse_serebii_start_date
 
@@ -607,6 +607,7 @@ def sync_events_catalog(
             "schedule_label": final_schedule,
             "event_bonuses": final_bonuses,
             "paid_ticket_price": final_paid_price,
+            "paid_ticket_price_cop": format_usd_to_cop_colombia(final_paid_price) if final_paid_price else None,
             "paid_ticket_bonuses": final_paid_bonuses,
             "featured_attack": final_attack,
             "recommended_megas": final_megas,

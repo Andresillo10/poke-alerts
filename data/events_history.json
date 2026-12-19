@@ -376,7 +376,8 @@
       ],
       "published_at": "2026-12-19T06:01:21Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -1428,7 +1429,8 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$29.900 COP aprox. (ref. US$7.99)"
     },
     {
       "id": "pogo:adidas",
@@ -2908,7 +2910,8 @@
       ],
       "published_at": "2026-12-04T07:23:32Z",
       "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)"
     },
     {
       "id": "pogo:hatch",
@@ -4348,7 +4351,8 @@
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)"
     },
     {
       "id": "pogo:dynamax-max-monday-roggenrola",
@@ -5226,7 +5230,8 @@
       ],
       "published_at": "2026-12-17T22:23:24Z",
       "first_seen_at": "2026-12-17T22:23:24Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -6160,7 +6165,8 @@
       ],
       "published_at": "2026-12-16T08:23:28Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)"
     },
     {
       "id": "pogo:community-january",
@@ -8633,7 +8639,8 @@
       ],
       "published_at": "2026-12-18T22:23:43Z",
       "first_seen_at": "2026-12-18T22:23:43Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$29.900 COP aprox. (ref. US$7.99)"
     },
     {
       "id": "pogo:raid-reshiram",
@@ -10496,7 +10503,8 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-19T15:02:14Z",
+      "paid_ticket_price_cop": "~$56.000 COP aprox. (ref. US$14.99)"
     },
     {
       "id": "pogo:alola-global-go-tour",

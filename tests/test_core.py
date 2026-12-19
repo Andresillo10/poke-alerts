@@ -2681,9 +2681,18 @@ class CorePipelineTests(unittest.TestCase):
             paid_ticket_bonuses=("Hasta 14 pases de incursión en Gimnasios", "+50% PX en Incursiones"),
         )
         cap = build_telegram_caption(ev_paid)
-        self.assertIn("🆓 <b>Bonos gratis:</b>", cap)
-        self.assertIn("🎟️ <b>Solo con boleto de pago (US$4.99 en tienda):</b>", cap)
+        self.assertIn("🆓 <b>Gratis para todos:</b>", cap)
+        self.assertIn("~$19.000 COP aprox.", cap)
+        self.assertIn("Solo con boleto de pago", cap)
+        self.assertIn("Qué tienes que hacer:", cap)
+        self.assertIn("🐾 <b>Pokémon:</b> Mewtwo Acorazado", cap)
         self.assertIn("12:00 a. m. – 11:59 p. m.", cap)
+        self.assertIn("store.pokemongo.com", cap)
+
+        from src.glossary import format_usd_to_cop_colombia
+        self.assertEqual(format_usd_to_cop_colombia("US$4.99", include_usd_ref=False), "~$19.000 COP aprox.")
+        self.assertEqual(format_usd_to_cop_colombia("$14.99 USD", include_usd_ref=False), "~$56.000 COP aprox.")
+        self.assertEqual(format_usd_to_cop_colombia("US$1.99", include_usd_ref=False), "~$7.900 COP aprox.")
 
         with tempfile.TemporaryDirectory() as tmp:
             out_png = Path(tmp) / "clones_paid.png"

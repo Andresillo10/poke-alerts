@@ -38,6 +38,7 @@ from src.event_guide import (
     classify_event_activities,
     extract_event_milestones,
 )
+from src.glossary import format_usd_to_cop_colombia
 from src.models import AlertItem, build_topic_key, canonical_topic_signature, format_item_dates_es
 from src.pogo_intel import PogoTacticalCard
 
@@ -159,27 +160,40 @@ def build_telegram_caption(item: AlertItem) -> str:
         lines.append(f"{date_ico} <b>{date_label}:</b> {html.escape(pretty_dates)}")
 
     if item.game == "pogo" and item.kind != "code":
+        if item.featured_pokemon:
+            mon_names = [fp.name for fp in item.featured_pokemon[:4] if fp.name]
+            extra_m = len(item.featured_pokemon) - len(mon_names)
+            if mon_names:
+                tail_m = f" (+{extra_m})" if extra_m > 0 else ""
+                lines.append(f"🐾 <b>Pokémon:</b> {html.escape(', '.join(mon_names) + tail_m)}")
         if item.shiny_status == "active":
             sh_detail = (item.shiny_note or "Disponible en este evento").removeprefix("Shiny ACTIVO").lstrip(": ").strip()
-            lines.append(f"✨ <b>Shiny ACTIVO:</b> {html.escape(_shorten_line(sh_detail or 'Disponible en este evento', 95))}")
+            lines.append(f"✨ <b>Shiny ACTIVO:</b> {html.escape(_shorten_line(sh_detail or 'Disponible en este evento', 90))}")
         elif item.shiny_status == "unavailable":
             lines.append("🚫 <b>Shiny:</b> NO disponible en este evento (confirmado)")
         if item.featured_attack:
-            lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(_shorten_line(item.featured_attack, 85))}")
+            lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(_shorten_line(item.featured_attack, 80))}")
         if item.recommended_megas:
             lines.append(f"🧬 <b>Megas (+XL):</b> {html.escape(', '.join(item.recommended_megas[:3]))}")
         if item.event_bonuses:
-            free_txt = " • ".join(_shorten_line(b, 62) for b in item.event_bonuses[:3])
-            lines.append(f"🆓 <b>Bonos gratis:</b> {html.escape(free_txt)}")
+            free_txt = " • ".join(_shorten_line(b, 56) for b in item.event_bonuses[:3])
+            lines.append(f"🆓 <b>Gratis para todos:</b> {html.escape(free_txt)}")
         if item.paid_ticket_bonuses:
-            price_tag = f" ({item.paid_ticket_price} en tienda)" if item.paid_ticket_price else " (opcional en tienda)"
-            paid_txt = " • ".join(_shorten_line(b, 56) for b in item.paid_ticket_bonuses[:4])
-            lines.append(f"🎟️ <b>Solo con boleto de pago{html.escape(price_tag)}:</b> {html.escape(paid_txt)}")
+            cop_str = format_usd_to_cop_colombia(item.paid_ticket_price, include_usd_ref=True) if item.paid_ticket_price else "opcional en tienda"
+            paid_txt = " • ".join(_shorten_line(b, 48) for b in item.paid_ticket_bonuses[:4])
+            lines.append(
+                f"🎟️ <b>Solo con boleto de pago ({html.escape(cop_str)}):</b> {html.escape(paid_txt)} "
+                f"<i>(en store.pokemongo.com suele dar bono extra gratis al mismo precio)</i>"
+            )
     elif item.game == "tcgp" and item.kind == "event":
         if requires_battles:
             lines.append("⚔️ <b>Modo:</b> Requiere combates (revisa los mazos con QR abajo)")
         else:
             lines.append("✅ <b>Modo:</b> Sin combates (solo misiones / login / sobres)")
+        if item.featured_pokemon:
+            asset_names = list(dict.fromkeys(fp.name for fp in item.featured_pokemon[:4] if fp.name))
+            if asset_names:
+                lines.append(f"🃏 <b>Destacados:</b> {html.escape(', '.join(asset_names))}")
 
     if item.promo_code:
         if item.rewards:
@@ -230,10 +244,20 @@ def build_telegram_caption(item: AlertItem) -> str:
         lines.append(f"📘 <b>Guía:</b> {html.escape(_shorten_line(item.deck_guide_title, 70))}")
 
     caption = "\n".join(lines)
-    base_target = 860 if item.paid_ticket_bonuses else TELEGRAM_SHORT_CAPTION_TARGET
+    base_target = 995 if (item.paid_ticket_bonuses or item.featured_pokemon) else TELEGRAM_SHORT_CAPTION_TARGET
     target_cap = min(TELEGRAM_CAPTION_LIMIT, base_target)
-    while len(caption) > target_cap and len(lines) > 5:
-        lines.pop(len(lines) - 1)
+    while len(caption) > target_cap and len(lines) > 6:
+        # Nunca borrar 'Qué tienes que hacer' ni el boleto de pago si hay líneas secundarias arriba/abajo
+        drop_idx = next(
+            (
+                i for i in range(len(lines) - 1, 3, -1)
+                if "Qué tienes que hacer:" not in lines[i]
+                and "Solo con boleto de pago" not in lines[i]
+                and "Gratis para todos:" not in lines[i]
+            ),
+            len(lines) - 1,
+        )
+        lines.pop(drop_idx)
         caption = "\n".join(lines)
 
     if len(caption) > TELEGRAM_CAPTION_LIMIT:
@@ -293,6 +317,8 @@ def build_inline_keyboard(item: AlertItem) -> dict[str, list[list[dict[str, str]
     row1: list[dict[str, str]] = []
     if item.redeem_url:
         row1.append({"text": "🎁 Canjear código", "url": item.redeem_url})
+    elif item.game == "pogo" and item.paid_ticket_bonuses:
+        row1.append({"text": "🛒 Tienda Web oficial (bono extra)", "url": "https://store.pokemongo.com/"})
     if item.url:
         row1.append({"text": "🔎 Ver detalle", "url": item.url})
     if item.deck_guide_url:

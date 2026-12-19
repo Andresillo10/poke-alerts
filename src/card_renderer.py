@@ -15,6 +15,7 @@ from src.event_guide import (
     classify_event_activities,
     extract_event_milestones,
 )
+from src.glossary import format_usd_to_cop_colombia
 from src.models import AlertItem, FeaturedPokemon, format_item_dates_es
 
 LOGGER = logging.getLogger(__name__)
@@ -689,9 +690,11 @@ def _render_pogo_infographic_card(
     if has_paid_box:
         paid_box = (36, cur_y, CARD_WIDTH - 36, cur_y + paid_h)
         draw.rounded_rectangle(paid_box, radius=16, fill="#241335", outline="#E879F9", width=2)
-        price_lbl = f" ({_clean_for_pillow(item.paid_ticket_price)})" if item.paid_ticket_price else ""
-        hdr_paid = f"BOLETO DE PAGO OPCIONAL EN TIENDA{price_lbl} — NO ES GRATIS"
-        draw.text((54, cur_y + 12), hdr_paid, font=sec_font, fill="#F5D0FE")
+        price_cop = format_usd_to_cop_colombia(item.paid_ticket_price, include_usd_ref=False) if item.paid_ticket_price else ""
+        price_lbl = f" ({_clean_for_pillow(price_cop)} Bogotá)" if price_cop else ""
+        hdr_paid = f"BOLETO DE PAGO OPCIONAL{price_lbl} — NO ES GRATIS • EXTRA EN STORE.POKEMONGO.COM"
+        hdr_fit = _wrap_text(draw, hdr_paid, sec_font, CARD_WIDTH - 108, max_lines=1)[0]
+        draw.text((54, cur_y + 12), hdr_fit, font=sec_font, fill="#F5D0FE")
         p_top = cur_y + 38
         col_gap = 12
         row_gap = 8
