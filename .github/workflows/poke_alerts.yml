@@ -3,6 +3,11 @@ name: Poke Alerts Hourly Monitor
 on:
   schedule:
     - cron: "23 * * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/manual_run.txt"
   workflow_dispatch:
     inputs:
       preview_mode:
