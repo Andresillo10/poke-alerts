@@ -1530,3 +1530,50 @@ def enrich_featured_pokemon_cp(
             )
         )
     return tuple(out)
+
+
+def build_fallback_featured_pokemon(
+    item: AlertItem,
+    catalog: PogoCatalog,
+) -> tuple[FeaturedPokemon, ...]:
+    """Respaldo universal $0: si un evento/noticia GO nombra un Pokémon sin sprite en LeekDuck, usa arte oficial PokéAPI."""
+    if item.game != "pogo" or item.kind == "code" or item.featured_pokemon:
+        return item.featured_pokemon
+
+    names = _extract_names_from_title(item.title, catalog)
+    if not names:
+        return ()
+
+    title_l = item.title.lower()
+    if any(k in title_l for k in ("mega", "supermega", "super mega")):
+        role = "Mega Raid"
+    elif any(k in title_l for k in ("incurs", "raid")):
+        role = "Incursión"
+    elif any(k in title_l for k in ("comunidad", "community")):
+        role = "Día Comunidad"
+    elif any(k in title_l for k in ("destacad", "spotlight")):
+        role = "Hora Destacada"
+    elif any(k in title_l for k in ("dinamax", "dynamax", "gigamax", "max")):
+        role = "Dinamax"
+    elif any(k in title_l for k in ("debut", "llega")):
+        role = "Debut"
+    else:
+        role = "Destacado"
+
+    out: list[FeaturedPokemon] = []
+    seen_dex: set[int] = set()
+    for nm in names[:4]:
+        mon = catalog.resolve_pokemon(nm)
+        if not mon or mon.dex <= 0 or mon.dex in seen_dex:
+            continue
+        seen_dex.add(mon.dex)
+        art_url = f"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/{mon.dex}.png"
+        out.append(
+            FeaturedPokemon(
+                name=format_species_es(mon.species_name),
+                image_url=art_url,
+                can_be_shiny=None,
+                role=role,
+            )
+        )
+    return enrich_featured_pokemon_cp(tuple(out), catalog) if out else ()

@@ -812,21 +812,27 @@ def _enrich_scrapedduck(
     return intro, bullets, banner, mons, shiny_status, shiny_note
 
 
-def _enrich_pogolive_es(session: requests.Session, item: AlertItem) -> str | None:
-    """Extrae el primer párrafo útil de una noticia oficial en español de Pokémon GO."""
+def _enrich_pogolive_es(session: requests.Session, item: AlertItem) -> tuple[str | None, str | None]:
+    """Extrae el primer párrafo útil y el banner oficial og:image de Pokémon GO Live."""
+    intro: str | None = None
+    banner: str | None = None
     try:
         raw_html = fetch_text_safe(session, item.url)
         soup = BeautifulSoup(raw_html, "html.parser")
+        og = soup.select_one('meta[property="og:image"]')
+        if og and og.get("content"):
+            banner = _normalize_img_url(og.get("content"), base_url=item.url) or None
         for p in soup.select("main p, article p"):
             txt = " ".join(p.get_text(" ", strip=True).split())
             lower = txt.lower()
             if any(bad in lower for bad in ("cookie", "privacidad", "niantic", "©")):
                 continue
             if (len(txt) >= 45 and "entrenadores" in lower) or len(txt) >= 65:
-                return _clean_text(txt, limit=420)
+                intro = _clean_text(txt, limit=420)
+                break
     except Exception as exc:
         LOGGER.warning("[Enricher POGO Live] Sin detalle extra (%s).", exc)
-    return None
+    return intro, banner
 
 
 def enrich_alert_item(
@@ -862,7 +868,8 @@ def enrich_alert_item(
         elif "ptcgpocket.gg" in item.url:
             intro, bullets = parse_ptcgpocket_detail_html(fetch_text_safe(session, item.url))
         elif "pokemongolive.com" in item.url:
-            intro = _enrich_pogolive_es(session, item)
+            intro, pg_banner = _enrich_pogolive_es(session, item)
+            banner_url = pg_banner or banner_url
     except Exception as exc:
         LOGGER.warning("[Enricher] Sin detalle extra para %s: %s", item.uid, exc)
 

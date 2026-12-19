@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-19 00:44 COT",
+  "generated_at": "2026-12-19 00:55 COT",
   "stats": {
     "total": 170,
     "pogo": 151,
@@ -215,7 +215,7 @@ window.POKE_ALERTS_DB = {
       "kind": "event",
       "kind_label": "Evento",
       "category": "Incursiones GO",
-      "title": "Clonar especial Día de Incursiones",
+      "title": "Día de Incursiones Especial: Clones",
       "title_original": "Clone Special Raid Day",
       "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
       "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV (sin versión Shiny).",
@@ -230,19 +230,19 @@ window.POKE_ALERTS_DB = {
         "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
         "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones",
         "🔥 el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST",
-        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local",
-        "🔥 Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio",
-        "🔥 Mayor probabilidad de obtener Rare Candy XL en Raid Partidas",
+        "🔥 Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local",
+        "🔥 Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios",
+        "🔥 Mayor probabilidad de obtener Rare Candy XL en Incursiones",
         "🔥 Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
-        "🔥 Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. hora local"
+        "🔥 Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios from 12:00 a.m. to 11:59 p.m. hora local"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
       "highlights": [
         "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
-        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs de 12:00 a. m. a 11:59 p. m. hora local; Reciba hasta 14 pases de incursión al girar discos fotográficos de gimnasio; Mayor probabilidad de obtener Rare Candy XL en Raid Partidas",
-        "Bonificaciones: Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST; Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. hora local; Receive up to 14 Raid Passes from spinning Gym Photo Discs; Mayor probabilidad de conseguir Rare Candy XL from Raid Partidas"
+        "Bonificaciones: el límite de incursiones remotas aumentó a 20 desde el viernes 18 de diciembre a las 2:00 a. m. hasta el domingo 20 de diciembre de 2026 a la 1:59 a. m. PST; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios de 12:00 a. m. a 11:59 p. m. hora local; Recibe hasta 14 pases de incursión al girar Fotodiscos de Gimnasios; Mayor probabilidad de obtener Rare Candy XL en Incursiones",
+        "Bonificaciones: Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST; Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios from 12:00 a.m. to 11:59 p.m. hora local; Receive up to 14 Raid Passes from spinning Fotodiscos de Gimnasios; Mayor probabilidad de conseguir Rare Candy XL from Incursiones"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -341,7 +341,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-11-30T23:23:24Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:catch-duolingo-language-new",
@@ -1209,7 +1209,7 @@ window.POKE_ALERTS_DB = {
         "🔥 XP aumentado al subir un nivel de amistad",
         "🔥 2× daño adicional de amistad en incursiones",
         "🔥 Abre hasta 40 regalos por día",
-        "🔥 Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "🔥 Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
         "🔥 1,5 × XP al aumentar los niveles de amistad",
         "🔥 1.5× XP from increasing Friendship levels",
         "🔥 2× Friendship bonus damage in raids",
@@ -1218,10 +1218,10 @@ window.POKE_ALERTS_DB = {
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+      "rewards": "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
       "highlights": [
-        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
-        "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Reciba hasta 125 obsequios por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
+        "Bonificaciones: 1,5 × XP al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 obsequios por día al girar Poképaradas y Fotodiscos de Gimnasios.",
         "Bonificaciones: 1.5× XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
       ],
       "promo_code": null,
@@ -1273,7 +1273,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:adidas",
@@ -1368,19 +1368,19 @@ window.POKE_ALERTS_DB = {
       "milestones": [
         "🔥 XP aumentado al subir un nivel de amistad",
         "🔥 2× daño adicional de amistad en incursiones",
-        "🔥 Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios",
+        "🔥 Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y Fotodiscos de Gimnasios, y almacenar obsequios",
         "🔥 2× Duración del Incienso de Aventura Diaria",
         "🔥 Increased XP from going up a Friendship level",
         "🔥 2× Friendship bonus damage in raids",
-        "🔥 Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts",
+        "🔥 Increased limits on opening Gifts, receiving Gifts from PokéStop and Fotodiscos de Gimnasios, and storing Gifts",
         "🔥 2× Daily Adventure Incense duration"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria",
+      "rewards": "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y Fotodiscos de Gimnasios, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria",
       "highlights": [
-        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y discos fotográficos de gimnasio, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria",
-        "Bonificaciones: Increased XP from going up a Friendship level; 2× Friendship bonus damage in raids; Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts; 2× Daily Adventure Incense duration"
+        "Bonificaciones: XP aumentado al subir un nivel de amistad; 2× daño adicional de amistad en incursiones; Límites aumentados para abrir obsequios, recibir obsequios de Poképaradas y Fotodiscos de Gimnasios, y almacenar obsequios; 2× Duración del Incienso de Aventura Diaria",
+        "Bonificaciones: Increased XP from going up a Friendship level; 2× Friendship bonus damage in raids; Increased limits on opening Gifts, receiving Gifts from PokéStop and Fotodiscos de Gimnasios, and storing Gifts; 2× Daily Adventure Incense duration"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -1505,7 +1505,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "tcgp:pika-pikachu",
@@ -2049,7 +2049,7 @@ window.POKE_ALERTS_DB = {
           "context_label": "Noticia GO: Actualización de contenido de enero y actualizaciones de juego y calidad de vida"
         }
       ],
-      "banner_image_url": null,
+      "banner_image_url": "https://lh3.googleusercontent.com/bup0wWISTZ3O0vrWPQWqhldwW4KfZ5NK5ryVAi4WH9QbIhTbOruURsTgNo1YkmRqIHNjE8y_1rwotBus0gXX6_F--7Aww_qvO-Aw-yTgw9M",
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
@@ -2064,7 +2064,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T21:23:35Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:2027-clasicos-community-january-treecko",
@@ -2083,7 +2083,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2123,8 +2123,18 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Clásicos del Día de la Comunidad de enero 2027: Treecko"
         }
       ],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
+      "featured_pokemon": [
+        {
+          "name": "Treecko",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Día Comunidad",
+          "cp_normal": 902,
+          "cp_boosted": 977
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "decks_checked_at": "",
@@ -2138,7 +2148,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-14T18:23:27Z",
       "first_seen_at": "2026-12-14T18:23:27Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:2027-charcadet-community-january",
@@ -2157,7 +2167,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL Hora Destacada Spotlight Hour 6pm",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2201,8 +2211,18 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Día de la Comunidad de Enero 2027: Charcadet"
         }
       ],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
+      "featured_pokemon": [
+        {
+          "name": "Charcadet",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Día Comunidad",
+          "cp_normal": 627,
+          "cp_boosted": 680
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "decks_checked_at": "",
@@ -2216,7 +2236,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T18:23:31Z",
       "first_seen_at": "2026-12-15T18:23:31Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
@@ -2273,7 +2293,7 @@ window.POKE_ALERTS_DB = {
           "context_label": "Noticia GO: ¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!"
         }
       ],
-      "banner_image_url": null,
+      "banner_image_url": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
@@ -2288,7 +2308,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-07T18:23:28Z",
       "first_seen_at": "2026-12-07T18:23:28Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
@@ -2307,7 +2327,7 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [],
       "deck_intro": "",
-      "search_aliases": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
       "rewards": "Consultar detalle oficial / misiones en juego",
       "highlights": [],
       "promo_code": null,
@@ -2345,8 +2365,18 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: ¡Código Cero y Silvally llegan a Pokémon GO durante el Tour de Pokémon GO: Alola!"
         }
       ],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
+      "featured_pokemon": [
+        {
+          "name": "Silvally",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Debut",
+          "cp_normal": 1686,
+          "cp_boosted": 2107
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "decks_checked_at": "",
@@ -2360,7 +2390,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-19T00:23:33Z",
       "first_seen_at": "2026-12-19T00:23:33Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:ano-aventuras-calentamiento-hielo-maraton-nuevo-preparense-un",
@@ -2417,7 +2447,7 @@ window.POKE_ALERTS_DB = {
           "context_label": "Noticia GO: ¡Prepárense para un nuevo año de aventuras con Maratón del hielo: Calentamiento!"
         }
       ],
-      "banner_image_url": null,
+      "banner_image_url": "https://lh3.googleusercontent.com/H1SjafnS24n7wu5kJp2L2A7Iic18ObKfEgKM2lm0Mk--GwD4Mh1HDb2dcHC-goNPgHIps0p2lh-NkK3u-_oQqvkth1EX5XCO_1IdbUtO5J8k",
       "featured_pokemon": [],
       "shiny_status": "unknown",
       "shiny_note": null,
@@ -2432,7 +2462,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:debut-equipo-pesca-reunan-wishiwashi",
@@ -2489,8 +2519,18 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: ¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!"
         }
       ],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
+      "featured_pokemon": [
+        {
+          "name": "Wishiwashi",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Debut",
+          "cp_normal": 198,
+          "cp_boosted": 247
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "decks_checked_at": "",
@@ -2504,7 +2544,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T21:23:24Z",
       "first_seen_at": "2026-12-18T21:23:24Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:escalofriante-espectral-froslass-llega-presencia-supermegaincursiones-una",
@@ -2571,8 +2611,18 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: ¡Una escalofriante presencia espectral llega para el Día de Supermegaincursiones de Froslass!"
         }
       ],
-      "banner_image_url": null,
-      "featured_pokemon": [],
+      "banner_image_url": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
+      "featured_pokemon": [
+        {
+          "name": "Froslass",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 1166,
+          "cp_boosted": 1457
+        }
+      ],
       "shiny_status": "unknown",
       "shiny_note": null,
       "decks_checked_at": "",
@@ -2586,7 +2636,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T18:23:36Z",
       "first_seen_at": "2026-12-17T18:23:36Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:alolan-dynamax-max-monday-sandshrew",
@@ -3166,18 +3216,18 @@ window.POKE_ALERTS_DB = {
         "🔥 Pase de incursión en gimnasios al día (+1 (GO Pass Deluxe))",
         "🌿 Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
         "🔥 1/2 distancia para eclosionar Huevos when Eggs are placed in an Incubator during the event",
-        "🔥 GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs",
-        "🔥 1.5× XP from Raid Partidas",
+        "🔥 GO Pass Deluxe: One additional free Raid Pass per day from spinning Fotodiscos de Gimnasios",
+        "🔥 1.5× XP from Incursiones",
         "🔥 Incubator Distance (50% (GO Pass))",
         "🔥 Gift Polvo Estelar (*2 (GO Pass Deluxe))"
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: 1/2 distancia para eclosionar Huevos when Eggs are placed in an Incubator during the event; GO Pass Deluxe: 2× Polvo Estelar from opening Gifts; 1.5× XP from Raid Partidas; GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs",
+      "rewards": "Bonificaciones: 1/2 distancia para eclosionar Huevos when Eggs are placed in an Incubator during the event; GO Pass Deluxe: 2× Polvo Estelar from opening Gifts; 1.5× XP from Incursiones; GO Pass Deluxe: One additional free Raid Pass per day from spinning Fotodiscos de Gimnasios",
       "highlights": [
         "Bonificaciones: Distancia de la incubadora (50 % (Pase GO)); Regalo Polvo Estelar (*2 (GO Pass Deluxe)); Experiencia de incursión (+50 % (Pase GO)); Pase de incursión en gimnasios al día (+1 (GO Pass Deluxe))",
         "Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
-        "Bonificaciones: 1/2 distancia para eclosionar Huevos when Eggs are placed in an Incubator during the event; GO Pass Deluxe: 2× Polvo Estelar from opening Gifts; 1.5× XP from Raid Partidas; GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs",
+        "Bonificaciones: 1/2 distancia para eclosionar Huevos when Eggs are placed in an Incubator during the event; GO Pass Deluxe: 2× Polvo Estelar from opening Gifts; 1.5× XP from Incursiones; GO Pass Deluxe: One additional free Raid Pass per day from spinning Fotodiscos de Gimnasios",
         "Bonificaciones: Incubator Distance (50% (GO Pass)); Gift Polvo Estelar (*2 (GO Pass Deluxe)); Raid Experience (+50% (GO Pass)); Raid Pass from Gyms a day (+1 (GO Pass Deluxe))"
       ],
       "promo_code": null,
@@ -3215,7 +3265,7 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Vacaciones de invierno"
         }
       ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/winterholiday2026.jpg",
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
       "featured_pokemon": [
         {
           "name": "Tangela",
@@ -3305,7 +3355,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-24T23:24:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
@@ -3541,7 +3591,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4192,7 +4242,7 @@ window.POKE_ALERTS_DB = {
           "context_label": "Evento GO: Año nuevo 2027"
         }
       ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/newyears2027.jpg",
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
       "featured_pokemon": [
         {
           "name": "Pichu",
@@ -4282,7 +4332,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T00:51:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -4588,7 +4638,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4729,20 +4779,20 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🔥 El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico",
-        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs",
+        "🔥 Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios",
         "🔥 Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado",
         "🔥 Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
         "🔥 Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST",
-        "🔥 Receive up to six free Raid Passes from spinning Gym Photo Discs",
+        "🔥 Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios",
         "🔥 Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked",
         "🔥 Increased chance of encountering Froslass Variocolor from Super Megaincursiones"
       ],
       "deck_intro": "",
       "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
+      "rewards": "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
       "highlights": [
-        "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
-        "Bonificaciones: Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST; Receive up to six free Raid Passes from spinning Gym Photo Discs; Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked; Increased chance of encountering Froslass Variocolor from Super Megaincursiones"
+        "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 8 de enero a las 4:00 p. m. al sábado 9 de enero de 2027, a las 20:00 horas. hora del Pacífico; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios; Froslass capturado en Super Megaincursiones tendrá el Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar a Froslass Variocolor de Super Megaincursiones",
+        "Bonificaciones: Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST; Receive up to six free Raid Passes from spinning Fotodiscos de Gimnasios; Froslass caught from Super Megaincursiones will have Mega Level 1 unlocked; Increased chance of encountering Froslass Variocolor from Super Megaincursiones"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -4838,7 +4888,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-17T22:23:24Z",
       "first_seen_at": "2026-12-17T22:23:24Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:dynamax-max-monday-slowpoke",
@@ -5290,7 +5340,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6148,7 +6198,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -6401,14 +6451,14 @@ window.POKE_ALERTS_DB = {
       ],
       "milestones": [
         "🔥 Rainy Lure Modules activated during the event will last twice as long",
-        "🔥 GO Pass Deluxe: 2× XP for winning Raid Partidas",
+        "🔥 GO Pass Deluxe: 2× XP for winning Incursiones",
         "🔥 2× XP for Buenos Lanzamientos or better"
       ],
       "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Raid Partidas; 2× XP for Buenos Lanzamientos or better",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos or better",
       "highlights": [
-        "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Raid Partidas; 2× XP for Buenos Lanzamientos or better"
+        "Bonificaciones: Rainy Lure Modules activated during the event will last twice as long; GO Pass Deluxe: 2× XP for winning Incursiones; 2× XP for Buenos Lanzamientos or better"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -6533,7 +6583,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:dynamax-max-monday-trapinch",
@@ -7008,7 +7058,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -7420,7 +7470,7 @@ window.POKE_ALERTS_DB = {
         "🔥 XP aumentado al aumentar los niveles de amistad",
         "🔥 2× daño adicional de amistad en incursiones",
         "🔥 Abre hasta 40 regalos por día",
-        "🔥 Recibe hasta 125 regalos por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "🔥 Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
         "🔥 Increased XP from increasing Friendship levels",
         "🔥 2× Friendship bonus damage in raids",
         "🔥 Abre hasta 40 regalos al día",
@@ -7428,9 +7478,9 @@ window.POKE_ALERTS_DB = {
       ],
       "deck_intro": "",
       "search_aliases": "",
-      "rewards": "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y discos fotográficos de gimnasio.",
+      "rewards": "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
       "highlights": [
-        "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y discos fotográficos de gimnasio.",
+        "Bonificaciones: XP aumentado al aumentar los niveles de amistad; 2× daño adicional de amistad en incursiones; Abre hasta 40 regalos por día; Recibe hasta 125 regalos por día al girar Poképaradas y Fotodiscos de Gimnasios.",
         "Bonificaciones: Increased XP from increasing Friendship levels; 2× Friendship bonus damage in raids; Abre hasta 40 regalos al día; Recibe hasta 125 regalos al día en Poképaradas y Gimnasios"
       ],
       "promo_code": null,
@@ -7483,7 +7533,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-18T22:23:43Z",
       "first_seen_at": "2026-12-18T22:23:43Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:03Z"
     },
     {
       "id": "pogo:raid-reshiram",
@@ -7609,7 +7659,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -9547,7 +9597,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T05:44:43Z"
+      "last_updated_at": "2026-12-19T05:55:53Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -10932,10 +10982,10 @@ window.POKE_ALERTS_DB = {
       "kind": "event",
       "kind_label": "Evento",
       "category": "Incursiones GO",
-      "title": "Cresselia and Darkrai in 5-star Raid Partidas",
+      "title": "Cresselia and Darkrai in 5-star Incursiones",
       "title_original": "Cresselia and Darkrai in 5-star Raid Battles",
       "summary": "Cresselia y Darkrai estarán en incursiones de cinco estrellas del 16 de noviembre de 2026 al 24 de noviembre de 2026. Los jefes de incursión cambian a las 6:00 h, hora local. Horas de incursiones También habrá una Hora de Incursiones con Cresselia y Darkrai de 18:00 a 19:00, hora local, el 18 de noviembre.",
-      "action_guide": "De qué trata: Cresselia y Darkrai estarán en incursiones de cinco estrellas del 16 de noviembre de 2026 al 24 de noviembre de 2026. Los jefes de incursión cambian a las 6:00 h, hora local. Horas de incursiones También habrá una Hora de... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
       "requires_battles": true,
       "activities": [
         "⚔️ Incursiones en Gimnasios",
@@ -11435,7 +11485,7 @@ window.POKE_ALERTS_DB = {
         "🔥 los Clefables capturados en las Supermegaincursiones tendrán desbloqueado el nivel de megaevolución 1",
         "🔥 aumenta la probabilidad de encontrarse con un Clefable variocolor en las Supermegaincursiones.",
         "🔥 El límite de incursiones remotas aumentó a 20 desde el viernes 27 de noviembre a las 5:00 p. m. al sábado 28 de noviembre de 2026, a las 20:00 horas. hora del Pacífico",
-        "🔥 Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs",
+        "🔥 Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios",
         "🔥 Clefable capturado de Super Megaincursiones tendrá Mega Nivel 1 desbloqueado",
         "🔥 Mayor probabilidad de encontrar Clefable Variocolor de Super Megaincursiones"
       ],
@@ -11444,7 +11494,7 @@ window.POKE_ALERTS_DB = {
       "rewards": "Bonificaciones: El límite de incursiones remotas se amplía a 20 desde el viernes 27 de noviembre a las 17:00 hasta el sábado 28 de noviembre de 2026 a las 20:00 PST; se pueden conseguir hasta seis pases de incursión gratis al girar los fotodiscos de los gimnasios; los Clefables capturados en las Supermegaincursiones tendrán desbloqueado el nivel de megaevolución 1; aumenta la probabilidad de encontrarse con un Clefable variocolor en las Supermegaincursiones.",
       "highlights": [
         "Bonificaciones: El límite de incursiones remotas se amplía a 20 desde el viernes 27 de noviembre a las 17:00 hasta el sábado 28 de noviembre de 2026 a las 20:00 PST; se pueden conseguir hasta seis pases de incursión gratis al girar los fotodiscos de los gimnasios; los Clefables capturados en las Supermegaincursiones tendrán desbloqueado el nivel de megaevolución 1; aumenta la probabilidad de encontrarse con un Clefable variocolor en las Supermegaincursiones.",
-        "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 27 de noviembre a las 5:00 p. m. al sábado 28 de noviembre de 2026, a las 20:00 horas. hora del Pacífico; Reciba hasta seis pases de incursión gratuitos al girar Gym Photo Discs; Clefable capturado de Super Megaincursiones tendrá Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar Clefable Variocolor de Super Megaincursiones"
+        "Bonificaciones: El límite de incursiones remotas aumentó a 20 desde el viernes 27 de noviembre a las 5:00 p. m. al sábado 28 de noviembre de 2026, a las 20:00 horas. hora del Pacífico; Recibe hasta seis pases de incursión gratuitos al girar Fotodiscos de Gimnasios; Clefable capturado de Super Megaincursiones tendrá Mega Nivel 1 desbloqueado; Mayor probabilidad de encontrar Clefable Variocolor de Super Megaincursiones"
       ],
       "promo_code": null,
       "redeem_url": null,

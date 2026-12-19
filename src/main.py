@@ -52,6 +52,7 @@ from src.pogo_intel import (
     CD_DEC_2026_EVO_FILTER,
     PogoCatalog,
     PogoTacticalCard,
+    build_fallback_featured_pokemon,
     build_pogo_event_cards,
     build_pogo_weekly_meta_report,
     enrich_featured_pokemon_cp,
@@ -784,13 +785,17 @@ def _sync_unified_catalog(
         )
         needs_visuals = bool(
             item.game == "pogo"
-            and item.kind == "event"
+            and item.kind != "code"
             and (
                 not prev
                 or (
                     prev.get("status") in ("activo", "proximo")
                     and "shiny_status" not in prev
-                    and (item.uid.startswith("scrapedduck:") or "serebii.net" in item.url)
+                    and (
+                        item.uid.startswith("scrapedduck:")
+                        or "serebii.net" in item.url
+                        or "pokemongolive.com" in item.url
+                    )
                 )
             )
         )
@@ -851,18 +856,23 @@ def _sync_unified_catalog(
             tact_cards = list(prev.get("tactical_cards") or [])
         else:
             enriched = enrich_alert_item(session, item, events_cache=events_cache)
-            if enriched.game == "pogo" and enriched.featured_pokemon:
+            if enriched.game == "pogo" and enriched.kind != "code":
                 try:
                     if not pogo_catalog_holder:
                         pogo_catalog_holder.append(load_pogo_catalog(session))
-                    enriched = replace(
-                        enriched,
-                        featured_pokemon=enrich_featured_pokemon_cp(
-                            enriched.featured_pokemon, pogo_catalog_holder[0]
-                        ),
-                    )
+                    if enriched.featured_pokemon:
+                        enriched = replace(
+                            enriched,
+                            featured_pokemon=enrich_featured_pokemon_cp(
+                                enriched.featured_pokemon, pogo_catalog_holder[0]
+                            ),
+                        )
+                    else:
+                        fb_mons = build_fallback_featured_pokemon(enriched, pogo_catalog_holder[0])
+                        if fb_mons:
+                            enriched = replace(enriched, featured_pokemon=fb_mons)
                 except Exception as exc:
-                    LOGGER.warning("[VisualCP] Sin PC 100%% para %s: %s", enriched.uid, exc)
+                    LOGGER.warning("[VisualCP] Sin PC 100%%/fallback para %s: %s", enriched.uid, exc)
             loc = localize_alert_item(enriched, enable_remote=enable_remote and not has_basic_cache)
             if has_basic_cache and prev:
                 loc = replace(
@@ -1121,18 +1131,23 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
     for idx, item in enumerate(to_notify):
         enriched = enrich_alert_item(session, item, events_cache=events_cache)
-        if enriched.game == "pogo" and enriched.featured_pokemon:
+        if enriched.game == "pogo" and enriched.kind != "code":
             try:
                 if not pogo_catalog_holder:
                     pogo_catalog_holder.append(load_pogo_catalog(session))
-                enriched = replace(
-                    enriched,
-                    featured_pokemon=enrich_featured_pokemon_cp(
-                        enriched.featured_pokemon, pogo_catalog_holder[0]
-                    ),
-                )
+                if enriched.featured_pokemon:
+                    enriched = replace(
+                        enriched,
+                        featured_pokemon=enrich_featured_pokemon_cp(
+                            enriched.featured_pokemon, pogo_catalog_holder[0]
+                        ),
+                    )
+                else:
+                    fb_mons = build_fallback_featured_pokemon(enriched, pogo_catalog_holder[0])
+                    if fb_mons:
+                        enriched = replace(enriched, featured_pokemon=fb_mons)
             except Exception as exc:
-                LOGGER.warning("[VisualCP] Sin PC 100%% para %s: %s", enriched.uid, exc)
+                LOGGER.warning("[VisualCP] Sin PC 100%%/fallback para %s: %s", enriched.uid, exc)
         localized = localize_alert_item(enriched, enable_remote=not args.no_translate)
         png_path = args.out_dir / _safe_filename(localized.uid)
         render_alert_card(localized, png_path, session=session)

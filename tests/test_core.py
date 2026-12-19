@@ -1940,7 +1940,7 @@ class CorePipelineTests(unittest.TestCase):
         from PIL import Image
         from src.enricher import extract_scrapedduck_visuals, parse_leekduck_visuals_html
         from src.models import FeaturedPokemon
-        from src.pogo_intel import PogoCatalog, enrich_featured_pokemon_cp
+        from src.pogo_intel import PogoCatalog, build_fallback_featured_pokemon, enrich_featured_pokemon_cp
 
         # 1. LeekDuck HTML con Shiny explícitamente NO disponible (ej. Clone Special Raid Day)
         clone_html = """
@@ -2045,6 +2045,20 @@ class CorePipelineTests(unittest.TestCase):
         enriched_cp = enrich_featured_pokemon_cp(mons[:1], mini_cat)
         self.assertEqual(enriched_cp[0].cp_normal, 1821)
         self.assertEqual(enriched_cp[0].cp_boosted, 2276)
+
+        fb_news = AlertItem(
+            uid="pogolive:/es_MX/news/alolan-sandshrew",
+            game="pogo",
+            kind="news",
+            title="Día de Incursiones: Sandshrew",
+            summary="Anuncio oficial",
+            url="https://pokemongolive.com/es_MX/news/x",
+            source_name="Pokémon GO Live (ES)",
+        )
+        fb_res = build_fallback_featured_pokemon(fb_news, mini_cat)
+        self.assertEqual(len(fb_res), 1)
+        self.assertIn("official-artwork/27.png", fb_res[0].image_url)
+        self.assertIsNone(fb_res[0].can_be_shiny)
 
         # 4. Captions de Telegram y renderizado PNG infográfico offline (sin fallar sin red)
         no_shiny_ev = AlertItem(
