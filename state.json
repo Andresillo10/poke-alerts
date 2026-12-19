@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-19T00:23:33Z",
-  "last_commit_heartbeat_utc": "2026-12-19T00:23:33Z",
+  "last_run_utc": "2026-12-19T04:23:48Z",
+  "last_commit_heartbeat_utc": "2026-12-19T04:23:48Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -199,7 +199,8 @@
     "ptcgpocket-gg:https://ptcgpocket.gg/light-up-relay-themed-promo-card-event/": "2026-12-18T15:23:29Z",
     "pogolive:/es_MX/news/gone-fishing-2027": "2026-12-18T21:23:24Z",
     "scrapedduck:go-pass-january-2027": "2026-12-18T22:23:44Z",
-    "pogolive:/es_MX/news/type-null-and-silvally": "2026-12-19T00:23:33Z"
+    "pogolive:/es_MX/news/type-null-and-silvally": "2026-12-19T00:23:33Z",
+    "ptcgpocket-gg:https://ptcgpocket.gg/ranked-match-season-c2-ranking-guide-all-rewards/": "2026-12-19T04:23:48Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -398,7 +399,8 @@
     "tcgp:light-up-relay-themed-promo-card": "2026-12-18T15:23:29Z",
     "pogo:reunan-equipo-debut-wishiwashi-durante-pesca": "2026-12-18T21:23:24Z",
     "pogo:go-pass-january": "2026-12-18T22:23:44Z",
-    "pogo:codigo-cero-silvally-llegan-pokemon-go-durante-tour-pokemon-go-alola": "2026-12-19T00:23:33Z"
+    "pogo:codigo-cero-silvally-llegan-pokemon-go-durante-tour-pokemon-go-alola": "2026-12-19T00:23:33Z",
+    "tcgp:ranked-match-season-c2": "2026-12-19T04:23:48Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
@@ -550,7 +552,8 @@
     "tcgp:card-light-promo-relay-themed-up:nodate": "2026-12-18T15:23:29Z",
     "pogo:debut-equipo-pesca-reunan-wishiwashi:nodate": "2026-12-18T21:23:24Z",
     "pogo:clone-raid-special:2026-12-19": "2026-12-19T00:23:33Z",
-    "pogo:alola-cero-codigo-go-llegan-silvally-tour:nodate": "2026-12-19T00:23:33Z"
+    "pogo:alola-cero-codigo-go-llegan-silvally-tour:nodate": "2026-12-19T00:23:33Z",
+    "tcgp:match-ranked-season:nodate": "2026-12-19T04:23:48Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

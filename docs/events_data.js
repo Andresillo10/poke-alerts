@@ -1,7 +1,7 @@
 // Generado automáticamente por poke-alerts; no editar manualmente.
 window.POKE_ALERTS_DB = {
   "schema_version": 1,
-  "generated_at": "2026-12-18 19:38 COT",
+  "generated_at": "2026-12-18 23:23 COT",
   "stats": {
     "total": 170,
     "pogo": 151,
@@ -695,7 +695,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T22:23:30Z",
+      "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1203,7 +1203,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T22:23:30Z",
+      "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1268,7 +1268,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T21:23:24Z",
+      "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1334,7 +1334,7 @@ window.POKE_ALERTS_DB = {
       "guide_url": "https://ptcgpocket.gg/eevee-grove-meta-tier-list/",
       "recommended_decks": [],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T22:23:30Z",
+      "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1472,7 +1472,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T22:23:30Z",
+      "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -1609,7 +1609,7 @@ window.POKE_ALERTS_DB = {
         }
       ],
       "tactical_cards": [],
-      "decks_checked_at": "2026-12-18T22:23:30Z",
+      "decks_checked_at": "2026-12-19T04:23:46Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3053,7 +3053,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3905,7 +3905,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4456,7 +4456,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5231,7 +5231,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5908,7 +5908,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:spotlight-stunky",
@@ -6450,7 +6450,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -7705,7 +7705,7 @@ window.POKE_ALERTS_DB = {
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T00:38:09Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -13253,7 +13253,8 @@ window.POKE_ALERTS_DB = {
       "rewards": "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
       "highlights": [
         "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0",
-        "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2"
+        "Misiones: Beginner → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Poké Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Great Ball → 10 0 2 victorias: 3 Points 3 victorias: 6 Points 4 victorias: 9 Points 5 victorias: 12 Points | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Rank Season End → Rank New Season | Beginner Rank 1-4 → No change | Poke Ball Rank 1-4 → No change | Great Ball Rank 1 → No change | Great Ball Rank 2 → Great Ball Rank 1 | Great Ball Rank 3 → Great Ball Rank 2 | Great Ball Rank 4 → Great Ball Rank 2 | Ultra Ball Rank 1 → Great Ball Rank 3 | Ultra Ball Rank 2 → Great Ball Rank 4 | Ultra Ball Rank 3 → Ultra Ball Rank 1 | Ultra Ball Rank 4 → Ultra Ball Rank 2",
+        "Misiones: Principiante → 10 0 2 Victorias: 3 Puntos 3 Victorias: 6 Puntos 4 Victorias: 9 Puntos 5 Victorias: 12 Puntos | Poké Ball → 10 0 2 Victorias: 3 Puntos 3 Victorias: 6 Puntos 4 Victorias: 9 Puntos 5 Victorias: 12 Puntos | Gran Ball → 10 0 2 Victorias: 3 Puntos 3 Victorias: 6 Puntos 4 Victorias: 9 Puntos 5 Victorias: 12 Puntos | Ultra Ball → 10 0 0 | Master Ball → 10 -10 0 | Fin de la temporada de clasificación → Nueva temporada de clasificación | Clasificación de Principiante 1-4 → Sin cambios | Clasificación de Poké Ball 1-4 → Sin cambios | Clasificación de Gran Ball 1 → Sin cambios |"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -13354,11 +13355,12 @@ window.POKE_ALERTS_DB = {
         "PTCGPocket.gg"
       ],
       "urls": [
-        "https://ptcgpocket.gg/ranked-match-season-c1-ranking-guide-all-rewards/"
+        "https://ptcgpocket.gg/ranked-match-season-c1-ranking-guide-all-rewards/",
+        "https://ptcgpocket.gg/ranked-match-season-c2-ranking-guide-all-rewards/"
       ],
-      "published_at": "2026-11-18T16:29:39Z",
+      "published_at": "2026-12-19T04:23:48Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-18T02:23:33Z"
+      "last_updated_at": "2026-12-19T04:23:48Z"
     },
     {
       "id": "pogo:2026-contenido-december-update",
