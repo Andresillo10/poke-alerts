@@ -112,9 +112,15 @@ def _extract_dates_for_item(
     """Extrae fechas ISO exactas (start_date, end_date) desde la mejor fuente disponible."""
     s_dt = parse_date_flex(item.starts_on)
     if item.source_name == "PTCGPocket.gg" and item.kind != "code":
-        # En WordPress de PTCGPocket.gg el campo date representa fecha de publicación, no expiración
-        s_dt = s_dt or parse_date_flex(item.expires_at)
-        e_dt = None
+        # Si el enricher extrajo "Event Period" exacto ('YYYY-MM-DD al YYYY-MM-DD'), úsalo como rango oficial
+        if item.expires_at and " al " in item.expires_at:
+            parts = item.expires_at.split(" al ", 1)
+            s_dt = parse_date_flex(parts[0]) or s_dt
+            e_dt = parse_date_flex(parts[1])
+        else:
+            # En posts sin Event Period, el campo date de WordPress es fecha de publicación, no expiración
+            s_dt = s_dt or parse_date_flex(item.expires_at)
+            e_dt = None
     elif item.expires_at and " - " in item.expires_at:
         e_dt = parse_serebii_end_date(item.expires_at) or parse_date_flex(item.expires_at.split(" - ")[-1])
         s_dt = s_dt or parse_serebii_start_date(item.expires_at, end_dt=e_dt)
@@ -395,13 +401,17 @@ def sync_events_catalog(
         first_seen = prev.get("first_seen_at") or now_iso
         merged_sources = list(dict.fromkeys([*(prev.get("sources") or []), raw_item.source_name]))
         merged_urls = list(dict.fromkeys([*(prev.get("urls") or []), raw_item.url]))
-        raw_hl = list(dict.fromkeys([*(prev.get("highlights") or []), *(highlights or [])]))
+        prev_hl = list(prev.get("highlights") or [])
+        if any(h.lower().startswith("bonificaciones:") for h in (highlights or [])):
+            prev_hl = [h for h in prev_hl if not h.lower().startswith("bonificaciones:")]
+        raw_hl = list(dict.fromkeys([*prev_hl, *(highlights or [])]))
         merged_highlights = [
             h for h in raw_hl
             if not any(bad in h.lower() for bad in ("mission type → reward", "day → mission type", "wins → reward"))
         ][:6]
 
-        has_authoritative_dates = raw_item.source_name != "PTCGPocket.gg" and bool(raw_item.starts_on or extra_ev)
+        ptcg_has_period = raw_item.source_name == "PTCGPocket.gg" and bool(start_iso and end_iso)
+        has_authoritative_dates = ptcg_has_period or (raw_item.source_name != "PTCGPocket.gg" and bool(raw_item.starts_on or extra_ev))
         final_start = (start_iso or prev.get("start_date")) if has_authoritative_dates else (prev.get("start_date") or start_iso)
         final_end = (end_iso or prev.get("end_date")) if has_authoritative_dates else (prev.get("end_date") or end_iso)
         raw_exp_for_lbl = None if (raw_item.source_name == "PTCGPocket.gg" or final_end) else raw_item.expires_at
@@ -492,7 +502,19 @@ def sync_events_catalog(
             or ""
         ).strip() or None
         raw_bonuses = [apply_post_translation_fixes(b) for b in (loc_item.event_bonuses or raw_item.event_bonuses) if b]
-        final_bonuses = raw_bonuses if raw_bonuses else list(prev.get("event_bonuses") or [])
+        raw_paid_bonuses = [apply_post_translation_fixes(b) for b in (loc_item.paid_ticket_bonuses or raw_item.paid_ticket_bonuses) if b]
+        # Si el evento tiene bonos exclusivos de boleto y 0 bonos gratis reales (p. ej. eventos presenciales de pago), no conservar bonos viejos mezclados
+        if raw_paid_bonuses and not raw_bonuses and raw_item.uid.startswith("scrapedduck:"):
+            final_bonuses = []
+        else:
+            final_bonuses = raw_bonuses if raw_bonuses else list(prev.get("event_bonuses") or [])
+        final_paid_bonuses = raw_paid_bonuses if raw_paid_bonuses else list(prev.get("paid_ticket_bonuses") or [])
+        final_paid_price = str(
+            loc_item.paid_ticket_price
+            or raw_item.paid_ticket_price
+            or prev.get("paid_ticket_price")
+            or ""
+        ).strip() or None
         final_attack = apply_post_translation_fixes(
             str(loc_item.featured_attack or raw_item.featured_attack or prev.get("featured_attack") or "")
         ).strip() or None
@@ -584,6 +606,8 @@ def sync_events_catalog(
             "shiny_note": final_shiny_note,
             "schedule_label": final_schedule,
             "event_bonuses": final_bonuses,
+            "paid_ticket_price": final_paid_price,
+            "paid_ticket_bonuses": final_paid_bonuses,
             "featured_attack": final_attack,
             "recommended_megas": final_megas,
             "decks_checked_at": decks_checked_at,

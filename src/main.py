@@ -861,7 +861,7 @@ def _sync_unified_catalog(
                 or (
                     item.game == "pogo"
                     and prev.get("status") in ("activo", "proximo")
-                    and ("shiny_status" not in prev or "event_bonuses" not in prev)
+                    and ("shiny_status" not in prev or "event_bonuses" not in prev or "paid_ticket_bonuses" not in prev)
                     and (
                         item.uid.startswith("scrapedduck:")
                         or "serebii.net" in item.url
@@ -871,7 +871,10 @@ def _sync_unified_catalog(
                 or (
                     item.game == "tcgp"
                     and prev.get("status") in ("activo", "proximo")
-                    and "banner_image_url" not in prev
+                    and (
+                        "banner_image_url" not in prev
+                        or (item.kind == "event" and not prev.get("end_date") and "ptcgpocket.gg" in item.url)
+                    )
                     and ("ptcgpocket.gg" in item.url or "serebii.net" in item.url)
                 )
             )

@@ -59,19 +59,36 @@ def format_date_es(d: date | None) -> str:
 
 
 def format_item_dates_es(starts_on: str | None, expires_at: str | None) -> str:
-    """Formatea las fechas de una alerta a español legible sin rangos ISO duplicados."""
+    """Formatea fechas siempre dejando claro desde cuándo hasta cuándo (español LATAM)."""
+    s_from_field = parse_date_flex(starts_on)
     if not expires_at:
-        s_dt = parse_date_flex(starts_on)
-        return format_date_es(s_dt) if s_dt else ""
+        return f"Desde el {format_date_es(s_from_field)}" if s_from_field else ""
+
     isos = _ISO_DATE_RE.findall(expires_at)
     if len(isos) >= 2:
         d1, d2 = parse_date_flex(isos[0]), parse_date_flex(isos[1])
         if d1 and d2:
             return format_date_es(d1) if d1 == d2 else f"Del {format_date_es(d1)} al {format_date_es(d2)}"
-    if len(isos) == 1 or re.search(r"\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|aug|sep|oct|nov|dec)\b", expires_at, re.I):
-        d = parse_date_flex(expires_at)
-        if d:
-            return format_date_es(d)
+
+    # Rango textual tipo Serebii ("November 20th - December 15th 2026")
+    if " - " in expires_at or " – " in expires_at:
+        sep = " - " if " - " in expires_at else " – "
+        left_p, right_p = expires_at.split(sep, 1)
+        d2 = parse_date_flex(right_p)
+        d1 = parse_date_flex(left_p) or s_from_field
+        if d1 and d2:
+            return format_date_es(d1) if d1 == d2 else f"Del {format_date_es(d1)} al {format_date_es(d2)}"
+
+    if len(isos) == 1 or re.search(
+        r"\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|aug|sep|oct|nov|dec)\b",
+        expires_at,
+        re.I,
+    ):
+        d_end = parse_date_flex(expires_at)
+        if d_end:
+            if s_from_field and s_from_field != d_end:
+                return f"Del {format_date_es(s_from_field)} al {format_date_es(d_end)}"
+            return format_date_es(d_end)
     return expires_at
 
 GameType = Literal["pogo", "tcgp"]
@@ -155,6 +172,8 @@ class AlertItem:
     shiny_note: str | None = None
     schedule_label: str | None = None
     event_bonuses: tuple[str, ...] = ()
+    paid_ticket_price: str | None = None
+    paid_ticket_bonuses: tuple[str, ...] = ()
     featured_attack: str | None = None
     recommended_megas: tuple[str, ...] = ()
 
@@ -168,6 +187,7 @@ class AlertItem:
         guide_bullets: tuple[str, ...] | None = None,
         deck_guide_title: str | None = None,
         event_bonuses: tuple[str, ...] | None = None,
+        paid_ticket_bonuses: tuple[str, ...] | None = None,
         featured_attack: str | None = None,
     ) -> "AlertItem":
         """Devuelve una copia del item conservando intactos código y URLs."""
@@ -182,6 +202,9 @@ class AlertItem:
                 deck_guide_title if deck_guide_title is not None else self.deck_guide_title
             ),
             event_bonuses=event_bonuses if event_bonuses is not None else self.event_bonuses,
+            paid_ticket_bonuses=(
+                paid_ticket_bonuses if paid_ticket_bonuses is not None else self.paid_ticket_bonuses
+            ),
             featured_attack=(
                 featured_attack if featured_attack is not None else self.featured_attack
             ),

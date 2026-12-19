@@ -277,17 +277,20 @@ def format_scrapedduck_schedule_es(start_iso: str | None, end_iso: str | None, e
         except ValueError:
             e_dt = None
 
-    day_tag = f"{_DOW_ES[s_dt.weekday()]} {s_dt.day:02d} {_MON_ES[s_dt.month - 1]}"
+    day_tag = f"{_DOW_ES[s_dt.weekday()]} {s_dt.day:02d} {_MON_ES[s_dt.month - 1]} {s_dt.year}"
     if event_type.lower() == "max-mondays":
         return f"{day_tag} • 6:00 p. m. – 7:00 p. m. (hora local)"
     if e_dt and s_dt.date() == e_dt.date():
         if s_dt.hour == 0 and s_dt.minute == 0 and e_dt.hour == 23 and e_dt.minute >= 55:
-            return f"{day_tag} • Todo el día"
-        return f"{day_tag} • {_fmt_time_es(s_dt)} – {_fmt_time_es(e_dt)}"
+            return f"{day_tag} • Todo el día (12:00 a. m. – 11:59 p. m.)"
+        return f"{day_tag} • {_fmt_time_es(s_dt)} – {_fmt_time_es(e_dt)} (hora local)"
     if e_dt:
-        end_tag = f"{e_dt.day:02d} {_MON_ES[e_dt.month - 1]} {e_dt.year}"
-        return f"Del {s_dt.day:02d} {_MON_ES[s_dt.month - 1]} al {end_tag}"
-    return f"{day_tag} • {_fmt_time_es(s_dt)}"
+        start_time_s = "" if (s_dt.hour == 0 and s_dt.minute == 0) else f" ({_fmt_time_es(s_dt)})"
+        end_time_s = "" if (e_dt.hour == 23 and e_dt.minute >= 55) else f" ({_fmt_time_es(e_dt)})"
+        start_tag = f"{s_dt.day:02d} {_MON_ES[s_dt.month - 1]} {s_dt.year}{start_time_s}"
+        end_tag = f"{e_dt.day:02d} {_MON_ES[e_dt.month - 1]} {e_dt.year}{end_time_s}"
+        return f"Del {start_tag} al {end_tag}"
+    return f"Desde el {day_tag} ({_fmt_time_es(s_dt)})"
 
 
 def fetch_scrapedduck_events(session: requests.Session, now_utc: datetime | None = None) -> FetchResult:

@@ -394,6 +394,8 @@ def _render_pogo_infographic_card(
     has_shiny_bar = item.shiny_status in ("active", "unavailable")
     shown_bonuses = [_clean_for_pillow(b) for b in item.event_bonuses[:4] if _clean_for_pillow(b)]
     has_bonuses_grid = len(shown_bonuses) > 0
+    shown_paid = [_clean_for_pillow(b) for b in item.paid_ticket_bonuses[:4] if _clean_for_pillow(b)]
+    has_paid_box = len(shown_paid) > 0
     has_meta_strip = bool(item.featured_attack or item.recommended_megas) and len(shown_mons) != 1
 
     hero_h = 326
@@ -401,8 +403,10 @@ def _render_pogo_infographic_card(
     showcase_h = 286 if has_mons else 0
     bonus_rows = (len(shown_bonuses) + 1) // 2 if has_bonuses_grid else 0
     bonuses_h = (32 + bonus_rows * 74) if has_bonuses_grid else 0
+    paid_rows = (len(shown_paid) + 1) // 2 if has_paid_box else 0
+    paid_h = (44 + paid_rows * 66) if has_paid_box else 0
     meta_strip_h = 56 if has_meta_strip else 0
-    guide_h = 136 if has_bonuses_grid else 222
+    guide_h = 136 if (has_bonuses_grid or has_paid_box) else 222
     footer_h = 58
 
     total_h = (
@@ -410,6 +414,7 @@ def _render_pogo_infographic_card(
         + (shiny_h + 12 if has_shiny_bar else 0)
         + (showcase_h + 12 if has_mons else 0)
         + (bonuses_h + 12 if has_bonuses_grid else 0)
+        + (paid_h + 12 if has_paid_box else 0)
         + (meta_strip_h + 12 if has_meta_strip else 0)
         + guide_h
         + footer_h
@@ -652,9 +657,9 @@ def _render_pogo_infographic_card(
 
         cur_y += showcase_h + 12
 
-    # 4) FICHAS VISUALES DE BONIFICACIONES (ESTILO INFOGRAFÍA)
+    # 4) FICHAS VISUALES DE BONIFICACIONES GRATIS (PARA TODOS)
     if has_bonuses_grid:
-        draw.text((40, cur_y), "BONIFICACIONES ACTIVAS DEL EVENTO", font=sec_font, fill="#FACC15")
+        draw.text((40, cur_y), "BONIFICACIONES GRATIS (PARA TODOS)", font=sec_font, fill="#4ADE80")
         b_top = cur_y + 26
         col_gap = 14
         row_gap = 10
@@ -672,13 +677,44 @@ def _render_pogo_infographic_card(
             by0 = b_top + row * (chip_h + row_gap)
             by1 = by0 + chip_h
             draw.rounded_rectangle((bx0, by0, bx1, by1), radius=13, fill="#131E38", outline="#2E426B", width=2)
-            draw.rounded_rectangle((bx0, by0 + 10, bx0 + 6, by1 - 10), radius=3, fill="#FACC15")
+            draw.rounded_rectangle((bx0, by0 + 10, bx0 + 6, by1 - 10), radius=3, fill="#4ADE80")
             b_lines = _wrap_text(draw, b_txt, bonus_font, (bx1 - bx0) - 34, max_lines=2)
             text_y = by0 + (11 if len(b_lines) > 1 else 21)
             for ln in b_lines:
                 draw.text((bx0 + 20, text_y), ln, font=bonus_font, fill="#F8FAFC")
                 text_y += 22
         cur_y += bonuses_h + 12
+
+    # 4a) BLOQUE SEPARADO: BOLETO DE PAGO OPCIONAL EN TIENDA (NUNCA MEZCLADO CON LO GRATIS)
+    if has_paid_box:
+        paid_box = (36, cur_y, CARD_WIDTH - 36, cur_y + paid_h)
+        draw.rounded_rectangle(paid_box, radius=16, fill="#241335", outline="#E879F9", width=2)
+        price_lbl = f" ({_clean_for_pillow(item.paid_ticket_price)})" if item.paid_ticket_price else ""
+        hdr_paid = f"BOLETO DE PAGO OPCIONAL EN TIENDA{price_lbl} — NO ES GRATIS"
+        draw.text((54, cur_y + 12), hdr_paid, font=sec_font, fill="#F5D0FE")
+        p_top = cur_y + 38
+        col_gap = 12
+        row_gap = 8
+        col_w = (CARD_WIDTH - 104 - col_gap) // 2
+        p_chip_h = 58
+        for idx, p_txt in enumerate(shown_paid):
+            if p_txt and p_txt[0].islower():
+                p_txt = p_txt[0].upper() + p_txt[1:]
+            col = idx % 2
+            row = idx // 2
+            px0 = 52 + col * (col_w + col_gap)
+            is_last_odd = (idx == len(shown_paid) - 1) and (len(shown_paid) % 2 == 1)
+            px1 = (CARD_WIDTH - 52) if is_last_odd else (px0 + col_w)
+            py0 = p_top + row * (p_chip_h + row_gap)
+            py1 = py0 + p_chip_h
+            draw.rounded_rectangle((px0, py0, px1, py1), radius=11, fill="#190E27", outline="#A855F7", width=1)
+            draw.rounded_rectangle((px0, py0 + 8, px0 + 5, py1 - 8), radius=3, fill="#E879F9")
+            p_lines = _wrap_text(draw, p_txt, bonus_font, (px1 - px0) - 28, max_lines=2)
+            ty_p = py0 + (9 if len(p_lines) > 1 else 18)
+            for ln in p_lines:
+                draw.text((px0 + 16, ty_p), ln, font=bonus_font, fill="#FAF5FF")
+                ty_p += 21
+        cur_y += paid_h + 12
 
     # 4b) FRANJA DE ATAQUE EXCLUSIVO Y MEGAS +XL (para eventos multi-Pokémon)
     if has_meta_strip:

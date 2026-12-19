@@ -2611,6 +2611,91 @@ class CorePipelineTests(unittest.TestCase):
         self.assertIn("sin combates", g_news.lower())
         self.assertNotIn("SÍ toca combatir", g_news)
 
+    def test_v22_free_vs_paid_ticket_bonuses_and_exact_date_ranges(self) -> None:
+        from bs4 import BeautifulSoup
+        from PIL import Image
+        from src.enricher import (
+            extract_leekduck_bonuses_and_attack,
+            extract_leekduck_ticket_bonuses,
+            extract_ptcgpocket_event_period_html,
+        )
+        from src.models import FeaturedPokemon, format_item_dates_es
+        from src.scrapers import format_scrapedduck_schedule_es
+
+        # 1. Fechas siempre dicen desde cuándo hasta cuándo
+        self.assertEqual(format_item_dates_es("2026-12-16", "2026-12-22"), "Del 16 dic 2026 al 22 dic 2026")
+        self.assertIn("Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)", format_scrapedduck_schedule_es("2026-12-16T06:00:00.000", "2026-12-22T22:00:00.000") or "")
+        self.assertIn("12:00 a. m. – 11:59 p. m.", format_scrapedduck_schedule_es("2026-12-19T00:00:00.000", "2026-12-19T23:59:00.000", "raid-day") or "")
+
+        # 2. Extracción exacta de Event Period en PTCGPocket.gg (UTC -> COT)
+        ptcg_html = """
+        <div class="entry-content">
+          <p>Event Period Start: Dec 25, 2026 at 6:00 AM UTC End: Jan 14, 2027 at 6:00 AM UTC</p>
+        </div>
+        """
+        ps, pe, psched = extract_ptcgpocket_event_period_html(ptcg_html)
+        self.assertEqual((ps, pe), ("2026-12-25", "2027-01-14"))
+        self.assertEqual(psched, "Del 25 dic 2026 al 14 ene 2027")
+
+        # 3. Separación estricta Bonos GRATIS vs Boleto de Pago en tienda (LeekDuck)
+        ld_html = """
+        <h2>Bonuses</h2>
+        <div class="bonus-list">
+          <div class="bonus-text">Remote Raid limit increased to 20</div>
+          <div class="bonus-text">Receive up to six free Raid Passes from spinning Gym Photo Discs</div>
+        </div>
+        <h2>Event Ticket</h2>
+        <p>An optional US$4.99 ticket (or local equivalent) grants these bonuses.</p>
+        <div class="bonus-list">
+          <div class="bonus-text">Receive up to 14 Raid Passes from spinning Gym Photo Discs</div>
+          <div class="bonus-text">50% more XP from Raid Battles</div>
+        </div>
+        """
+        soup = BeautifulSoup(ld_html, "html.parser")
+        free_b, _ = extract_leekduck_bonuses_and_attack(soup)
+        price, paid_b = extract_leekduck_ticket_bonuses(soup)
+        self.assertEqual(len(free_b), 2)
+        self.assertFalse(any("14 Raid Passes" in b for b in free_b))
+        self.assertEqual(price, "US$4.99")
+        self.assertEqual(len(paid_b), 2)
+        self.assertTrue(any("14 Raid Passes" in b for b in paid_b))
+
+        # 4. Telegram y PNG muestran claramente gratis vs pago y rango de fechas
+        ev_paid = AlertItem(
+            uid="scrapedduck:clone-test",
+            game="pogo",
+            kind="event",
+            title="Día de Incursiones Especial: Clones",
+            summary="Incursiones especiales.",
+            url="https://leekduck.com/events/clone/",
+            source_name="ScrapedDuck JSON",
+            starts_on="2026-12-19",
+            expires_at="2026-12-19",
+            language="es",
+            featured_pokemon=(FeaturedPokemon(name="Mewtwo Acorazado", image_url="", can_be_shiny=False, role="Raid 5★"),),
+            shiny_status="unavailable",
+            shiny_note="Shiny NO disponible en este evento (confirmado)",
+            schedule_label="Sáb 19 dic 2026 • Todo el día (12:00 a. m. – 11:59 p. m.)",
+            event_bonuses=("Hasta 6 pases de incursión gratis en Gimnasios",),
+            paid_ticket_price="US$4.99",
+            paid_ticket_bonuses=("Hasta 14 pases de incursión en Gimnasios", "+50% PX en Incursiones"),
+        )
+        cap = build_telegram_caption(ev_paid)
+        self.assertIn("🆓 <b>Bonos gratis:</b>", cap)
+        self.assertIn("🎟️ <b>Solo con boleto de pago (US$4.99 en tienda):</b>", cap)
+        self.assertIn("12:00 a. m. – 11:59 p. m.", cap)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_png = Path(tmp) / "clones_paid.png"
+            render_alert_card(ev_paid, out_png)
+            with Image.open(out_png) as im:
+                self.assertEqual(im.width, 1080)
+                self.assertGreater(im.height, 980)
+
+        dash_html = (Path(__file__).resolve().parent.parent / "docs" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("paid-ticket-box", dash_html)
+        self.assertIn("NO es gratis", dash_html)
+
 
 if __name__ == "__main__":
     unittest.main()

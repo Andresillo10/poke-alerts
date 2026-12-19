@@ -325,11 +325,110 @@ _ATTACK_PAIR_RE = re.compile(
 )
 
 
+_PAID_HEADING_RE = re.compile(r"\b(?:event\s+ticket|ticket|boleto|entrada|paid|deluxe|premium)\b", re.I)
+_PRICE_RE = re.compile(r"(?:US)?\$\s*\d+(?:\.\d{2})?(?:\s*USD)?", re.I)
+_PTCGP_DT_RE = re.compile(
+    r"([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(\d{4})(?:\s+at\s+(\d{1,2}):(\d{2})\s*(AM|PM)\s*UTC)?",
+    re.I,
+)
+_MONTH_MAP_EN = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+    "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
+}
+_MON_ES_SHORT = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+
+
+def _parse_ptcgp_utc_to_cot_date(text: str) -> str | None:
+    """Convierte 'Dec 25, 2026 at 6:00 AM UTC' a fecha ISO en hora Colombia (UTC-5)."""
+    from datetime import datetime, timedelta, timezone
+
+    m = _PTCGP_DT_RE.search(text or "")
+    if not m:
+        return None
+    mon = _MONTH_MAP_EN.get(m.group(1).lower())
+    if not mon:
+        return None
+    day, year = int(m.group(2)), int(m.group(3))
+    hour = int(m.group(4)) if m.group(4) else 6
+    minute = int(m.group(5)) if m.group(5) else 0
+    ampm = (m.group(6) or "AM").upper()
+    if ampm == "PM" and hour != 12:
+        hour += 12
+    elif ampm == "AM" and hour == 12:
+        hour = 0
+    try:
+        dt_utc = datetime(year, mon, day, hour, minute, tzinfo=timezone.utc)
+        dt_cot = dt_utc.astimezone(timezone(timedelta(hours=-5)))
+        return dt_cot.date().isoformat()
+    except ValueError:
+        return None
+
+
+def extract_ptcgpocket_event_period_html(detail_html: str) -> tuple[str | None, str | None, str | None]:
+    """Extrae fecha exacta de inicio y fin ('Event Period Start: ... End: ...') en PTCGPocket.gg."""
+    soup = BeautifulSoup(detail_html, "html.parser")
+    content = soup.select_one(".entry-content") or soup
+    txt = " ".join(content.get_text(" ", strip=True).split())
+    m_start = re.search(r"Start:\s*([A-Za-z]{3,9}\s+\d{1,2},?\s+\d{4}(?:\s+at\s+\d{1,2}:\d{2}\s*(?:AM|PM)\s*UTC)?)", txt, re.I)
+    m_end = re.search(r"End:\s*([A-Za-z]{3,9}\s+\d{1,2},?\s+\d{4}(?:\s+at\s+\d{1,2}:\d{2}\s*(?:AM|PM)\s*UTC)?)", txt, re.I)
+    s_iso = _parse_ptcgp_utc_to_cot_date(m_start.group(1)) if m_start else None
+    e_iso = _parse_ptcgp_utc_to_cot_date(m_end.group(1)) if m_end else None
+    if not s_iso and not e_iso:
+        return None, None, None
+    sched = None
+    if s_iso and e_iso:
+        sy, sm, sd = (int(x) for x in s_iso.split("-"))
+        ey, em, ed = (int(x) for x in e_iso.split("-"))
+        sched = f"Del {sd:02d} {_MON_ES_SHORT[sm - 1]} {sy} al {ed:02d} {_MON_ES_SHORT[em - 1]} {ey}"
+    elif s_iso:
+        sy, sm, sd = (int(x) for x in s_iso.split("-"))
+        sched = f"Desde el {sd:02d} {_MON_ES_SHORT[sm - 1]} {sy}"
+    return s_iso, e_iso, sched
+
+
+def _bonus_list_heading_text(bonus_list_el) -> str:
+    """Devuelve el texto del encabezado <h2>/<h3> más cercano que precede a un .bonus-list."""
+    prev_h = bonus_list_el.find_previous(["h2", "h3"])
+    return prev_h.get_text(" ", strip=True) if prev_h else ""
+
+
+def extract_leekduck_ticket_bonuses(soup: BeautifulSoup | None) -> tuple[str | None, list[str]]:
+    """Separa los bonos exclusivos de Boleto de Pago (tienda) y extrae su precio (ej. US$4.99)."""
+    if soup is None:
+        return None, []
+    price: str | None = None
+    paid_bonuses: list[str] = []
+
+    for h in soup.select("h2, h3"):
+        ht = h.get_text(" ", strip=True)
+        if not _PAID_HEADING_RE.search(ht):
+            continue
+        sib = h.find_next_sibling()
+        steps = 0
+        while sib and sib.name != "h2" and steps < 6:
+            if not price and sib.name in ("p", "div"):
+                m_pr = _PRICE_RE.search(sib.get_text(" ", strip=True))
+                if m_pr:
+                    raw_p = m_pr.group(0).strip()
+                    price = raw_p if raw_p.upper().startswith("US$") else f"US{raw_p}" if raw_p.startswith("$") else raw_p
+            if "bonus-list" in (sib.get("class") or []):
+                for el in sib.select(".bonus-text"):
+                    txt = _unescape_clean(el.get_text(" ", strip=True))
+                    if txt:
+                        paid_bonuses.append(txt)
+            sib = sib.find_next_sibling()
+            steps += 1
+
+    return price, _dedupe_keep_order(paid_bonuses, 6)
+
+
 def extract_leekduck_bonuses_and_attack(
     soup: BeautifulSoup | None,
     ev_data: dict[str, Any] | None = None,
 ) -> tuple[list[str], str | None]:
-    """Extrae bonificaciones limpias y ataque destacado/exclusivo (Legacy) desde LeekDuck + ScrapedDuck."""
+    """Extrae SOLO bonificaciones GRATIS y ataque destacado (Legacy) desde LeekDuck + ScrapedDuck."""
     raw_bonuses: list[str] = []
     extra = (ev_data or {}).get("extraData") or {}
 
@@ -343,10 +442,14 @@ def extract_leekduck_bonuses_and_attack(
 
     featured_attack: str | None = None
     if soup is not None:
-        for el in soup.select(".bonus-list .bonus-text"):
-            txt = _unescape_clean(el.get_text(" ", strip=True))
-            if txt:
-                raw_bonuses.append(txt)
+        for bl in soup.select(".bonus-list"):
+            # Nunca mezclar bonos de Boleto de Pago dentro de las bonificaciones gratis
+            if _PAID_HEADING_RE.search(_bonus_list_heading_text(bl)):
+                continue
+            for el in bl.select(".bonus-text"):
+                txt = _unescape_clean(el.get_text(" ", strip=True))
+                if txt:
+                    raw_bonuses.append(txt)
 
         # Extrae ataque exclusivo desde [H2/H3] Featured Attack(s) o Moves (incluye sub-H2 de nombre de ataque)
         attack_texts: list[str] = []
@@ -1040,8 +1143,8 @@ def _enrich_scrapedduck(
     session: requests.Session,
     item: AlertItem,
     events_cache: dict[str, dict[str, Any]],
-) -> tuple[str | None, list[str], str | None, tuple[FeaturedPokemon, ...], ShinyStatus, str | None, tuple[str, ...], str | None]:
-    """Enriquece eventos de ScrapedDuck usando events.json y página HTML de LeekDuck."""
+) -> tuple[str | None, list[str], str | None, tuple[FeaturedPokemon, ...], ShinyStatus, str | None, tuple[str, ...], str | None, tuple[str, ...], str | None]:
+    """Enriquece eventos de ScrapedDuck usando events.json y página HTML de LeekDuck (gratis vs pago)."""
     intro: str | None = None
 
     if not events_cache:
@@ -1073,10 +1176,15 @@ def _enrich_scrapedduck(
             if desc:
                 intro = _clean_text(desc.get_text(" ", strip=True), limit=420)
 
-            dom_bonuses = _dedupe_keep_order(
-                [_unescape_clean(el.get_text(" ", strip=True)) for el in soup.select(".bonus-list .bonus-text")],
-                4,
-            )
+            free_dom_bonuses: list[str] = []
+            for bl in soup.select(".bonus-list"):
+                if _PAID_HEADING_RE.search(_bonus_list_heading_text(bl)):
+                    continue
+                for el in bl.select(".bonus-text"):
+                    txt = _unescape_clean(el.get_text(" ", strip=True))
+                    if txt:
+                        free_dom_bonuses.append(txt)
+            dom_bonuses = _dedupe_keep_order(free_dom_bonuses, 4)
             dom_spawns = _dedupe_keep_order(
                 [_unescape_clean(el.get_text(" ", strip=True)) for el in soup.select(".pkmn-list .pkmn-name")],
                 8,
@@ -1094,6 +1202,7 @@ def _enrich_scrapedduck(
             LOGGER.warning("[Enricher LeekDuck] Sin detalle extra (%s).", exc)
 
     ev_bonuses, feat_attack = extract_leekduck_bonuses_and_attack(soup, ev_data)
+    ticket_price, paid_bonuses = extract_leekduck_ticket_bonuses(soup)
 
     banner, mons, shiny_status, shiny_note = _merge_visual_metadata(
         html_banner,
@@ -1105,7 +1214,18 @@ def _enrich_scrapedduck(
         sd_status,
         sd_note,
     )
-    return intro, bullets, banner, mons, shiny_status, shiny_note, tuple(ev_bonuses), feat_attack
+    return (
+        intro,
+        bullets,
+        banner,
+        mons,
+        shiny_status,
+        shiny_note,
+        tuple(ev_bonuses),
+        ticket_price,
+        tuple(paid_bonuses),
+        feat_attack,
+    )
 
 
 def _enrich_pogolive_es(session: requests.Session, item: AlertItem) -> tuple[str | None, str | None]:
@@ -1148,7 +1268,12 @@ def enrich_alert_item(
     shiny_status: ShinyStatus = item.shiny_status
     shiny_note: str | None = item.shiny_note
     event_bonuses: tuple[str, ...] = item.event_bonuses
+    paid_ticket_price: str | None = item.paid_ticket_price
+    paid_ticket_bonuses: tuple[str, ...] = item.paid_ticket_bonuses
     featured_attack: str | None = item.featured_attack
+    starts_on: str | None = item.starts_on
+    expires_at: str | None = item.expires_at
+    schedule_label: str | None = item.schedule_label
 
     try:
         if "serebii.net" in item.url:
@@ -1171,9 +1296,18 @@ def enrich_alert_item(
                 if tm:
                     featured_mons = tuple(tm)
         elif item.uid.startswith("scrapedduck:"):
-            intro, bullets, banner_url, featured_mons, shiny_status, shiny_note, event_bonuses, featured_attack = _enrich_scrapedduck(
-                session, item, cache
-            )
+            (
+                intro,
+                bullets,
+                banner_url,
+                featured_mons,
+                shiny_status,
+                shiny_note,
+                event_bonuses,
+                paid_ticket_price,
+                paid_ticket_bonuses,
+                featured_attack,
+            ) = _enrich_scrapedduck(session, item, cache)
         elif "ptcgpocket.gg" in item.url:
             raw_html = fetch_text_safe(session, item.url)
             intro, bullets = parse_ptcgpocket_detail_html(raw_html)
@@ -1181,6 +1315,15 @@ def enrich_alert_item(
             banner_url = tb or banner_url
             if tm:
                 featured_mons = tuple(tm)
+            p_start, p_end, p_sched = extract_ptcgpocket_event_period_html(raw_html)
+            if p_start:
+                starts_on = p_start
+            if p_start and p_end:
+                expires_at = f"{p_start} al {p_end}"
+            elif p_end:
+                expires_at = p_end
+            if p_sched:
+                schedule_label = p_sched
         elif "pokemongolive.com" in item.url:
             intro, pg_banner = _enrich_pogolive_es(session, item)
             banner_url = pg_banner or banner_url
@@ -1198,10 +1341,15 @@ def enrich_alert_item(
         guide_bullets=tuple(bullets[:4]),
         deck_guide_url=deck_url,
         deck_guide_title=deck_title,
+        starts_on=starts_on,
+        expires_at=expires_at,
+        schedule_label=schedule_label,
         banner_image_url=banner_url,
         featured_pokemon=featured_mons,
         shiny_status=shiny_status,
         shiny_note=shiny_note,
         event_bonuses=event_bonuses,
+        paid_ticket_price=paid_ticket_price,
+        paid_ticket_bonuses=paid_ticket_bonuses,
         featured_attack=featured_attack,
     )

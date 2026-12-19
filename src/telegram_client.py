@@ -155,7 +155,7 @@ def build_telegram_caption(item: AlertItem) -> str:
     pretty_dates = item.schedule_label or format_item_dates_es(item.starts_on, item.expires_at)
     if pretty_dates:
         date_ico = "⏳" if item.kind == "code" else ("⏰" if item.schedule_label and "•" in item.schedule_label else "🗓️")
-        date_label = "Válido hasta" if item.kind == "code" else ("Horario" if item.schedule_label and "•" in item.schedule_label else "Vigencia")
+        date_label = "Válido hasta" if item.kind == "code" else ("Horario" if item.schedule_label and "•" in item.schedule_label else "Fechas")
         lines.append(f"{date_ico} <b>{date_label}:</b> {html.escape(pretty_dates)}")
 
     if item.game == "pogo" and item.kind != "code":
@@ -168,6 +168,13 @@ def build_telegram_caption(item: AlertItem) -> str:
             lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(_shorten_line(item.featured_attack, 85))}")
         if item.recommended_megas:
             lines.append(f"🧬 <b>Megas (+XL):</b> {html.escape(', '.join(item.recommended_megas[:3]))}")
+        if item.event_bonuses:
+            free_txt = " • ".join(_shorten_line(b, 62) for b in item.event_bonuses[:3])
+            lines.append(f"🆓 <b>Bonos gratis:</b> {html.escape(free_txt)}")
+        if item.paid_ticket_bonuses:
+            price_tag = f" ({item.paid_ticket_price} en tienda)" if item.paid_ticket_price else " (opcional en tienda)"
+            paid_txt = " • ".join(_shorten_line(b, 56) for b in item.paid_ticket_bonuses[:4])
+            lines.append(f"🎟️ <b>Solo con boleto de pago{html.escape(price_tag)}:</b> {html.escape(paid_txt)}")
     elif item.game == "tcgp" and item.kind == "event":
         if requires_battles:
             lines.append("⚔️ <b>Modo:</b> Requiere combates (revisa los mazos con QR abajo)")
@@ -209,7 +216,7 @@ def build_telegram_caption(item: AlertItem) -> str:
             lines.append(f"{prefix}{html.escape(short_ms)}")
         if len(milestones) > TELEGRAM_MAX_MILESTONES:
             lines.append(f"👀 <i>+{len(milestones) - TELEGRAM_MAX_MILESTONES} detalles más en el Panel Web.</i>")
-    elif item.guide_bullets and item.kind != "code":
+    elif item.guide_bullets and item.kind != "code" and not (item.game == "pogo" and item.event_bonuses):
         for bullet in item.guide_bullets[:2]:
             lines.append(_format_bullet(_shorten_line(bullet, 90)))
     elif not (item.kind == "code" and item.rewards) and item.kind == "code":
@@ -223,7 +230,8 @@ def build_telegram_caption(item: AlertItem) -> str:
         lines.append(f"📘 <b>Guía:</b> {html.escape(_shorten_line(item.deck_guide_title, 70))}")
 
     caption = "\n".join(lines)
-    target_cap = min(TELEGRAM_CAPTION_LIMIT, TELEGRAM_SHORT_CAPTION_TARGET)
+    base_target = 860 if item.paid_ticket_bonuses else TELEGRAM_SHORT_CAPTION_TARGET
+    target_cap = min(TELEGRAM_CAPTION_LIMIT, base_target)
     while len(caption) > target_cap and len(lines) > 5:
         lines.pop(len(lines) - 1)
         caption = "\n".join(lines)

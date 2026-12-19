@@ -313,7 +313,17 @@ POST_TRANSLATION_FIXES: dict[str, str] = {
     "móviles": "celulares",
     "móvil": "celular",
     "Evento de Carta Promo temático de relé iluminado": "Evento de Cartas Promo: Relevo Luminoso",
+    "Light-Up Relay Themed Evento de Carta Promo": "Evento de Cartas Promo: Relevo Luminoso",
     "Temática Fiestas de Invierno Evento de Carta Promo": "Evento de Cartas Promo: Fiestas de Invierno",
+    "An additional 5,000 XP from Super Megaincursiones": "+5,000 PX adicionales en Supermegaincursiones",
+    "An additional 5,000 Polvo Estelar from Super Megaincursiones": "+5,000 Polvo Estelar adicionales en Supermegaincursiones",
+    "Up to 6 Special Trades per day": "Hasta 6 Intercambios Especiales al día",
+    "1/2 Polvo Estelar cost for trades": "Mitad de costo en Polvo Estelar al intercambiar",
+    "Up to 9 daily Raid Passes from spinning Photo Discs at Gyms": "Hasta 9 pases de incursión diarios al girar Fotodiscos de Gimnasios",
+    "Up to 9 daily Raid Passes from spinning Fotodiscos de Gimnasios": "Hasta 9 pases de incursión diarios al girar Fotodiscos de Gimnasios",
+    "Double Incense duration during event hours": "Doble duración de Incienso durante el evento",
+    "Increased chance of encountering Shiny Pokémon during event hours": "Mayor prob. de encontrar Pokémon Shiny durante el evento",
+    "Increased chance of encountering Shiny Pokémon": "Mayor prob. de encontrar Pokémon Shiny",
 }
 
 _REGEX_ES_CLEANUPS: tuple[tuple[re.Pattern[str], str], ...] = (

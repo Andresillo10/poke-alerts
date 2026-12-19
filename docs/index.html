@@ -1345,6 +1345,39 @@
       border: 1px solid rgba(74, 222, 128, 0.45);
       color: #BBF7D0;
     }
+    .paid-ticket-box {
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.15), rgba(32, 15, 48, 0.92));
+      border: 1px solid rgba(232, 121, 249, 0.48);
+      border-left: 4px solid #E879F9;
+      border-radius: 12px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .paid-ticket-head {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #F5D0FE;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .paid-ticket-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 5px;
+    }
+    .paid-ticket-chip {
+      background: rgba(18, 10, 28, 0.82);
+      border: 1px solid rgba(192, 132, 252, 0.34);
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 11.5px;
+      color: #FAF5FF;
+      font-weight: 600;
+    }
 
     /* ============================================================
        CENTRO POKÉMON 2.0: RADAR DE HOY, HUB META, QR LIGHTBOX & PWA
@@ -2574,13 +2607,21 @@
 
     function renderEventBonuses(ev, isModal = false) {
       const bonuses = ev.event_bonuses || [];
+      const paid = ev.paid_ticket_bonuses || [];
       const limit = isModal ? 6 : 4;
       const extras = [];
       if (ev.featured_attack) extras.push(`<span class="pill blue">💥 Ataque: ${esc(polishText(ev.featured_attack))}</span>`);
       if (ev.recommended_megas && ev.recommended_megas.length) extras.push(`<span class="pill info">🧬 Megas +XL: ${esc(ev.recommended_megas.slice(0, 3).join(", "))}</span>`);
-      if (!bonuses.length && !extras.length) return "";
+      if (!bonuses.length && !paid.length && !extras.length) return "";
+      const paidPrice = ev.paid_ticket_price ? ` (${esc(ev.paid_ticket_price)} en tienda)` : " (opcional en tienda)";
       return `
-        ${bonuses.length ? `<div class="bonuses-strip">${bonuses.slice(0, limit).map(b => `<div class="bonus-chip">🔥 ${esc(polishText(b))}</div>`).join("")}</div>` : ""}
+        ${bonuses.length ? `<div class="bonuses-strip">${bonuses.slice(0, limit).map(b => `<div class="bonus-chip">🆓 ${esc(polishText(b))}</div>`).join("")}</div>` : ""}
+        ${paid.length ? `
+          <div class="paid-ticket-box">
+            <div class="paid-ticket-head">🎟️ Solo con boleto de pago${paidPrice} — NO es gratis</div>
+            <div class="paid-ticket-list">${paid.slice(0, limit).map(b => `<div class="paid-ticket-chip">• ${esc(polishText(b))}</div>`).join("")}</div>
+          </div>
+        ` : ""}
         ${extras.length ? `<div class="meta-extras-row">${extras.join("")}</div>` : ""}
       `;
     }
@@ -3200,7 +3241,7 @@
             </div>
             <h2 id="modalTitle" style="margin:0;font-size:clamp(17px,2.4vw,22px);color:var(--text);line-height:1.25;">${esc(ev.title)}</h2>
             ${origHtml}
-            <div class="ev-dates" style="margin-top:6px;">⏱️ ${esc(ev.date_range_label)}</div>
+            <div class="ev-dates" style="margin-top:6px;">🗓️ ${esc(ev.schedule_label || ev.date_range_label)}</div>
             <div class="ev-pub">🕒 Publicado / Notificado: ${esc(formatPublishedCot(getPublishedIso(ev)))}</div>
             <div style="margin-top:7px;">${renderActivityPills(ev)}</div>
           </div>
