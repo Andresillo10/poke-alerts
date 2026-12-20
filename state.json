@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-20T00:23:45Z",
-  "last_commit_heartbeat_utc": "2026-12-20T00:23:45Z",
+  "last_run_utc": "2026-12-20T10:23:28Z",
+  "last_commit_heartbeat_utc": "2026-12-20T10:23:28Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -408,7 +408,10 @@
     "tcgp:community-week": "2026-12-19T09:23:34Z"
   },
   "last_chance_notified": {},
-  "pre_event_notified": {},
+  "pre_event_notified": {
+    "pogo:dialga-raid-shadow@2026-12-20": "2026-12-20T10:23:24Z",
+    "pogo:ho-oh-raid@2026-12-20": "2026-12-20T10:23:24Z"
+  },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
     "pogo:cresselia-and-darkrai-raid-hour": "2026-11-18T12:34:10Z",
