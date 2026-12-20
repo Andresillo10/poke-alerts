@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-19T15:21:36Z",
-  "last_commit_heartbeat_utc": "2026-12-19T15:21:36Z",
+  "last_run_utc": "2026-12-20T00:23:45Z",
+  "last_commit_heartbeat_utc": "2026-12-20T00:23:45Z",
   "last_weekly_meta_week": "2026-W50",
   "last_weekly_filters_week": "2026-W50",
   "one_time_ping_sent": "2026-11-18-09",
@@ -202,7 +202,8 @@
     "ptcgpocket-gg:https://ptcgpocket.gg/ranked-match-season-c2-ranking-guide-all-rewards/": "2026-12-19T04:23:48Z",
     "scrapedduck:clone-special-raid-day-2026": "2026-12-19T15:21:36Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/deluxe-pack-mega-b4b-january-2027-rerun/": "2026-12-19T07:23:50Z",
-    "ptcgpocket-gg:https://ptcgpocket.gg/community-week-missions-8/": "2026-12-19T09:23:34Z"
+    "ptcgpocket-gg:https://ptcgpocket.gg/community-week-missions-8/": "2026-12-19T09:23:34Z",
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml": "2026-12-20T00:23:45Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -391,7 +392,7 @@
     "pogo:mega-skarmory-mega-raids": "2026-12-16T00:23:32Z",
     "pogo:earn-xp-every-day": "2026-12-16T08:23:28Z",
     "pogo:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
-    "tcgp:legend-silver-ocean-emblem": "2026-12-17T09:23:54Z",
+    "tcgp:legend-silver-ocean-emblem": "2026-12-20T00:23:45Z",
     "tcgp:new-year-2027": "2026-12-17T14:23:24Z",
     "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z",
     "pogo:froslass-super-mega-raid-day": "2026-12-17T22:23:24Z",
@@ -504,7 +505,9 @@
     "scrapedduck:pokemonspotlighthour2026-12-17": "2026-12-17T00:16:28Z",
     "pogo:bergmite-spotlight-hour": "2026-12-17T00:16:28Z",
     "scrapedduck:clone-special-raid-day-2026": "2026-12-19T15:21:36Z",
-    "pogo:clone-special-raid-day": "2026-12-19T15:21:36Z"
+    "pogo:clone-special-raid-day": "2026-12-19T15:21:36Z",
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml": "2026-12-20T00:23:45Z",
+    "tcgp:legend-silver-ocean-emblem": "2026-12-20T00:23:45Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -561,7 +564,8 @@
     "tcgp:match-ranked-season:nodate": "2026-12-19T04:23:48Z",
     "pogo:clone-raid-special:2026-12-19": "2026-12-19T15:21:36Z",
     "tcgp:2027-deluxe-january-mega-pack-rerun:nodate": "2026-12-19T07:23:50Z",
-    "tcgp:community-week:nodate": "2026-12-19T09:23:34Z"
+    "tcgp:community-week:nodate": "2026-12-19T09:23:34Z",
+    "tcgp:emblem-legend-ocean-silver:2026-12-20": "2026-12-20T00:23:45Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

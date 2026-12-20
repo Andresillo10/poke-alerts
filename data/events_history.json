@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 16:23 COT",
+  "generated_at": "2026-12-19 19:23 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -3631,7 +3631,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3787,8 +3787,11 @@
       ],
       "milestones": [
         "Gana 1 combate Versus → 1000 Polvo Iris",
+        "Gana 1 batalla → 1000× Polvo Iris",
         "Gana 3 Combates Versus → 1500 Polvo Iris",
+        "Gana 3 batallas → 1500× Polvo Iris",
         "Gana 5 Combates Versus → 2500 Polvo Iris",
+        "Gana 5 batallas → 2500× Polvo Iris",
         "1 victoria → Emblema del evento",
         "3 victorias → Emblema del evento",
         "5 victorias → Emblema del evento",
@@ -3797,14 +3800,16 @@
         "Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres",
         "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres"
+        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 1 batalla → 12× Reloj de Arena de Sobres"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor). • 🔄 Revisado/actualizado: 18 dic · 17:23 COT",
       "search_aliases": "Evento de Emblemas Emblem Event Versus",
       "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
       "highlights": [
         "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
-        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris"
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris",
+        "Misiones: Gana 1 batalla → 1000× Polvo Iris | Gana 3 batallas → 1500× Polvo Iris | Gana 5 batallas → 2500× Polvo Iris | Participa en 1 batalla → 12× Reloj de Arena de Sobres | Participa en 3 batallas → 12× Reloj de Arena de Sobres | Participa en 5 batallas → 12× Reloj de Arena de Sobres | Participa en 10 batallas → 12× Reloj de Arena de Sobres | Participa en 15 batallas → 12× Reloj de Arena de Sobres"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -3931,7 +3936,7 @@
         }
       ],
       "tactical_cards": [],
-      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/c2-emblem.webp",
+      "banner_image_url": "https://www.serebii.net/tcgpocket/legendofthesilveroceanemblemevent.jpg",
       "featured_pokemon": [
         {
           "name": "Emblema Evento",
@@ -3999,9 +4004,9 @@
         "https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/",
         "https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml"
       ],
-      "published_at": "2026-12-17T09:23:54Z",
+      "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -4991,7 +4996,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5789,7 +5794,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6876,7 +6881,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -8051,7 +8056,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8843,7 +8848,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10975,7 +10980,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T21:23:44Z"
+      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
