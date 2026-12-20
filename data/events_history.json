@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 19:23 COT",
+  "generated_at": "2026-12-20 00:23 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
     "tcgp": 20,
     "codes_active": 4,
     "active": 27,
-    "upcoming": 65,
-    "ended": 79
+    "upcoming": 64,
+    "ended": 80
   },
   "events": [
     {
@@ -233,154 +233,6 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:clone-raid-special",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Día de Incursiones Especial: Clones",
-      "title_original": "Clone Special Raid Day",
-      "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV (sin versión Shiny).",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "🚫 Sin Shiny"
-      ],
-      "milestones": [
-        "🔥 Límite de 20 pasos de incursión remota",
-        "🔥 Hasta 6 pases de incursión gratis en Gimnasios",
-        "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
-        "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
-        "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
-        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
-      "highlights": [
-        "Bonificaciones: Límite de 20 pasos de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "date_range_label": "19 dic 2026 → 19 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "megaevolucion1-3,4*,3*",
-      "guide_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Ho-Oh: PC 100% 2207 / 2759",
-            "Mega Skarmory: PC 100% 1204 / 1506",
-            "Dialga Oscuro: PC 100% 2307 / 2884"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "megaevolucion1-3,4*,3*",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-          "context_label": "Evento GO: Día de Incursiones Especial: Clones"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Mewtwo Acorazado",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 5★",
-          "cp_normal": 1821,
-          "cp_boosted": 2276
-        },
-        {
-          "name": "Pikachu Clon",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 1★",
-          "cp_normal": 536,
-          "cp_boosted": 670
-        },
-        {
-          "name": "Venusaur Clon",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 3★",
-          "cp_normal": 1554,
-          "cp_boosted": 1943
-        },
-        {
-          "name": "Charizard Clon",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 3★",
-          "cp_normal": 1651,
-          "cp_boosted": 2064
-        },
-        {
-          "name": "Blastoise Clon",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 3★",
-          "cp_normal": 1409,
-          "cp_boosted": 1761
-        }
-      ],
-      "shiny_status": "unavailable",
-      "shiny_note": "Shiny NO disponible en este evento (confirmado)",
-      "schedule_label": "Sáb 19 dic 2026 • Todo el día (12:00 a. m. – 11:59 p. m.)",
-      "event_bonuses": [
-        "Límite de 20 pasos de incursión remota",
-        "Hasta 6 pases de incursión gratis en Gimnasios"
-      ],
-      "paid_ticket_price": "US$4.99",
-      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)",
-      "paid_ticket_bonuses": [
-        "Hasta 14 pases de incursión en Gimnasios",
-        "Mayor probabilidad de conseguir Caramelos Raros XL de Incursiones",
-        "+50% PX en Incursiones",
-        "2× Polvo Estelar de Incursiones"
-      ],
-      "featured_attack": "Mewtwo Acorazado: Onda Mental",
-      "recommended_megas": [
-        "Mega Alakazam",
-        "Mega Latios",
-        "Mega Gallade"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/clone-special-raid-day-2026/"
-      ],
-      "published_at": "2026-12-19T15:21:35Z",
-      "first_seen_at": "2026-11-30T23:23:24Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
@@ -1027,7 +879,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T21:23:44Z",
+      "decks_checked_at": "2026-12-20T05:23:28Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1041,6 +893,244 @@
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "tcgp:emblem-legend-ocean-silver",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combate TCG Pocket",
+      "title": "Leyenda del Océano Plateado Evento de Emblemas",
+      "title_original": "Legend of the Silver Ocean Emblem Event",
+      "summary": "Los jugadores pueden dirigirse a la sección Batalla > Versus > Partido de evento del juego para seleccionar un mazo y comenzar. Obtienes emblemas según la cantidad de victorias que obtengas durante el período del evento.",
+      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta ganar 5 batallas para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Hacer combates"
+      ],
+      "milestones": [
+        "Gana 1 combate Versus → 1000 Polvo Iris",
+        "Gana 1 batalla → 1000× Polvo Iris",
+        "Gana 3 Combates Versus → 1500 Polvo Iris",
+        "Gana 3 batallas → 1500× Polvo Iris",
+        "Gana 5 Combates Versus → 2500 Polvo Iris",
+        "Gana 5 batallas → 2500× Polvo Iris",
+        "1 victoria → Emblema del evento",
+        "3 victorias → Emblema del evento",
+        "5 victorias → Emblema del evento",
+        "9 victorias → Emblema del evento",
+        "Participa en 1 combate Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres",
+        "Participa en 1 batalla → 12× Reloj de Arena de Sobres"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor). • 🔄 Revisado/actualizado: 18 dic · 17:23 COT",
+      "search_aliases": "Evento de Emblemas Emblem Event Versus",
+      "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
+      "highlights": [
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris",
+        "Misiones: Gana 1 batalla → 1000× Polvo Iris | Gana 3 batallas → 1500× Polvo Iris | Gana 5 batallas → 2500× Polvo Iris | Participa en 1 batalla → 12× Reloj de Arena de Sobres | Participa en 3 batallas → 12× Reloj de Arena de Sobres | Participa en 5 batallas → 12× Reloj de Arena de Sobres | Participa en 10 batallas → 12× Reloj de Arena de Sobres | Participa en 15 batallas → 12× Reloj de Arena de Sobres"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-30",
+      "date_range_label": "20 dic 2026 → 30 dic 2026",
+      "status": "activo",
+      "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Miraidon ex Magnezone",
+          "mission_tag": "Campeón torneo (57.1% WR • #3/113p (7-2))",
+          "energy_label": "Rayo",
+          "strategy": "Atacante clave Miraidon ex (140 PS, hasta 20 daño, hab. Impulso Legendario) en energía Rayo con apoyo de Magnezone, Zeraora (Destello Relámpago). Motor: robo/búsqueda, aceleración de energía, presión al rival.",
+          "cards": [
+            "2× Magnemite",
+            "2× Magneton",
+            "2× Magnezone",
+            "2× Miraidon ex",
+            "2× Zeraora",
+            "2× Canari",
+            "2× Poké Ball",
+            "1× Lem",
+            "1× Copiona",
+            "1× Helio",
+            "1× Professor Turo",
+            "1× Investigación de Profesores",
+            "1× Sabrina"
+          ],
+          "qr_payload": "CpidppidppiahpiWqJiXKpiXwJicApiaXpiWnpiWngoAM+oAM+oAA9QAA9QAM/4AM/4AR6QAR6QAHPIAHPIBBA==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidppidppiahpiWqJiXKpiXwJicApiaXpiWnpiWngoAM%2BoAM%2BoAA9QAA9QAM%2F4AM%2F4AR6QAR6QAHPIAHPIBBA%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6b226798d3a8bbad6366af7c/player/hi1214/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6b226798d3a8bbad6366af7c/player/hi1214/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO",
+          "cover_cards": [
+            {
+              "name": "Miraidon ex",
+              "card_id": "b3a-019",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B3a/B3a_019_EN_SM.webp"
+            },
+            {
+              "name": "Magnezone",
+              "card_id": "b1a-026",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B1a/B1a_026_EN_SM.webp"
+            }
+          ]
+        },
+        {
+          "title": "Opción 2: Entei ex Charizard",
+          "mission_tag": "Campeón torneo (60.9% WR • #2/84p (8-2))",
+          "energy_label": "Fuego",
+          "strategy": "Control en energía Fuego: Charizard habilita Provocación de Azul para arrastrar amenazas de la banca rival junto a Entei ex.",
+          "cards": [
+            "2× Charizard",
+            "2× Charmander",
+            "2× Charmeleon",
+            "2× Entei ex",
+            "2× Provocación de Azul",
+            "2× Parche Llama",
+            "2× Poké Ball",
+            "2× Investigación de Profesores",
+            "1× Copiona",
+            "1× Cueva Arcoíris",
+            "1× Caramelo Raro",
+            "1× Elección de Serena"
+          ],
+          "qr_payload": "DJidQpidQpiWqJiWqJiaXpidTJiaDpiaDpiWnpiWnpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJidQpidQpiWqJiWqJiaXpidTJiaDpiaDpiWnpiWnpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ%2BIAJ%2BIBAg%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/coffplays/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/coffplays/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO",
+          "cover_cards": [
+            {
+              "name": "Entei ex",
+              "card_id": "a4a-010",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/A4a/A4a_010_EN_SM.webp"
+            },
+            {
+              "name": "Charizard",
+              "card_id": "c1-018",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_018_EN_SM.webp"
+            }
+          ]
+        },
+        {
+          "title": "Opción 3: Mega Altaria ex Espeon",
+          "mission_tag": "Campeón torneo (55.1% WR • #4/84p (7-3))",
+          "energy_label": "Psíquico",
+          "strategy": "Atacante clave Mega Altaria ex (190 PS, hasta 40 daño) en energía Psíquico con apoyo de Espeon, Darkrai (Mal Sueño). Motor: robo/búsqueda, presión al rival.",
+          "cards": [
+            "2× Darkrai",
+            "2× Eevee",
+            "2× Espeon",
+            "2× Swablu",
+            "1× Igglybuff",
+            "1× Mega Altaria ex",
+            "2× Copiona",
+            "2× Poké Ball",
+            "2× Investigación de Profesores",
+            "1× Field Blower",
+            "1× Sabrina",
+            "1× Small Balloon",
+            "1× Training Area"
+          ],
+          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
+          "champion_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/luckyex888/decklist",
+          "source_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/luckyex888/decklist",
+          "badge": "CAMPEÓN TORNEO + EVENTO",
+          "cover_cards": [
+            {
+              "name": "Mega Altaria ex",
+              "card_id": "b1-102",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B1/B1_102_EN_SM.webp"
+            },
+            {
+              "name": "Espeon",
+              "card_id": "b3a-020",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B3a/B3a_020_EN_SM.webp"
+            }
+          ]
+        }
+      ],
+      "tactical_cards": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/legendofthesilveroceanemblemevent.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Emblema Evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_20_EMBLEM_101470_EVENT17_NOR.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Emblema Bronce",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_21_EMBLEM_101480_EVENT17_BRZ.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Emblema Plata",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_22_EMBLEM_101490_EVENT17_SIL.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Emblema Oro",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_23_EMBLEM_101500_EVENT17_GOL.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Emblema",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Relojes de Sobres",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2024/11/Pokemon-TCG-Pocket-Pack-Hourglass.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Premio",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 20 dic 2026 al 31 dic 2026",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "2026-12-19T15:01:42Z",
+      "decks_updated_at": "2026-12-18T22:23:30Z",
+      "decks_updated_label": "18 dic · 17:23 COT",
+      "sources": [
+        "PTCGPocket.gg",
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/",
+        "https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml"
+      ],
+      "published_at": "2026-12-20T00:23:45Z",
+      "first_seen_at": "2026-12-17T09:23:54Z",
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -1787,7 +1877,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T21:23:44Z",
+      "decks_checked_at": "2026-12-20T05:23:28Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3631,7 +3721,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3769,244 +3859,6 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "tcgp:emblem-legend-ocean-silver",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combate TCG Pocket",
-      "title": "Leyenda del Océano Plateado Evento de Emblemas",
-      "title_original": "Legend of the Silver Ocean Emblem Event",
-      "summary": "Los jugadores pueden dirigirse a la sección Batalla > Versus > Partido de evento del juego para seleccionar un mazo y comenzar. Obtienes emblemas según la cantidad de victorias que obtengas durante el período del evento.",
-      "action_guide": "SÍ toca hacer combates contra otros jugadores. Entra a Partidas ➔ Versus ➔ Encuentro de evento y juega hasta ganar 5 batallas para desbloquear emblemas y Relojes de Arena. Abajo te propongo 3 mazos con sinergia.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Hacer combates"
-      ],
-      "milestones": [
-        "Gana 1 combate Versus → 1000 Polvo Iris",
-        "Gana 1 batalla → 1000× Polvo Iris",
-        "Gana 3 Combates Versus → 1500 Polvo Iris",
-        "Gana 3 batallas → 1500× Polvo Iris",
-        "Gana 5 Combates Versus → 2500 Polvo Iris",
-        "Gana 5 batallas → 2500× Polvo Iris",
-        "1 victoria → Emblema del evento",
-        "3 victorias → Emblema del evento",
-        "5 victorias → Emblema del evento",
-        "9 victorias → Emblema del evento",
-        "Participa en 1 combate Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres",
-        "Participa en 1 batalla → 12× Reloj de Arena de Sobres"
-      ],
-      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia para cumplirlo (sigo revisando si aparece uno mejor). • 🔄 Revisado/actualizado: 18 dic · 17:23 COT",
-      "search_aliases": "Evento de Emblemas Emblem Event Versus",
-      "rewards": "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
-      "highlights": [
-        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
-        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris",
-        "Misiones: Gana 1 batalla → 1000× Polvo Iris | Gana 3 batallas → 1500× Polvo Iris | Gana 5 batallas → 2500× Polvo Iris | Participa en 1 batalla → 12× Reloj de Arena de Sobres | Participa en 3 batallas → 12× Reloj de Arena de Sobres | Participa en 5 batallas → 12× Reloj de Arena de Sobres | Participa en 10 batallas → 12× Reloj de Arena de Sobres | Participa en 15 batallas → 12× Reloj de Arena de Sobres"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-30",
-      "date_range_label": "20 dic 2026 → 30 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/raikou-ex-tapu-koko-ex-best-deck-guide/",
-      "recommended_decks": [
-        {
-          "title": "Opción 1: Miraidon ex Magnezone",
-          "mission_tag": "Campeón torneo (57.1% WR • #3/113p (7-2))",
-          "energy_label": "Rayo",
-          "strategy": "Atacante clave Miraidon ex (140 PS, hasta 20 daño, hab. Impulso Legendario) en energía Rayo con apoyo de Magnezone, Zeraora (Destello Relámpago). Motor: robo/búsqueda, aceleración de energía, presión al rival.",
-          "cards": [
-            "2× Magnemite",
-            "2× Magneton",
-            "2× Magnezone",
-            "2× Miraidon ex",
-            "2× Zeraora",
-            "2× Canari",
-            "2× Poké Ball",
-            "1× Lem",
-            "1× Copiona",
-            "1× Helio",
-            "1× Professor Turo",
-            "1× Investigación de Profesores",
-            "1× Sabrina"
-          ],
-          "qr_payload": "CpidppidppiahpiWqJiXKpiXwJicApiaXpiWnpiWngoAM+oAM+oAA9QAA9QAM/4AM/4AR6QAR6QAHPIAHPIBBA==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidppidppiahpiWqJiXKpiXwJicApiaXpiWnpiWngoAM%2BoAM%2BoAA9QAA9QAM%2F4AM%2F4AR6QAR6QAHPIAHPIBBA%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6b226798d3a8bbad6366af7c/player/hi1214/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6b226798d3a8bbad6366af7c/player/hi1214/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO",
-          "cover_cards": [
-            {
-              "name": "Miraidon ex",
-              "card_id": "b3a-019",
-              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B3a/B3a_019_EN_SM.webp"
-            },
-            {
-              "name": "Magnezone",
-              "card_id": "b1a-026",
-              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B1a/B1a_026_EN_SM.webp"
-            }
-          ]
-        },
-        {
-          "title": "Opción 2: Entei ex Charizard",
-          "mission_tag": "Campeón torneo (60.9% WR • #2/84p (8-2))",
-          "energy_label": "Fuego",
-          "strategy": "Control en energía Fuego: Charizard habilita Provocación de Azul para arrastrar amenazas de la banca rival junto a Entei ex.",
-          "cards": [
-            "2× Charizard",
-            "2× Charmander",
-            "2× Charmeleon",
-            "2× Entei ex",
-            "2× Provocación de Azul",
-            "2× Parche Llama",
-            "2× Poké Ball",
-            "2× Investigación de Profesores",
-            "1× Copiona",
-            "1× Cueva Arcoíris",
-            "1× Caramelo Raro",
-            "1× Elección de Serena"
-          ],
-          "qr_payload": "DJidQpidQpiWqJiWqJiaXpidTJiaDpiaDpiWnpiWnpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJidQpidQpiWqJiWqJiaXpidTJiaDpiaDpiWnpiWnpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ%2BIAJ%2BIBAg%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/coffplays/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/coffplays/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO",
-          "cover_cards": [
-            {
-              "name": "Entei ex",
-              "card_id": "a4a-010",
-              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/A4a/A4a_010_EN_SM.webp"
-            },
-            {
-              "name": "Charizard",
-              "card_id": "c1-018",
-              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_018_EN_SM.webp"
-            }
-          ]
-        },
-        {
-          "title": "Opción 3: Mega Altaria ex Espeon",
-          "mission_tag": "Campeón torneo (55.1% WR • #4/84p (7-3))",
-          "energy_label": "Psíquico",
-          "strategy": "Atacante clave Mega Altaria ex (190 PS, hasta 40 daño) en energía Psíquico con apoyo de Espeon, Darkrai (Mal Sueño). Motor: robo/búsqueda, presión al rival.",
-          "cards": [
-            "2× Darkrai",
-            "2× Eevee",
-            "2× Espeon",
-            "2× Swablu",
-            "1× Igglybuff",
-            "1× Mega Altaria ex",
-            "2× Copiona",
-            "2× Poké Ball",
-            "2× Investigación de Profesores",
-            "1× Field Blower",
-            "1× Sabrina",
-            "1× Small Balloon",
-            "1× Training Area"
-          ],
-          "qr_payload": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ==",
-          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ%3D%3D",
-          "champion_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/luckyex888/decklist",
-          "source_url": "https://play.limitlesstcg.com/tournament/6b24a1d9d3a8bbad6366c736/player/luckyex888/decklist",
-          "badge": "CAMPEÓN TORNEO + EVENTO",
-          "cover_cards": [
-            {
-              "name": "Mega Altaria ex",
-              "card_id": "b1-102",
-              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B1/B1_102_EN_SM.webp"
-            },
-            {
-              "name": "Espeon",
-              "card_id": "b3a-020",
-              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/B3a/B3a_020_EN_SM.webp"
-            }
-          ]
-        }
-      ],
-      "tactical_cards": [],
-      "banner_image_url": "https://www.serebii.net/tcgpocket/legendofthesilveroceanemblemevent.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Emblema Evento",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_20_EMBLEM_101470_EVENT17_NOR.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Emblema",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Emblema Bronce",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_21_EMBLEM_101480_EVENT17_BRZ.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Emblema",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Emblema Plata",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_22_EMBLEM_101490_EVENT17_SIL.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Emblema",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Emblema Oro",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_23_EMBLEM_101500_EVENT17_GOL.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Emblema",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Relojes de Sobres",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2024/11/Pokemon-TCG-Pocket-Pack-Hourglass.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Premio",
-          "cp_normal": null,
-          "cp_boosted": null
-        }
-      ],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 20 dic 2026 al 31 dic 2026",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T15:01:42Z",
-      "decks_updated_at": "2026-12-18T22:23:30Z",
-      "decks_updated_label": "18 dic · 17:23 COT",
-      "sources": [
-        "PTCGPocket.gg",
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/",
-        "https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml"
-      ],
-      "published_at": "2026-12-20T00:23:45Z",
-      "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -4996,7 +4848,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5794,7 +5646,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6881,7 +6733,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -8056,7 +7908,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8848,7 +8700,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10980,7 +10832,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T00:23:45Z"
+      "last_updated_at": "2026-12-20T05:23:29Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -15861,6 +15713,154 @@
       "published_at": "2026-12-17T00:16:28Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-19T07:26:10Z"
+    },
+    {
+      "id": "pogo:clone-raid-special",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Día de Incursiones Especial: Clones",
+      "title_original": "Clone Special Raid Day",
+      "summary": "¡Mewtwo con armadura y los Pokémon clon regresan durante el Especial de los Pokémon clon Día de Incursiones el 19 de diciembre de 2026! Este evento de todo el día contará con Pokémon Clon en las incursiones y con Mewtwo con Armadura de 14:00 a 17:00, hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV (sin versión Shiny).",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "🚫 Sin Shiny"
+      ],
+      "milestones": [
+        "🔥 Límite de 20 pasos de incursión remota",
+        "🔥 Hasta 6 pases de incursión gratis en Gimnasios",
+        "🔥 El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST",
+        "🔥 Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local",
+        "🔥 Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios",
+        "🔥 Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Bonificaciones: El límite de Incursiones remotas se ha aumentado a 20 desde el viernes 18 de diciembre a las 2:00 h hasta el domingo 20 de diciembre de 2026 a la 1:59 h PST; Recibe hasta seis Pases de Incursión gratuitos al girar los Fotodiscos de los Gimnasios desde las 00:00 h hasta las 23:59 h, hora local; Recibe hasta 14 Pases de Incursión al girar los Fotodiscos de los Gimnasios; Mayor probabilidad de conseguir Caramelos Raros XL en las Incursiones;",
+      "highlights": [
+        "Bonificaciones: Límite de 20 pasos de incursión remota; Hasta 6 pases de incursión gratis en Gimnasios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_range_label": "19 dic 2026 → 19 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "megaevolucion1-3,4*,3*",
+      "guide_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Ho-Oh: PC 100% 2207 / 2759",
+            "Mega Skarmory: PC 100% 1204 / 1506",
+            "Dialga Oscuro: PC 100% 2307 / 2884"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo (+Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "megaevolucion1-3,4*,3*",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+          "context_label": "Evento GO: Día de Incursiones Especial: Clones"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Mewtwo Acorazado",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 5★",
+          "cp_normal": 1821,
+          "cp_boosted": 2276
+        },
+        {
+          "name": "Pikachu Clon",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 1★",
+          "cp_normal": 536,
+          "cp_boosted": 670
+        },
+        {
+          "name": "Venusaur Clon",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 3★",
+          "cp_normal": 1554,
+          "cp_boosted": 1943
+        },
+        {
+          "name": "Charizard Clon",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 3★",
+          "cp_normal": 1651,
+          "cp_boosted": 2064
+        },
+        {
+          "name": "Blastoise Clon",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 3★",
+          "cp_normal": 1409,
+          "cp_boosted": 1761
+        }
+      ],
+      "shiny_status": "unavailable",
+      "shiny_note": "Shiny NO disponible en este evento (confirmado)",
+      "schedule_label": "Sáb 19 dic 2026 • Todo el día (12:00 a. m. – 11:59 p. m.)",
+      "event_bonuses": [
+        "Límite de 20 pasos de incursión remota",
+        "Hasta 6 pases de incursión gratis en Gimnasios"
+      ],
+      "paid_ticket_price": "US$4.99",
+      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)",
+      "paid_ticket_bonuses": [
+        "Hasta 14 pases de incursión en Gimnasios",
+        "Mayor probabilidad de conseguir Caramelos Raros XL de Incursiones",
+        "+50% PX en Incursiones",
+        "2× Polvo Estelar de Incursiones"
+      ],
+      "featured_attack": "Mewtwo Acorazado: Onda Mental",
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Mega Latios",
+        "Mega Gallade"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/clone-special-raid-day-2026/"
+      ],
+      "published_at": "2026-12-19T15:21:35Z",
+      "first_seen_at": "2026-11-30T23:23:24Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
