@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20 00:23 COT",
+  "generated_at": "2026-12-20 01:23 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -933,13 +933,14 @@
       "highlights": [
         "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 Combates Versus → 1500 Polvo Iris | Gana 5 Combates Versus → 2500 Polvo Iris",
         "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 5 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 10 Combates Versus → 12 Reloj de Arena de Sobres | Participa en 15 Combates Versus → 12 Reloj de Arena de Sobres | Gana 1 combate Versus → 1000 Polvo Iris | Gana 3 combates Versus → 1500 Polvo Iris | Gana 5 combates Versus → 2500 Polvo Iris",
-        "Misiones: Gana 1 batalla → 1000× Polvo Iris | Gana 3 batallas → 1500× Polvo Iris | Gana 5 batallas → 2500× Polvo Iris | Participa en 1 batalla → 12× Reloj de Arena de Sobres | Participa en 3 batallas → 12× Reloj de Arena de Sobres | Participa en 5 batallas → 12× Reloj de Arena de Sobres | Participa en 10 batallas → 12× Reloj de Arena de Sobres | Participa en 15 batallas → 12× Reloj de Arena de Sobres"
+        "Misiones: Gana 1 batalla → 1000× Polvo Iris | Gana 3 batallas → 1500× Polvo Iris | Gana 5 batallas → 2500× Polvo Iris | Participa en 1 batalla → 12× Reloj de Arena de Sobres | Participa en 3 batallas → 12× Reloj de Arena de Sobres | Participa en 5 batallas → 12× Reloj de Arena de Sobres | Participa en 10 batallas → 12× Reloj de Arena de Sobres | Participa en 15 batallas → 12× Reloj de Arena de Sobres",
+        "Misiones: 1 victoria → Emblema del evento | 3 victorias → Emblema del evento | 5 victorias → Emblema del evento | 9 victorias → Emblema del evento | Participa en 1 combate Versus → 12 Reloj de Arena de Sobres | Participa en 3 versus Partidas → 12 Reloj de Arena de Sobres | Participa en 5 versus Partidas → 12 Reloj de Arena de Sobres | Participa en 10 versus Partidas → 12 Reloj de Arena de Sobres | Participa en 15 versus Partidas → 12 Reloj de Arena de Sobres | Win 1 versus Partidas → 1000 Polvo Iris | Win 3 versus Partidas → 1500 Polvo Iris | Win 5 versus Partidas → 2500 Polvo Iris"
       ],
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-30",
-      "date_range_label": "20 dic 2026 → 30 dic 2026",
+      "end_date": "2026-12-31",
+      "date_range_label": "20 dic 2026 → 31 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1060,7 +1061,7 @@
         }
       ],
       "tactical_cards": [],
-      "banner_image_url": "https://www.serebii.net/tcgpocket/legendofthesilveroceanemblemevent.jpg",
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/c2-emblem.webp",
       "featured_pokemon": [
         {
           "name": "Emblema Evento",
@@ -1117,7 +1118,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T15:01:42Z",
+      "decks_checked_at": "2026-12-20T06:23:26Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -1130,7 +1131,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -3721,7 +3722,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4848,7 +4849,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5646,7 +5647,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6733,7 +6734,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7908,7 +7909,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8700,7 +8701,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10832,7 +10833,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T05:23:29Z"
+      "last_updated_at": "2026-12-20T06:23:34Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
