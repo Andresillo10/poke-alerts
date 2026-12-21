@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20 21:16 COT",
+  "generated_at": "2026-12-21 00:23 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
     "tcgp": 20,
     "codes_active": 4,
-    "active": 27,
-    "upcoming": 64,
+    "active": 28,
+    "upcoming": 63,
     "ended": 80
   },
   "events": [
@@ -315,6 +315,109 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-22T09:23:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:alolan-dynamax-max-monday-sandshrew",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Sandshrew de Alola durante Lunes Max",
+      "title_original": "Dynamax Alolan Sandshrew during Max Monday",
+      "summary": "Dynamax Sandshrew de Alola puede aparecer en Combates Max desde el 21 de diciembre de 2026 hasta el 27 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Destinos de ensueño. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "date_range_label": "21 dic 2026 → 21 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Sandshrew (PC 100%: 720 (Nv.20) • 901 (Nv.25))",
+      "search_filter": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Sandshrew de Alola",
+          "subtitle": "PC 100%: 739 (Nv.20) • 924 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo/Acero",
+            "PC 100% Nv.20: 739",
+            "PC 100% Clima Nv.25: 924",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Fuego (×2.6)",
+            "• Lucha (×2.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
+            "2. Mega Gallade (Patada Baja + Espada Santa)",
+            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
+            "4. Keldeo (Resolute) (Patada Baja + Sable Místico)",
+            "5. Terrakion (Doble Patada + Espada Santa)",
+            "6. Blaziken Oscuro (Contraataque + Esfera Aural)"
+          ],
+          "explanation": "Vulnerable a Fuego, Lucha, Tierra. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 739 (normal) o 924 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Sandshrew de Alola durante Lunes Max"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Sandshrew de Alola",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
+          "role": "Dinamax",
+          "cp_normal": 739,
+          "cp_boosted": 924
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Sandshrew de Alola",
+      "schedule_label": "Lun 21 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Lucario",
+        "Mega Metagross",
+        "Mega Scizor"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-12-21/"
+      ],
+      "published_at": "2026-12-21T00:03:26Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "pogo:15-2026-choose-daydream-december-destinations-path",
@@ -2668,109 +2771,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:alolan-dynamax-max-monday-sandshrew",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Sandshrew de Alola durante Lunes Max",
-      "title_original": "Dynamax Alolan Sandshrew during Max Monday",
-      "summary": "Dynamax Sandshrew de Alola puede aparecer en Combates Max desde el 21 de diciembre de 2026 hasta el 27 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Destinos de ensueño. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "date_range_label": "21 dic 2026 → 21 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Sandshrew (PC 100%: 720 (Nv.20) • 901 (Nv.25))",
-      "search_filter": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Sandshrew de Alola",
-          "subtitle": "PC 100%: 739 (Nv.20) • 924 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo/Acero",
-            "PC 100% Nv.20: 739",
-            "PC 100% Clima Nv.25: 924",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Fuego (×2.6)",
-            "• Lucha (×2.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
-            "2. Mega Gallade (Patada Baja + Espada Santa)",
-            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
-            "4. Keldeo (Resolute) (Patada Baja + Sable Místico)",
-            "5. Terrakion (Doble Patada + Espada Santa)",
-            "6. Blaziken Oscuro (Contraataque + Esfera Aural)"
-          ],
-          "explanation": "Vulnerable a Fuego, Lucha, Tierra. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 739 (normal) o 924 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Sandshrew de Alola durante Lunes Max"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Sandshrew de Alola",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
-          "role": "Dinamax",
-          "cp_normal": 739,
-          "cp_boosted": 924
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Sandshrew de Alola",
-      "schedule_label": "Lun 21 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Lucario",
-        "Mega Metagross",
-        "Mega Scizor"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-      ],
-      "published_at": "2026-12-21T00:03:26Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T00:03:26Z"
-    },
-    {
       "id": "pogo:delibird-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -3722,7 +3722,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4849,7 +4849,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5647,7 +5647,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6734,7 +6734,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7909,7 +7909,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8701,7 +8701,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10833,7 +10833,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T02:16:30Z"
+      "last_updated_at": "2026-12-21T05:23:41Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
