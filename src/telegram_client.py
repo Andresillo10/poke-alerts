@@ -365,7 +365,7 @@ def build_last_chance_message(
     rows: list[list[dict[str, str]]] = [row_btns] if row_btns else []
     if DASHBOARD_PUBLIC_URL:
         rows.append([{"text": "📡 Ver Radar de Hoy en Panel Web", "url": DASHBOARD_PUBLIC_URL}])
-    return "\n".join(lines)[:3900], {"inline_keyboard": rows}
+    return "\n".join(lines)[:TELEGRAM_CAPTION_LIMIT], {"inline_keyboard": rows}
 
 
 def build_pre_event_reminder_message(
@@ -402,7 +402,7 @@ def build_pre_event_reminder_message(
         rows.append([{"text": "🌐 Abrir ficha y PC 100% IV", "url": build_event_deep_link(cid)}])
     if DASHBOARD_FILTERS_URL:
         rows.append([{"text": "🛠️ Filtros GO Copiables", "url": DASHBOARD_FILTERS_URL}])
-    return "\n".join(lines)[:3900], {"inline_keyboard": rows}
+    return "\n".join(lines)[:TELEGRAM_CAPTION_LIMIT], {"inline_keyboard": rows}
 
 
 def _post_telegram_api(
@@ -625,6 +625,60 @@ def send_telegram_pogo_card(
         caption=caption,
         image_path=card_path,
         keyboard_json=json.dumps(keyboard, ensure_ascii=False),
+    )
+
+
+def send_telegram_weekly_filters(
+    *,
+    bot_token: str,
+    chat_id: str,
+    caption: str,
+    card_path: Path,
+    reply_markup: dict[str, list[list[dict[str, str]]]] | None = None,
+) -> None:
+    """Envía la tarjeta PNG semanal de Filtros Rápidos Pokémon GO con filtros copiables."""
+    _post_photo_to_telegram(
+        bot_token=bot_token,
+        chat_id=chat_id,
+        caption=caption[:TELEGRAM_CAPTION_LIMIT],
+        image_path=card_path,
+        keyboard_json=json.dumps(reply_markup, ensure_ascii=False) if reply_markup else None,
+    )
+
+
+def send_telegram_pre_event_reminder(
+    *,
+    bot_token: str,
+    chat_id: str,
+    caption: str,
+    card_path: Path,
+    reply_markup: dict[str, list[list[dict[str, str]]]] | None = None,
+) -> None:
+    """Envía el recordatorio ~1h antes con la infografía PNG del Pokémon destacado."""
+    _post_photo_to_telegram(
+        bot_token=bot_token,
+        chat_id=chat_id,
+        caption=caption[:TELEGRAM_CAPTION_LIMIT],
+        image_path=card_path,
+        keyboard_json=json.dumps(reply_markup, ensure_ascii=False) if reply_markup else None,
+    )
+
+
+def send_telegram_last_chance(
+    *,
+    bot_token: str,
+    chat_id: str,
+    caption: str,
+    card_path: Path,
+    reply_markup: dict[str, list[list[dict[str, str]]]] | None = None,
+) -> None:
+    """Envía la tarjeta PNG de '¡Último día hoy!' para códigos y eventos por vencer."""
+    _post_photo_to_telegram(
+        bot_token=bot_token,
+        chat_id=chat_id,
+        caption=caption[:TELEGRAM_CAPTION_LIMIT],
+        image_path=card_path,
+        keyboard_json=json.dumps(reply_markup, ensure_ascii=False) if reply_markup else None,
     )
 
 

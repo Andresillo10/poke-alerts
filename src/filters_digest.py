@@ -5,7 +5,7 @@ from __future__ import annotations
 import html
 from datetime import date, datetime, timedelta, timezone
 
-from src.config import DASHBOARD_FILTERS_URL, DASHBOARD_PUBLIC_URL
+from src.config import DASHBOARD_FILTERS_URL, DASHBOARD_PUBLIC_URL, TELEGRAM_CAPTION_LIMIT
 from src.pogo_intel import CD_DEC_2026_EVO_FILTER
 
 _COT_TZ = timezone(timedelta(hours=-5))
@@ -68,4 +68,4 @@ def build_weekly_filters_message(
     else:
         rows.append([{"text": "🌐 Abrir Panel de Eventos", "url": DASHBOARD_PUBLIC_URL}])
 
-    return "\n".join(lines), {"inline_keyboard": rows}
+    return "\n".join(lines)[:TELEGRAM_CAPTION_LIMIT], {"inline_keyboard": rows}

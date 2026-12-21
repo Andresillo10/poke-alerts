@@ -2705,6 +2705,82 @@ class CorePipelineTests(unittest.TestCase):
         self.assertIn("paid-ticket-box", dash_html)
         self.assertIn("NO es gratis", dash_html)
 
+    def test_v24_all_telegram_alerts_have_images(self) -> None:
+        """Valida que Filtros Semanales, Recordatorio ~1h y Último Día generen PNG y caption <= 1024."""
+        from src.card_renderer import (
+            render_last_chance_card,
+            render_pre_event_card,
+            render_weekly_filters_card,
+        )
+        from src.filters_digest import build_weekly_filters_message
+        from src.telegram_client import build_last_chance_message, build_pre_event_reminder_message
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+
+            # 1. Filtros semanales con PNG y caption <= 1024
+            flt_txt, flt_kb = build_weekly_filters_message(week_label="2026-W51")
+            self.assertLessEqual(len(flt_txt), 1024)
+            self.assertTrue(flt_kb["inline_keyboard"])
+            flt_png = render_weekly_filters_card(tmp_dir / "filters.png", week_label="2026-W51")
+            self.assertTrue(flt_png.exists())
+            with Image.open(flt_png) as im:
+                self.assertEqual(im.size, (1080, 760))
+
+            # 2. Recordatorio ~1h antes con infografía del Pokémon y caption <= 1024
+            ev_row = {
+                "id": "pogo:ho-oh-raid",
+                "game": "pogo",
+                "kind": "event",
+                "title": "Ho-Oh en Incursiones de 5 estrellas",
+                "schedule_label": "Hoy • 6:00 a. m. – 9:00 p. m.",
+                "shiny_status": "active",
+                "shiny_note": "Shiny ACTIVO (1 en 20 en Raids 5★)",
+                "event_bonuses": ["Hasta 2 pases gratis"],
+                "recommended_megas": ["Mega Charizard Y"],
+                "featured_pokemon": [
+                    {
+                        "name": "Ho-Oh",
+                        "image_url": "",
+                        "can_be_shiny": True,
+                        "role": "Jefe Raid 5★",
+                        "cp_normal_100": 2207,
+                        "cp_boosted_100": 2759,
+                    }
+                ],
+            }
+            pre_txt, pre_kb = build_pre_event_reminder_message(ev_row, mins_left=35)
+            self.assertLessEqual(len(pre_txt), 1024)
+            self.assertIn("Ho-Oh", pre_txt)
+            self.assertTrue(pre_kb["inline_keyboard"])
+            pre_png = render_pre_event_card(ev_row, tmp_dir / "pre.png", mins_left=35)
+            self.assertTrue(pre_png.exists())
+            with Image.open(pre_png) as im:
+                self.assertEqual(im.width, 1080)
+                self.assertGreaterEqual(im.height, 600)
+
+            # 3. Recordatorio Último Día con PNG y caption <= 1024
+            lc_events = [
+                ev_row,
+                {
+                    "id": "code:test",
+                    "game": "pogo",
+                    "kind": "code",
+                    "title": "Código Especial",
+                    "promo_code": "POKE2026",
+                    "rewards": "10 Poké Balls",
+                },
+            ]
+            lc_txt, lc_kb = build_last_chance_message(lc_events)
+            self.assertLessEqual(len(lc_txt), 1024)
+            self.assertIn("POKE2026", lc_txt)
+            self.assertTrue(lc_kb["inline_keyboard"])
+            lc_png = render_last_chance_card(lc_events, tmp_dir / "lc.png")
+            self.assertTrue(lc_png.exists())
+            with Image.open(lc_png) as im:
+                self.assertEqual(im.width, 1080)
+                self.assertGreaterEqual(im.height, 560)
+
 
 if __name__ == "__main__":
     unittest.main()

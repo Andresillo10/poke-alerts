@@ -11,7 +11,12 @@ import re
 import time
 from pathlib import Path
 
-from src.card_renderer import render_alert_card
+from src.card_renderer import (
+    render_alert_card,
+    render_last_chance_card,
+    render_pre_event_card,
+    render_weekly_filters_card,
+)
 from src.catalog_store import (
     _canon_event_id,
     is_weekly_meta_stale,
@@ -89,11 +94,14 @@ from src.telegram_client import (
     build_pre_event_reminder_message,
     build_single_deck_caption,
     build_telegram_caption,
+    send_telegram_last_chance,
     send_telegram_photo,
     send_telegram_pogo_card,
+    send_telegram_pre_event_reminder,
     send_telegram_single_deck,
     send_telegram_text,
     send_telegram_weekly_codes,
+    send_telegram_weekly_filters,
 )
 from src.translator import localize_alert_item
 from src.weekly_meta import (
@@ -1448,15 +1456,23 @@ def run_pipeline(args: argparse.Namespace) -> int:
     filters_sent = False
     if need_filters:
         flt_text, flt_kb = build_weekly_filters_message(week_label=filters_week_key)
+        flt_png = args.out_dir / f"weekly_filters_{_safe_filename(filters_week_key)}"
+        render_weekly_filters_card(flt_png, week_label=filters_week_key)
         if args.dry_run:
-            LOGGER.info("[DRY-RUN] WEEKLY FILTERS (%s, len=%d):", filters_week_key, len(flt_text))
+            LOGGER.info("[DRY-RUN] WEEKLY FILTERS (%s, png=%s, len=%d):", filters_week_key, flt_png, len(flt_text))
             print("--- WEEKLY FILTERS TELEGRAM ---")
             print(flt_text)
             print("-------------------------------")
         else:
             if to_notify or weekly_sent or codes_sent or ping_sent or cd_rem_sent:
                 time.sleep(TELEGRAM_SEND_DELAY_SEC)
-            send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=flt_text, reply_markup=flt_kb)
+            send_telegram_weekly_filters(
+                bot_token=bot_token,
+                chat_id=chat_id,
+                caption=flt_text,
+                card_path=flt_png,
+                reply_markup=flt_kb,
+            )
             filters_sent = True
 
     if args.sync_catalog_only:
@@ -1512,7 +1528,15 @@ def run_pipeline(args: argparse.Namespace) -> int:
             pre_list = select_pre_event_reminders(state, cat_events, now_utc=now_utc_rem)
             for ev_row, mins_left in pre_list:
                 txt, kb = build_pre_event_reminder_message(ev_row, mins_left=mins_left)
-                send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=txt, reply_markup=kb)
+                pre_png = args.out_dir / f"pre_event_{_safe_filename(str(ev_row.get('id') or 'pogo'))}"
+                render_pre_event_card(ev_row, pre_png, mins_left=mins_left, session=session)
+                send_telegram_pre_event_reminder(
+                    bot_token=bot_token,
+                    chat_id=chat_id,
+                    caption=txt,
+                    card_path=pre_png,
+                    reply_markup=kb,
+                )
                 state.setdefault("pre_event_notified", {})[f"{ev_row['id']}@{today_cot_iso}"] = now_utc_rem.strftime("%Y-%m-%dT%H:%M:%SZ")
                 smart_rem_sent = True
                 time.sleep(TELEGRAM_SEND_DELAY_SEC)
@@ -1520,7 +1544,15 @@ def run_pipeline(args: argparse.Namespace) -> int:
             last_chance_list = select_last_chance_events(state, cat_events, now_utc=now_utc_rem)
             if last_chance_list:
                 lc_txt, lc_kb = build_last_chance_message(last_chance_list)
-                send_telegram_text(bot_token=bot_token, chat_id=chat_id, text=lc_txt, reply_markup=lc_kb)
+                lc_png = args.out_dir / f"last_chance_{today_cot_iso}.png"
+                render_last_chance_card(last_chance_list, lc_png, session=session)
+                send_telegram_last_chance(
+                    bot_token=bot_token,
+                    chat_id=chat_id,
+                    caption=lc_txt,
+                    card_path=lc_png,
+                    reply_markup=lc_kb,
+                )
                 lc_map = state.setdefault("last_chance_notified", {})
                 for ev_row in last_chance_list:
                     lc_map[str(ev_row["id"])] = today_cot_iso

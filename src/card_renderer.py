@@ -1212,3 +1212,252 @@ def render_alert_card(
 
     img.save(output_path, format="PNG", optimize=True)
     return output_path
+
+
+def _draw_pill(
+    draw: ImageDraw.ImageDraw,
+    x: int,
+    y: int,
+    text: str,
+    bg_color: str,
+    fg_color: str,
+    font: ImageFont.ImageFont,
+    *,
+    pad_x: int = 16,
+    pad_y: int = 8,
+) -> int:
+    """Dibuja una píldora redondeada con texto centrado y devuelve su ancho."""
+    clean = _clean_for_pillow(text)
+    tw = int(draw.textlength(clean, font=font))
+    box_w = tw + pad_x * 2
+    box_h = 34 if pad_y == 8 else pad_y * 2 + 18
+    draw.rounded_rectangle((x, y, x + box_w, y + box_h), radius=14, fill=bg_color)
+    draw.text((x + pad_x, y + 6), clean, font=font, fill=fg_color)
+    return box_w
+
+
+def render_weekly_filters_card(output_path: Path, *, week_label: str) -> Path:
+    """Genera una infografía PNG (1080×760) con la guía visual de Filtros Rápidos Pokémon GO."""
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    width, height = 1080, 760
+    img = Image.new("RGB", (width, height), "#0B1324")
+    draw = ImageDraw.Draw(img)
+
+    # Panel principal
+    draw.rounded_rectangle(
+        (28, 28, width - 28, height - 28),
+        radius=26,
+        fill="#131F38",
+        outline="#38BDF8",
+        width=3,
+    )
+    # Banda superior de acento
+    draw.rounded_rectangle((28, 28, width - 28, 44), radius=10, fill="#38BDF8")
+
+    badge_font = _load_font("bold", 20)
+    title_font = _load_font("bold", 38)
+    sub_font = _load_font("regular", 21)
+    sec_font = _load_font("bold", 20)
+    op_font = _load_font("mono", 22)
+    op_lbl_font = _load_font("regular", 17)
+    card_title_font = _load_font("bold", 20)
+    code_font = _load_font("mono", 18)
+    footer_font = _load_font("regular", 19)
+
+    # Badges superiores
+    _draw_pill(draw, PADDING, 68, "POKÉMON GO", "#38BDF8", "#082F49", badge_font)
+    _draw_pill(draw, PADDING + 190, 68, f"FILTROS SEMANA {_clean_for_pillow(week_label)}", "#FACC15", "#422006", badge_font)
+
+    draw.text((PADDING, 118), "Filtros Rápidos de Pokémon GO", font=title_font, fill="#F8FAFC")
+    draw.text(
+        (PADDING, 166),
+        "Toca cualquier filtro en el mensaje de Telegram para copiarlo en 1 segundo",
+        font=sub_font,
+        fill="#CBD5E1",
+    )
+
+    # Franja de 6 operadores clave
+    op_y = 212
+    draw.text((PADDING, op_y), "OPERADORES CLAVE:", font=sec_font, fill="#FACC15")
+    ops = [
+        (",", "O (uno u otro)"),
+        ("&", "Y (cumple ambos)"),
+        ("!", "NO (excluir)"),
+        ("-", "Rango (ej. 0-1)"),
+        ("+", "Toda la familia"),
+        ("@", "Por ataque"),
+    ]
+    chip_w = (width - 2 * PADDING - 5 * 10) // 6
+    chip_y = op_y + 32
+    for idx, (sym, desc) in enumerate(ops):
+        cx = PADDING + idx * (chip_w + 10)
+        draw.rounded_rectangle((cx, chip_y, cx + chip_w, chip_y + 74), radius=14, fill="#0C1527", outline="#334155", width=2)
+        sw = draw.textlength(sym, font=op_font)
+        draw.text((cx + (chip_w - sw) / 2, chip_y + 10), sym, font=op_font, fill="#38BDF8")
+        dw = draw.textlength(desc, font=op_lbl_font)
+        draw.text((cx + max(6, (chip_w - dw) / 2), chip_y + 42), desc, font=op_lbl_font, fill="#CBD5E1")
+
+    # Cuadrícula 2x3 de filtros esenciales
+    grid_y = 342
+    draw.text((PADDING, grid_y), "FILTROS ESENCIALES LISTOS PARA PEGAR:", font=sec_font, fill="#FACC15")
+    cards = [
+        ("100% Perfectos (Hundos)", "4*", "#22C55E"),
+        ("Raids y Liga Máster", "3*,4*", "#38BDF8"),
+        ("PvP (Súper / Ultra)", "0-1ataque&3-4defensa&3-4ps", "#A78BFA"),
+        ("Limpieza Segura (Protegida)", "0*,1*,2*&!variocolor&!oscuro&!favorito&!4*...", "#F59E0B"),
+        ("Limpiar Capturas de Hoy", "antigüedad0&0*,1*,2*&!variocolor&!favorito", "#FB7185"),
+        ("Oscuros con Frustración", "oscuro&@frustración", "#C084FC"),
+    ]
+    col_gap = 18
+    row_gap = 14
+    card_w = (width - 2 * PADDING - col_gap) // 2
+    card_h = 92
+    start_y = grid_y + 34
+    for idx, (label, flt, accent) in enumerate(cards):
+        col = idx % 2
+        row = idx // 2
+        bx = PADDING + col * (card_w + col_gap)
+        by = start_y + row * (card_h + row_gap)
+        draw.rounded_rectangle((bx, by, bx + card_w, by + card_h), radius=16, fill="#0C1527", outline=accent, width=2)
+        draw.text((bx + 18, by + 14), _clean_for_pillow(label), font=card_title_font, fill="#F8FAFC")
+        flt_line = _wrap_text(draw, _clean_for_pillow(flt), code_font, card_w - 36, max_lines=1)[0]
+        draw.text((bx + 18, by + 50), flt_line, font=code_font, fill=accent)
+
+    # Pie
+    draw.line((PADDING, height - 80, width - PADDING, height - 80), fill="#334155", width=2)
+    draw.text((PADDING, height - 64), "Más de 20 filtros y constructor en el Panel Web", font=footer_font, fill="#CBD5E1")
+    right_txt = "Centro Pokémon CK10"
+    rw = draw.textlength(right_txt, font=footer_font)
+    draw.text((width - PADDING - rw, height - 64), right_txt, font=footer_font, fill="#38BDF8")
+
+    img.save(output_path, format="PNG", optimize=True)
+    return output_path
+
+
+def render_pre_event_card(
+    ev_row: dict,
+    output_path: Path,
+    *,
+    mins_left: int,
+    session: requests.Session | None = None,
+) -> Path:
+    """Reconstruye un AlertItem desde el catálogo y renderiza la infografía PNG de recordatorio."""
+    raw_mons = ev_row.get("featured_pokemon") or []
+    mons: list[FeaturedPokemon] = []
+    for fp in raw_mons:
+        if not isinstance(fp, dict):
+            continue
+        mons.append(FeaturedPokemon.from_dict(fp))
+
+    item = AlertItem(
+        uid=str(ev_row.get("id") or "pre_event"),
+        game=str(ev_row.get("game") or "pogo"),
+        kind=str(ev_row.get("kind") or "event"),
+        title=f"¡EMPIEZA EN ~{mins_left} MIN! • {ev_row.get('title') or 'Evento Pokémon GO'}",
+        summary=str(ev_row.get("summary") or ev_row.get("tactical_summary") or "Prepárate para este evento de Pokémon GO."),
+        source_name=str(ev_row.get("source_name") or "Centro Pokémon CK10"),
+        url=str(ev_row.get("url") or ""),
+        starts_on=ev_row.get("starts_on"),
+        expires_at=ev_row.get("expires_at"),
+        schedule_label=str(ev_row.get("schedule_label") or ""),
+        banner_image_url=str(ev_row.get("banner_image_url") or ""),
+        featured_pokemon=tuple(mons),
+        shiny_status=str(ev_row.get("shiny_status") or "unknown"),
+        shiny_note=str(ev_row.get("shiny_note") or ""),
+        featured_attack=str(ev_row.get("featured_attack") or ""),
+        event_bonuses=tuple(str(b) for b in (ev_row.get("event_bonuses") or []) if b),
+        paid_ticket_price=str(ev_row.get("paid_ticket_price") or ""),
+        paid_ticket_bonuses=tuple(str(b) for b in (ev_row.get("paid_ticket_bonuses") or []) if b),
+        recommended_megas=tuple(str(m) for m in (ev_row.get("recommended_megas") or []) if m),
+        is_launch_reminder=True,
+    )
+    return render_alert_card(item, output_path, session=session)
+
+
+def render_last_chance_card(
+    events: list[dict],
+    output_path: Path,
+    *,
+    session: requests.Session | None = None,
+) -> Path:
+    """Genera una tarjeta PNG urgente (1080×720) de '¡ÚLTIMO DÍA HOY!' para códigos y eventos que vencen."""
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    shown = events[:5]
+    width = 1080
+    row_h = 92
+    height = max(560, 240 + len(shown) * (row_h + 12) + 86)
+    img = Image.new("RGB", (width, height), "#1A0F14")
+    draw = ImageDraw.Draw(img)
+
+    draw.rounded_rectangle(
+        (28, 28, width - 28, height - 28),
+        radius=26,
+        fill="#27141D",
+        outline="#F59E0B",
+        width=3,
+    )
+    draw.rounded_rectangle((28, 28, width - 28, 44), radius=10, fill="#EF4444")
+
+    badge_font = _load_font("bold", 20)
+    title_font = _load_font("bold", 38)
+    sub_font = _load_font("regular", 21)
+    row_title_font = _load_font("bold", 22)
+    row_sub_font = _load_font("regular", 18)
+    footer_font = _load_font("regular", 19)
+
+    _draw_pill(draw, PADDING, 68, "ALERTA ANTI-OLVIDO", "#EF4444", "#FFFFFF", badge_font)
+    _draw_pill(draw, PADDING + 260, 68, "VENCE HOY", "#FACC15", "#422006", badge_font)
+
+    draw.text((PADDING, 118), "¡Último día para reclamar!", font=title_font, fill="#FFFBEB")
+    draw.text(
+        (PADDING, 166),
+        "No dejes vencer estas recompensas, códigos o eventos antes de medianoche",
+        font=sub_font,
+        fill="#FDE68A",
+    )
+
+    y = 222
+    for ev in shown:
+        game = str(ev.get("game") or "pogo")
+        g_label = "GO" if game == "pogo" else "TCGP"
+        g_bg = "#38BDF8" if game == "pogo" else "#A78BFA"
+        g_fg = "#082F49" if game == "pogo" else "#2E1065"
+
+        draw.rounded_rectangle(
+            (PADDING, y, width - PADDING, y + row_h),
+            radius=16,
+            fill="#160B10",
+            outline="#F59E0B",
+            width=2,
+        )
+        _draw_pill(draw, PADDING + 16, y + 26, g_label, g_bg, g_fg, badge_font)
+
+        ev_title = _clean_for_pillow(str(ev.get("title") or "Evento"))
+        if ev.get("kind") == "code" and ev.get("promo_code"):
+            main_txt = f"Código: {_clean_for_pillow(str(ev['promo_code']))}"
+            sub_txt = _clean_for_pillow(str(ev.get("rewards") or "Recompensa gratis"))
+        else:
+            main_txt = ev_title
+            parts = []
+            if ev.get("shiny_status") == "active":
+                parts.append("Shiny ACTIVO")
+            if ev.get("schedule_label"):
+                parts.append(_clean_for_pillow(str(ev["schedule_label"])))
+            elif ev.get("game") == "tcgp":
+                parts.append("Con mazos QR" if ev.get("recommended_decks") else "Sin combates")
+            sub_txt = " • ".join(parts) or "Termina hoy antes de medianoche"
+
+        tx = PADDING + 135
+        max_tw = width - PADDING - tx - 24
+        draw.text((tx, y + 16), _wrap_text(draw, main_txt, row_title_font, max_tw, 1)[0], font=row_title_font, fill="#F8FAFC")
+        draw.text((tx, y + 50), _wrap_text(draw, sub_txt, row_sub_font, max_tw, 1)[0], font=row_sub_font, fill="#FDE68A")
+        y += row_h + 12
+
+    draw.line((PADDING, height - 76, width - PADDING, height - 76), fill="#78350F", width=2)
+    draw.text((PADDING, height - 60), "Toca el botón para abrir guías, códigos o mazos", font=footer_font, fill="#FDE68A")
+    right_txt = "Centro Pokémon CK10"
+    rw = draw.textlength(right_txt, font=footer_font)
+    draw.text((width - PADDING - rw, height - 60), right_txt, font=footer_font, fill="#FACC15")
+
+    img.save(output_path, format="PNG", optimize=True)
+    return output_path
