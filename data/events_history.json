@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21 16:23 COT",
+  "generated_at": "2026-12-21 17:23 COT",
   "stats": {
-    "total": 171,
-    "pogo": 151,
+    "total": 172,
+    "pogo": 152,
     "tcgp": 20,
     "codes_active": 4,
     "active": 28,
-    "upcoming": 63,
+    "upcoming": 64,
     "ended": 80
   },
   "events": [
@@ -1042,8 +1042,8 @@
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-31",
-      "date_range_label": "20 dic 2026 → 31 dic 2026",
+      "end_date": "2026-12-30",
+      "date_range_label": "20 dic 2026 → 30 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1234,7 +1234,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -3722,7 +3722,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4849,7 +4849,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5649,7 +5649,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6736,7 +6736,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7230,6 +7230,146 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:gigantamax-max-toxtricity",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Toxtricidad Gigantamax Día de Combates Max",
+      "title_original": "Gigantamax Toxtricity Max Battle Day",
+      "summary": "El evento Gigantamax Toxtricity Día de Combates Max se llevará a cabo el Enero 23 de 2027 de 2 pm a 5 pm hora local.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa, recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos"
+      ],
+      "milestones": [
+        "🔥 el límite máximo de recolección de partículas aumentó a 1600",
+        "🔥 Todos los Nodos Energéticos albergarán Partidas Gigantamax",
+        "🔥 Nodos Energéticos se actualizará con más frecuencia",
+        "🔥 Nodos Energéticos adicional estará activo"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Bonificaciones: el límite máximo de recolección de partículas aumentó a 1600; Todos los Nodos Energéticos albergarán Partidas Gigantamax; Nodos Energéticos se actualizará con más frecuencia; Nodos Energéticos adicional estará activo",
+      "highlights": [
+        "Bonificaciones: el límite máximo de recolección de partículas aumentó a 1600; Todos los Nodos Energéticos albergarán Partidas Gigantamax; Nodos Energéticos se actualizará con más frecuencia; Nodos Energéticos adicional estará activo"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "date_range_label": "23 ene 2027 → 23 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "Toxtricity (PC 100%: 1486 (Nv.20) • 1858 (Nv.25)) • Estrategia Combates Max (Gestión de Partículas Max y Nodos Energéticos)",
+      "search_filter": "Groudon,Mamoswine,Ursaluna,Landorus,Regigigas,Piloswine",
+      "guide_url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Toxtricity",
+          "subtitle": "PC 100%: 1486 (Nv.20) • 1858 (Nv.25)",
+          "primary_type": "electric",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Eléctrico/Veneno",
+            "PC 100% Nv.20: 1486",
+            "PC 100% Clima Nv.25: 1858",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Tierra (×2.6)",
+            "• Psíquico (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Groudon Primigenio (Disparo Lodo + Filo del Abismo)",
+            "2. Mamoswine Oscuro (Mud Slap + Fuerza Equina)",
+            "3. Ursaluna Oscuro (Arañazo + Fuerza Equina)",
+            "4. Landorus (Tótem) (Disparo Lodo + Sandsear Storm)",
+            "5. Regigigas Oscuro (Cabezazo Zen + Agarrón)",
+            "6. Piloswine Oscuro (Canto Helado + Fuerza Equina)"
+          ],
+          "explanation": "Vulnerable a Tierra, Psíquico. Lidera tu equipo con Groudon Primigenio y verifica el 100% IV al capturar: 1486 (normal) o 1858 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Groudon,Mamoswine,Ursaluna,Landorus,Regigigas,Piloswine",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Toxtricidad Gigantamax Día de Combates Max"
+        },
+        {
+          "title": "Estrategia Combates Max",
+          "subtitle": "Gestión de Partículas Max y Nodos Energéticos",
+          "primary_type": "dragon",
+          "badge_label": "GUÍA MAX GO",
+          "left_heading": "BONUS Y OBJETIVOS DEL EVENTO",
+          "left_rows": [
+            "Bonuses: Max Particle collection limit increased to 1,600; All",
+            "Power Spots will host Gigantamax Battles; Power Spots will"
+          ],
+          "right_heading": "RUTA ÓPTIMA EN NODOS",
+          "right_rows": [
+            "Recarga límite diario de Partículas Max en Nodos",
+            "Prioriza subir Ataque Max antes que Espíritu/Barrera",
+            "Usa equipo con ventaja directa frente al jefe del Nodo"
+          ],
+          "explanation": "Llega con reserva completa de Partículas Max, cobra las de Nodos Energéticos en cada fase y filtra tus Dinamax/Gigamax antes de entrar.",
+          "search_label": "Filtro Dinamax / Gigamax en caja:",
+          "search_string": "Toxtricity&3*,4*",
+          "info_label": "📘 Ver detalle oficial",
+          "info_url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+          "context_label": "Evento GO: Toxtricidad Gigantamax Día de Combates Max"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Gigantamax Toxtricity",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm849.fGIGANTAMAX.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm849.fGIGANTAMAX.s.icon.png",
+          "role": "Dinamax",
+          "cp_normal": 1486,
+          "cp_boosted": 1858
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Gigantamax Toxtricity",
+      "schedule_label": "Sáb 23 ene 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
+      "event_bonuses": [
+        "El límite máximo de recolección de partículas aumentó a 1,600",
+        "Todo Nodos Energéticos albergará Partidas Gigantamax",
+        "Nodos Energéticos se actualizará con más frecuencia",
+        "Nodos Energéticos adicional estará activo",
+        "8× Partículas Max from Nodos Energéticos",
+        "Hasta tres operaciones especiales por día"
+      ],
+      "paid_ticket_price": "US$4.99",
+      "paid_ticket_price_cop": "~$19.000 COP aprox. (ref. US$4.99)",
+      "paid_ticket_bonuses": [
+        "2× XP de Max Partidas"
+      ],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Gengar",
+        "Mega Ampharos",
+        "Mega Manectric"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+      ],
+      "published_at": "2026-12-21T22:23:29Z",
+      "first_seen_at": "2026-12-21T22:23:29Z",
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:fishing-gone",
@@ -7913,7 +8053,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8705,7 +8845,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10837,7 +10977,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T21:23:34Z"
+      "last_updated_at": "2026-12-21T22:23:29Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
