@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20 15:23 COT",
+  "generated_at": "2026-12-20 19:03 COT",
   "stats": {
     "total": 171,
     "pogo": 151,
@@ -2695,41 +2695,41 @@
       "date_range_label": "21 dic 2026 → 21 dic 2026",
       "status": "proximo",
       "tactical_summary": "Sandshrew (PC 100%: 720 (Nv.20) • 901 (Nv.25))",
-      "search_filter": "Kyurem,Kyogre,Zamazenta,Kingler,Greninja,Samurott",
+      "search_filter": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
       "guide_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
       "recommended_decks": [],
       "tactical_cards": [
         {
-          "title": "Sandshrew",
-          "subtitle": "PC 100%: 720 (Nv.20) • 901 (Nv.25)",
-          "primary_type": "ground",
+          "title": "Sandshrew de Alola",
+          "subtitle": "PC 100%: 739 (Nv.20) • 924 (Nv.25)",
+          "primary_type": "ice",
           "badge_label": "GUÍA RAID GO",
           "left_heading": "DATOS Y DEBILIDADES",
           "left_rows": [
-            "Tipos: Tierra",
-            "PC 100% Nv.20: 720",
-            "PC 100% Clima Nv.25: 901",
+            "Tipos: Hielo/Acero",
+            "PC 100% Nv.20: 739",
+            "PC 100% Clima Nv.25: 924",
             "Clima: Según tipo",
             "— DEBILIDADES CLAVE —",
-            "• Agua (×1.6)",
-            "• Hielo (×1.6)",
-            "• Planta (×1.6)"
+            "• Fuego (×2.6)",
+            "• Lucha (×2.6)",
+            "• Tierra (×1.6)"
           ],
           "right_heading": "TOP 6 COUNTERS RAID",
           "right_rows": [
-            "1. Kyurem Negro (Cola Dragón + Rayo Gélido)",
-            "2. Kyogre Primigenio (Cascada + Pulso Primigenio)",
-            "3. Zamazenta (Escudo Supremo) (Colmillo Hielo + Embate Supremo)",
-            "4. Kingler Oscuro (Burbuja + Martillazo)",
-            "5. Greninja Oscuro (Shuriken de Agua + Hidrocañón)",
-            "6. Samurott Oscuro (Cascada + Hidrocañón)"
+            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
+            "2. Mega Gallade (Patada Baja + Espada Santa)",
+            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
+            "4. Keldeo (Resolute) (Patada Baja + Sable Místico)",
+            "5. Terrakion (Doble Patada + Espada Santa)",
+            "6. Blaziken Oscuro (Contraataque + Esfera Aural)"
           ],
-          "explanation": "Vulnerable a Agua, Hielo, Planta. Lidera tu equipo con Kyurem Negro y verifica el 100% IV al capturar: 720 (normal) o 901 (potenciado).",
+          "explanation": "Vulnerable a Fuego, Lucha, Tierra. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 739 (normal) o 924 (potenciado).",
           "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Kyurem,Kyogre,Zamazenta,Kingler,Greninja,Samurott",
+          "search_string": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
-          "context_label": "Evento GO: Dynamax Alolan Sandshrew durante Lunes Max"
+          "context_label": "Evento GO: Dynamax Sandshrew de Alola durante Lunes Max"
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
@@ -2766,9 +2766,9 @@
       "urls": [
         "https://leekduck.com/events/max-mondays-2026-12-21/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-21T00:03:26Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "pogo:delibird-spotlight",
@@ -3722,7 +3722,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4849,7 +4849,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5647,7 +5647,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6734,7 +6734,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7909,7 +7909,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8701,7 +8701,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10833,7 +10833,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-20T20:23:41Z"
+      "last_updated_at": "2026-12-21T00:03:26Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
