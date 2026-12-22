@@ -799,7 +799,7 @@ def _render_pogo_infographic_card(
     draw.text((CARD_WIDTH - 38 - right_w, foot_y + 13), _clean_for_pillow(right_footer), font=footer_font, fill="#94A3B8")
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    canvas.convert("RGB").save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(canvas).save(output_path, format="PNG", optimize=True)
     return output_path
 
 
@@ -1047,7 +1047,7 @@ def _render_tcgp_infographic_card(
     draw.text((CARD_WIDTH - 38 - right_w, foot_y + 13), _clean_for_pillow(right_footer), font=footer_font, fill="#C4B5FD")
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    canvas.convert("RGB").save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(canvas).save(output_path, format="PNG", optimize=True)
     return output_path
 
 
@@ -1210,8 +1210,37 @@ def render_alert_card(
     right_w = draw.textlength(right_footer, font=footer_font)
     draw.text((CARD_WIDTH - PADDING - right_w, 530), right_footer, font=footer_font, fill=theme["muted"])
 
-    img.save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path
+
+
+def apply_ck10_watermark(img: Image.Image) -> Image.Image:
+    """Estampa una marca de agua tipográfica diagonal sutil 'CK10' (azul #89B4FA) sobre cualquier tarjeta PNG."""
+    base = img.convert("RGBA")
+    w, h = base.size
+    overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+
+    # Crea un sello tipográfico diagonal limpio 'CK10'
+    stamp_w, stamp_h = 340, 120
+    stamp = Image.new("RGBA", (stamp_w, stamp_h), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(stamp)
+    wm_font = _load_font("mono", 64)
+    sub_font = _load_font("bold", 16)
+    sd.text((28, 12), "CK10", font=wm_font, fill=(137, 180, 250, 26))
+    sd.text((34, 82), "ESTADO CK10", font=sub_font, fill=(137, 180, 250, 22))
+    rot = stamp.rotate(24, expand=True, resample=Image.Resampling.BICUBIC)
+
+    # Distribuye 3 marcas de agua discretas en diagonal (imposible de recortar sin afectar lectura)
+    positions = [
+        (int(w * 0.08), int(h * 0.22)),
+        (int(w * 0.56), int(h * 0.46)),
+        (int(w * 0.14), int(h * 0.72)),
+    ]
+    for px, py in positions:
+        if py + rot.height < h + 40:
+            overlay.alpha_composite(rot, (px, py))
+
+    return Image.alpha_composite(base, overlay).convert("RGB")
 
 
 def _draw_pill(
@@ -1330,7 +1359,7 @@ def render_weekly_filters_card(output_path: Path, *, week_label: str) -> Path:
     rw = draw.textlength(right_txt, font=footer_font)
     draw.text((width - PADDING - rw, height - 64), right_txt, font=footer_font, fill="#38BDF8")
 
-    img.save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path
 
 
@@ -1459,5 +1488,5 @@ def render_last_chance_card(
     rw = draw.textlength(right_txt, font=footer_font)
     draw.text((width - PADDING - rw, height - 60), right_txt, font=footer_font, fill="#FACC15")
 
-    img.save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path

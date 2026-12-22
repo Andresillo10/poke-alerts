@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from src.card_renderer import apply_ck10_watermark
 from src.config import CK10_SIGNATURE
 from PIL import Image, ImageDraw
 
@@ -126,5 +127,5 @@ def render_pogo_tactical_card(card: PogoTacticalCard, output_path: Path) -> Path
     sig_w = draw.textlength(CK10_SIGNATURE, font=sub_font)
     draw.text((CARD_WIDTH - 28 - sig_w, 682), CK10_SIGNATURE, font=sub_font, fill="#38BDF8")
 
-    img.save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path

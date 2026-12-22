@@ -15,7 +15,7 @@ from typing import Any
 from PIL import Image, ImageDraw, ImageOps
 import requests
 
-from src.card_renderer import _clean_for_pillow, _draw_pill, _load_font, _wrap_text
+from src.card_renderer import _clean_for_pillow, _draw_pill, _load_font, _wrap_text, apply_ck10_watermark
 from src.config import CK10_SIGNATURE, DASHBOARD_PUBLIC_URL, REQUEST_TIMEOUT_SEC, TELEGRAM_CAPTION_LIMIT
 
 LOGGER = logging.getLogger(__name__)
@@ -439,7 +439,7 @@ def render_field_research_card_ae1(
     rw = draw.textlength(rt, font=_load_font("bold", 18))
     draw.text((W - 40 - rw, H - 48), rt, font=_load_font("bold", 18), fill="#38BDF8")
 
-    img.save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path
 
 

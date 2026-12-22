@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections import Counter
 from pathlib import Path
+from src.card_renderer import apply_ck10_watermark
 from src.config import CK10_SIGNATURE
 import qrcode
 import requests
@@ -175,5 +176,5 @@ def render_single_deck_card(
     sig_w = draw.textlength(CK10_SIGNATURE, font=sub_font)
     draw.text((CARD_WIDTH - 28 - sig_w, 682), CK10_SIGNATURE, font=sub_font, fill="#38BDF8")
 
-    img.convert("RGB").save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path

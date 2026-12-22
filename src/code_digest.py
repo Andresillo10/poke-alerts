@@ -11,7 +11,7 @@ from typing import Any
 
 from PIL import Image, ImageDraw
 
-from src.card_renderer import _load_font, _wrap_text
+from src.card_renderer import _load_font, _wrap_text, apply_ck10_watermark
 from src.config import TELEGRAM_CAPTION_LIMIT
 from src.models import AlertItem, format_date_es, parse_date_flex
 from src.translator import translate_en_to_es
@@ -199,7 +199,7 @@ def render_weekly_codes_card(
             y += block_h
 
     draw.text((28, 682), "Toca cualquier código en el mensaje para copiarlo y usa el botón Canjear", font=sub_font, fill="#94A3B8")
-    img.save(output_path, format="PNG", optimize=True)
+    apply_ck10_watermark(img).save(output_path, format="PNG", optimize=True)
     return output_path
 
 
