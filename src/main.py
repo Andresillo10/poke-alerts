@@ -56,6 +56,12 @@ from src.deck_qr import (
 from src.deck_sheet_renderer import render_single_deck_card
 from src.enricher import enrich_alert_item
 from src.event_guide import classify_event_activities, extract_event_milestones
+from src.field_research import (
+    build_field_research_caption,
+    compute_field_research_hash,
+    fetch_featured_field_research,
+    render_field_research_card_ae1,
+)
 from src.filters_digest import build_weekly_filters_message
 from src.models import AlertItem
 from src.pogo_intel import (
@@ -94,6 +100,7 @@ from src.telegram_client import (
     build_pre_event_reminder_message,
     build_single_deck_caption,
     build_telegram_caption,
+    send_telegram_field_research,
     send_telegram_last_chance,
     send_telegram_photo,
     send_telegram_pogo_card,
@@ -172,6 +179,11 @@ def parse_args() -> argparse.Namespace:
         "--weekly-filters",
         action="store_true",
         help="Fuerza el listado semanal corto de filtros copiables de Pokémon GO (domingos).",
+    )
+    parser.add_argument(
+        "--field-research",
+        action="store_true",
+        help="Fuerza el envío de la infografía AE-1 de Misiones de Campo activas de Pokémon GO.",
     )
     parser.add_argument(
         "--sync-catalog-only",
@@ -1518,7 +1530,30 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
     # Alertas inteligentes anti-olvido (1 vez por evento/día, horario diurno, cero spam)
     smart_rem_sent = False
+    field_research_sent = False
+    new_research_hash = ""
     if bot_token and chat_id and state.get("initialized"):
+        try:
+            fr_tasks = fetch_featured_field_research(session, limit=5)
+            if fr_tasks:
+                r_hash = compute_field_research_hash(fr_tasks)
+                if args.field_research or r_hash != state.get("last_field_research_hash"):
+                    fr_png = args.out_dir / f"field_research_{r_hash}.png"
+                    render_field_research_card_ae1(fr_tasks, fr_png, session=session)
+                    fr_cap, fr_kb = build_field_research_caption(fr_tasks)
+                    send_telegram_field_research(
+                        bot_token=bot_token,
+                        chat_id=chat_id,
+                        caption=fr_cap,
+                        card_path=fr_png,
+                        reply_markup=fr_kb,
+                    )
+                    new_research_hash = r_hash
+                    field_research_sent = True
+                    time.sleep(TELEGRAM_SEND_DELAY_SEC)
+        except Exception as exc:
+            LOGGER.warning("[FieldResearch] Fallo no bloqueante: %s", exc)
+
         try:
             catalog_now = load_events_history(EVENTS_HISTORY_FILE)
             cat_events = list(catalog_now.get("events") or [])
@@ -1569,6 +1604,8 @@ def run_pipeline(args: argparse.Namespace) -> int:
         state["last_weekly_codes_week"] = codes_week_key
     if filters_sent:
         state["last_weekly_filters_week"] = filters_week_key
+    if field_research_sent and new_research_hash:
+        state["last_field_research_hash"] = new_research_hash
     if ping_sent:
         state["one_time_ping_sent"] = ping_tag
     if cd_rem_sent:
@@ -1592,6 +1629,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
             or deck_update_done
             or deck_upgrade_notified
             or smart_rem_sent
+            or field_research_sent
         ),
     )
     if changed or processed:

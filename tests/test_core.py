@@ -2781,6 +2781,61 @@ class CorePipelineTests(unittest.TestCase):
                 self.assertEqual(im.width, 1080)
                 self.assertGreaterEqual(im.height, 560)
 
+    def test_v25_field_research_ae1_and_shiny_cross_check(self) -> None:
+        """Valida selección, cruce PoGoAPI Shinies, hash, caption <= 1024 y PNG AE-1 de Misiones de Campo."""
+        from src.field_research import (
+            build_field_research_caption,
+            compute_field_research_hash,
+            render_field_research_card_ae1,
+            select_featured_research_tasks,
+        )
+
+        raw_tasks = [
+            {
+                "text": "<span>Send 5 Gifts to friends</span>",
+                "rewards": [
+                    {"name": "Delibird", "image": "", "canBeShiny": False, "combatPower": {"min": 430, "max": 469}},
+                    {"name": "Delibird wearing a holiday ribbon", "image": "", "canBeShiny": False, "combatPower": {"min": 430, "max": 469}},
+                ],
+            },
+            {
+                "text": "<span>Win a raid</span>",
+                "rewards": [
+                    {"name": "Galarian Mr. Mime", "image": "", "canBeShiny": False, "combatPower": {"min": 830, "max": 886}},
+                    {"name": "Lapras", "image": "", "canBeShiny": False, "combatPower": {"min": 1070, "max": 1131}},
+                ],
+            },
+            {
+                "text": "<span>Catch 10 Ice-type Pokémon</span>",
+                "rewards": [
+                    {"name": "Swinub", "image": "", "canBeShiny": False, "combatPower": {"min": 288, "max": 317}},
+                ],
+            },
+        ]
+        shiny_set = {"delibird", "mr. mime", "lapras"}
+        tasks = select_featured_research_tasks(raw_tasks, shiny_names=shiny_set, limit=5)
+        self.assertEqual(len(tasks), 3)
+        self.assertEqual(tasks[0].text_es, "Envía 5 regalos a amigos")
+        self.assertTrue(tasks[0].rewards[0].can_be_shiny)
+        self.assertTrue(tasks[0].rewards[1].can_be_shiny)
+        self.assertEqual(tasks[0].rewards[1].name_es, "Delibird (Festivo)")
+        self.assertFalse(tasks[2].rewards[0].can_be_shiny)  # swinub no estaba en shiny_set de prueba
+
+        h1 = compute_field_research_hash(tasks)
+        self.assertEqual(len(h1), 16)
+
+        cap, kb = build_field_research_caption(tasks)
+        self.assertLessEqual(len(cap), 1024)
+        self.assertIn("fotodiscos de Poképaradas", cap)
+        self.assertIn("borde y punto dorado", cap)
+        self.assertTrue(kb["inline_keyboard"])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_png = render_field_research_card_ae1(tasks, Path(tmp) / "fr_ae1.png")
+            self.assertTrue(out_png.exists())
+            with Image.open(out_png) as im:
+                self.assertEqual(im.size, (1080, 1300))
+
 
 if __name__ == "__main__":
     unittest.main()
