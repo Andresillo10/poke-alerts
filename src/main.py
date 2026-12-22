@@ -61,6 +61,7 @@ from src.field_research import (
     compute_field_research_hash,
     fetch_featured_field_research,
     render_field_research_card_ae1,
+    resolve_active_research_window,
 )
 from src.filters_digest import build_weekly_filters_message
 from src.models import AlertItem
@@ -1534,13 +1535,15 @@ def run_pipeline(args: argparse.Namespace) -> int:
     new_research_hash = ""
     if bot_token and chat_id and state.get("initialized"):
         try:
+            catalog_fr = load_events_history(EVENTS_HISTORY_FILE)
+            fr_window = resolve_active_research_window(list(catalog_fr.get("events") or []))
             fr_tasks = fetch_featured_field_research(session, limit=5)
             if fr_tasks:
                 r_hash = compute_field_research_hash(fr_tasks)
                 if args.field_research or r_hash != state.get("last_field_research_hash"):
                     fr_png = args.out_dir / f"field_research_{r_hash}.png"
-                    render_field_research_card_ae1(fr_tasks, fr_png, session=session)
-                    fr_cap, fr_kb = build_field_research_caption(fr_tasks)
+                    render_field_research_card_ae1(fr_tasks, fr_png, duration_label=fr_window, session=session)
+                    fr_cap, fr_kb = build_field_research_caption(fr_tasks, duration_label=fr_window)
                     send_telegram_field_research(
                         bot_token=bot_token,
                         chat_id=chat_id,

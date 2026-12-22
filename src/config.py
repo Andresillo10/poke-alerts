@@ -86,4 +86,4 @@ TELEGRAM_KIND_HEADERS = {
     ("tcgp", "news"): "📣 Novedad oficial",
 }
 
-CK10_SIGNATURE = "Hecho por CK10 • +57 316 536 4723"
+CK10_SIGNATURE = "Estado CK10 • Andres Camelo • +57 316 536 4723"

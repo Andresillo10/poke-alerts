@@ -279,6 +279,21 @@ def _draw_shiny_dot(draw: ImageDraw.ImageDraw, x: int, y: int, radius: int = 11)
     draw.text((x - 5, y - 9), "*", font=_load_font("bold", 18), fill="#422006")
 
 
+def resolve_active_research_window(catalog_events: list[dict[str, Any]] | None = None) -> str:
+    """Extrae el rango exacto de fechas y horas del evento principal activo de Pokémon GO."""
+    if catalog_events:
+        skip_words = ("incursiones", "megaincursiones", "liga ", "copa ", "lunes max", "hora destacada", "hora de incursiones")
+        for ev in catalog_events:
+            if ev.get("game") != "pogo" or ev.get("kind") != "event" or ev.get("status") != "activo":
+                continue
+            title_low = str(ev.get("title") or "").lower()
+            sched = str(ev.get("schedule_label") or "").strip()
+            if sched and "del " in sched.lower() and not any(w in title_low for w in skip_words):
+                return sched
+    now_cot = datetime.now(timezone.utc).astimezone(_COT_TZ)
+    return f"Rotación activa • {_MONTH_ES_SHORT[now_cot.month]} {now_cot.year}"
+
+
 def render_field_research_card_ae1(
     tasks: list[ResearchTask],
     output_path: Path,
@@ -291,7 +306,7 @@ def render_field_research_card_ae1(
     sprites = _download_sprites(tasks, session)
 
     now_cot = datetime.now(timezone.utc).astimezone(_COT_TZ)
-    dur_pill = duration_label or f"ACTIVAS • {_MONTH_ES_SHORT[now_cot.month]} {now_cot.year}"
+    dur_pill = duration_label or f"Rotación activa • {_MONTH_ES_SHORT[now_cot.month]} {now_cot.year}"
 
     W, H = 1080, 1300
     img = Image.new("RGB", (W, H), "#090D16")
@@ -339,16 +354,23 @@ def render_field_research_card_ae1(
     if len(hero_urls) >= 3:
         _paste_sprite(img, sprites, hero_urls[2], 885, 200, 105)
 
-    badge_f = _load_font("bold", 18)
-    _draw_pill(draw, 40, 36, "POKÉMON GO", "#38BDF8", "#082F49", badge_f)
-    _draw_pill(draw, 212, 36, _clean_for_pillow(dur_pill).upper(), "#FACC15", "#422006", badge_f)
+    badge_f = _load_font("bold", 17)
+    _draw_pill(draw, 40, 32, "POKÉMON GO", "#38BDF8", "#082F49", badge_f)
+    _draw_pill(draw, 200, 32, "MISIONES DE CAMPO", "#FACC15", "#422006", badge_f)
 
-    draw.text((40, 82), "MISIONES", font=_load_font("bold", 54), fill="#FFFFFF")
-    draw.text((40, 140), "DE CAMPO", font=_load_font("bold", 54), fill="#38BDF8")
+    draw.text((40, 76), "MISIONES", font=_load_font("bold", 52), fill="#FFFFFF")
+    draw.text((40, 130), "DE CAMPO", font=_load_font("bold", 52), fill="#38BDF8")
+    # Franja destacada con fecha y hora exacta de inicio y fin
+    dur_clean = _clean_for_pillow(dur_pill)
+    dur_f = _load_font("bold", 17)
+    dur_line = _wrap_text(draw, f"Horario: {dur_clean}", dur_f, 650, 1)[0]
+    dur_w = int(draw.textlength(dur_line, font=dur_f)) + 28
+    draw.rounded_rectangle((40, 194, 40 + dur_w, 226), radius=10, fill="#422006", outline="#FACC15", width=2)
+    draw.text((54, 199), dur_line, font=dur_f, fill="#FDE047")
     draw.text(
-        (40, 206),
+        (40, 236),
         "Gira Poképaradas (fotodiscos) • Borde y punto dorado = Shiny liberado",
-        font=_load_font("regular", 19),
+        font=_load_font("regular", 18),
         fill="#CBD5E1",
     )
 
