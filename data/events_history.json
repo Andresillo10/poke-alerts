@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21 23:23 COT",
+  "generated_at": "2026-12-22 00:23 COT",
   "stats": {
     "total": 172,
     "pogo": 152,
     "tcgp": 20,
     "codes_active": 4,
-    "active": 28,
-    "upcoming": 64,
-    "ended": 80
+    "active": 26,
+    "upcoming": 62,
+    "ended": 84
   },
   "events": [
     {
@@ -233,278 +233,6 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:catch-duolingo-language-new",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Aprende un nuevo idioma con Duolingo",
-      "title_original": "Catch a New Language with Duolingo",
-      "summary": "Este evento es un evento especial cuyo tema gira en torno a la colaboración de Pokémon con Duolingo, que ofrece Pokémon con etiquetas de idioma.",
-      "action_guide": "Qué tienes que hacer: abre la app Duolingo y completa al menos 1 lección al día durante 7 días seguidos. Al cumplir la racha recibirás un código promocional para desbloquear esta Investigación Temporal y Pokémon temáticos en Pokémon GO.",
-      "requires_battles": false,
-      "activities": [
-        "📱 1 lección/día en Duolingo (7 días)",
-        "🎁 Código Investigación Temporal"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-17",
-      "end_date": "2026-12-21",
-      "date_range_label": "17 nov 2026 → 21 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://www.serebii.net/pokemongo/events/catchanewlanguagewithduolingo.shtml",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "This event is a special event themed around the Pokémon",
-            "collaboration with Duolingo offering Pokémon with language",
-            "tags"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Aprende un nuevo idioma con Duolingo: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://www.serebii.net/pokemongo/events/catchanewlanguagewithduolingo.shtml",
-          "context_label": "Evento GO: Aprende un nuevo idioma con Duolingo"
-        }
-      ],
-      "banner_image_url": "https://www.serebii.net/pokemongo/duolingo.jpg",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": null,
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://www.serebii.net/pokemongo/events/catchanewlanguagewithduolingo.shtml"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-22T09:23:39Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:alolan-dynamax-max-monday-sandshrew",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Sandshrew de Alola durante Lunes Max",
-      "title_original": "Dynamax Alolan Sandshrew during Max Monday",
-      "summary": "Dynamax Sandshrew de Alola puede aparecer en Combates Max desde el 21 de diciembre de 2026 hasta el 27 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Destinos de ensueño. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "date_range_label": "21 dic 2026 → 21 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Sandshrew (PC 100%: 720 (Nv.20) • 901 (Nv.25))",
-      "search_filter": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Sandshrew de Alola",
-          "subtitle": "PC 100%: 739 (Nv.20) • 924 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo/Acero",
-            "PC 100% Nv.20: 739",
-            "PC 100% Clima Nv.25: 924",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Fuego (×2.6)",
-            "• Lucha (×2.6)",
-            "• Tierra (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
-            "2. Mega Gallade (Patada Baja + Espada Santa)",
-            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
-            "4. Keldeo (Resolute) (Patada Baja + Sable Místico)",
-            "5. Terrakion (Doble Patada + Espada Santa)",
-            "6. Blaziken Oscuro (Contraataque + Esfera Aural)"
-          ],
-          "explanation": "Vulnerable a Fuego, Lucha, Tierra. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 739 (normal) o 924 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Dynamax Sandshrew de Alola durante Lunes Max"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Sandshrew de Alola",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
-          "role": "Dinamax",
-          "cp_normal": 739,
-          "cp_boosted": 924
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Sandshrew de Alola",
-      "schedule_label": "Lun 21 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Lucario",
-        "Mega Metagross",
-        "Mega Scizor"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-      ],
-      "published_at": "2026-12-21T00:03:26Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-21T05:23:41Z"
-    },
-    {
-      "id": "pogo:15-2026-choose-daydream-december-destinations-path",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Elige tu camino: Destinos de ensueño (Diciembre 15, 2026)",
-      "title_original": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-      "summary": "Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar para determinar tus tareas y bonificaciones de Investigación Temporal.",
-      "action_guide": "De qué trata: Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🔥 Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos",
-        "🔥 Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores",
-        "🔥 Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket",
-      "highlights": [
-        "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-21",
-      "date_range_label": "15 dic 2026 → 21 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: Explorar (Eclosión) — 1/2 Egg Hatch Distance; Catch",
-            "(Candy) — Additional Candy al capturar Pokémon with Nice"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026): prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-          "context_label": "Evento GO: Elige tu camino: destinos de ensueño (15 de diciembre de 2026)"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 15 dic 2026 (10:00 a. m.) al 21 dic 2026 (8:00 p. m.)",
-      "event_bonuses": [
-        "Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos",
-        "Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores",
-        "Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
-      ],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
-      ],
-      "published_at": "2026-12-15T00:23:39Z",
-      "first_seen_at": "2026-11-25T04:23:37Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
@@ -996,6 +724,310 @@
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:2026-holiday-winter",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Winter Holiday 2026",
+      "title_original": "Winter Holiday 2026",
+      "summary": "¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece recompensas y bonificaciones por hitos. El evento se extiende desde el 22 de Diciembre de 2026 a las 10 am hasta el 28 de Diciembre de 2026 a las 8 pm hora local.",
+      "action_guide": "De qué trata: ¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🌿 Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
+        "🔥 1/2 distancia para eclosionar Huevos cuando se colocan huevos en una incubadora durante el evento",
+        "🔥 Pase de GO Deluxe: Un Raid Pass adicional gratis por día desde Fotodiscos de Gimnasios giratorios",
+        "🔥 1,5 × XP de Incursiones",
+        "🔥 1/2 distancia para eclosionar Huevos cuando los Huevos se colocan en una Incubadora durante el evento",
+        "🔥 1,5× XP en Incursiones"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 1/2 distancia para eclosionar Huevos cuando los Huevos se colocan en una Incubadora durante el evento; Pase de GO Deluxe: 2× Polvo Estelar al abrir Regalos; 1,5× XP en Incursiones; Pase de GO Deluxe: Un Raid Pass adicional gratis por día desde Fotodiscos de Gimnasios giratorios",
+      "highlights": [
+        "Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
+        "Bonificaciones: 1/2 distancia para eclosionar Huevos cuando se colocan huevos en una incubadora durante el evento; Pase de GO Deluxe: 2× Polvo Estelar por abrir regalos; 1,5 × XP de Incursiones; Pase de GO Deluxe: Un Raid Pass adicional gratuito por día de Fotodiscos de Gimnasios giratorios"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-28",
+      "date_range_label": "22 dic 2026 → 28 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/winter-holiday-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "The Winter Holiday 2026 event will take place from December 22",
+            "to December 28, 2026. Stay tuned for more details."
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Vacaciones de invierno: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/winter-holiday-2026/",
+          "context_label": "Evento GO: Vacaciones de invierno"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Mega Glalie",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
+          "role": "Mega Raid",
+          "cp_normal": 1203,
+          "cp_boosted": 1504
+        },
+        {
+          "name": "Winter Attire Tangela",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm114.fWINTER_2026_01.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm114.fWINTER_2026_01.s.icon.png",
+          "role": "Debut",
+          "cp_normal": 1278,
+          "cp_boosted": 1598
+        },
+        {
+          "name": "Winter Attire Paldean Wooper",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm194.fPALDEA_WINTER_2026_01.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm194.fPALDEA_WINTER_2026_01.s.icon.png",
+          "role": "Debut",
+          "cp_normal": 366,
+          "cp_boosted": 458
+        },
+        {
+          "name": "Rolycoly",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.s.icon.png",
+          "role": "Raid 1★",
+          "cp_normal": 349,
+          "cp_boosted": 437
+        },
+        {
+          "name": "Winter Attire Tangrowth",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Debut",
+          "cp_normal": 1731,
+          "cp_boosted": 2164
+        },
+        {
+          "name": "Winter Attire Clodsire",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Debut",
+          "cp_normal": 1115,
+          "cp_boosted": 1394
+        },
+        {
+          "name": "Holiday Attire Dedenne",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 1★",
+          "cp_normal": 1051,
+          "cp_boosted": 1315
+        },
+        {
+          "name": "Holiday Wooloo",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png",
+          "can_be_shiny": false,
+          "shiny_image_url": null,
+          "role": "Raid 1★",
+          "cp_normal": 403,
+          "cp_boosted": 504
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Mega Glalie, Winter Attire Tangela, Winter Attire Wooper de Paldea (+3)",
+      "schedule_label": "Del 22 dic 2026 (10:00 a. m.) al 28 dic 2026 (8:00 p. m.)",
+      "event_bonuses": [
+        "1/2 distancia para eclosionar Huevos cuando se colocan huevos en una incubadora durante el evento",
+        "Pase de GO Deluxe: 2× Polvo Estelar por abrir regalos",
+        "1,5 × XP de Incursiones",
+        "Pase de GO Deluxe: Un Raid Pass adicional gratis por día de Fotodiscos de Gimnasios giratorios"
+      ],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Abomasnow",
+        "Mega Sceptile",
+        "Mega Glalie"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON",
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/",
+        "https://www.serebii.net/pokemongo/events/winterholiday2026.shtml"
+      ],
+      "published_at": "2026-12-22T00:23:41Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-22T05:23:23Z"
+    },
+    {
+      "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Liga Combates GO",
+      "title": "Liga Master: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño",
+      "title_original": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "summary": "Liga Master: Edición Mega y Copa Festiva: Edición Liga Súper se ejecutarán a partir del 22 de diciembre de 2026 a la 1:00 p.m. al 29 de diciembre de 2026, a las 13:00 horas. PT. Los entrenadores también recibirán 4 × Polvo Estelar de las recompensas ganadas (esto no incluye las recompensas de final de serie). Liga Master: Edición Mega Sin límite de CP. Se permiten Pokémon megaevolucionados. Copa navideña: los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": true,
+      "activities": [
+        "🏆 Combates PvP (Liga GO)"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-29",
+      "date_range_label": "22 dic 2026 → 29 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Master (Sin límite) (#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke))",
+      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
+      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Puntaje 94.1 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (94.1) [4/10/14]",
+            "#2 Mimikyu (Descubierto) (93.5) [4/14/15]",
+            "#3 Cramorant (92.6) [5/15/13]",
+            "#4 Quagsire Oscuro (92.5) [4/15/10]",
+            "#5 Quagsire (92.4) [4/15/10]",
+            "#6 Ninetales Oscuro (92.3) [4/15/14]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Impactrueno • Ferropuño Doble • Puño Dinámico",
+            "#2 Garra Umbría • Sombra Vil • Carantoña",
+            "#3 Picotazo • Surf • Vuelo",
+            "#4 Disparo Lodo • Acua Cola • Roca Afilada",
+            "#5 Disparo Lodo • Acua Cola • Roca Afilada",
+            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Impactrueno + Ferropuño Doble + Puño Dinámico); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Liga Master: Edición Mega y Copa Festiva: Edición Liga Súper | Destinos de ensueño"
+        },
+        {
+          "title": "Liga Master (Sin límite)",
+          "subtitle": "#1 Actual: Palkia (Origen) • Puntaje 98.3 (PvPoke)",
+          "primary_type": "water",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Palkia (Origen) (98.3)",
+            "#2 Zacian (Espada Suprema) (97.1)",
+            "#3 Kyurem Blanco (93.9)",
+            "#4 Metagross (93.9)",
+            "#5 Kyogre (93.8)",
+            "#6 Zygarde (Forma Completa) (93.3)"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Dragoaliento • Acua Cola • Corte Vacío",
+            "#2 Garra Metal • A Bocajarro • Tajo Supremo",
+            "#3 Dragoaliento • Llama Fusión • Llama Gélida",
+            "#4 Garra Umbría • Puño Meteoro • Terremoto",
+            "#5 Cascada • Alud • Pulso Primigenio",
+            "Frenos al #1: Dialga (Origen), Xerneas, Lunala"
+          ],
+          "explanation": "Liga Master (Sin límite) liderada por Palkia (Origen) (Dragoaliento + Acua Cola + Corte Vacío); vigila counters como Dialga (Origen), Xerneas, Lunala.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Palkia,Zacian,Kyurem,Metagross,Kyogre,Zygarde",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/10000/overall/",
+          "context_label": "Evento GO: Liga Master: Edición Mega y Copa Festiva: Edición Liga Súper | Destinos de ensueño"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 22 dic 2026 (9:00 p. m.) al 29 dic 2026 (9:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/"
+      ],
+      "published_at": "2026-12-22T00:23:41Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -2324,85 +2356,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!",
-      "title_original": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!",
-      "summary": "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta el lunes 4 de enero de 2027 a las 8 p. m., hora local",
-      "action_guide": "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta el lunes 4 de enero de 2027 a las 8 p. m., hora local",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-07",
-      "end_date": null,
-      "date_range_label": "07 dic 2026 → 07 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://pokemongolive.com/es_MX/news/new-years-2027",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "electric",
-          "badge_label": "NOTICIA GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta",
-            "el lunes 4 de enero de 2027 a las 8 p. m., hora local"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://pokemongolive.com/es_MX/news/new-years-2027",
-          "context_label": "Noticia GO: ¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!"
-        }
-      ],
-      "banner_image_url": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": null,
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/new-years-2027"
-      ],
-      "published_at": "2026-12-07T18:23:28Z",
-      "first_seen_at": "2026-12-07T18:23:28Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
       "id": "pogo:alola-cero-codigo-go-llegan-silvally-tour",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -3281,310 +3234,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:2026-holiday-winter",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Winter Holiday 2026",
-      "title_original": "Winter Holiday 2026",
-      "summary": "¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece recompensas y bonificaciones por hitos. El evento se extiende desde el 22 de Diciembre de 2026 a las 10 am hasta el 28 de Diciembre de 2026 a las 8 pm hora local.",
-      "action_guide": "De qué trata: ¡Celebra las vacaciones de invierno con Tangela, Tangrowth, Wooper de Paldea y Clodsire vistiendo trajes navideños! Rolycoly Variocolor debuta, Mega Glalie puede alcanzar el nivel Super Max y un evento Pase de GO ofrece... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [
-        "🌿 Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
-        "🔥 1/2 distancia para eclosionar Huevos cuando se colocan huevos en una incubadora durante el evento",
-        "🔥 Pase de GO Deluxe: Un Raid Pass adicional gratis por día desde Fotodiscos de Gimnasios giratorios",
-        "🔥 1,5 × XP de Incursiones",
-        "🔥 1/2 distancia para eclosionar Huevos cuando los Huevos se colocan en una Incubadora durante el evento",
-        "🔥 1,5× XP en Incursiones"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: 1/2 distancia para eclosionar Huevos cuando los Huevos se colocan en una Incubadora durante el evento; Pase de GO Deluxe: 2× Polvo Estelar al abrir Regalos; 1,5× XP en Incursiones; Pase de GO Deluxe: Un Raid Pass adicional gratis por día desde Fotodiscos de Gimnasios giratorios",
-      "highlights": [
-        "Pokémon salvajes: Tangela, Wooper, Delibird, Vanillite, Cryogonal, Tangrowth, Clodsire, Rolycoly",
-        "Bonificaciones: 1/2 distancia para eclosionar Huevos cuando se colocan huevos en una incubadora durante el evento; Pase de GO Deluxe: 2× Polvo Estelar por abrir regalos; 1,5 × XP de Incursiones; Pase de GO Deluxe: Un Raid Pass adicional gratuito por día de Fotodiscos de Gimnasios giratorios"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-28",
-      "date_range_label": "22 dic 2026 → 28 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/winter-holiday-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "The Winter Holiday 2026 event will take place from December 22",
-            "to December 28, 2026. Stay tuned for more details."
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Vacaciones de invierno: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/winter-holiday-2026/",
-          "context_label": "Evento GO: Vacaciones de invierno"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Mega Glalie",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
-          "role": "Mega Raid",
-          "cp_normal": 1203,
-          "cp_boosted": 1504
-        },
-        {
-          "name": "Winter Attire Tangela",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm114.fWINTER_2026_01.icon.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm114.fWINTER_2026_01.s.icon.png",
-          "role": "Debut",
-          "cp_normal": 1278,
-          "cp_boosted": 1598
-        },
-        {
-          "name": "Winter Attire Paldean Wooper",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm194.fPALDEA_WINTER_2026_01.icon.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm194.fPALDEA_WINTER_2026_01.s.icon.png",
-          "role": "Debut",
-          "cp_normal": 366,
-          "cp_boosted": 458
-        },
-        {
-          "name": "Rolycoly",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.s.icon.png",
-          "role": "Raid 1★",
-          "cp_normal": 349,
-          "cp_boosted": 437
-        },
-        {
-          "name": "Winter Attire Tangrowth",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Debut",
-          "cp_normal": 1731,
-          "cp_boosted": 2164
-        },
-        {
-          "name": "Winter Attire Clodsire",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Debut",
-          "cp_normal": 1115,
-          "cp_boosted": 1394
-        },
-        {
-          "name": "Holiday Attire Dedenne",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 1★",
-          "cp_normal": 1051,
-          "cp_boosted": 1315
-        },
-        {
-          "name": "Holiday Wooloo",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png",
-          "can_be_shiny": false,
-          "shiny_image_url": null,
-          "role": "Raid 1★",
-          "cp_normal": 403,
-          "cp_boosted": 504
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Mega Glalie, Winter Attire Tangela, Winter Attire Wooper de Paldea (+3)",
-      "schedule_label": "Del 22 dic 2026 (10:00 a. m.) al 28 dic 2026 (8:00 p. m.)",
-      "event_bonuses": [
-        "1/2 distancia para eclosionar Huevos cuando se colocan huevos en una incubadora durante el evento",
-        "Pase de GO Deluxe: 2× Polvo Estelar por abrir regalos",
-        "1,5 × XP de Incursiones",
-        "Pase de GO Deluxe: Un Raid Pass adicional gratis por día de Fotodiscos de Gimnasios giratorios"
-      ],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Abomasnow",
-        "Mega Sceptile",
-        "Mega Glalie"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON",
-        "Serebii GO"
-      ],
-      "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/",
-        "https://www.serebii.net/pokemongo/events/winterholiday2026.shtml"
-      ],
-      "published_at": "2026-12-22T00:23:41Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T00:23:41Z"
-    },
-    {
-      "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Liga Combates GO",
-      "title": "Liga Master: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño",
-      "title_original": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "summary": "Liga Master: Edición Mega y Copa Festiva: Edición Liga Súper se ejecutarán a partir del 22 de diciembre de 2026 a la 1:00 p.m. al 29 de diciembre de 2026, a las 13:00 horas. PT. Los entrenadores también recibirán 4 × Polvo Estelar de las recompensas ganadas (esto no incluye las recompensas de final de serie). Liga Master: Edición Mega Sin límite de CP. Se permiten Pokémon megaevolucionados. Copa navideña: los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": true,
-      "activities": [
-        "🏆 Combates PvP (Liga GO)"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-29",
-      "date_range_label": "22 dic 2026 → 29 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Master (Sin límite) (#1 Actual: Palkia (Origin) • Score 98.0 (PvPoke))",
-      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
-      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Puntaje 94.1 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (94.1) [4/10/14]",
-            "#2 Mimikyu (Descubierto) (93.5) [4/14/15]",
-            "#3 Cramorant (92.6) [5/15/13]",
-            "#4 Quagsire Oscuro (92.5) [4/15/10]",
-            "#5 Quagsire (92.4) [4/15/10]",
-            "#6 Ninetales Oscuro (92.3) [4/15/14]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Impactrueno • Ferropuño Doble • Puño Dinámico",
-            "#2 Garra Umbría • Sombra Vil • Carantoña",
-            "#3 Picotazo • Surf • Vuelo",
-            "#4 Disparo Lodo • Acua Cola • Roca Afilada",
-            "#5 Disparo Lodo • Acua Cola • Roca Afilada",
-            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Impactrueno + Ferropuño Doble + Puño Dinámico); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Liga Master: Edición Mega y Copa Festiva: Edición Liga Súper | Destinos de ensueño"
-        },
-        {
-          "title": "Liga Master (Sin límite)",
-          "subtitle": "#1 Actual: Palkia (Origen) • Puntaje 98.3 (PvPoke)",
-          "primary_type": "water",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Palkia (Origen) (98.3)",
-            "#2 Zacian (Espada Suprema) (97.1)",
-            "#3 Kyurem Blanco (93.9)",
-            "#4 Metagross (93.9)",
-            "#5 Kyogre (93.8)",
-            "#6 Zygarde (Forma Completa) (93.3)"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Dragoaliento • Acua Cola • Corte Vacío",
-            "#2 Garra Metal • A Bocajarro • Tajo Supremo",
-            "#3 Dragoaliento • Llama Fusión • Llama Gélida",
-            "#4 Garra Umbría • Puño Meteoro • Terremoto",
-            "#5 Cascada • Alud • Pulso Primigenio",
-            "Frenos al #1: Dialga (Origen), Xerneas, Lunala"
-          ],
-          "explanation": "Liga Master (Sin límite) liderada por Palkia (Origen) (Dragoaliento + Acua Cola + Corte Vacío); vigila counters como Dialga (Origen), Xerneas, Lunala.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Palkia,Zacian,Kyurem,Metagross,Kyogre,Zygarde",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/10000/overall/",
-          "context_label": "Evento GO: Liga Master: Edición Mega y Copa Festiva: Edición Liga Súper | Destinos de ensueño"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Greattusk",
-          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Mega Raid",
-          "cp_normal": 2299,
-          "cp_boosted": 2874
-        }
-      ],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 22 dic 2026 (9:00 p. m.) al 29 dic 2026 (9:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Groudon Primigenio",
-        "Mega Garchomp",
-        "Mega Heracross"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/"
-      ],
-      "published_at": "2026-12-22T00:23:41Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T00:23:41Z"
-    },
-    {
       "id": "pogo:lugia-raid",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -3720,7 +3369,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -4847,7 +4496,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5647,7 +5296,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6734,7 +6383,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -8051,7 +7700,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8843,7 +8492,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10975,7 +10624,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T04:23:25Z"
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -16006,6 +15655,278 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
+      "id": "pogo:catch-duolingo-language-new",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Aprende un nuevo idioma con Duolingo",
+      "title_original": "Catch a New Language with Duolingo",
+      "summary": "Este evento es un evento especial cuyo tema gira en torno a la colaboración de Pokémon con Duolingo, que ofrece Pokémon con etiquetas de idioma.",
+      "action_guide": "Qué tienes que hacer: abre la app Duolingo y completa al menos 1 lección al día durante 7 días seguidos. Al cumplir la racha recibirás un código promocional para desbloquear esta Investigación Temporal y Pokémon temáticos en Pokémon GO.",
+      "requires_battles": false,
+      "activities": [
+        "📱 1 lección/día en Duolingo (7 días)",
+        "🎁 Código Investigación Temporal"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-17",
+      "end_date": "2026-12-21",
+      "date_range_label": "17 nov 2026 → 21 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://www.serebii.net/pokemongo/events/catchanewlanguagewithduolingo.shtml",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "This event is a special event themed around the Pokémon",
+            "collaboration with Duolingo offering Pokémon with language",
+            "tags"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "Aprende un nuevo idioma con Duolingo: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://www.serebii.net/pokemongo/events/catchanewlanguagewithduolingo.shtml",
+          "context_label": "Evento GO: Aprende un nuevo idioma con Duolingo"
+        }
+      ],
+      "banner_image_url": "https://www.serebii.net/pokemongo/duolingo.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii GO"
+      ],
+      "urls": [
+        "https://www.serebii.net/pokemongo/events/catchanewlanguagewithduolingo.shtml"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-22T09:23:39Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:alolan-dynamax-max-monday-sandshrew",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Sandshrew de Alola durante Lunes Max",
+      "title_original": "Dynamax Alolan Sandshrew during Max Monday",
+      "summary": "Dynamax Sandshrew de Alola puede aparecer en Combates Max desde el 21 de diciembre de 2026 hasta el 27 de diciembre de 2026. Estos Pokémon Dynamax pueden aparecer en Combates Max en Destinos de ensueño. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "date_range_label": "21 dic 2026 → 21 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Sandshrew (PC 100%: 720 (Nv.20) • 901 (Nv.25))",
+      "search_filter": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Sandshrew de Alola",
+          "subtitle": "PC 100%: 739 (Nv.20) • 924 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo/Acero",
+            "PC 100% Nv.20: 739",
+            "PC 100% Clima Nv.25: 924",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Fuego (×2.6)",
+            "• Lucha (×2.6)",
+            "• Tierra (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
+            "2. Mega Gallade (Patada Baja + Espada Santa)",
+            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
+            "4. Keldeo (Resolute) (Patada Baja + Sable Místico)",
+            "5. Terrakion (Doble Patada + Espada Santa)",
+            "6. Blaziken Oscuro (Contraataque + Esfera Aural)"
+          ],
+          "explanation": "Vulnerable a Fuego, Lucha, Tierra. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 739 (normal) o 924 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Reshiram,Gallade,Ho-Oh,Keldeo,Terrakion,Blaziken",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Dynamax Sandshrew de Alola durante Lunes Max"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Sandshrew de Alola",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_027_61_shiny.png",
+          "role": "Dinamax",
+          "cp_normal": 739,
+          "cp_boosted": 924
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Sandshrew de Alola",
+      "schedule_label": "Lun 21 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Lucario",
+        "Mega Metagross",
+        "Mega Scizor"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-12-21/"
+      ],
+      "published_at": "2026-12-21T00:03:26Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-21T05:23:41Z"
+    },
+    {
+      "id": "pogo:15-2026-choose-daydream-december-destinations-path",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Elige tu camino: Destinos de ensueño (Diciembre 15, 2026)",
+      "title_original": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+      "summary": "Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar para determinar tus tareas y bonificaciones de Investigación Temporal.",
+      "action_guide": "De qué trata: Elige tu camino Investigación Temporal te brinda la libertad de explorar Pokémon GO a tu manera durante las semanas sin eventos. Los entrenadores pueden recibir la versión semanal o diaria. Elige Explorar, Capturar o Batallar... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [
+        "🔥 Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos",
+        "🔥 Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores",
+        "🔥 Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket",
+      "highlights": [
+        "Bonificaciones: Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos; Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores; Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-21",
+      "date_range_label": "15 dic 2026 → 21 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Bonuses: Explorar (Eclosión) — 1/2 Egg Hatch Distance; Catch",
+            "(Candy) — Additional Candy al capturar Pokémon with Nice"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Combina Huevo Suerte al subir amistad o completar misiones"
+          ],
+          "explanation": "Elige tu camino: destinos de ensueño (15 de diciembre de 2026): prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+          "context_label": "Evento GO: Elige tu camino: destinos de ensueño (15 de diciembre de 2026)"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 15 dic 2026 (10:00 a. m.) al 21 dic 2026 (8:00 p. m.)",
+      "event_bonuses": [
+        "Explorar (Eclosión) — 1/2 distancia para eclosionar Huevos",
+        "Capturar (Caramelos) — Caramelos extra al capturar Pokémon con Buenos Lanzamientos o mejores",
+        "Combate (Team GO Rocket) — Componentes Misteriosos extra de Reclutas del Team GO Rocket"
+      ],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+      ],
+      "published_at": "2026-12-15T00:23:39Z",
+      "first_seen_at": "2026-11-25T04:23:37Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
       "id": "pogo:2026-dancing-moonlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -18090,6 +18011,85 @@
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-20T18:23:29Z",
       "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "pogo:2027-ano-celebren-go-inicio-nuevo",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!",
+      "title_original": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!",
+      "summary": "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta el lunes 4 de enero de 2027 a las 8 p. m., hora local",
+      "action_guide": "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta el lunes 4 de enero de 2027 a las 8 p. m., hora local",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-07",
+      "end_date": null,
+      "date_range_label": "07 dic 2026 → 07 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://pokemongolive.com/es_MX/news/new-years-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "electric",
+          "badge_label": "NOTICIA GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Desde el martes 29 de diciembre de 2026 a las 10 a. m, hasta",
+            "el lunes 4 de enero de 2027 a las 8 p. m., hora local"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Revisa Investigaciones Temporales antes del cierre",
+            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
+            "Marca el evento en el panel al completar sus premios"
+          ],
+          "explanation": "¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://pokemongolive.com/es_MX/news/new-years-2027",
+          "context_label": "Noticia GO: ¡Celebren el inicio de 2027 con el evento de Año Nuevo de Pokémon GO!"
+        }
+      ],
+      "banner_image_url": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/new-years-2027"
+      ],
+      "published_at": "2026-12-07T18:23:28Z",
+      "first_seen_at": "2026-12-07T18:23:28Z",
+      "last_updated_at": "2026-12-22T05:23:23Z"
     },
     {
       "id": "pogo:alegria-compartan-go-llegan-pago-que-regalos",
