@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from src.config import CK10_SIGNATURE
 from PIL import Image, ImageDraw
 
 from src.card_renderer import _load_font, _wrap_text
@@ -119,9 +120,11 @@ def render_pogo_tactical_card(card: PogoTacticalCard, output_path: Path) -> Path
     if s_lines:
         draw.text((54 + tw, 629), s_lines[0], font=row_font, fill="#E2E8F0")
 
-    footer = _wrap_text(draw, card.context_label, sub_font, CARD_WIDTH - 56, 1)
+    footer = _wrap_text(draw, card.context_label, sub_font, CARD_WIDTH - 420, 1)
     if footer:
         draw.text((28, 682), footer[0], font=sub_font, fill="#94A3B8")
+    sig_w = draw.textlength(CK10_SIGNATURE, font=sub_font)
+    draw.text((CARD_WIDTH - 28 - sig_w, 682), CK10_SIGNATURE, font=sub_font, fill="#38BDF8")
 
     img.save(output_path, format="PNG", optimize=True)
     return output_path

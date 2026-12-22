@@ -85,3 +85,5 @@ TELEGRAM_KIND_HEADERS = {
     ("tcgp", "event"): "✨ ¡Evento especial!",
     ("tcgp", "news"): "📣 Novedad oficial",
 }
+
+CK10_SIGNATURE = "Hecho por CK10 • +57 316 536 4723"

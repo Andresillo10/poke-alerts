@@ -12,11 +12,11 @@ from pathlib import Path
 import re
 from typing import Any
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 import requests
 
 from src.card_renderer import _clean_for_pillow, _draw_pill, _load_font, _wrap_text
-from src.config import DASHBOARD_PUBLIC_URL, REQUEST_TIMEOUT_SEC, TELEGRAM_CAPTION_LIMIT
+from src.config import CK10_SIGNATURE, DASHBOARD_PUBLIC_URL, REQUEST_TIMEOUT_SEC, TELEGRAM_CAPTION_LIMIT
 
 LOGGER = logging.getLogger(__name__)
 
@@ -297,10 +297,35 @@ def render_field_research_card_ae1(
     img = Image.new("RGB", (W, H), "#090D16")
     draw = ImageDraw.Draw(img)
 
-    # Cabecera Hero (Diseño A)
+    # Cabecera Hero (Diseño A con fondo oficial Pokémon + Pokéball translúcida + degradado cinematográfico)
     _draw_vgrad(img, (24, 58, 118), (9, 13, 22), 0, 275)
-    draw.ellipse((690, -45, 1130, 320), fill="#152B54")
-    draw.ellipse((745, 5, 1075, 275), outline="#38BDF8", width=3)
+    hero_bg_url = "https://cdn.leekduck.com/assets/img/events/events-default.jpg"
+    if session is not None:
+        try:
+            bg_resp = session.get(hero_bg_url, timeout=8)
+            if bg_resp.ok:
+                bg_im = Image.open(io.BytesIO(bg_resp.content)).convert("RGBA")
+                bg_im = ImageOps.fit(bg_im, (W, 275), method=Image.Resampling.LANCZOS)
+                # Oscurece y funde suavemente hacia #090D16 abajo para máxima legibilidad
+                overlay = Image.new("RGBA", (W, 275), (9, 13, 22, 0))
+                od = ImageDraw.Draw(overlay)
+                for y_line in range(275):
+                    alpha = int(115 + (255 - 115) * (y_line / 274.0) ** 1.35)
+                    od.line((0, y_line, W, y_line), fill=(9, 13, 22, min(255, alpha)))
+                bg_comp = Image.alpha_composite(bg_im, overlay).convert("RGB")
+                img.paste(bg_comp, (0, 0))
+        except Exception:
+            pass
+
+    # Pokéball geométrica sutil de fondo + esfera luminosa Hero
+    pb_overlay = Image.new("RGBA", (W, 275), (0, 0, 0, 0))
+    pbd = ImageDraw.Draw(pb_overlay)
+    pbd.ellipse((460, -70, 740, 210), outline=(56, 189, 248, 36), width=14)
+    pbd.line((460, 70, 740, 70), fill=(56, 189, 248, 36), width=12)
+    pbd.ellipse((568, 38, 632, 102), fill=(9, 13, 22, 140), outline=(56, 189, 248, 48), width=10)
+    pbd.ellipse((690, -45, 1130, 320), fill=(21, 43, 84, 175))
+    pbd.ellipse((745, 5, 1075, 275), outline=(56, 189, 248, 220), width=3)
+    img.paste(Image.alpha_composite(img.crop((0, 0, W, 275)).convert("RGBA"), pb_overlay).convert("RGB"), (0, 0))
 
     # Sprites protagonistas flotantes en la esfera Hero
     hero_urls: list[str] = []
@@ -388,9 +413,9 @@ def render_field_research_card_ae1(
     # Pie informativo
     draw.line((36, H - 64, W - 36, H - 64), fill="#334155", width=2)
     draw.text((40, H - 48), "Fuentes en vivo: ScrapedDuck + PoGoAPI Shinies • PC a Nivel 15", font=_load_font("regular", 18), fill="#94A3B8")
-    rt = "Centro Pokémon CK10"
-    rw = draw.textlength(rt, font=_load_font("regular", 18))
-    draw.text((W - 40 - rw, H - 48), rt, font=_load_font("regular", 18), fill="#38BDF8")
+    rt = CK10_SIGNATURE
+    rw = draw.textlength(rt, font=_load_font("bold", 18))
+    draw.text((W - 40 - rw, H - 48), rt, font=_load_font("bold", 18), fill="#38BDF8")
 
     img.save(output_path, format="PNG", optimize=True)
     return output_path

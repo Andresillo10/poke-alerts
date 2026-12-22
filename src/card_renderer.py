@@ -9,7 +9,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from src.config import GAME_LABELS, HTTP_HEADERS, KIND_LABELS
+from src.config import CK10_SIGNATURE, GAME_LABELS, HTTP_HEADERS, KIND_LABELS
 from src.event_guide import (
     build_event_action_guide,
     classify_event_activities,
@@ -791,7 +791,7 @@ def _render_pogo_infographic_card(
     foot_y = box_bottom + 14
     draw.line((36, foot_y, CARD_WIDTH - 36, foot_y), fill="#334155", width=2)
     left_footer = f"Horario: {sched_text}" if sched_text else "Estado: Activo ahora"
-    right_footer = f"Fuente: {item.source_name}  •  Estado CK10"
+    right_footer = CK10_SIGNATURE
     if draw.textlength(left_footer, font=footer_font) > content_w - 300:
         left_footer = _wrap_text(draw, left_footer, footer_font, content_w - 300, 1)[0]
     draw.text((38, foot_y + 13), _clean_for_pillow(left_footer), font=footer_font, fill="#94A3B8")
@@ -1039,7 +1039,7 @@ def _render_tcgp_infographic_card(
     foot_y = box_bottom + 14
     draw.line((36, foot_y, CARD_WIDTH - 36, foot_y), fill="#3B2A66", width=2)
     left_footer = f"Vigencia: {sched_text}" if sched_text else "Estado: Activo ahora"
-    right_footer = f"Fuente: {item.source_name}  •  Estado CK10"
+    right_footer = CK10_SIGNATURE
     if draw.textlength(left_footer, font=footer_font) > content_w - 300:
         left_footer = _wrap_text(draw, left_footer, footer_font, content_w - 300, 1)[0]
     draw.text((38, foot_y + 13), _clean_for_pillow(left_footer), font=footer_font, fill="#C4B5FD")
@@ -1201,7 +1201,7 @@ def render_alert_card(
     date_prefix = "Válido hasta:" if item.kind == "code" else "Fechas:"
     pretty_dates = format_item_dates_es(item.starts_on, item.expires_at)
     left_footer = f"{date_prefix} {pretty_dates}" if pretty_dates else "Estado: Activo ahora"
-    right_footer = f"Fuente: {item.source_name}"
+    right_footer = CK10_SIGNATURE
 
     if draw.textlength(left_footer, font=footer_font) > content_w - 260:
         left_footer = _wrap_text(draw, left_footer, footer_font, content_w - 260, 1)[0]
@@ -1326,7 +1326,7 @@ def render_weekly_filters_card(output_path: Path, *, week_label: str) -> Path:
     # Pie
     draw.line((PADDING, height - 80, width - PADDING, height - 80), fill="#334155", width=2)
     draw.text((PADDING, height - 64), "Más de 20 filtros y constructor en el Panel Web", font=footer_font, fill="#CBD5E1")
-    right_txt = "Centro Pokémon CK10"
+    right_txt = CK10_SIGNATURE
     rw = draw.textlength(right_txt, font=footer_font)
     draw.text((width - PADDING - rw, height - 64), right_txt, font=footer_font, fill="#38BDF8")
 
@@ -1455,7 +1455,7 @@ def render_last_chance_card(
 
     draw.line((PADDING, height - 76, width - PADDING, height - 76), fill="#78350F", width=2)
     draw.text((PADDING, height - 60), "Toca el botón para abrir guías, códigos o mazos", font=footer_font, fill="#FDE68A")
-    right_txt = "Centro Pokémon CK10"
+    right_txt = CK10_SIGNATURE
     rw = draw.textlength(right_txt, font=footer_font)
     draw.text((width - PADDING - rw, height - 60), right_txt, font=footer_font, fill="#FACC15")
 
