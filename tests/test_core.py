@@ -2788,7 +2788,18 @@ class CorePipelineTests(unittest.TestCase):
             compute_field_research_hash,
             render_field_research_card_ae1,
             select_featured_research_tasks,
+            should_send_monday_field_research,
         )
+
+        # Valida recordatorio automático los lunes >= 08:00 COT
+        st_fr: dict = {}
+        mon_0723_cot = datetime(2026, 12, 28, 12, 23, tzinfo=timezone.utc)  # Lunes 07:23 COT
+        mon_0823_cot = datetime(2026, 12, 28, 13, 23, tzinfo=timezone.utc)  # Lunes 08:23 COT
+        self.assertFalse(should_send_monday_field_research(st_fr, now_utc=mon_0723_cot)[0])
+        due_mon, mon_wk = should_send_monday_field_research(st_fr, now_utc=mon_0823_cot)
+        self.assertTrue(due_mon)
+        st_fr["last_field_research_monday_week"] = mon_wk
+        self.assertFalse(should_send_monday_field_research(st_fr, now_utc=mon_0823_cot)[0])
 
         raw_tasks = [
             {

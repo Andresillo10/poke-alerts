@@ -62,6 +62,7 @@ from src.field_research import (
     fetch_featured_field_research,
     render_field_research_card_ae1,
     resolve_active_research_window,
+    should_send_monday_field_research,
 )
 from src.filters_digest import build_weekly_filters_message
 from src.models import AlertItem
@@ -1533,6 +1534,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
     smart_rem_sent = False
     field_research_sent = False
     new_research_hash = ""
+    fr_monday_due, fr_monday_week = should_send_monday_field_research(state)
     if bot_token and chat_id and state.get("initialized"):
         try:
             catalog_fr = load_events_history(EVENTS_HISTORY_FILE)
@@ -1540,7 +1542,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
             fr_tasks = fetch_featured_field_research(session, limit=5)
             if fr_tasks:
                 r_hash = compute_field_research_hash(fr_tasks)
-                if args.field_research or r_hash != state.get("last_field_research_hash"):
+                if args.field_research or fr_monday_due or r_hash != state.get("last_field_research_hash"):
                     fr_png = args.out_dir / f"field_research_{r_hash}.png"
                     render_field_research_card_ae1(fr_tasks, fr_png, duration_label=fr_window, session=session)
                     fr_cap, fr_kb = build_field_research_caption(fr_tasks, duration_label=fr_window)
@@ -1609,6 +1611,8 @@ def run_pipeline(args: argparse.Namespace) -> int:
         state["last_weekly_filters_week"] = filters_week_key
     if field_research_sent and new_research_hash:
         state["last_field_research_hash"] = new_research_hash
+        if fr_monday_due:
+            state["last_field_research_monday_week"] = fr_monday_week
     if ping_sent:
         state["one_time_ping_sent"] = ping_tag
     if cd_rem_sent:

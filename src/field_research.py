@@ -236,6 +236,22 @@ def compute_field_research_hash(tasks: list[ResearchTask]) -> str:
     return hashlib.sha256(sig.encode("utf-8")).hexdigest()[:16]
 
 
+def should_send_monday_field_research(
+    state: dict[str, Any],
+    *,
+    now_utc: datetime | None = None,
+) -> tuple[bool, str]:
+    """Dispara recordatorio semanal de Misiones de Campo los lunes a partir de las 08:00 COT."""
+    ref_utc = now_utc or datetime.now(timezone.utc)
+    now_cot = ref_utc.astimezone(_COT_TZ)
+    iso = now_cot.isocalendar()
+    week_key = f"{iso.year}-W{iso.week:02d}"
+    if now_cot.weekday() == 0 and now_cot.hour >= 8:
+        if state.get("last_field_research_monday_week") != week_key:
+            return True, week_key
+    return False, week_key
+
+
 def _draw_vgrad(img: Image.Image, c1: tuple[int, int, int], c2: tuple[int, int, int], y0: int, y1: int) -> None:
     d = ImageDraw.Draw(img)
     span = max(1, y1 - y0)
