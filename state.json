@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-22T10:23:44Z",
-  "last_commit_heartbeat_utc": "2026-12-22T10:23:44Z",
+  "last_run_utc": "2026-12-22T14:23:29Z",
+  "last_commit_heartbeat_utc": "2026-12-22T14:23:29Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -413,7 +413,9 @@
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",
-    "pogo:15-2026-choose-daydream-december-destinations-path": "2026-12-21"
+    "pogo:15-2026-choose-daydream-december-destinations-path": "2026-12-21",
+    "pogo:ho-oh-raid": "2026-12-22",
+    "pogo:mega-raid-skarmory": "2026-12-22"
   },
   "pre_event_notified": {
     "pogo:dialga-raid-shadow@2026-12-20": "2026-12-20T10:23:24Z",
