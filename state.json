@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-22T18:04:01Z",
-  "last_commit_heartbeat_utc": "2026-12-22T18:04:01Z",
+  "last_run_utc": "2026-12-23T00:24:07Z",
+  "last_commit_heartbeat_utc": "2026-12-23T00:24:07Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -117,13 +117,13 @@
     "scrapedduck:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition": "2026-12-15T00:23:39Z",
     "scrapedduck:ho-oh-in-5-star-raid-battles-december-2026": "2026-11-24T23:24:35Z",
     "scrapedduck:mega-skarmory-in-mega-raids-december-2026": "2026-12-16T00:23:32Z",
-    "scrapedduck:raidhour20261223": "2026-11-24T23:24:35Z",
+    "scrapedduck:raidhour20261223": "2026-12-23T00:24:07Z",
     "scrapedduck:pokemonspotlighthour2026-12-24": "2026-11-24T23:24:35Z",
     "scrapedduck:winter-holiday-2026": "2026-12-22T00:23:41Z",
     "scrapedduck:max-mondays-2026-12-28": "2026-11-24T23:24:35Z",
     "scrapedduck:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": "2026-12-22T00:23:41Z",
     "scrapedduck:lugia-in-5-star-raid-battles-december-2026": "2026-11-25T00:24:58Z",
-    "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-11-25T00:24:58Z",
+    "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
     "scrapedduck:raidhour20261230": "2026-11-25T00:24:58Z",
     "scrapedduck:pokemonspotlighthour2026-12-31": "2026-11-25T00:24:58Z",
     "scrapedduck:new-years-2027": "2026-11-25T00:51:28Z",
@@ -316,7 +316,7 @@
     "pogo:ultra-league-mega-edition-and-holiday-cup-great": "2026-11-24T23:24:35Z",
     "pogo:ho-oh-in-5-star-raid-battles": "2026-11-24T23:24:35Z",
     "pogo:mega-skarmory-in-mega-raids": "2026-11-24T23:24:35Z",
-    "pogo:lugia-raid-hour": "2026-11-24T23:24:35Z",
+    "pogo:lugia-raid-hour": "2026-12-23T00:24:07Z",
     "pogo:delibird-spotlight-hour": "2026-11-24T23:24:35Z",
     "pogo:winter-holiday-2026": "2026-12-22T00:23:41Z",
     "pogo:dynamax-magikarp-during-max-monday": "2026-11-24T23:24:35Z",
@@ -409,7 +409,8 @@
     "tcgp:deluxe-pack-mega-january-2027-rerun": "2026-12-19T07:23:50Z",
     "tcgp:community-week": "2026-12-19T09:23:34Z",
     "pogo:gigantamax-toxtricity-max-battle-day": "2026-12-21T22:23:34Z",
-    "pogo:master-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-22T00:23:41Z"
+    "pogo:master-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-22T00:23:41Z",
+    "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z"
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",
@@ -530,7 +531,11 @@
     "scrapedduck:winter-holiday-2026": "2026-12-22T00:23:41Z",
     "pogo:winter-holiday-2026": "2026-12-22T00:23:41Z",
     "scrapedduck:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": "2026-12-22T00:23:41Z",
-    "pogo:master-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-22T00:23:41Z"
+    "pogo:master-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-22T00:23:41Z",
+    "scrapedduck:raidhour20261223": "2026-12-23T00:24:07Z",
+    "pogo:lugia-raid-hour": "2026-12-23T00:24:07Z",
+    "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
+    "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -591,7 +596,9 @@
     "tcgp:emblem-legend-ocean-silver:2026-12-20": "2026-12-20T00:23:45Z",
     "pogo:alolan-dynamax-max-monday-sandshrew:2026-12-21": "2026-12-21T00:03:27Z",
     "pogo:2026-holiday-winter:2026-12-22": "2026-12-22T00:23:41Z",
-    "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega:2026-12-22": "2026-12-22T00:23:41Z"
+    "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega:2026-12-22": "2026-12-22T00:23:41Z",
+    "pogo:lugia-raid:2026-12-23": "2026-12-23T00:24:07Z",
+    "pogo:glalie-mega-raid:2026-12-23": "2026-12-23T00:24:07Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

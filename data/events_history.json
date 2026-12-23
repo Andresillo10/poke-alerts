@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 18:23 COT",
+  "generated_at": "2026-12-22 19:24 COT",
   "stats": {
     "total": 172,
     "pogo": 152,
@@ -1074,8 +1074,8 @@
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-31",
-      "date_range_label": "20 dic 2026 → 31 dic 2026",
+      "end_date": "2026-12-30",
+      "date_range_label": "20 dic 2026 → 30 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1266,7 +1266,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -3336,9 +3336,9 @@
       "featured_pokemon": [
         {
           "name": "Lugia",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
           "role": "Incursión",
           "cp_normal": 2115,
           "cp_boosted": 2645
@@ -3367,9 +3367,9 @@
         "https://leekduck.com/events/raidhour20261223/",
         "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-23T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3444,31 +3444,6 @@
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
           "context_label": "Evento GO: Mega Glalia en Megaincursiones"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633/2041",
-            "Darkrai: PC 100% 2136/2671",
-            "Mega Beedrill: PC 100% 1054/1318",
-            "Mega Houndoom: PC 100% 1505/1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Glalie",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-          "context_label": "Evento GO: Mega Glalia en Megaincursiones"
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
@@ -3504,9 +3479,9 @@
       "urls": [
         "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-23T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -4496,7 +4471,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5296,7 +5271,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6383,7 +6358,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7700,7 +7675,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8492,7 +8467,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10624,7 +10599,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-22T23:23:42Z"
+      "last_updated_at": "2026-12-23T00:24:06Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
