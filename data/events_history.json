@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 19:24 COT",
+  "generated_at": "2026-12-23 00:23 COT",
   "stats": {
     "total": 172,
     "pogo": 152,
     "tcgp": 20,
     "codes_active": 4,
-    "active": 26,
-    "upcoming": 62,
-    "ended": 84
+    "active": 25,
+    "upcoming": 60,
+    "ended": 87
   },
   "events": [
     {
@@ -233,384 +233,6 @@
       ],
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:ho-oh-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Ho-Oh en Incursiones de 5 estrellas",
-      "title_original": "Ho-Oh Raid Hour",
-      "summary": "Ho-Oh estará en batallas de incursiones de cinco estrellas desde el 16 de diciembre de 2026 hasta el 22 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Ho-Oh de 6:00 p.m. a 7:00 p. m. hora local el 16 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Shiny activo"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Ho-Oh",
-        "✨ Variocolor disponibles: Ho-Oh",
-        "⚔️ Jefes: Ho-Oh"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Ho-Oh | Variocolor disponibles: Ho-Oh",
-      "highlights": [
-        "Pokémon destacados: Ho-Oh",
-        "Variocolor disponibles: Ho-Oh",
-        "Jefes: Ho-Oh"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "date_range_label": "16 dic 2026 → 22 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "megaevolucion1-3,4*,3*",
-      "guide_url": "https://leekduck.com/events/raidhour20261216/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Ho-Oh",
-          "subtitle": "PC 100%: 2207 (Nv.20) • 2759 (Nv.25)",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Fuego/Volador",
-            "PC 100% Nv.20: 2207",
-            "PC 100% Clima Nv.25: 2759",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Roca (×2.6)",
-            "• Agua (×1.6)",
-            "• Eléctrico (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Tyrantrum Oscuro (Lanzarrocas + Rayo Meteórico)",
-            "2. Gigalith Oscuro (Antiaéreo + Rayo Meteórico)",
-            "3. Kyogre Primigenio (Cascada + Pulso Primigenio)",
-            "4. Glimmora (Lanzarrocas + Rayo Meteórico)",
-            "5. Aggron Oscuro (Antiaéreo + Rayo Meteórico)",
-            "6. Aurorus Oscuro (Lanzarrocas + Rayo Meteórico)"
-          ],
-          "explanation": "Vulnerable a Roca, Agua, Eléctrico. Lidera tu equipo con Tyrantrum Oscuro y verifica el 100% IV al capturar: 2207 (normal) o 2759 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Tyrantrum,Gigalith,Kyogre,Glimmora,Aggron,Aurorus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633/2041",
-            "Darkrai: PC 100% 2136/2671",
-            "Mega Beedrill: PC 100% 1054/1318",
-            "Mega Houndoom: PC 100% 1505/1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Ho-Oh",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Ho-Oh",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
-          "role": "Incursión",
-          "cp_normal": 2207,
-          "cp_boosted": 2759
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Ho-Oh",
-      "schedule_label": "Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Charizard Y",
-        "Mega Rayquaza",
-        "Groudon Primigenio"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/raidhour20261216/",
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-      ],
-      "published_at": "2026-12-16T00:23:31Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Liga Combates GO",
-      "title": "Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño",
-      "title_original": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "summary": "Liga Ultra: Edición Mega y Copa Festiva: Edición Liga Súper se ejecutarán a partir del 15 de diciembre de 2026 a la 1:00 p.m. al 22 de diciembre de 2026, a las 13:00 horas. PT. Liga Ultra: El Pokémon Edición Mega debe tener 2500 CP o menos para participar. Se permiten Pokémon megaevolucionados. Copa navideña: los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar.",
-      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
-      "requires_battles": true,
-      "activities": [
-        "🏆 Combates PvP (Liga GO)"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-22",
-      "date_range_label": "15 dic 2026 → 22 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
-      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
-      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Liga Súper (1500 PC)",
-          "subtitle": "#1 Actual: Melmetal • Puntaje 94.1 (PvPoke)",
-          "primary_type": "steel",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Melmetal (94.1) [4/10/14]",
-            "#2 Mimikyu (Descubierto) (93.5) [4/14/15]",
-            "#3 Cramorant (92.6) [5/15/13]",
-            "#4 Quagsire Oscuro (92.5) [4/15/10]",
-            "#5 Quagsire (92.4) [4/15/10]",
-            "#6 Ninetales Oscuro (92.3) [4/15/14]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Impactrueno • Ferropuño Doble • Puño Dinámico",
-            "#2 Garra Umbría • Sombra Vil • Carantoña",
-            "#3 Picotazo • Surf • Vuelo",
-            "#4 Disparo Lodo • Acua Cola • Roca Afilada",
-            "#5 Disparo Lodo • Acua Cola • Roca Afilada",
-            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
-          ],
-          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Impactrueno + Ferropuño Doble + Puño Dinámico); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
-          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
-        },
-        {
-          "title": "Liga Ultra: Mega Edition",
-          "subtitle": "#1 Actual: Tinkaton • Puntaje 95.6 (PvPoke)",
-          "primary_type": "fairy",
-          "badge_label": "META LIGA GBL",
-          "left_heading": "TOP 6 META Y IV IDEAL",
-          "left_rows": [
-            "#1 Tinkaton (95.6) [12/15/15]",
-            "#2 Clefable (93.7) [4/12/15]",
-            "#3 Corviknight (93.6) [4/14/13]",
-            "#4 Muk (Alolan) (93.1) [4/15/15]",
-            "#5 Zygarde (Forma Completa) (93.1) [13/10/15]",
-            "#6 Florges (93.0) [4/13/15]"
-          ],
-          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
-          "right_rows": [
-            "#1 Viento Feérico • Martillo Colosal • Terratemblor",
-            "#2 Viento Feérico • Llama Embrujada • Fuerza Lunar",
-            "#3 Ataque Arena • Aire Afilado • Cabeza de Hierro",
-            "#4 Puya Nociva • Giro Vil • Puño Hielo",
-            "#5 Cola Dragón • Triturar • Terratemblor",
-            "Frenos al #1: Corviknight, Feraligatr, Zygarde (Forma Completa)"
-          ],
-          "explanation": "Liga Ultra: Mega Edition liderada por Tinkaton (Viento Feérico + Martillo Colosal + Terratemblor); vigila counters como Corviknight, Feraligatr, Zygarde (Forma Completa).",
-          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
-          "search_string": "Tinkaton,Clefable,Corviknight,Muk,Zygarde,Florges",
-          "info_label": "📊 Ver ranking PvPoke",
-          "info_url": "https://pvpoke.com/rankings/mega/2500/overall/",
-          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Greattusk",
-          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Mega Raid",
-          "cp_normal": 2299,
-          "cp_boosted": 2874
-        }
-      ],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 15 dic 2026 (9:00 p. m.) al 22 dic 2026 (9:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Groudon Primigenio",
-        "Mega Garchomp",
-        "Mega Heracross"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/"
-      ],
-      "published_at": "2026-12-15T00:23:39Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:mega-raid-skarmory",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Skarmory en Megaincursiones",
-      "title_original": "Mega Skarmory in Mega Raids",
-      "summary": "Mega Skarmory será en Megaincursiones desde el 16 de diciembre de 2026 a las 6 am hasta el 22 de diciembre de 2026 a las 10 pm hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Shiny activo"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega Skarmory",
-        "✨ Variocolor disponibles: Skarmory, Mega Skarmory",
-        "⚔️ Jefes: Mega Skarmory"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega Skarmory | Variocolor disponibles: Skarmory, Mega Skarmory",
-      "highlights": [
-        "Pokémon destacados: Mega Skarmory",
-        "Variocolor disponibles: Skarmory, Mega Skarmory",
-        "Jefes: Mega Skarmory",
-        "Pokémon destacados: Mega-Skarmory"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "date_range_label": "16 dic 2026 → 22 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Mega Skarmory (PC 100%: 1204 (Nv.20) • 1506 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
-      "guide_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Skarmory",
-          "subtitle": "PC 100%: 1204 (Nv.20) • 1506 (Nv.25)",
-          "primary_type": "steel",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Acero/Volador",
-            "PC 100% Nv.20: 1204",
-            "PC 100% Clima Nv.25: 1506",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Fuego (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
-            "2. Zekrom Oscuro (Rayo Carga + Rayo Fusión)",
-            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
-            "4. Mega Blaziken (Giro Fuego + Patada Ígnea)",
-            "5. Kyurem Blanco (Colmillo Hielo + Llama Fusión)",
-            "6. Regieleki (Voltiocambio + Thunder Cage)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Fuego. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 1204 (normal) o 1506 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Mega Skarmory en Megaincursiones"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Mega Skarmory",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny%20Mega%20Skarmory.png",
-          "role": "Mega Raid",
-          "cp_normal": 1204,
-          "cp_boosted": 1506
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Mega Skarmory",
-      "schedule_label": "Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Rayquaza",
-        "Mega Charizard Y",
-        "Mega Lucario"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
-      ],
-      "published_at": "2026-12-16T00:23:31Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
@@ -1028,6 +650,256 @@
       "published_at": "2026-12-22T00:23:41Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-22T05:23:23Z"
+    },
+    {
+      "id": "pogo:lugia-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Lugia en Incursiones de 5 estrellas",
+      "title_original": "Lugia Raid Hour",
+      "summary": "Lugia estará en batallas de incursiones de cinco estrellas desde el 23 de diciembre de 2026 hasta el 29 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Lugia a partir de las 6:00 p.m. a 7:00 p. m. hora local el 23 de diciembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Shiny activo"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Lugia",
+        "✨ Variocolor disponibles: Lugia",
+        "⚔️ Jefes: Lugia"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Lugia | Variocolor disponibles: Lugia",
+      "highlights": [
+        "Pokémon destacados: Lugia",
+        "Variocolor disponibles: Lugia",
+        "Jefes: Lugia"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "date_range_label": "23 dic 2026 → 29 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Lugia (PC 100%: 2115 (Nv.20) • 2645 (Nv.25))",
+      "search_filter": "Kyurem,Zekrom,Necrozma,Tyrantrum,Gigalith,Glimmora",
+      "guide_url": "https://leekduck.com/events/raidhour20261223/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Lugia",
+          "subtitle": "PC 100%: 2115 (Nv.20) • 2645 (Nv.25)",
+          "primary_type": "psychic",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Psíquico/Volador",
+            "PC 100% Nv.20: 2115",
+            "PC 100% Clima Nv.25: 2645",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Fantasma (×1.6)",
+            "• Hielo (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Kyurem Negro (Garra Umbría + Rayo Gélido)",
+            "2. Zekrom Oscuro (Rayo Carga + Rayo Fusión)",
+            "3. Necrozma Alas del Alba (Garra Umbría + Rayo Umbrío)",
+            "4. Tyrantrum Oscuro (Lanzarrocas + Rayo Meteórico)",
+            "5. Gigalith Oscuro (Antiaéreo + Rayo Meteórico)",
+            "6. Glimmora (Lanzarrocas + Rayo Meteórico)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Fantasma, Hielo. Lidera tu equipo con Kyurem Negro y verifica el 100% IV al capturar: 2115 (normal) o 2645 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Kyurem,Zekrom,Necrozma,Tyrantrum,Gigalith,Glimmora",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Lugia en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633/2041",
+            "Darkrai: PC 100% 2136/2671",
+            "Mega Beedrill: PC 100% 1054/1318",
+            "Mega Houndoom: PC 100% 1505/1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Lugia",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+          "context_label": "Evento GO: Lugia en Incursiones de 5 estrellas"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Lugia",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Incursión",
+          "cp_normal": 2115,
+          "cp_boosted": 2645
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Lugia",
+      "schedule_label": "Del 23 dic 2026 (6:00 a. m.) al 29 dic 2026 (10:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Alakazam",
+        "Mega Latios"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261223/",
+        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+      ],
+      "published_at": "2026-12-23T00:24:06Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-23T05:23:25Z"
+    },
+    {
+      "id": "pogo:glalie-mega-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Glalia en Megaincursiones",
+      "title_original": "Mega Glalie in Mega Raids",
+      "summary": "Mega Glalie será en Megaincursiones desde el 23 de diciembre de 2026 a las 6 a.m. hasta el 29 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Shiny activo"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Glalia",
+        "✨ Variocolor disponibles: Glalie, Mega Glalie",
+        "⚔️ Jefes: Mega Glalie"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Glalia | Variocolor disponibles: Glalie, Mega Glalie",
+      "highlights": [
+        "Pokémon destacados: Mega Glalia",
+        "Variocolor disponibles: Glalie, Mega Glalie",
+        "Jefes: Mega Glalie",
+        "Pokémon destacados: Mega Glalie"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "date_range_label": "23 dic 2026 → 29 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Mega Glalie (PC 100%: 1203 (Nv.20) • 1504 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+      "guide_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Glalie",
+          "subtitle": "PC 100%: 1203 (Nv.20) • 1504 (Nv.25)",
+          "primary_type": "ice",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Hielo",
+            "PC 100% Nv.20: 1203",
+            "PC 100% Clima Nv.25: 1504",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Acero (×1.6)",
+            "• Fuego (×1.6)",
+            "• Lucha (×1.6)",
+            "• Roca (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zamazenta (Escudo Supremo) (Garra Metal + Embate Supremo)",
+            "2. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
+            "3. Mega Gallade (Patada Baja + Espada Santa)",
+            "4. Necrozma Melena Crepuscular (Garra Metal + Meteoimpacto)",
+            "5. Zacian (Espada Suprema) (Garra Metal + Tajo Supremo)",
+            "6. Tyrantrum Oscuro (Lanzarrocas + Rayo Meteórico)"
+          ],
+          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Escudo Supremo) y verifica el 100% IV al capturar: 1203 (normal) o 1504 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Glalia en Megaincursiones"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Mega Glalie",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
+          "role": "Mega Raid",
+          "cp_normal": 1203,
+          "cp_boosted": 1504
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Mega Glalie",
+      "schedule_label": "Del 23 dic 2026 (6:00 a. m.) al 29 dic 2026 (10:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Glalie",
+        "Mega Abomasnow"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+      ],
+      "published_at": "2026-12-23T00:24:06Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "tcgp:emblem-legend-ocean-silver",
@@ -3234,256 +3106,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:lugia-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Lugia en Incursiones de 5 estrellas",
-      "title_original": "Lugia Raid Hour",
-      "summary": "Lugia estará en batallas de incursiones de cinco estrellas desde el 23 de diciembre de 2026 hasta el 29 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Lugia a partir de las 6:00 p.m. a 7:00 p. m. hora local el 23 de diciembre.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Shiny activo"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Lugia",
-        "✨ Variocolor disponibles: Lugia",
-        "⚔️ Jefes: Lugia"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Lugia | Variocolor disponibles: Lugia",
-      "highlights": [
-        "Pokémon destacados: Lugia",
-        "Variocolor disponibles: Lugia",
-        "Jefes: Lugia"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "date_range_label": "23 dic 2026 → 29 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Lugia (PC 100%: 2115 (Nv.20) • 2645 (Nv.25))",
-      "search_filter": "Kyurem,Zekrom,Necrozma,Tyrantrum,Gigalith,Glimmora",
-      "guide_url": "https://leekduck.com/events/raidhour20261223/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Lugia",
-          "subtitle": "PC 100%: 2115 (Nv.20) • 2645 (Nv.25)",
-          "primary_type": "psychic",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Psíquico/Volador",
-            "PC 100% Nv.20: 2115",
-            "PC 100% Clima Nv.25: 2645",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Fantasma (×1.6)",
-            "• Hielo (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Kyurem Negro (Garra Umbría + Rayo Gélido)",
-            "2. Zekrom Oscuro (Rayo Carga + Rayo Fusión)",
-            "3. Necrozma Alas del Alba (Garra Umbría + Rayo Umbrío)",
-            "4. Tyrantrum Oscuro (Lanzarrocas + Rayo Meteórico)",
-            "5. Gigalith Oscuro (Antiaéreo + Rayo Meteórico)",
-            "6. Glimmora (Lanzarrocas + Rayo Meteórico)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Fantasma, Hielo. Lidera tu equipo con Kyurem Negro y verifica el 100% IV al capturar: 2115 (normal) o 2645 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Kyurem,Zekrom,Necrozma,Tyrantrum,Gigalith,Glimmora",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Lugia en Incursiones de 5 estrellas"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633/2041",
-            "Darkrai: PC 100% 2136/2671",
-            "Mega Beedrill: PC 100% 1054/1318",
-            "Mega Houndoom: PC 100% 1505/1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Lugia",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-          "context_label": "Evento GO: Lugia en Incursiones de 5 estrellas"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Lugia",
-          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Incursión",
-          "cp_normal": 2115,
-          "cp_boosted": 2645
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Lugia",
-      "schedule_label": "Del 23 dic 2026 (6:00 a. m.) al 29 dic 2026 (10:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Rayquaza",
-        "Mega Alakazam",
-        "Mega Latios"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/raidhour20261223/",
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-      ],
-      "published_at": "2026-12-23T00:24:06Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
-    },
-    {
-      "id": "pogo:glalie-mega-raid",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Incursiones GO",
-      "title": "Mega Glalia en Megaincursiones",
-      "title_original": "Mega Glalie in Mega Raids",
-      "summary": "Mega Glalie será en Megaincursiones desde el 23 de diciembre de 2026 a las 6 a.m. hasta el 29 de diciembre de 2026 a las 10 p.m. hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
-      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
-      "requires_battles": true,
-      "activities": [
-        "⚔️ Incursiones en Gimnasios",
-        "✨ Shiny activo"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Mega Glalia",
-        "✨ Variocolor disponibles: Glalie, Mega Glalie",
-        "⚔️ Jefes: Mega Glalie"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
-      "rewards": "Pokémon destacados: Mega Glalia | Variocolor disponibles: Glalie, Mega Glalie",
-      "highlights": [
-        "Pokémon destacados: Mega Glalia",
-        "Variocolor disponibles: Glalie, Mega Glalie",
-        "Jefes: Mega Glalie",
-        "Pokémon destacados: Mega Glalie"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "date_range_label": "23 dic 2026 → 29 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Mega Glalie (PC 100%: 1203 (Nv.20) • 1504 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
-      "search_filter": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-      "guide_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Mega Glalie",
-          "subtitle": "PC 100%: 1203 (Nv.20) • 1504 (Nv.25)",
-          "primary_type": "ice",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Hielo",
-            "PC 100% Nv.20: 1203",
-            "PC 100% Clima Nv.25: 1504",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Acero (×1.6)",
-            "• Fuego (×1.6)",
-            "• Lucha (×1.6)",
-            "• Roca (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zamazenta (Escudo Supremo) (Garra Metal + Embate Supremo)",
-            "2. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
-            "3. Mega Gallade (Patada Baja + Espada Santa)",
-            "4. Necrozma Melena Crepuscular (Garra Metal + Meteoimpacto)",
-            "5. Zacian (Espada Suprema) (Garra Metal + Tajo Supremo)",
-            "6. Tyrantrum Oscuro (Lanzarrocas + Rayo Meteórico)"
-          ],
-          "explanation": "Vulnerable a Acero, Fuego, Lucha. Lidera tu equipo con Zamazenta (Escudo Supremo) y verifica el 100% IV al capturar: 1203 (normal) o 1504 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zamazenta,Reshiram,Gallade,Necrozma,Zacian,Tyrantrum",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Mega Glalia en Megaincursiones"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Mega Glalie",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
-          "role": "Mega Raid",
-          "cp_normal": 1203,
-          "cp_boosted": 1504
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Mega Glalie",
-      "schedule_label": "Del 23 dic 2026 (6:00 a. m.) al 29 dic 2026 (10:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Glalie",
-        "Mega Abomasnow"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
-      ],
-      "published_at": "2026-12-23T00:24:06Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
-    },
-    {
       "id": "pogo:minun-plusle-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4471,7 +4093,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -5271,7 +4893,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -6358,7 +5980,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7675,7 +7297,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8467,7 +8089,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10599,7 +10221,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-23T00:24:06Z"
+      "last_updated_at": "2026-12-23T05:23:25Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -15899,6 +15521,384 @@
       ],
       "published_at": "2026-12-15T00:23:39Z",
       "first_seen_at": "2026-11-25T04:23:37Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:ho-oh-raid",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Ho-Oh en Incursiones de 5 estrellas",
+      "title_original": "Ho-Oh Raid Hour",
+      "summary": "Ho-Oh estará en batallas de incursiones de cinco estrellas desde el 16 de diciembre de 2026 hasta el 22 de diciembre de 2026. Los jefes de incursión cambian a las 6:00 a. m. hora local. Horas de incursión También habrá un Hora de Incursiones con Ho-Oh de 6:00 p.m. a 7:00 p. m. hora local el 16 de diciembre.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Shiny activo"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Ho-Oh",
+        "✨ Variocolor disponibles: Ho-Oh",
+        "⚔️ Jefes: Ho-Oh"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Ho-Oh | Variocolor disponibles: Ho-Oh",
+      "highlights": [
+        "Pokémon destacados: Ho-Oh",
+        "Variocolor disponibles: Ho-Oh",
+        "Jefes: Ho-Oh"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_range_label": "16 dic 2026 → 22 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "megaevolucion1-3,4*,3*",
+      "guide_url": "https://leekduck.com/events/raidhour20261216/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Ho-Oh",
+          "subtitle": "PC 100%: 2207 (Nv.20) • 2759 (Nv.25)",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Fuego/Volador",
+            "PC 100% Nv.20: 2207",
+            "PC 100% Clima Nv.25: 2759",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Roca (×2.6)",
+            "• Agua (×1.6)",
+            "• Eléctrico (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Tyrantrum Oscuro (Lanzarrocas + Rayo Meteórico)",
+            "2. Gigalith Oscuro (Antiaéreo + Rayo Meteórico)",
+            "3. Kyogre Primigenio (Cascada + Pulso Primigenio)",
+            "4. Glimmora (Lanzarrocas + Rayo Meteórico)",
+            "5. Aggron Oscuro (Antiaéreo + Rayo Meteórico)",
+            "6. Aurorus Oscuro (Lanzarrocas + Rayo Meteórico)"
+          ],
+          "explanation": "Vulnerable a Roca, Agua, Eléctrico. Lidera tu equipo con Tyrantrum Oscuro y verifica el 100% IV al capturar: 2207 (normal) o 2759 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Tyrantrum,Gigalith,Kyogre,Glimmora,Aggron,Aurorus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
+        },
+        {
+          "title": "Plan Táctico de Incursiones",
+          "subtitle": "Jefes actuales en rotación y checklist previo",
+          "primary_type": "fire",
+          "badge_label": "GUÍA RAIDS GO",
+          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
+          "left_rows": [
+            "Cresselia: PC 100% 1633/2041",
+            "Darkrai: PC 100% 2136/2671",
+            "Mega Beedrill: PC 100% 1054/1318",
+            "Mega Houndoom: PC 100% 1505/1882"
+          ],
+          "right_heading": "PREPARACIÓN RECOMENDADA",
+          "right_rows": [
+            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
+            "Arma equipo predefinido antes de entrar al lobby",
+            "Combina Huevo Suerte si encadenas varias incursiones"
+          ],
+          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
+          "search_label": "Filtro rápido de atacantes / megas:",
+          "search_string": "Ho-Oh",
+          "info_label": "🔎 Ver jefes en LeekDuck",
+          "info_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+          "context_label": "Evento GO: Ho-Oh en Incursiones de 5 estrellas"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Ho-Oh",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
+          "role": "Incursión",
+          "cp_normal": 2207,
+          "cp_boosted": 2759
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Ho-Oh",
+      "schedule_label": "Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Charizard Y",
+        "Mega Rayquaza",
+        "Groudon Primigenio"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/raidhour20261216/",
+        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+      ],
+      "published_at": "2026-12-16T00:23:31Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:cup-daydream-destinations-edition-great-holiday-league-mega-ultra",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Liga Combates GO",
+      "title": "Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño",
+      "title_original": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "summary": "Liga Ultra: Edición Mega y Copa Festiva: Edición Liga Súper se ejecutarán a partir del 15 de diciembre de 2026 a la 1:00 p.m. al 22 de diciembre de 2026, a las 13:00 horas. PT. Liga Ultra: El Pokémon Edición Mega debe tener 2500 CP o menos para participar. Se permiten Pokémon megaevolucionados. Copa navideña: los Pokémon de la edición Liga Súper deben tener 1500 CP o menos para participar.",
+      "action_guide": "Qué tienes que hacer: entra a Menú ➔ Combates (Liga Combates GO) y compite contra otros entrenadores con un equipo de 3 Pokémon dentro del límite de PC de la liga activa. Revisa abajo el ranking Top PvPoke y sus ataques ideales.",
+      "requires_battles": true,
+      "activities": [
+        "🏆 Combates PvP (Liga GO)"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-22",
+      "date_range_label": "15 dic 2026 → 22 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Liga Súper (1500 PC) (#1 Actual: Melmetal • Score 93.9 (PvPoke)) • Liga Ultra: Mega Edition (#1 Actual: Tinkaton • Score 95.3 (PvPoke))",
+      "search_filter": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
+      "guide_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Liga Súper (1500 PC)",
+          "subtitle": "#1 Actual: Melmetal • Puntaje 94.1 (PvPoke)",
+          "primary_type": "steel",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Melmetal (94.1) [4/10/14]",
+            "#2 Mimikyu (Descubierto) (93.5) [4/14/15]",
+            "#3 Cramorant (92.6) [5/15/13]",
+            "#4 Quagsire Oscuro (92.5) [4/15/10]",
+            "#5 Quagsire (92.4) [4/15/10]",
+            "#6 Ninetales Oscuro (92.3) [4/15/14]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Impactrueno • Ferropuño Doble • Puño Dinámico",
+            "#2 Garra Umbría • Sombra Vil • Carantoña",
+            "#3 Picotazo • Surf • Vuelo",
+            "#4 Disparo Lodo • Acua Cola • Roca Afilada",
+            "#5 Disparo Lodo • Acua Cola • Roca Afilada",
+            "Frenos al #1: Ninetales Oscuro, Marowak, Clodsire"
+          ],
+          "explanation": "Liga Súper (1500 PC) liderada por Melmetal (Impactrueno + Ferropuño Doble + Puño Dinámico); vigila counters como Ninetales Oscuro, Marowak, Clodsire.",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Melmetal,Mimikyu,Cramorant,Quagsire,Ninetales",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/",
+          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
+        },
+        {
+          "title": "Liga Ultra: Mega Edition",
+          "subtitle": "#1 Actual: Tinkaton • Puntaje 95.6 (PvPoke)",
+          "primary_type": "fairy",
+          "badge_label": "META LIGA GBL",
+          "left_heading": "TOP 6 META Y IV IDEAL",
+          "left_rows": [
+            "#1 Tinkaton (95.6) [12/15/15]",
+            "#2 Clefable (93.7) [4/12/15]",
+            "#3 Corviknight (93.6) [4/14/13]",
+            "#4 Muk (Alolan) (93.1) [4/15/15]",
+            "#5 Zygarde (Forma Completa) (93.1) [13/10/15]",
+            "#6 Florges (93.0) [4/13/15]"
+          ],
+          "right_heading": "MOVESET ÓPTIMO Y FRENOS",
+          "right_rows": [
+            "#1 Viento Feérico • Martillo Colosal • Terratemblor",
+            "#2 Viento Feérico • Llama Embrujada • Fuerza Lunar",
+            "#3 Ataque Arena • Aire Afilado • Cabeza de Hierro",
+            "#4 Puya Nociva • Giro Vil • Puño Hielo",
+            "#5 Cola Dragón • Triturar • Terratemblor",
+            "Frenos al #1: Corviknight, Feraligatr, Zygarde (Forma Completa)"
+          ],
+          "explanation": "Liga Ultra: Mega Edition liderada por Tinkaton (Viento Feérico + Martillo Colosal + Terratemblor); vigila counters como Corviknight, Feraligatr, Zygarde (Forma Completa).",
+          "search_label": "Filtro caja Top Meta GBL (toca para copiar):",
+          "search_string": "Tinkaton,Clefable,Corviknight,Muk,Zygarde,Florges",
+          "info_label": "📊 Ver ranking PvPoke",
+          "info_url": "https://pvpoke.com/rankings/mega/2500/overall/",
+          "context_label": "Evento GO: Liga Ultra: Edición Mega y Copa navideña: Edición Liga Súper | Destinos de ensueño"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Greattusk",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Mega Raid",
+          "cp_normal": 2299,
+          "cp_boosted": 2874
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 15 dic 2026 (9:00 p. m.) al 22 dic 2026 (9:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Groudon Primigenio",
+        "Mega Garchomp",
+        "Mega Heracross"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/"
+      ],
+      "published_at": "2026-12-15T00:23:39Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:mega-raid-skarmory",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Incursiones GO",
+      "title": "Mega Skarmory en Megaincursiones",
+      "title_original": "Mega Skarmory in Mega Raids",
+      "summary": "Mega Skarmory será en Megaincursiones desde el 16 de diciembre de 2026 a las 6 am hasta el 22 de diciembre de 2026 a las 10 pm hora local. Los jefes de incursión cambian a las 6:00 a. m. hora local.",
+      "action_guide": "Qué tienes que hacer: busca este jefe en Gimnasios cercanos o entra con pase remoto, derrótalo usando los Top Counters listados abajo y activa una Mega del mismo tipo del jefe para ganar Caramelos XL extra al atraparlo. Compara el PC de captura para saber si es 100% IV / Shiny.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Incursiones en Gimnasios",
+        "✨ Shiny activo"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Mega Skarmory",
+        "✨ Variocolor disponibles: Skarmory, Mega Skarmory",
+        "⚔️ Jefes: Mega Skarmory"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Incursiones Raids Hora Legendaria Gimnasios Counters Hundo",
+      "rewards": "Pokémon destacados: Mega Skarmory | Variocolor disponibles: Skarmory, Mega Skarmory",
+      "highlights": [
+        "Pokémon destacados: Mega Skarmory",
+        "Variocolor disponibles: Skarmory, Mega Skarmory",
+        "Jefes: Mega Skarmory",
+        "Pokémon destacados: Mega-Skarmory"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_range_label": "16 dic 2026 → 22 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Mega Skarmory (PC 100%: 1204 (Nv.20) • 1506 (Nv.25)) • Plan Táctico de Incursiones (Jefes actuales en rotación y checklist previo)",
+      "search_filter": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
+      "guide_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Mega Skarmory",
+          "subtitle": "PC 100%: 1204 (Nv.20) • 1506 (Nv.25)",
+          "primary_type": "steel",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Acero/Volador",
+            "PC 100% Nv.20: 1204",
+            "PC 100% Clima Nv.25: 1506",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Fuego (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Reshiram Oscuro (Colmillo Ígneo + Llama Fusión)",
+            "2. Zekrom Oscuro (Rayo Carga + Rayo Fusión)",
+            "3. Ho-Oh Oscuro (Calcinación + Fuego Sagrado)",
+            "4. Mega Blaziken (Giro Fuego + Patada Ígnea)",
+            "5. Kyurem Blanco (Colmillo Hielo + Llama Fusión)",
+            "6. Regieleki (Voltiocambio + Thunder Cage)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Fuego. Lidera tu equipo con Reshiram Oscuro y verifica el 100% IV al capturar: 1204 (normal) o 1506 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Reshiram,Zekrom,Ho-Oh,Blaziken,Kyurem,Regieleki",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Mega Skarmory en Megaincursiones"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Mega Skarmory",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny%20Mega%20Skarmory.png",
+          "role": "Mega Raid",
+          "cp_normal": 1204,
+          "cp_boosted": 1506
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Mega Skarmory",
+      "schedule_label": "Del 16 dic 2026 (6:00 a. m.) al 22 dic 2026 (10:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Charizard Y",
+        "Mega Lucario"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+      ],
+      "published_at": "2026-12-16T00:23:31Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
