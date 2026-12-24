@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 05:23 COT",
+  "generated_at": "2026-12-24 08:23 COT",
   "stats": {
-    "total": 172,
+    "total": 173,
     "pogo": 152,
-    "tcgp": 20,
+    "tcgp": 21,
     "codes_active": 4,
     "active": 26,
-    "upcoming": 59,
+    "upcoming": 60,
     "ended": 87
   },
   "events": [
@@ -4071,7 +4071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T10:23:25Z"
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4871,7 +4871,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T10:23:25Z"
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5003,6 +5003,81 @@
       "published_at": "2026-12-17T14:23:24Z",
       "first_seen_at": "2026-12-17T14:23:24Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "tcgp:gift-new-year",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Regalo de Año Nuevo Misiones",
+      "title_original": "New Year Gift Missions",
+      "summary": "Este evento es un evento de misión especial para celebrar el Año Nuevo, que incluye artículos temáticos sobre Piplup y Misiones que requieren iniciar sesión.",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "📅 Iniciar sesión",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda)",
+        "Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 3) → 30× Cupón de evento",
+        "Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster",
+        "Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas)",
+        "Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 7) → 30× Cupón de evento",
+        "Inicia sesión (Día 8) → 5000× Polvo Iris",
+        "Inicia sesión (Día 9) → 1× Piplup (Tapete)",
+        "Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster",
+        "Inicia sesión (Día 11) → 30× Cupón de evento",
+        "Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 13) → 24× Reloj de arena comercial",
+        "Inicia sesión (Día 14) → 5000× Polvo Iris",
+        "Completa 1 misión → 120× Reloj de Arena de Sobres",
+        "Completa 8 misiones → 10× Sobre Deluxe Mega Booster"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda) | Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas) | Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Piplup (Tapete) | Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 13) → 24× Reloj de arena comercial | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 1 misión → 120× Reloj de Arena de Sobres | Completa 8 misiones → 10× Sobre Deluxe Mega Booster",
+      "highlights": [
+        "Misiones: Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda) | Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas) | Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Piplup (Tapete) | Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 13) → 24× Reloj de arena comercial | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 1 misión → 120× Reloj de Arena de Sobres | Completa 8 misiones → 10× Sobre Deluxe Mega Booster"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-25",
+      "end_date": "2027-01-14",
+      "date_range_label": "25 dic 2026 → 14 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/newyeargiftmissions.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "2026-12-24T13:23:22Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml"
+      ],
+      "published_at": "2026-12-24T13:23:25Z",
+      "first_seen_at": "2026-12-24T13:23:25Z",
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5958,7 +6033,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T10:23:25Z"
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7275,7 +7350,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T10:23:25Z"
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8067,7 +8142,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T10:23:25Z"
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10199,7 +10274,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T10:23:25Z"
+      "last_updated_at": "2026-12-24T13:23:25Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
