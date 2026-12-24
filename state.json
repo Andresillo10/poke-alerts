@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-24T13:23:26Z",
-  "last_commit_heartbeat_utc": "2026-12-24T13:23:26Z",
+  "last_run_utc": "2026-12-24T14:46:38Z",
+  "last_commit_heartbeat_utc": "2026-12-24T14:46:38Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -206,7 +206,7 @@
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml": "2026-12-20T00:23:45Z",
     "scrapedduck:gigantamax-toxtricity-max-battle-day-2027": "2026-12-21T22:23:34Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2": "2026-12-22T01:23:24Z",
-    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-24T13:23:26Z"
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-24T14:46:38Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -412,7 +412,7 @@
     "pogo:gigantamax-toxtricity-max-battle-day": "2026-12-21T22:23:34Z",
     "pogo:master-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-22T00:23:41Z",
     "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z",
-    "tcgp:new-year-gift": "2026-12-24T13:23:26Z"
+    "tcgp:new-year-gift": "2026-12-24T14:46:38Z"
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",

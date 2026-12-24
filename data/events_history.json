@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 08:23 COT",
+  "generated_at": "2026-12-24 09:46 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
@@ -4071,7 +4071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4871,7 +4871,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5050,7 +5050,7 @@
       "end_date": "2027-01-14",
       "date_range_label": "25 dic 2026 → 14 ene 2027",
       "status": "proximo",
-      "tactical_summary": "",
+      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
       "search_filter": "",
       "guide_url": "https://ptcgpocket.gg/tier-list/",
       "recommended_decks": [],
@@ -5075,9 +5075,9 @@
       "urls": [
         "https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml"
       ],
-      "published_at": "2026-12-24T13:23:25Z",
+      "published_at": "2026-12-24T14:46:37Z",
       "first_seen_at": "2026-12-24T13:23:25Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6033,7 +6033,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7350,7 +7350,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8142,7 +8142,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10274,7 +10274,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T13:23:25Z"
+      "last_updated_at": "2026-12-24T14:46:37Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
