@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-23T10:23:29Z",
-  "last_commit_heartbeat_utc": "2026-12-23T10:23:29Z",
+  "last_run_utc": "2026-12-24T00:23:41Z",
+  "last_commit_heartbeat_utc": "2026-12-24T00:23:41Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -118,7 +118,7 @@
     "scrapedduck:ho-oh-in-5-star-raid-battles-december-2026": "2026-11-24T23:24:35Z",
     "scrapedduck:mega-skarmory-in-mega-raids-december-2026": "2026-12-16T00:23:32Z",
     "scrapedduck:raidhour20261223": "2026-12-23T00:24:07Z",
-    "scrapedduck:pokemonspotlighthour2026-12-24": "2026-11-24T23:24:35Z",
+    "scrapedduck:pokemonspotlighthour2026-12-24": "2026-12-24T00:23:41Z",
     "scrapedduck:winter-holiday-2026": "2026-12-22T00:23:41Z",
     "scrapedduck:max-mondays-2026-12-28": "2026-11-24T23:24:35Z",
     "scrapedduck:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": "2026-12-22T00:23:41Z",
@@ -317,7 +317,7 @@
     "pogo:ho-oh-in-5-star-raid-battles": "2026-11-24T23:24:35Z",
     "pogo:mega-skarmory-in-mega-raids": "2026-11-24T23:24:35Z",
     "pogo:lugia-raid-hour": "2026-12-23T00:24:07Z",
-    "pogo:delibird-spotlight-hour": "2026-11-24T23:24:35Z",
+    "pogo:delibird-spotlight-hour": "2026-12-24T00:23:41Z",
     "pogo:winter-holiday-2026": "2026-12-22T00:23:41Z",
     "pogo:dynamax-magikarp-during-max-monday": "2026-11-24T23:24:35Z",
     "pogo:master-league-mega-edition-and-holiday-cup-great": "2026-11-25T00:24:58Z",
@@ -538,7 +538,9 @@
     "scrapedduck:raidhour20261223": "2026-12-23T00:24:07Z",
     "pogo:lugia-raid-hour": "2026-12-23T00:24:07Z",
     "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
-    "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z"
+    "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z",
+    "scrapedduck:pokemonspotlighthour2026-12-24": "2026-12-24T00:23:41Z",
+    "pogo:delibird-spotlight-hour": "2026-12-24T00:23:41Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -601,7 +603,8 @@
     "pogo:2026-holiday-winter:2026-12-22": "2026-12-22T00:23:41Z",
     "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega:2026-12-22": "2026-12-22T00:23:41Z",
     "pogo:lugia-raid:2026-12-23": "2026-12-23T00:24:07Z",
-    "pogo:glalie-mega-raid:2026-12-23": "2026-12-23T00:24:07Z"
+    "pogo:glalie-mega-raid:2026-12-23": "2026-12-23T00:24:07Z",
+    "pogo:delibird-spotlight:2026-12-24": "2026-12-24T00:23:41Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

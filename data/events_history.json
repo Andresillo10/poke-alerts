@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23 16:23 COT",
+  "generated_at": "2026-12-23 19:23 COT",
   "stats": {
     "total": 172,
     "pogo": 152,
@@ -2644,40 +2644,18 @@
           "left_rows": [
             "Base: Delibird (PC 100%)",
             "• Salvaje máx Nv.30: 938",
-            "• Clima máx Nv.35: 1016",
-            "• Misión/Huevo: 469/625"
+            "• Clima máx Nv.35:  1016",
+            "• Misión / Huevo:   469 / 625"
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "PvE Raids (Hielo): Quick Attack + Fly"
+            "PvE Raids (Hielo): Ataque Rápido + Vuelo"
           ],
-          "explanation": "Familia Delibird: revisa 938 (Nv.30) y 1016 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Quick Attack + Fly.",
+          "explanation": "Familia Delibird: revisa 938 (Nv.30) y 1016 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Ataque Rápido + Vuelo.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Delibird&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/delibird/",
-          "context_label": "Evento GO: Delibird Hora del Pokémon Destacado"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: 2× Catch XP",
-            "Featured Pokémon: Delibird",
-            "Shinies available: Delibird"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Combina Huevo Suerte al subir amistad o completar misiones"
-          ],
-          "explanation": "Delibird Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Delibird&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
           "context_label": "Evento GO: Delibird Hora del Pokémon Destacado"
         }
       ],
@@ -2717,9 +2695,9 @@
       "urls": [
         "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-24T00:23:33Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "pogo:chingling-hatch",
@@ -4093,7 +4071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4893,7 +4871,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5980,7 +5958,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7297,7 +7275,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8089,7 +8067,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10221,7 +10199,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T00:23:33Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
