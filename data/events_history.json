@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23 22:23 COT",
+  "generated_at": "2026-12-24 00:23 COT",
   "stats": {
     "total": 172,
     "pogo": 152,
     "tcgp": 20,
     "codes_active": 4,
-    "active": 25,
-    "upcoming": 60,
+    "active": 26,
+    "upcoming": 59,
     "ended": 87
   },
   "events": [
@@ -234,6 +234,110 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:delibird-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Delibird Hora del Pokémon Destacado",
+      "title_original": "Delibird Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 24 de diciembre: El Pokémon destacados es Delibird y el bono especial es 2× PX por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Delibird",
+        "✨ Variocolor disponibles: Delibird",
+        "🔥 2× PX por captura"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× PX por captura | Pokémon destacados: Delibird | Variocolor disponibles: Delibird",
+      "highlights": [
+        "Pokémon destacados: Delibird",
+        "Variocolor disponibles: Delibird",
+        "Bonificaciones: 2× PX por captura"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "date_range_label": "24 dic 2026 → 24 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Delibird (Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Delibird&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Delibird",
+          "subtitle": "Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016",
+          "primary_type": "ice",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Delibird (PC 100%)",
+            "• Salvaje máx Nv.30: 938",
+            "• Clima máx Nv.35:  1016",
+            "• Misión / Huevo:   469 / 625"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Hielo): Ataque Rápido + Vuelo"
+          ],
+          "explanation": "Familia Delibird: revisa 938 (Nv.30) y 1016 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Ataque Rápido + Vuelo.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Delibird&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/delibird/",
+          "context_label": "Evento GO: Delibird Hora del Pokémon Destacado"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Delibird",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00_shiny.png",
+          "role": "Salvaje",
+          "cp_normal": 938,
+          "cp_boosted": 1016
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Delibird",
+      "schedule_label": "Jue 24 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [
+        "2× PX por captura"
+      ],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Charizard Y",
+        "Mega Salamence"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
+      ],
+      "published_at": "2026-12-24T00:23:33Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "tcgp:card-holidays-promo-themed-winter",
@@ -2596,110 +2700,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:delibird-spotlight",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Delibird Hora del Pokémon Destacado",
-      "title_original": "Delibird Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 24 de diciembre: El Pokémon destacados es Delibird y el bono especial es 2× PX por captura.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Delibird",
-        "✨ Variocolor disponibles: Delibird",
-        "🔥 2× PX por captura"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× PX por captura | Pokémon destacados: Delibird | Variocolor disponibles: Delibird",
-      "highlights": [
-        "Pokémon destacados: Delibird",
-        "Variocolor disponibles: Delibird",
-        "Bonificaciones: 2× PX por captura"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "date_range_label": "24 dic 2026 → 24 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Delibird (Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Delibird&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Delibird",
-          "subtitle": "Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016",
-          "primary_type": "ice",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Delibird (PC 100%)",
-            "• Salvaje máx Nv.30: 938",
-            "• Clima máx Nv.35:  1016",
-            "• Misión / Huevo:   469 / 625"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Hielo): Ataque Rápido + Vuelo"
-          ],
-          "explanation": "Familia Delibird: revisa 938 (Nv.30) y 1016 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Ataque Rápido + Vuelo.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Delibird&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/delibird/",
-          "context_label": "Evento GO: Delibird Hora del Pokémon Destacado"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Delibird",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00_shiny.png",
-          "role": "Salvaje",
-          "cp_normal": 938,
-          "cp_boosted": 1016
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Delibird",
-      "schedule_label": "Jue 24 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [
-        "2× PX por captura"
-      ],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Rayquaza",
-        "Mega Charizard Y",
-        "Mega Salamence"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
-      ],
-      "published_at": "2026-12-24T00:23:33Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
-    },
-    {
       "id": "pogo:chingling-hatch",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4071,7 +4071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T03:23:21Z"
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4871,7 +4871,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T03:23:21Z"
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5958,7 +5958,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T03:23:21Z"
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7275,7 +7275,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T03:23:21Z"
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8067,7 +8067,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T03:23:21Z"
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10199,7 +10199,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T03:23:21Z"
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
