@@ -1,1 +1,1 @@
-﻿resend: pogolive:/es_MX/news/paid-gifts-2026
+﻿resend: serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml
