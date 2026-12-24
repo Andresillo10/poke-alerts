@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23 19:23 COT",
+  "generated_at": "2026-12-23 21:23 COT",
   "stats": {
     "total": 172,
     "pogo": 152,
@@ -332,7 +332,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-23T20:23:26Z",
+      "decks_checked_at": "2026-12-24T02:23:37Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -946,8 +946,8 @@
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-30",
-      "date_range_label": "20 dic 2026 → 30 dic 2026",
+      "end_date": "2026-12-31",
+      "date_range_label": "20 dic 2026 → 31 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1125,7 +1125,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-23T20:23:26Z",
+      "decks_checked_at": "2026-12-24T02:23:37Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -1138,7 +1138,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-23T21:23:25Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -1885,7 +1885,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-23T20:23:26Z",
+      "decks_checked_at": "2026-12-24T02:23:37Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -4071,7 +4071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4871,7 +4871,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5958,7 +5958,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7275,7 +7275,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8067,7 +8067,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10199,7 +10199,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T00:23:33Z"
+      "last_updated_at": "2026-12-24T02:23:43Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
