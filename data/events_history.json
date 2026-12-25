@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 18:23 COT",
+  "generated_at": "2026-12-24 19:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
@@ -891,7 +891,7 @@
       ],
       "published_at": "2026-12-23T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -3045,7 +3045,7 @@
           "left_rows": [
             "Log in to Pokémon GO on Friday, December 25, 2026 , to receive",
             "the Holiday Gift Timed Research announced in the in-game news.",
-            "Complete the research and claim your rewards by Monday,"
+            "All five tasks are already complete. Claim the five rewards to"
           ],
           "right_heading": "ACCIÓN RECOMENDADA",
           "right_rows": [
@@ -3079,9 +3079,9 @@
       "urls": [
         "https://leekduck.com/events/holiday-gift-timed-research/"
       ],
-      "published_at": "2026-12-16T08:23:28Z",
+      "published_at": "2026-12-25T00:23:38Z",
       "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -4071,7 +4071,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4871,7 +4871,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -5075,9 +5075,9 @@
       "urls": [
         "https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml"
       ],
-      "published_at": "2026-12-24T14:46:37Z",
+      "published_at": "2026-12-25T00:23:38Z",
       "first_seen_at": "2026-12-24T13:23:25Z",
-      "last_updated_at": "2026-12-24T14:46:37Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6033,7 +6033,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7350,7 +7350,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8142,7 +8142,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10274,7 +10274,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T00:23:38Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

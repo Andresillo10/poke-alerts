@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-24T22:23:41Z",
-  "last_commit_heartbeat_utc": "2026-12-24T22:23:41Z",
+  "last_run_utc": "2026-12-25T00:23:39Z",
+  "last_commit_heartbeat_utc": "2026-12-25T00:23:39Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -187,7 +187,7 @@
     "pogolive:/es_MX/news/communityday-january-2027-charcadet": "2026-12-15T18:23:32Z",
     "pogolive:/es_MX/news/winter-marathon-warming-up-2027": "2026-12-15T21:23:25Z",
     "scrapedduck:earn-xp-every-day": "2026-12-16T08:23:28Z",
-    "scrapedduck:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
+    "scrapedduck:holiday-gift-timed-research": "2026-12-25T00:23:39Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/": "2026-12-17T09:23:54Z",
     "ptcgpocket-gg:https://ptcgpocket.gg/new-year-2027-missions/": "2026-12-17T14:23:24Z",
     "pogolive:/es_MX/news/froslass-super-mega-raid-day-2027": "2026-12-17T18:23:36Z",
@@ -206,7 +206,7 @@
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml": "2026-12-20T00:23:45Z",
     "scrapedduck:gigantamax-toxtricity-max-battle-day-2027": "2026-12-21T22:23:34Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2": "2026-12-22T01:23:24Z",
-    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-24T14:46:38Z"
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-25T00:23:39Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -394,7 +394,7 @@
     "pogo:preparense-un-nuevo-ano-aventuras-maraton-hielo-calentamiento": "2026-12-15T21:23:25Z",
     "pogo:mega-skarmory-mega-raids": "2026-12-16T00:23:32Z",
     "pogo:earn-xp-every-day": "2026-12-16T08:23:28Z",
-    "pogo:holiday-gift-timed-research": "2026-12-16T08:23:28Z",
+    "pogo:holiday-gift-timed-research": "2026-12-25T00:23:39Z",
     "tcgp:legend-silver-ocean-emblem": "2026-12-20T00:23:45Z",
     "tcgp:new-year-2027": "2026-12-17T14:23:24Z",
     "pogo:una-escalofriante-presencia-espectral-llega-dia-supermegaincursiones-froslass": "2026-12-17T18:23:36Z",
@@ -412,7 +412,7 @@
     "pogo:gigantamax-toxtricity-max-battle-day": "2026-12-21T22:23:34Z",
     "pogo:master-league-mega-edition-holiday-cup-great-league-edition-daydream-destinations": "2026-12-22T00:23:41Z",
     "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z",
-    "tcgp:new-year-gift": "2026-12-24T14:46:38Z"
+    "tcgp:new-year-gift": "2026-12-25T00:23:39Z"
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",
@@ -545,7 +545,11 @@
     "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
     "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z",
     "scrapedduck:pokemonspotlighthour2026-12-24": "2026-12-24T00:23:41Z",
-    "pogo:delibird-spotlight-hour": "2026-12-24T00:23:41Z"
+    "pogo:delibird-spotlight-hour": "2026-12-24T00:23:41Z",
+    "scrapedduck:holiday-gift-timed-research": "2026-12-25T00:23:39Z",
+    "pogo:holiday-gift-timed-research": "2026-12-25T00:23:39Z",
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-25T00:23:39Z",
+    "tcgp:new-year-gift": "2026-12-25T00:23:39Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -609,7 +613,9 @@
     "pogo:cup-daydream-destinations-edition-great-holiday-league-master-mega:2026-12-22": "2026-12-22T00:23:41Z",
     "pogo:lugia-raid:2026-12-23": "2026-12-23T00:24:07Z",
     "pogo:glalie-mega-raid:2026-12-23": "2026-12-23T00:24:07Z",
-    "pogo:delibird-spotlight:2026-12-24": "2026-12-24T00:23:41Z"
+    "pogo:delibird-spotlight:2026-12-24": "2026-12-24T00:23:41Z",
+    "pogo:gift-holiday:2026-12-25": "2026-12-25T00:23:39Z",
+    "tcgp:gift-new-year:2026-12-25": "2026-12-25T00:23:39Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
