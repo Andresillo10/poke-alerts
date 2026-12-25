@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-25T00:23:39Z",
-  "last_commit_heartbeat_utc": "2026-12-25T00:23:39Z",
+  "last_run_utc": "2026-12-25T10:23:33Z",
+  "last_commit_heartbeat_utc": "2026-12-25T10:23:33Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -433,7 +433,9 @@
     "pogo:glalie-mega-raid@2026-12-23": "2026-12-23T10:23:25Z",
     "pogo:dialga-raid-shadow@2026-12-24": "2026-12-24T10:23:26Z",
     "pogo:lugia-raid@2026-12-24": "2026-12-24T10:23:26Z",
-    "pogo:delibird-spotlight@2026-12-24": "2026-12-24T22:23:37Z"
+    "pogo:delibird-spotlight@2026-12-24": "2026-12-24T22:23:37Z",
+    "pogo:dialga-raid-shadow@2026-12-25": "2026-12-25T10:23:26Z",
+    "pogo:lugia-raid@2026-12-25": "2026-12-25T10:23:26Z"
   },
   "started_notified": {
     "scrapedduck:raidhour20261118": "2026-11-18T12:34:10Z",
