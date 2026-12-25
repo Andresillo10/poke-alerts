@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 19:23 COT",
+  "generated_at": "2026-12-25 00:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
     "tcgp": 21,
     "codes_active": 4,
-    "active": 26,
-    "upcoming": 60,
-    "ended": 87
+    "active": 28,
+    "upcoming": 57,
+    "ended": 88
   },
   "events": [
     {
@@ -236,110 +236,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:delibird-spotlight",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Delibird Hora del Pokémon Destacado",
-      "title_original": "Delibird Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 24 de diciembre: El Pokémon destacados es Delibird y el bono especial es 2× PX por captura.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Delibird",
-        "✨ Variocolor disponibles: Delibird",
-        "🔥 2× PX por captura"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× PX por captura | Pokémon destacados: Delibird | Variocolor disponibles: Delibird",
-      "highlights": [
-        "Pokémon destacados: Delibird",
-        "Variocolor disponibles: Delibird",
-        "Bonificaciones: 2× PX por captura"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "date_range_label": "24 dic 2026 → 24 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Delibird (Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "+Delibird&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Delibird",
-          "subtitle": "Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016",
-          "primary_type": "ice",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Delibird (PC 100%)",
-            "• Salvaje máx Nv.30: 938",
-            "• Clima máx Nv.35:  1016",
-            "• Misión / Huevo:   469 / 625"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Hielo): Ataque Rápido + Vuelo"
-          ],
-          "explanation": "Familia Delibird: revisa 938 (Nv.30) y 1016 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Ataque Rápido + Vuelo.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Delibird&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/delibird/",
-          "context_label": "Evento GO: Delibird Hora del Pokémon Destacado"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Delibird",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00_shiny.png",
-          "role": "Salvaje",
-          "cp_normal": 938,
-          "cp_boosted": 1016
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Delibird",
-      "schedule_label": "Jue 24 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [
-        "2× PX por captura"
-      ],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Rayquaza",
-        "Mega Charizard Y",
-        "Mega Salamence"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
-      ],
-      "published_at": "2026-12-24T00:23:33Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-24T05:23:22Z"
-    },
-    {
       "id": "tcgp:card-holidays-promo-themed-winter",
       "game": "tcgp",
       "game_label": "Pokémon TCG Pocket",
@@ -436,7 +332,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-24T22:23:27Z",
+      "decks_checked_at": "2026-12-25T05:23:30Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -450,6 +346,85 @@
       "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:gift-holiday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Regalo navideño Investigación Temporal",
+      "title_original": "Holiday Gift Timed Research",
+      "summary": "Inicia sesión a Pokémon GO el viernes 25 de diciembre de 2026 para recibir el regalo navideño Investigación Temporal anunciado en las noticias del juego. Complete la investigación y reclame sus recompensas antes del lunes 28 de diciembre de 2026 a las 8:00 p. m. hora local.",
+      "action_guide": "De qué trata: Inicia sesión a Pokémon GO el viernes 25 de diciembre de 2026 para recibir el regalo navideño Investigación Temporal anunciado en las noticias del juego. Complete la investigación y reclame sus recompensas antes del lunes 28... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
+      "requires_battles": false,
+      "activities": [
+        "🎯 Pestaña Hoy / Eventos",
+        "🌿 Capturas y bonus"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-28",
+      "date_range_label": "25 dic 2026 → 28 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "4*,3*,shiny",
+      "guide_url": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Guía y Bonificaciones del Evento",
+          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
+          "primary_type": "water",
+          "badge_label": "GUÍA EVENTO GO",
+          "left_heading": "CLAVES Y RECOMPENSAS",
+          "left_rows": [
+            "Log in to Pokémon GO on Friday, December 25, 2026 , to receive",
+            "the Holiday Gift Timed Research announced in the in-game news.",
+            "All five tasks are already complete. Claim the five rewards to"
+          ],
+          "right_heading": "ACCIÓN RECOMENDADA",
+          "right_rows": [
+            "Abre y envía regalos hasta el tope diario del Pase"
+          ],
+          "explanation": "Regalo navideño Investigación Temporal: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
+          "search_label": "Filtro general para valorar capturas del evento:",
+          "search_string": "4*,3*,shiny",
+          "info_label": "📘 Abrir fuente oficial",
+          "info_url": "https://leekduck.com/events/holiday-gift-timed-research/",
+          "context_label": "Evento GO: Regalo navideño Investigación Temporal"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 25 dic 2026 al 28 dic 2026 (8:00 p. m.)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/holiday-gift-timed-research/"
+      ],
+      "published_at": "2026-12-25T00:23:38Z",
+      "first_seen_at": "2026-12-16T08:23:28Z",
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:2026-holiday-winter",
@@ -891,7 +866,7 @@
       ],
       "published_at": "2026-12-23T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:glalie-mega-raid",
@@ -1050,8 +1025,8 @@
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-30",
-      "date_range_label": "20 dic 2026 → 30 dic 2026",
+      "end_date": "2026-12-31",
+      "date_range_label": "20 dic 2026 → 31 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1229,7 +1204,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-24T22:23:27Z",
+      "decks_checked_at": "2026-12-25T05:23:30Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -1242,7 +1217,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-24T23:23:29Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -1648,6 +1623,212 @@
       "last_updated_at": "2026-12-19T15:02:14Z"
     },
     {
+      "id": "tcgp:2027-new-year",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Año nuevo 2027 Misiones",
+      "title_original": "New Year 2027 Missions",
+      "summary": "¡Recibe el Año Nuevo con un bono de inicio de sesión de 14 días! Solo Inicia sesión durante el evento para recolectar:",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "📅 Iniciar sesión",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Inicia sesión (Día 1) → 1× Moneda del evento",
+        "Inicia sesión (Día 2) → 1× Sobre Promo",
+        "Inicia sesión (Día 3) → 30× Cupón de evento",
+        "Inicia sesión (Día 4) → 1× Sobre Promoción",
+        "Inicia sesión (Día 5) → 1× Fundas del evento",
+        "Inicia sesión (Día 6) → 1× Sobre Promo",
+        "Inicia sesión (Día 7) → 30× Cupón de evento",
+        "Inicia sesión (Día 8) → 5000× Polvo Iris",
+        "Inicia sesión (Día 9) → 1× Tapete del evento",
+        "Inicia sesión (Día 10) → 3500× Sobre Promoción",
+        "Inicia sesión (Día 11) → 30× Cupón de evento",
+        "Inicia sesión (Día 12) → 3500× Sobre Promoción",
+        "Inicia sesión (Día 13) → 24× premio del día",
+        "Inicia sesión (Día 14) → 5000× Polvo Iris",
+        "Completa 12 misiones del evento → 120× Sobre Promo",
+        "Completa 20 misiones del evento → 10× Sobre Promo"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promoción | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promoción | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promoción | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo",
+      "highlights": [
+        "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promoción | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promoción | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promoción | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo",
+        "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promo | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promo | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promo | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-25",
+      "end_date": "2027-01-14",
+      "date_range_label": "25 dic 2026 → 14 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/new-year-2027.webp",
+      "featured_pokemon": [
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_25_PACK_ICON_CN001_0020_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_27_PACK_ICON_CN001_0010_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Sobre Promo",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_22_PACK_ICON_BN011_0010_00_000.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Sobre",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Moneda del evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_24_COIN_101190_POCHAMA_BattleCoin.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Fundas del evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_28_DECKSHIELD_101100_POCHAMA_DeckShield.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Tapete del evento",
+          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_30_PLAYMAT_100990_POCHAMA_PlayMat.webp",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Accesorio",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": "Del 25 dic 2026 al 14 ene 2027",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "2026-12-19T15:01:42Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/new-year-2027-missions/"
+      ],
+      "published_at": "2026-12-17T14:23:24Z",
+      "first_seen_at": "2026-12-17T14:23:24Z",
+      "last_updated_at": "2026-12-25T05:23:40Z"
+    },
+    {
+      "id": "tcgp:gift-new-year",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Misiones TCG Pocket",
+      "title": "Regalo de Año Nuevo Misiones",
+      "title_original": "New Year Gift Missions",
+      "summary": "Este evento es un evento de misión especial para celebrar el Año Nuevo, que incluye artículos temáticos sobre Piplup y Misiones que requieren iniciar sesión.",
+      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
+      "requires_battles": false,
+      "activities": [
+        "📅 Iniciar sesión",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda)",
+        "Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 3) → 30× Cupón de evento",
+        "Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster",
+        "Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas)",
+        "Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 7) → 30× Cupón de evento",
+        "Inicia sesión (Día 8) → 5000× Polvo Iris",
+        "Inicia sesión (Día 9) → 1× Piplup (Tapete)",
+        "Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster",
+        "Inicia sesión (Día 11) → 30× Cupón de evento",
+        "Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster",
+        "Inicia sesión (Día 13) → 24× Reloj de arena comercial",
+        "Inicia sesión (Día 14) → 5000× Polvo Iris",
+        "Completa 1 misión → 120× Reloj de Arena de Sobres",
+        "Completa 8 misiones → 10× Sobre Deluxe Mega Booster"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda) | Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas) | Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Piplup (Tapete) | Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 13) → 24× Reloj de arena comercial | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 1 misión → 120× Reloj de Arena de Sobres | Completa 8 misiones → 10× Sobre Deluxe Mega Booster",
+      "highlights": [
+        "Misiones: Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda) | Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas) | Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Piplup (Tapete) | Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 13) → 24× Reloj de arena comercial | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 1 misión → 120× Reloj de Arena de Sobres | Completa 8 misiones → 10× Sobre Deluxe Mega Booster"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-25",
+      "end_date": "2027-01-14",
+      "date_range_label": "25 dic 2026 → 14 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/newyeargiftmissions.jpg",
+      "featured_pokemon": [],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "2026-12-24T13:23:22Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml"
+      ],
+      "published_at": "2026-12-25T00:23:38Z",
+      "first_seen_at": "2026-12-24T13:23:25Z",
+      "last_updated_at": "2026-12-25T05:23:40Z"
+    },
+    {
       "id": "pogo:adidas",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -1989,7 +2170,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-24T22:23:27Z",
+      "decks_checked_at": "2026-12-25T05:23:30Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3005,85 +3186,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:gift-holiday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Regalo navideño Investigación Temporal",
-      "title_original": "Holiday Gift Timed Research",
-      "summary": "Inicia sesión a Pokémon GO el viernes 25 de diciembre de 2026 para recibir el regalo navideño Investigación Temporal anunciado en las noticias del juego. Complete la investigación y reclame sus recompensas antes del lunes 28 de diciembre de 2026 a las 8:00 p. m. hora local.",
-      "action_guide": "De qué trata: Inicia sesión a Pokémon GO el viernes 25 de diciembre de 2026 para recibir el regalo navideño Investigación Temporal anunciado en las noticias del juego. Complete la investigación y reclame sus recompensas antes del lunes 28... Revisa la pestaña Hoy/Eventos del juego para reclamar tareas y bonificaciones.",
-      "requires_battles": false,
-      "activities": [
-        "🎯 Pestaña Hoy / Eventos",
-        "🌿 Capturas y bonus"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-28",
-      "date_range_label": "25 dic 2026 → 28 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
-      "search_filter": "4*,3*,shiny",
-      "guide_url": "https://leekduck.com/events/holiday-gift-timed-research/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Log in to Pokémon GO on Friday, December 25, 2026 , to receive",
-            "the Holiday Gift Timed Research announced in the in-game news.",
-            "All five tasks are already complete. Claim the five rewards to"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Abre y envía regalos hasta el tope diario del Pase"
-          ],
-          "explanation": "Regalo navideño Investigación Temporal: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro general para valorar capturas del evento:",
-          "search_string": "4*,3*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/holiday-gift-timed-research/",
-          "context_label": "Evento GO: Regalo navideño Investigación Temporal"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 25 dic 2026 al 28 dic 2026 (8:00 p. m.)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/holiday-gift-timed-research/"
-      ],
-      "published_at": "2026-12-25T00:23:38Z",
-      "first_seen_at": "2026-12-16T08:23:28Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
-    },
-    {
       "id": "pogo:minun-plusle-spotlight",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -4071,7 +4173,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4871,213 +4973,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
-    },
-    {
-      "id": "tcgp:2027-new-year",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Año nuevo 2027 Misiones",
-      "title_original": "New Year 2027 Missions",
-      "summary": "¡Recibe el Año Nuevo con un bono de inicio de sesión de 14 días! Solo Inicia sesión durante el evento para recolectar:",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "📅 Iniciar sesión",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Inicia sesión (Día 1) → 1× Moneda del evento",
-        "Inicia sesión (Día 2) → 1× Sobre Promo",
-        "Inicia sesión (Día 3) → 30× Cupón de evento",
-        "Inicia sesión (Día 4) → 1× Sobre Promoción",
-        "Inicia sesión (Día 5) → 1× Fundas del evento",
-        "Inicia sesión (Día 6) → 1× Sobre Promo",
-        "Inicia sesión (Día 7) → 30× Cupón de evento",
-        "Inicia sesión (Día 8) → 5000× Polvo Iris",
-        "Inicia sesión (Día 9) → 1× Tapete del evento",
-        "Inicia sesión (Día 10) → 3500× Sobre Promoción",
-        "Inicia sesión (Día 11) → 30× Cupón de evento",
-        "Inicia sesión (Día 12) → 3500× Sobre Promoción",
-        "Inicia sesión (Día 13) → 24× premio del día",
-        "Inicia sesión (Día 14) → 5000× Polvo Iris",
-        "Completa 12 misiones del evento → 120× Sobre Promo",
-        "Completa 20 misiones del evento → 10× Sobre Promo"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promoción | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promoción | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promoción | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo",
-      "highlights": [
-        "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promoción | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promoción | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promoción | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo",
-        "Misiones: Inicia sesión (Día 1) → 1× Moneda del evento | Inicia sesión (Día 2) → 1× Sobre Promo | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Sobre Promo | Inicia sesión (Día 5) → 1× Fundas del evento | Inicia sesión (Día 6) → 1× Sobre Promo | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Tapete del evento | Inicia sesión (Día 10) → 3500× Sobre Promo | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 3500× Sobre Promo | Inicia sesión (Día 13) → 24× premio del día | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 12 misiones del evento → 120× Sobre Promo | Completa 20 misiones del evento → 10× Sobre Promo"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-25",
-      "end_date": "2027-01-14",
-      "date_range_label": "25 dic 2026 → 14 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "banner_image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/new-year-2027.webp",
-      "featured_pokemon": [
-        {
-          "name": "Sobre Promo",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_25_PACK_ICON_CN001_0020_00_000.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Sobre",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Sobre Promo",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_27_PACK_ICON_CN001_0010_00_000.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Sobre",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Sobre Promo",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_22_PACK_ICON_BN011_0010_00_000.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Sobre",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Moneda del evento",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_24_COIN_101190_POCHAMA_BattleCoin.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Accesorio",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Fundas del evento",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_28_DECKSHIELD_101100_POCHAMA_DeckShield.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Accesorio",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Tapete del evento",
-          "image_url": "https://ptcgpocket.gg/wp-content/uploads/sites/51/2026/12/imgi_30_PLAYMAT_100990_POCHAMA_PlayMat.webp",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Accesorio",
-          "cp_normal": null,
-          "cp_boosted": null
-        }
-      ],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": "Del 25 dic 2026 al 14 ene 2027",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "2026-12-19T15:01:42Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/new-year-2027-missions/"
-      ],
-      "published_at": "2026-12-17T14:23:24Z",
-      "first_seen_at": "2026-12-17T14:23:24Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "tcgp:gift-new-year",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Misiones TCG Pocket",
-      "title": "Regalo de Año Nuevo Misiones",
-      "title_original": "New Year Gift Missions",
-      "summary": "Este evento es un evento de misión especial para celebrar el Año Nuevo, que incluye artículos temáticos sobre Piplup y Misiones que requieren iniciar sesión.",
-      "action_guide": "NO toca hacer combates (no necesitas armar mazo). Solo entra en Inicio ➔ Misiones y dedícate a iniciar sesión cada día para llevarte gratis todos los premios listados abajo antes del cierre.",
-      "requires_battles": false,
-      "activities": [
-        "📅 Iniciar sesión",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda)",
-        "Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster",
-        "Inicia sesión (Día 3) → 30× Cupón de evento",
-        "Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster",
-        "Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas)",
-        "Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster",
-        "Inicia sesión (Día 7) → 30× Cupón de evento",
-        "Inicia sesión (Día 8) → 5000× Polvo Iris",
-        "Inicia sesión (Día 9) → 1× Piplup (Tapete)",
-        "Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster",
-        "Inicia sesión (Día 11) → 30× Cupón de evento",
-        "Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster",
-        "Inicia sesión (Día 13) → 24× Reloj de arena comercial",
-        "Inicia sesión (Día 14) → 5000× Polvo Iris",
-        "Completa 1 misión → 120× Reloj de Arena de Sobres",
-        "Completa 8 misiones → 10× Sobre Deluxe Mega Booster"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda) | Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas) | Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Piplup (Tapete) | Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 13) → 24× Reloj de arena comercial | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 1 misión → 120× Reloj de Arena de Sobres | Completa 8 misiones → 10× Sobre Deluxe Mega Booster",
-      "highlights": [
-        "Misiones: Inicia sesión (Día 1) → 1× Piplup ver. 2 (Moneda) | Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 3) → 30× Cupón de evento | Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 5) → 1× Piplup ver. 2 (Fundas) | Inicia sesión (Día 6) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 7) → 30× Cupón de evento | Inicia sesión (Día 8) → 5000× Polvo Iris | Inicia sesión (Día 9) → 1× Piplup (Tapete) | Inicia sesión (Día 10) → 1× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 11) → 30× Cupón de evento | Inicia sesión (Día 12) → 1× Fusión Dual Pikachu Booster | Inicia sesión (Día 13) → 24× Reloj de arena comercial | Inicia sesión (Día 14) → 5000× Polvo Iris | Completa 1 misión → 120× Reloj de Arena de Sobres | Completa 8 misiones → 10× Sobre Deluxe Mega Booster"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-25",
-      "end_date": "2027-01-14",
-      "date_range_label": "25 dic 2026 → 14 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Guía / Mazos: Mejores Mazos y Tier List (PTCGPocket.gg)",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "banner_image_url": "https://www.serebii.net/tcgpocket/newyeargiftmissions.jpg",
-      "featured_pokemon": [],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": null,
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "2026-12-24T13:23:22Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml"
-      ],
-      "published_at": "2026-12-25T00:23:38Z",
-      "first_seen_at": "2026-12-24T13:23:25Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -6033,7 +5929,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7350,7 +7246,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8142,7 +8038,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10274,7 +10170,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-25T00:23:38Z"
+      "last_updated_at": "2026-12-25T05:23:40Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -15953,6 +15849,110 @@
       "published_at": "2026-12-16T00:23:31Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:delibird-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Delibird Hora del Pokémon Destacado",
+      "title_original": "Delibird Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p. m. hora local. 24 de diciembre: El Pokémon destacados es Delibird y el bono especial es 2× PX por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Delibird",
+        "✨ Variocolor disponibles: Delibird",
+        "🔥 2× PX por captura"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× PX por captura | Pokémon destacados: Delibird | Variocolor disponibles: Delibird",
+      "highlights": [
+        "Pokémon destacados: Delibird",
+        "Variocolor disponibles: Delibird",
+        "Bonificaciones: 2× PX por captura"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "date_range_label": "24 dic 2026 → 24 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Delibird (Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016) • Guía y Bonificaciones del Evento (Resumen accionable, prioridades y filtro rápido de caja)",
+      "search_filter": "+Delibird&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Delibird",
+          "subtitle": "Tipos: Hielo/Volador • Salvaje Hundo Nv.30/35: 938 / 1016",
+          "primary_type": "ice",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Delibird (PC 100%)",
+            "• Salvaje máx Nv.30: 938",
+            "• Clima máx Nv.35:  1016",
+            "• Misión / Huevo:   469 / 625"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Hielo): Ataque Rápido + Vuelo"
+          ],
+          "explanation": "Familia Delibird: revisa 938 (Nv.30) y 1016 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Ataque Rápido + Vuelo.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Delibird&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/delibird/",
+          "context_label": "Evento GO: Delibird Hora del Pokémon Destacado"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Delibird",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00_shiny.png",
+          "role": "Salvaje",
+          "cp_normal": 938,
+          "cp_boosted": 1016
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Delibird",
+      "schedule_label": "Jue 24 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [
+        "2× PX por captura"
+      ],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Rayquaza",
+        "Mega Charizard Y",
+        "Mega Salamence"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
+      ],
+      "published_at": "2026-12-24T00:23:33Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-24T05:23:22Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
