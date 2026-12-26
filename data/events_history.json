@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 14:55 COT",
+  "generated_at": "2026-12-25 19:10 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
@@ -2897,19 +2897,17 @@
         "🥚 Eclosionar Huevos"
       ],
       "milestones": [
-        "🔥 2× Candy from hatching Eggs*",
-        "🔥 1/2 distancia para eclosionar Huevos*",
-        "🔥 Increased chance of hatching Chingling Variocolor",
-        "🔥 Increased chance of receiving 2 km Eggs from spinning PokéStops",
         "🔥 2× Dulces de huevos para incubar*",
-        "🔥 Mayor probabilidad de que eclosione Chingling Variocolor",
-        "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
+        "🔥 1/2 distancia para eclosionar Huevos*",
+        "🔥 Mayor probabilidad de eclosión de Chingling Variocolor",
+        "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
+        "🔥 Mayor probabilidad de que eclosione Chingling Variocolor"
       ],
       "deck_intro": "",
       "search_aliases": "",
       "rewards": "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de que eclosione Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
       "highlights": [
-        "Bonificaciones: 2× Candy from hatching Eggs*; 1/2 distancia para eclosionar Huevos*; Increased chance of hatching Chingling Variocolor; Increased chance of receiving 2 km Eggs from spinning PokéStops"
+        "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de eclosión de Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -2931,44 +2929,20 @@
           "left_rows": [
             "Base: Chingling (PC 100%)",
             "• Salvaje máx Nv.30: 862",
-            "• Clima máx Nv.35: 934",
-            "• Misión/Huevo: 431/574",
+            "• Clima máx Nv.35:  934",
+            "• Misión / Huevo:   431 / 574",
             "Final: Chimecho",
             "• PC 100% Nv.40/50: 2259 / 2554"
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "PvE Raids (Psíquico): Extrasensory + Psyshock"
+            "PvE Raids (Psíquico): Paranormal + Psicocarga"
           ],
-          "explanation": "Familia Chingling → Chimecho: revisa 862 (Nv.30) y 934 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Extrasensory + Psyshock.",
+          "explanation": "Familia Chingling → Chimecho: revisa 862 (Nv.30) y 934 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Paranormal + Psicocarga.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Chingling&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/chimecho/",
-          "context_label": "Evento GO: Chingling Día de Eclosiones"
-        },
-        {
-          "title": "Plan Día de Eclosiones",
-          "subtitle": "Optimización de incubadoras, huevos 2km y Polvo",
-          "primary_type": "fairy",
-          "badge_label": "ECLOSIONES GO",
-          "left_heading": "MECÁNICA DEL EVENTO",
-          "left_rows": [
-            "Huevos de evento (generalmente 2 km) con bonus shiny",
-            "Posible 1/2 o 1/4 distancia al incubar en la ventana",
-            "Bonuses: 2× Candy from hatching Eggs*; 1/2 Egg Hatch Distance*; Increased chance of hatching Chingling Variocolor; Increased chance of receiving 2 km Eggs from spinning PokéStops"
-          ],
-          "right_heading": "ESTRATEGIA DE INCUBACIÓN",
-          "right_rows": [
-            "Vacía huevos antiguos justo antes de la hora de inicio",
-            "Usa Superincubadoras solo con el bonus ya activo",
-            "Enciende Trozo Estrella antes de abrir lote de 9 huevos"
-          ],
-          "explanation": "No pongas huevos en incubadora infinita antes de que comience el horario oficial; aprovecha los tramos reducidos para rotar el máximo de tandas.",
-          "search_label": "Filtro para revisar recién eclosionados:",
-          "search_string": "eclosionado&3*,4*,shiny",
-          "info_label": "📘 Ver detalle del evento",
-          "info_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
           "context_label": "Evento GO: Chingling Día de Eclosiones"
         }
       ],
@@ -3012,9 +2986,9 @@
       "urls": [
         "https://leekduck.com/events/chingling-hatch-day-2026/"
       ],
-      "published_at": "2026-12-04T07:23:32Z",
+      "published_at": "2026-12-26T00:10:49Z",
       "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "pogo:hatch",
@@ -4174,7 +4148,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-25T19:55:52Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4974,7 +4948,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T19:55:52Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5930,7 +5904,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T19:55:52Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7247,7 +7221,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T19:55:52Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8039,7 +8013,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-25T19:55:52Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10171,7 +10145,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-25T19:55:52Z"
+      "last_updated_at": "2026-12-26T00:10:49Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
