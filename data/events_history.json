@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26 23:23 COT",
+  "generated_at": "2026-12-27 00:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
     "tcgp": 21,
     "codes_active": 4,
-    "active": 30,
+    "active": 27,
     "upcoming": 55,
-    "ended": 88
+    "ended": 91
   },
   "events": [
     {
@@ -232,295 +232,6 @@
         "https://leekduck.com/promo-codes/"
       ],
       "published_at": "2026-11-18T16:29:39Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:chingling-hatch",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Chingling Día de Eclosiones",
-      "title_original": "Chingling Hatch Day",
-      "summary": "Chingling Día de Eclosiones presenta más Chingling que eclosionan a partir de huevos de 2 km y una mayor probabilidad de que eclosione Chingling Variocolor. El evento Chingling Día de Eclosiones se llevará a cabo el 26 de diciembre de 2026 de 11 am a 5 pm hora local.",
-      "action_guide": "Qué tienes que hacer: vacía tus huevos antiguos antes de que inicie el evento, gira Poképaradas para llenar huevos del evento mientras esté activa la reducción de distancia y activa un Trozo Estrella justo antes de abrir varios a la vez.",
-      "requires_battles": false,
-      "activities": [
-        "🥚 Eclosionar Huevos"
-      ],
-      "milestones": [
-        "🔥 2× Dulces de huevos para incubar*",
-        "🔥 1/2 distancia para eclosionar Huevos*",
-        "🔥 Mayor probabilidad de eclosión de Chingling Variocolor",
-        "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
-        "🔥 Mayor probabilidad de que eclosione Chingling Variocolor"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de que eclosione Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
-      "highlights": [
-        "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de eclosión de Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_range_label": "26 dic 2026 → 26 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Chingling → Chimecho (Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934) • Plan Día de Eclosiones (Optimización de incubadoras, huevos 2km y Polvo)",
-      "search_filter": "+Chingling&4*,3*",
-      "guide_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Chingling → Chimecho",
-          "subtitle": "Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934",
-          "primary_type": "psychic",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Chingling (PC 100%)",
-            "• Salvaje máx Nv.30: 862",
-            "• Clima máx Nv.35:  934",
-            "• Misión / Huevo:   431 / 574",
-            "Final: Chimecho",
-            "• PC 100% Nv.40/50: 2259 / 2554"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Psíquico): Paranormal + Psicocarga"
-          ],
-          "explanation": "Familia Chingling → Chimecho: revisa 862 (Nv.30) y 934 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Paranormal + Psicocarga.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Chingling&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/chimecho/",
-          "context_label": "Evento GO: Chingling Día de Eclosiones"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Chingling",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00_shiny.png",
-          "role": "Destacado",
-          "cp_normal": 862,
-          "cp_boosted": 934
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Chingling, Chimecho",
-      "schedule_label": "Sáb 26 dic 2026 • 11:00 a. m. – 5:00 p. m. (hora local)",
-      "event_bonuses": [
-        "2× Dulces provenientes de huevos para incubar*",
-        "1/2 distancia para eclosionar Huevos*",
-        "Mayor probabilidad de eclosión de Chingling Variocolor",
-        "Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
-        "1/4 distancia para eclosionar Huevos*"
-      ],
-      "paid_ticket_price": "US$1.99",
-      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Alakazam",
-        "Mega Latios",
-        "Mega Gallade"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/chingling-hatch-day-2026/"
-      ],
-      "published_at": "2026-12-26T00:10:49Z",
-      "first_seen_at": "2026-12-04T07:23:32Z",
-      "last_updated_at": "2026-12-26T05:23:29Z"
-    },
-    {
-      "id": "pogo:hatch",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento Pokémon GO",
-      "title": "Día de Eclosiones",
-      "title_original": "Hatch Day",
-      "summary": "El evento Día de Eclosiones se llevará a cabo el 26 de diciembre de 2026 de 11 am a 5 pm. Estén atentos para más detalles.",
-      "action_guide": "Qué tienes que hacer: vacía tus huevos antiguos antes de que inicie el evento, gira Poképaradas para llenar huevos del evento mientras esté activa la reducción de distancia y activa un Trozo Estrella justo antes de abrir varios a la vez.",
-      "requires_battles": false,
-      "activities": [
-        "🥚 Eclosionar Huevos"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_range_label": "26 dic 2026 -> 26 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Plan Día de Eclosiones (Optimización de incubadoras, huevos 2km y Polvo)",
-      "search_filter": "eclosionado&3*,4*,shiny",
-      "guide_url": "https://leekduck.com/events/hatch-day-december-2026/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Plan Día de Eclosiones",
-          "subtitle": "Optimización de incubadoras, huevos 2km y Polvo",
-          "primary_type": "fairy",
-          "badge_label": "ECLOSIONES GO",
-          "left_heading": "MECÁNICA DEL EVENTO",
-          "left_rows": [
-            "Huevos de evento (generalmente 2 km) con bonus shiny",
-            "Posible 1/2 o 1/4 distancia al incubar en la ventana"
-          ],
-          "right_heading": "ESTRATEGIA DE INCUBACIÓN",
-          "right_rows": [
-            "Vacía huevos antiguos justo antes de la hora de inicio",
-            "Usa Superincubadoras solo con el bonus ya activo",
-            "Enciende Trozo Estrella antes de abrir lote de 9 huevos"
-          ],
-          "explanation": "No pongas huevos en incubadora infinita antes de que comience el horario oficial; aprovecha los tramos reducidos para rotar el máximo de tandas.",
-          "search_label": "Filtro para revisar recién eclosionados:",
-          "search_string": "eclosionado&3*,4*,shiny",
-          "info_label": "📘 Ver detalle del evento",
-          "info_url": "https://leekduck.com/events/hatch-day-december-2026/",
-          "context_label": "Evento GO: Día de Eclosiones"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/hatch-day-december-2026/"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-11-25T14:26:18Z"
-    },
-    {
-      "id": "tcgp:card-holidays-promo-themed-winter",
-      "game": "tcgp",
-      "game_label": "Pokémon TCG Pocket",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Evento TCG Pocket",
-      "title": "Evento de Cartas Promo: Fiestas de Invierno",
-      "title_original": "Winter Holidays Themed Promo Card Event",
-      "summary": "Este evento es un evento especial basado en misiones en el que debes completar Misiones para obtener una variedad de Misiones y ganar algunas tarjetas con temas navideños.",
-      "action_guide": "NO toca hacer combates. Entra al menú Elección Mágica varias veces al día: las elecciones extra gratuitas y especiales (Chansey Pick) rotan cada ~30 min a 1 hora para sacar las cartas destacadas y cupones de tienda.",
-      "requires_battles": false,
-      "activities": [
-        "📦 Abrir sobres",
-        "✨ Elección Mágica",
-        "📅 Iniciar sesión",
-        "✅ Sin combates"
-      ],
-      "milestones": [
-        "Consigue 3 Cartas Promo diferentes de este evento → 12 Relojes de Arena",
-        "Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato)",
-        "Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster",
-        "Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres",
-        "Recoge 3 Cartas Promo diferentes de este evento → 12× Relojes de Arena",
-        "Intercambia 1 vez → 36× Reloj de Arena Mágico",
-        "Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster",
-        "Consigue 25 cartas → 1× Fusión Dual Pikachu Booster",
-        "Consigue 50 cartas → 12× Reloj de Arena de Sobres",
-        "Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster",
-        "Comparte 3 veces → 36× Reloj de Arena Mágico",
-        "Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster",
-        "Haz 5 Elecciones Mágicas → 12× Relojes de Arena",
-        "Consigue 30 cartas → 1× Sobre Promo",
-        "Consigue 60 cartas → 12× Relojes de Arena",
-        "Abre 2 sobres con energía → 1× Sobre Promo"
-      ],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Misiones: Completa 5 Misiones → 1× Stantler Carta Promo | Completa 10 Misiones → 1× Alcremie Carta Promo | Completa 15 Misiones → 1× Delibird Carta Promo | Semana 1 - A partir del 26 de noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Opere 1 vez → 36× Reloj de Arena Mágico | Elección Mágica 1 vez → 1× Fusión Dual Pikachu Booster | Recoge 25 cartas → 1 × Fusión Dual Pikachu Booster | Recoge 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - A partir del 3 de diciembre | Semana 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Compartir 3 veces → 36× Reloj de Arena Mágico | Elección Mágica 3 veces → 1× Fusión Dual Pikach",
-      "highlights": [
-        "Misiones: Consigue 3 Cartas Promo diferentes de este evento → 12 Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2 Sobres Promo | Inicia sesión (Día 3) → 12 Relojes de Arena",
-        "Misiones: Recoge 3 Cartas Promo diferentes de este evento → 12× Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promo | Inicia sesión (Día 3) → 12× Relojes de Arena | Intercambia 1 vez → 36 | Haz 1 Elección Mágica → 1× Sobre Promo | Consigue 25 cartas → 1× Sobre Promo | Consigue 50 cartas → 12× Relojes de Arena | Semana 2 · Inicia sesión (Día 2) → 1× Sobre Promo | Semana 2 · Inicia sesión (Día 4) → 1× Sobre Promo | Comparte 3 veces → 36 | Haz 3 Elecciones Mágicas → 1× Sobre Promo | Haz 5 Elecciones Mágicas → 12× Relojes de Arena | Consigue 30 cartas → 1× Sobre Promo | Consigue 60 cartas → 12× Relojes de Arena | Abre 2 sobres con energía → 1× Sobre Promo",
-        "Misiones: Completa 5 Misiones → 1× Stantler Carta Promo | Completa 10 Misiones → 1× Alcremie Carta Promo | Completa 15 Misiones → 1× Delibird Carta Promo | Semana 1 - A partir del 26 de noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Opere 1 vez → 36× Reloj de Arena Mágico | Elección Mágica 1 vez → 1× Fusión Dual Pikachu Booster | Recoge 25 cartas → 1 × Fusión Dual Pikachu Booster | Recoge 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - A partir del 3 de diciembre | Semana 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Compartir 3 veces → 36× Reloj de Arena Mágico | Elección Mágica 3 veces → 1× Fusión Dual Pikachu Booster",
-        "Cartas y sobres destacados: Stantler",
-        "Misiones: Completa 5 misiones → 1× Promoción Stantler Carta | Completa 10 misiones → 1× Promoción Carta Alcremie | Completa 15 misiones → 1× Promoción Delibird Carta | Semana 1 - Desde el 26 de Noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Intercambia 1 vez → 36× Reloj de Arena Mágico | Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster | Consigue 25 cartas → 1× Fusión Dual Pikachu Booster | Consigue 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - Desde el 3 de Diciembre | Semana 2 · Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 · Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Comparte 3 veces → 36× Reloj de Arena Mágico | Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster",
-        "Misiones: Completa 5 misiones → 1× Stantler Carta Promo | Completa 10 misiones → 1× Alcremie Carta Promo | Completa 15 misiones → 1× Delibird Carta Promo | Week 1 - From Noviembre 26th | Inicia sesión (Día 1) → 1× Three-Card-Set Backdrop (C1) - Winter Holidays (portrait backdrop) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Intercambia 1 vez → 36× Reloj de Arena Mágico | Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster | Consigue 25 cartas → 1× Fusión Dual Pikachu Booster | Consigue 50 cartas → 12× Reloj de Arena de Sobres | Week 2 - From Diciembre 3rd | Semana 2 · Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 · Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Comparte 3 veces → 36× Reloj de Arena Mágico | Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-11-26",
-      "end_date": "2026-12-26",
-      "date_range_label": "26 nov 2026 → 26 dic 2026",
-      "status": "activo",
-      "tactical_summary": "",
-      "search_filter": "",
-      "guide_url": "https://ptcgpocket.gg/tier-list/",
-      "recommended_decks": [],
-      "tactical_cards": [],
-      "banner_image_url": "https://www.serebii.net/tcgpocket/winterholidaysthemedpromocardevent.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Stantler",
-          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/10.jpg",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Carta Promo",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Alcremie",
-          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/11.jpg",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Carta Promo",
-          "cp_normal": null,
-          "cp_boosted": null
-        },
-        {
-          "name": "Delibird",
-          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/12.jpg",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Carta Promo",
-          "cp_normal": null,
-          "cp_boosted": null
-        }
-      ],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": null,
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [],
-      "decks_checked_at": "2026-12-26T21:23:27Z",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "PTCGPocket.gg",
-        "Serebii TCGP"
-      ],
-      "urls": [
-        "https://ptcgpocket.gg/winter-holidays-themed-promo-card-event/",
-        "https://www.serebii.net/tcgpocket/events/winterholidaysthemedpromocardevent.shtml"
-      ],
-      "published_at": "2026-11-26T00:23:52Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
@@ -1202,8 +913,8 @@
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-31",
-      "date_range_label": "20 dic 2026 → 31 dic 2026",
+      "end_date": "2026-12-30",
+      "date_range_label": "20 dic 2026 → 30 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1394,7 +1105,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -4148,7 +3859,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4948,7 +4659,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5904,7 +5615,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -7221,7 +6932,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -8013,7 +7724,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -10145,7 +9856,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-27T04:23:32Z"
+      "last_updated_at": "2026-12-27T05:23:29Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -15928,6 +15639,295 @@
       "published_at": "2026-12-24T00:23:33Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
       "last_updated_at": "2026-12-24T05:23:22Z"
+    },
+    {
+      "id": "pogo:chingling-hatch",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Chingling Día de Eclosiones",
+      "title_original": "Chingling Hatch Day",
+      "summary": "Chingling Día de Eclosiones presenta más Chingling que eclosionan a partir de huevos de 2 km y una mayor probabilidad de que eclosione Chingling Variocolor. El evento Chingling Día de Eclosiones se llevará a cabo el 26 de diciembre de 2026 de 11 am a 5 pm hora local.",
+      "action_guide": "Qué tienes que hacer: vacía tus huevos antiguos antes de que inicie el evento, gira Poképaradas para llenar huevos del evento mientras esté activa la reducción de distancia y activa un Trozo Estrella justo antes de abrir varios a la vez.",
+      "requires_battles": false,
+      "activities": [
+        "🥚 Eclosionar Huevos"
+      ],
+      "milestones": [
+        "🔥 2× Dulces de huevos para incubar*",
+        "🔥 1/2 distancia para eclosionar Huevos*",
+        "🔥 Mayor probabilidad de eclosión de Chingling Variocolor",
+        "🔥 Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
+        "🔥 Mayor probabilidad de que eclosione Chingling Variocolor"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de que eclosione Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
+      "highlights": [
+        "Bonificaciones: 2× Dulces de huevos para incubar*; 1/2 distancia para eclosionar Huevos*; Mayor probabilidad de eclosión de Chingling Variocolor; Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_range_label": "26 dic 2026 → 26 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Chingling → Chimecho (Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934) • Plan Día de Eclosiones (Optimización de incubadoras, huevos 2km y Polvo)",
+      "search_filter": "+Chingling&4*,3*",
+      "guide_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Chingling → Chimecho",
+          "subtitle": "Tipos: Psíquico • Salvaje Hundo Nv.30/35: 862 / 934",
+          "primary_type": "psychic",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Chingling (PC 100%)",
+            "• Salvaje máx Nv.30: 862",
+            "• Clima máx Nv.35:  934",
+            "• Misión / Huevo:   431 / 574",
+            "Final: Chimecho",
+            "• PC 100% Nv.40/50: 2259 / 2554"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Psíquico): Paranormal + Psicocarga"
+          ],
+          "explanation": "Familia Chingling → Chimecho: revisa 862 (Nv.30) y 934 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Paranormal + Psicocarga.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Chingling&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/chimecho/",
+          "context_label": "Evento GO: Chingling Día de Eclosiones"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Chingling",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00_shiny.png",
+          "role": "Destacado",
+          "cp_normal": 862,
+          "cp_boosted": 934
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Chingling, Chimecho",
+      "schedule_label": "Sáb 26 dic 2026 • 11:00 a. m. – 5:00 p. m. (hora local)",
+      "event_bonuses": [
+        "2× Dulces provenientes de huevos para incubar*",
+        "1/2 distancia para eclosionar Huevos*",
+        "Mayor probabilidad de eclosión de Chingling Variocolor",
+        "Mayor probabilidad de recibir huevos de 2 km al girar Poképaradas",
+        "1/4 distancia para eclosionar Huevos*"
+      ],
+      "paid_ticket_price": "US$1.99",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Alakazam",
+        "Mega Latios",
+        "Mega Gallade"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+      ],
+      "published_at": "2026-12-26T00:10:49Z",
+      "first_seen_at": "2026-12-04T07:23:32Z",
+      "last_updated_at": "2026-12-26T05:23:29Z"
+    },
+    {
+      "id": "pogo:hatch",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento Pokémon GO",
+      "title": "Día de Eclosiones",
+      "title_original": "Hatch Day",
+      "summary": "El evento Día de Eclosiones se llevará a cabo el 26 de diciembre de 2026 de 11 am a 5 pm. Estén atentos para más detalles.",
+      "action_guide": "Qué tienes que hacer: vacía tus huevos antiguos antes de que inicie el evento, gira Poképaradas para llenar huevos del evento mientras esté activa la reducción de distancia y activa un Trozo Estrella justo antes de abrir varios a la vez.",
+      "requires_battles": false,
+      "activities": [
+        "🥚 Eclosionar Huevos"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_range_label": "26 dic 2026 -> 26 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Plan Día de Eclosiones (Optimización de incubadoras, huevos 2km y Polvo)",
+      "search_filter": "eclosionado&3*,4*,shiny",
+      "guide_url": "https://leekduck.com/events/hatch-day-december-2026/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plan Día de Eclosiones",
+          "subtitle": "Optimización de incubadoras, huevos 2km y Polvo",
+          "primary_type": "fairy",
+          "badge_label": "ECLOSIONES GO",
+          "left_heading": "MECÁNICA DEL EVENTO",
+          "left_rows": [
+            "Huevos de evento (generalmente 2 km) con bonus shiny",
+            "Posible 1/2 o 1/4 distancia al incubar en la ventana"
+          ],
+          "right_heading": "ESTRATEGIA DE INCUBACIÓN",
+          "right_rows": [
+            "Vacía huevos antiguos justo antes de la hora de inicio",
+            "Usa Superincubadoras solo con el bonus ya activo",
+            "Enciende Trozo Estrella antes de abrir lote de 9 huevos"
+          ],
+          "explanation": "No pongas huevos en incubadora infinita antes de que comience el horario oficial; aprovecha los tramos reducidos para rotar el máximo de tandas.",
+          "search_label": "Filtro para revisar recién eclosionados:",
+          "search_string": "eclosionado&3*,4*,shiny",
+          "info_label": "📘 Ver detalle del evento",
+          "info_url": "https://leekduck.com/events/hatch-day-december-2026/",
+          "context_label": "Evento GO: Día de Eclosiones"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/hatch-day-december-2026/"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-11-25T14:26:18Z"
+    },
+    {
+      "id": "tcgp:card-holidays-promo-themed-winter",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Evento TCG Pocket",
+      "title": "Evento de Cartas Promo: Fiestas de Invierno",
+      "title_original": "Winter Holidays Themed Promo Card Event",
+      "summary": "Este evento es un evento especial basado en misiones en el que debes completar Misiones para obtener una variedad de Misiones y ganar algunas tarjetas con temas navideños.",
+      "action_guide": "NO toca hacer combates. Entra al menú Elección Mágica varias veces al día: las elecciones extra gratuitas y especiales (Chansey Pick) rotan cada ~30 min a 1 hora para sacar las cartas destacadas y cupones de tienda.",
+      "requires_battles": false,
+      "activities": [
+        "📦 Abrir sobres",
+        "✨ Elección Mágica",
+        "📅 Iniciar sesión",
+        "✅ Sin combates"
+      ],
+      "milestones": [
+        "Consigue 3 Cartas Promo diferentes de este evento → 12 Relojes de Arena",
+        "Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato)",
+        "Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster",
+        "Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres",
+        "Recoge 3 Cartas Promo diferentes de este evento → 12× Relojes de Arena",
+        "Intercambia 1 vez → 36× Reloj de Arena Mágico",
+        "Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster",
+        "Consigue 25 cartas → 1× Fusión Dual Pikachu Booster",
+        "Consigue 50 cartas → 12× Reloj de Arena de Sobres",
+        "Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster",
+        "Comparte 3 veces → 36× Reloj de Arena Mágico",
+        "Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster",
+        "Haz 5 Elecciones Mágicas → 12× Relojes de Arena",
+        "Consigue 30 cartas → 1× Sobre Promo",
+        "Consigue 60 cartas → 12× Relojes de Arena",
+        "Abre 2 sobres con energía → 1× Sobre Promo"
+      ],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Misiones: Completa 5 Misiones → 1× Stantler Carta Promo | Completa 10 Misiones → 1× Alcremie Carta Promo | Completa 15 Misiones → 1× Delibird Carta Promo | Semana 1 - A partir del 26 de noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Opere 1 vez → 36× Reloj de Arena Mágico | Elección Mágica 1 vez → 1× Fusión Dual Pikachu Booster | Recoge 25 cartas → 1 × Fusión Dual Pikachu Booster | Recoge 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - A partir del 3 de diciembre | Semana 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Compartir 3 veces → 36× Reloj de Arena Mágico | Elección Mágica 3 veces → 1× Fusión Dual Pikach",
+      "highlights": [
+        "Misiones: Consigue 3 Cartas Promo diferentes de este evento → 12 Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2 Sobres Promo | Inicia sesión (Día 3) → 12 Relojes de Arena",
+        "Misiones: Recoge 3 Cartas Promo diferentes de este evento → 12× Relojes de Arena | Inicia sesión (Día 1) → 1 | Inicia sesión (Día 2) → 2× Sobre Promo | Inicia sesión (Día 3) → 12× Relojes de Arena | Intercambia 1 vez → 36 | Haz 1 Elección Mágica → 1× Sobre Promo | Consigue 25 cartas → 1× Sobre Promo | Consigue 50 cartas → 12× Relojes de Arena | Semana 2 · Inicia sesión (Día 2) → 1× Sobre Promo | Semana 2 · Inicia sesión (Día 4) → 1× Sobre Promo | Comparte 3 veces → 36 | Haz 3 Elecciones Mágicas → 1× Sobre Promo | Haz 5 Elecciones Mágicas → 12× Relojes de Arena | Consigue 30 cartas → 1× Sobre Promo | Consigue 60 cartas → 12× Relojes de Arena | Abre 2 sobres con energía → 1× Sobre Promo",
+        "Misiones: Completa 5 Misiones → 1× Stantler Carta Promo | Completa 10 Misiones → 1× Alcremie Carta Promo | Completa 15 Misiones → 1× Delibird Carta Promo | Semana 1 - A partir del 26 de noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Opere 1 vez → 36× Reloj de Arena Mágico | Elección Mágica 1 vez → 1× Fusión Dual Pikachu Booster | Recoge 25 cartas → 1 × Fusión Dual Pikachu Booster | Recoge 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - A partir del 3 de diciembre | Semana 2 Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Compartir 3 veces → 36× Reloj de Arena Mágico | Elección Mágica 3 veces → 1× Fusión Dual Pikachu Booster",
+        "Cartas y sobres destacados: Stantler",
+        "Misiones: Completa 5 misiones → 1× Promoción Stantler Carta | Completa 10 misiones → 1× Promoción Carta Alcremie | Completa 15 misiones → 1× Promoción Delibird Carta | Semana 1 - Desde el 26 de Noviembre | Inicia sesión (Día 1) → 1× Fondo de juego de tres cartas (C1) - Vacaciones de invierno (fondo de retrato) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Intercambia 1 vez → 36× Reloj de Arena Mágico | Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster | Consigue 25 cartas → 1× Fusión Dual Pikachu Booster | Consigue 50 cartas → 12× Reloj de Arena de Sobres | Semana 2 - Desde el 3 de Diciembre | Semana 2 · Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 · Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Comparte 3 veces → 36× Reloj de Arena Mágico | Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster",
+        "Misiones: Completa 5 misiones → 1× Stantler Carta Promo | Completa 10 misiones → 1× Alcremie Carta Promo | Completa 15 misiones → 1× Delibird Carta Promo | Week 1 - From Noviembre 26th | Inicia sesión (Día 1) → 1× Three-Card-Set Backdrop (C1) - Winter Holidays (portrait backdrop) | Inicia sesión (Día 2) → 2× Fusión Dual Mega Mewtwo X Booster | Inicia sesión (Día 3) → 12× Reloj de Arena de Sobres | Intercambia 1 vez → 36× Reloj de Arena Mágico | Haz 1 Elección Mágica → 1× Fusión Dual Pikachu Booster | Consigue 25 cartas → 1× Fusión Dual Pikachu Booster | Consigue 50 cartas → 12× Reloj de Arena de Sobres | Week 2 - From Diciembre 3rd | Semana 2 · Inicia sesión (Día 2) → 1× Fusión Dual Pikachu Booster | Semana 2 · Inicia sesión (Día 4) → 1× Fusión Dual Mega Mewtwo X Booster | Comparte 3 veces → 36× Reloj de Arena Mágico | Haz 3 Elecciones Mágicas → 1× Fusión Dual Pikachu Booster"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-26",
+      "date_range_label": "26 nov 2026 → 26 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [],
+      "tactical_cards": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/winterholidaysthemedpromocardevent.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Stantler",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/10.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Alcremie",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/11.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Delibird",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/12.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "2026-12-26T21:23:27Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "PTCGPocket.gg",
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://ptcgpocket.gg/winter-holidays-themed-promo-card-event/",
+        "https://www.serebii.net/tcgpocket/events/winterholidaysthemedpromocardevent.shtml"
+      ],
+      "published_at": "2026-11-26T00:23:52Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
       "id": "pogo:2026-dancing-moonlight",
