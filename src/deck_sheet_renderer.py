@@ -82,18 +82,19 @@ def render_single_deck_card(
     draw.rounded_rectangle((44, 34, 44 + pw, 62), radius=12, fill=accent)
     draw.text((57, 39), pill_text, font=badge_font, fill=badge_fg)
 
-    header_right_x = (CARD_WIDTH - 208) if cover_imgs else (CARD_WIDTH - 44)
+    header_right_x = (CARD_WIDTH - 230) if cover_imgs else (CARD_WIDTH - 44)
     rw = int(draw.textlength(badge_label, font=badge_font)) + 26
     draw.rounded_rectangle((header_right_x - rw, 34, header_right_x, 62), radius=12, fill="#312E81")
     draw.text((header_right_x - rw + 13, 39), badge_label, font=badge_font, fill="#E0E7FF")
 
     if cover_imgs:
         for idx_c, cim in enumerate(cover_imgs[:2]):
-            cx0 = CARD_WIDTH - 190 + (idx_c * 78)
-            _paste_sprite_centered(img, cim, (cx0, 28, cx0 + 72, 136))
+            cx0 = CARD_WIDTH - 214 + (idx_c * 90)
+            draw.rounded_rectangle((cx0 - 3, 25, cx0 + 83, 139), radius=10, fill="#120B26", outline="#FACC15", width=2)
+            _paste_sprite_centered(img, cim, (cx0, 28, cx0 + 80, 136))
         draw = ImageDraw.Draw(img)
 
-    text_max_w = (CARD_WIDTH - 260) if cover_imgs else (CARD_WIDTH - 96)
+    text_max_w = (CARD_WIDTH - 280) if cover_imgs else (CARD_WIDTH - 96)
     title_lines = _wrap_text(draw, deck.title, title_font, text_max_w, 1)
     if title_lines:
         draw.text((44, 72), title_lines[0], font=title_font, fill="#F8FAFC")

@@ -700,6 +700,24 @@ def send_telegram_field_research(
     )
 
 
+def send_telegram_tcgp_secret_mission(
+    *,
+    bot_token: str,
+    chat_id: str,
+    caption: str,
+    card_path: Path,
+    reply_markup: dict[str, list[list[dict[str, str]]]] | None = None,
+) -> None:
+    """Envía la infografía PNG de una Misión Secreta TCG Pocket con imágenes reales de sus cartas."""
+    _post_photo_to_telegram(
+        bot_token=bot_token,
+        chat_id=chat_id,
+        caption=caption[:TELEGRAM_CAPTION_LIMIT],
+        image_path=card_path,
+        keyboard_json=json.dumps(reply_markup, ensure_ascii=False) if reply_markup else None,
+    )
+
+
 def send_telegram_weekly_codes(
     *,
     bot_token: str,

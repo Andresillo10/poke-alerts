@@ -2847,6 +2847,107 @@ class CorePipelineTests(unittest.TestCase):
             with Image.open(out_png) as im:
                 self.assertEqual(im.size, (1080, 1300))
 
+    def test_v26_tcgp_secret_missions_with_real_card_images(self) -> None:
+        """Valida detección de Misiones Secretas TCGP, URLs reales de cartas, caption <= 1024 y PNG."""
+        from src.enricher import extract_serebii_tcgp_visuals_html
+        from src.tcgp_secrets import (
+            build_tcgp_secret_mission_caption,
+            parse_serebii_secret_missions,
+            render_tcgp_secret_mission_card,
+        )
+
+        sample_html = """
+        <table><tr><td>Header</td></tr></table>
+        <table><tbody>
+          <tr><td colspan="3"><h2>Legend of the Silver Ocean</h2></td></tr>
+          <tr>
+            <td>C2 Special Mission 1 Collect 5 Legend of the Silver Ocean cards</td>
+            <td>Any card</td>
+            <td>Wonder Hourglass * 12<br/>Shop Ticket * 2</td>
+          </tr>
+          <tr>
+            <td>Dazzling Flames</td>
+            <td>
+              <a href="/tcgpocket/legendofthesilverocean/090.shtml">90 - Fennekin</a>
+              <a href="/tcgpocket/legendofthesilverocean/091.shtml">91 - Braixen</a>
+              <a href="/tcgpocket/legendofthesilverocean/109.shtml">109 Mega - Delphox ex</a>
+            </td>
+            <td><img src="/tcgpocket/displayboards/th/twinklingnightsky.jpg"/>Twinkling Night Sky (Backdrop)</td>
+          </tr>
+          <tr>
+            <td>Legend of the Silver Ocean Museum 2</td>
+            <td>
+              <a href="/tcgpocket/legendofthesilverocean/109.shtml">109 Mega - Delphox ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/110.shtml">110 Mega - Starmie ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/111.shtml">111 - Piplup ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/112.shtml">112 Mega - Eelektross ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/113.shtml">113 Galarian - Perrserker ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/114.shtml">114 - Lugia ex</a>
+            </td>
+            <td>
+              <img src="/tcgpocket/items/wonderhourglass.png"/>Wonder Hourglass * 36<br/>
+              <img src="/tcgpocket/items/packhourglass.png"/>Pack Hourglass * 12<br/>
+              <img src="/tcgpocket/items/shopticket.png"/>Shop Ticket * 10
+            </td>
+          </tr>
+          <tr>
+            <td>Piplup's Big Adventure</td>
+            <td>
+              <a href="/tcgpocket/legendofthesilverocean/025.shtml">25 - Piplup ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/102.shtml">102 - Piplup ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/111.shtml">111 - Piplup ex</a>
+              <a href="/tcgpocket/legendofthesilverocean/050.shtml">50 - Machop</a>
+              <a href="/tcgpocket/legendofthesilverocean/032.shtml">32 - Lanturn</a>
+              <a href="/tcgpocket/legendofthesilverocean/023.shtml">23 - Wailmer</a>
+              <a href="/tcgpocket/legendofthesilverocean/049.shtml">49 - Polteageist</a>
+              <a href="/tcgpocket/legendofthesilverocean/082.shtml">82 - Grafaiai</a>
+            </td>
+            <td><img src="/tcgpocket/emblems/piplupemblem.png"/>Piplup Emblem</td>
+          </tr>
+          <tr>
+            <td>Collect 2 Liepard cards</td>
+            <td><a href="/tcgpocket/legendofthesilverocean/096.shtml">96 - Liepard</a></td>
+            <td><img src="/tcgpocket/icon/th/liepard.png"/>Liepard (Icon)</td>
+          </tr>
+        </tbody></table>
+        """
+
+        missions = parse_serebii_secret_missions(sample_html, max_sets=1, enable_remote=False)
+        self.assertEqual(len(missions), 3)
+        # Prioridad: Emblema primero, luego Vitrina, luego Museo
+        self.assertEqual(missions[0].category, "emblem")
+        self.assertEqual(missions[0].badge_label, "EMBLEMA SECRETO")
+        self.assertTrue(missions[0].has_variant_choices)
+        self.assertEqual(missions[0].cards[0].image_url, "https://www.serebii.net/tcgpocket/legendofthesilverocean/25.jpg")
+        self.assertEqual(missions[0].reward_image_url, "https://www.serebii.net/tcgpocket/emblems/piplupemblem.png")
+
+        self.assertEqual(missions[1].category, "backdrop")
+        self.assertFalse(missions[1].has_variant_choices)
+        self.assertEqual(missions[1].cards[2].name, "Mega Delphox ex")
+
+        self.assertEqual(missions[2].category, "museum")
+        self.assertEqual(missions[2].cards[4].name, "Galarian Perrserker ex")
+        self.assertIn("12× Relojes de Sobres", missions[2].reward_text_es)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            for idx, m in enumerate(missions):
+                cap, kb = build_tcgp_secret_mission_caption(m)
+                self.assertLessEqual(len(cap), 1024)
+                self.assertIn("Cómo desbloquearla", cap)
+                self.assertTrue(kb["inline_keyboard"])
+                out_png = render_tcgp_secret_mission_card(m, Path(tmp) / f"sm_{idx}.png")
+                self.assertTrue(out_png.exists())
+                with Image.open(out_png) as im:
+                    self.assertEqual(im.width, 1080)
+                    self.assertGreaterEqual(im.height, 680)
+
+        # Verifica también respaldo de cartas reales en eventos regulares de Serebii TCGP
+        ev_html = '<main><a href="/tcgpocket/legendofthesilverocean/021.shtml">21 Mega - Starmie ex</a></main>'
+        _, assets = extract_serebii_tcgp_visuals_html(ev_html)
+        self.assertEqual(len(assets), 1)
+        self.assertEqual(assets[0].name, "Mega Starmie ex")
+        self.assertEqual(assets[0].image_url, "https://www.serebii.net/tcgpocket/legendofthesilverocean/21.jpg")
+
 
 if __name__ == "__main__":
     unittest.main()

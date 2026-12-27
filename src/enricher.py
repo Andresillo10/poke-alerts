@@ -1017,6 +1017,33 @@ def extract_serebii_tcgp_visuals_html(
         assets.append(FeaturedPokemon(name=name[:30], image_url=img_url, can_be_shiny=None, role=role))
         if len(assets) >= 6:
             break
+
+    # Respaldo directo: si la página de Serebii enlaza cartas (/tcgpocket/<set>/<num>.shtml),
+    # carga automáticamente la imagen real de cada carta (/tcgpocket/<set>/<num>.jpg) sin duplicar nombres
+    if len(assets) < 6:
+        seen_card_names = {a.name.lower() for a in assets if a.role == "Carta Promo"}
+        card_href_re = re.compile(r"^(/tcgpocket/([a-z0-9_-]+)/0*(\d+)\.shtml)$", re.I)
+        for a in root.find_all("a"):
+            href = str(a.get("href") or "").strip()
+            m_c = card_href_re.match(href)
+            if not m_c:
+                continue
+            num_int = int(m_c.group(3))
+            if num_int <= 0:
+                continue
+            c_url = f"https://www.serebii.net/tcgpocket/{m_c.group(2)}/{num_int}.jpg"
+            if c_url in seen:
+                continue
+            raw_lbl = _unescape_clean(a.get_text(" ", strip=True))
+            raw_lbl = re.sub(r"^\d+\s*[-–]?\s*", "", raw_lbl)
+            raw_lbl = re.sub(r"\s*[-–]\s*", " ", raw_lbl).strip()
+            if not raw_lbl or raw_lbl[:30].lower() in seen_card_names:
+                continue
+            seen.add(c_url)
+            seen_card_names.add(raw_lbl[:30].lower())
+            assets.append(FeaturedPokemon(name=raw_lbl[:30], image_url=c_url, can_be_shiny=None, role="Carta Promo"))
+            if len(assets) >= 6:
+                break
     return banner, assets
 
 

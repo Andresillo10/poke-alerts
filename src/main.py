@@ -95,6 +95,11 @@ from src.state import (
     should_send_weekly_meta,
     update_source_health_and_heartbeat,
 )
+from src.tcgp_secrets import (
+    build_tcgp_secret_mission_caption,
+    fetch_latest_secret_missions,
+    render_tcgp_secret_mission_card,
+)
 from src.telegram_client import (
     build_dec_cd_2026_reminder_message,
     build_last_chance_message,
@@ -108,6 +113,7 @@ from src.telegram_client import (
     send_telegram_pogo_card,
     send_telegram_pre_event_reminder,
     send_telegram_single_deck,
+    send_telegram_tcgp_secret_mission,
     send_telegram_text,
     send_telegram_weekly_codes,
     send_telegram_weekly_filters,
@@ -186,6 +192,11 @@ def parse_args() -> argparse.Namespace:
         "--field-research",
         action="store_true",
         help="Fuerza el envío de la infografía AE-1 de Misiones de Campo activas de Pokémon GO.",
+    )
+    parser.add_argument(
+        "--secret-missions",
+        action="store_true",
+        help="Fuerza el envío de Misiones Secretas activas de Pokémon TCG Pocket con imágenes reales de sus cartas.",
     )
     parser.add_argument(
         "--sync-catalog-only",
@@ -1503,6 +1514,21 @@ def run_pipeline(args: argparse.Namespace) -> int:
         return 0
 
     if args.dry_run or args.preview_sample:
+        if args.secret_missions:
+            try:
+                sm_preview = fetch_latest_secret_missions(
+                    session, max_sets=1, enable_remote=not args.no_translate
+                )
+                for sm in sm_preview[:3]:
+                    sm_png = args.out_dir / f"secret_{_safe_filename(sm.uid)}"
+                    render_tcgp_secret_mission_card(sm, sm_png, session=session)
+                    sm_cap, _ = build_tcgp_secret_mission_caption(sm)
+                    LOGGER.info("[DRY-RUN] SECRET MISSION PNG: %s (%d cards)", sm_png, len(sm.cards))
+                    print("--- SECRET MISSION TELEGRAM ---")
+                    print(sm_cap)
+                    print("-------------------------------")
+            except Exception as exc:
+                LOGGER.warning("[SecretMissions DRY-RUN] Fallo: %s", exc)
         LOGGER.info("Modo prueba completado sin modificar state.json.")
         return 0
 
@@ -1533,9 +1559,38 @@ def run_pipeline(args: argparse.Namespace) -> int:
     # Alertas inteligentes anti-olvido (1 vez por evento/día, horario diurno, cero spam)
     smart_rem_sent = False
     field_research_sent = False
+    secret_missions_sent = False
     new_research_hash = ""
     fr_monday_due, fr_monday_week = should_send_monday_field_research(state)
     if bot_token and chat_id and state.get("initialized"):
+        try:
+            sm_list = fetch_latest_secret_missions(
+                session, max_sets=1, enable_remote=not args.no_translate
+            )
+            sent_sm_list: list[str] = list(state.get("sent_secret_missions") or [])
+            sent_sm_set = set(sent_sm_list)
+            pending_sm = [m for m in sm_list if args.secret_missions or m.uid not in sent_sm_set][:3]
+            for sm in pending_sm:
+                sm_png = args.out_dir / f"secret_{_safe_filename(sm.uid)}"
+                render_tcgp_secret_mission_card(sm, sm_png, session=session)
+                sm_cap, sm_kb = build_tcgp_secret_mission_caption(sm)
+                send_telegram_tcgp_secret_mission(
+                    bot_token=bot_token,
+                    chat_id=chat_id,
+                    caption=sm_cap,
+                    card_path=sm_png,
+                    reply_markup=sm_kb,
+                )
+                if sm.uid not in sent_sm_set:
+                    sent_sm_list.append(sm.uid)
+                    sent_sm_set.add(sm.uid)
+                secret_missions_sent = True
+                time.sleep(TELEGRAM_SEND_DELAY_SEC)
+            if secret_missions_sent:
+                state["sent_secret_missions"] = sent_sm_list
+        except Exception as exc:
+            LOGGER.warning("[SecretMissions] Fallo no bloqueante: %s", exc)
+
         try:
             catalog_fr = load_events_history(EVENTS_HISTORY_FILE)
             fr_window = resolve_active_research_window(list(catalog_fr.get("events") or []))
@@ -1637,6 +1692,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
             or deck_upgrade_notified
             or smart_rem_sent
             or field_research_sent
+            or secret_missions_sent
         ),
     )
     if changed or processed:
