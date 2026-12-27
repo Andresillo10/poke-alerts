@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-27T10:23:49Z",
-  "last_commit_heartbeat_utc": "2026-12-27T10:23:49Z",
+  "last_run_utc": "2026-12-27T15:32:59Z",
+  "last_commit_heartbeat_utc": "2026-12-27T15:32:59Z",
   "last_weekly_meta_week": "2026-W51",
   "last_weekly_filters_week": "2026-W51",
   "one_time_ping_sent": "2026-11-18-09",
@@ -643,5 +643,10 @@
       "sent_at": "2026-12-18T09:24:02Z"
     }
   },
-  "last_field_research_hash": "9c50684e51a46bc6"
+  "last_field_research_hash": "9c50684e51a46bc6",
+  "sent_secret_missions": [
+    "tcgp-secret:legend-of-the-silver-ocean:piplup-s-big-adventure",
+    "tcgp-secret:legend-of-the-silver-ocean:mega-starmie-s-fierce-assault",
+    "tcgp-secret:legend-of-the-silver-ocean:dazzling-flames"
+  ]
 }
