@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-28T10:23:36Z",
-  "last_commit_heartbeat_utc": "2026-12-28T10:23:36Z",
+  "last_run_utc": "2026-12-28T13:23:29Z",
+  "last_commit_heartbeat_utc": "2026-12-28T13:23:29Z",
   "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
@@ -655,5 +655,6 @@
     "tcgp-secret:legend-of-the-silver-ocean:dazzling-flames",
     "tcgp-secret:legend-of-the-silver-ocean:legend-of-the-silver-ocean-museum-1",
     "tcgp-secret:legend-of-the-silver-ocean:legend-of-the-silver-ocean-museum-2"
-  ]
+  ],
+  "last_field_research_monday_week": "2026-W53"
 }
