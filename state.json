@@ -1,8 +1,8 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-27T23:23:40Z",
-  "last_commit_heartbeat_utc": "2026-12-27T23:23:40Z",
-  "last_weekly_meta_week": "2026-W51",
+  "last_run_utc": "2026-12-28T00:23:55Z",
+  "last_commit_heartbeat_utc": "2026-12-28T00:23:55Z",
+  "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
   "deck_update_sent": "2026-11-18-20",
@@ -120,7 +120,7 @@
     "scrapedduck:raidhour20261223": "2026-12-23T00:24:07Z",
     "scrapedduck:pokemonspotlighthour2026-12-24": "2026-12-24T00:23:41Z",
     "scrapedduck:winter-holiday-2026": "2026-12-22T00:23:41Z",
-    "scrapedduck:max-mondays-2026-12-28": "2026-11-24T23:24:35Z",
+    "scrapedduck:max-mondays-2026-12-28": "2026-12-28T00:23:55Z",
     "scrapedduck:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": "2026-12-22T00:23:41Z",
     "scrapedduck:lugia-in-5-star-raid-battles-december-2026": "2026-11-25T00:24:58Z",
     "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
@@ -320,7 +320,7 @@
     "pogo:lugia-raid-hour": "2026-12-23T00:24:07Z",
     "pogo:delibird-spotlight-hour": "2026-12-24T00:23:41Z",
     "pogo:winter-holiday-2026": "2026-12-22T00:23:41Z",
-    "pogo:dynamax-magikarp-during-max-monday": "2026-11-24T23:24:35Z",
+    "pogo:dynamax-magikarp-during-max-monday": "2026-12-28T00:23:55Z",
     "pogo:master-league-mega-edition-and-holiday-cup-great": "2026-11-25T00:24:58Z",
     "pogo:lugia-in-5-star-raid-battles": "2026-11-25T00:24:58Z",
     "pogo:mega-glalie-in-mega-raids": "2026-11-25T00:24:58Z",
@@ -558,7 +558,9 @@
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-25T00:23:39Z",
     "tcgp:new-year-gift": "2026-12-25T00:23:39Z",
     "scrapedduck:chingling-hatch-day-2026": "2026-12-26T00:10:50Z",
-    "pogo:chingling-hatch-day": "2026-12-26T00:10:50Z"
+    "pogo:chingling-hatch-day": "2026-12-26T00:10:50Z",
+    "scrapedduck:max-mondays-2026-12-28": "2026-12-28T00:23:55Z",
+    "pogo:dynamax-magikarp-during-max-monday": "2026-12-28T00:23:55Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -625,7 +627,8 @@
     "pogo:delibird-spotlight:2026-12-24": "2026-12-24T00:23:41Z",
     "pogo:gift-holiday:2026-12-25": "2026-12-25T00:23:39Z",
     "tcgp:gift-new-year:2026-12-25": "2026-12-25T00:23:39Z",
-    "pogo:chingling-hatch:2026-12-26": "2026-12-26T00:10:50Z"
+    "pogo:chingling-hatch:2026-12-26": "2026-12-26T00:10:50Z",
+    "pogo:dynamax-magikarp-max-monday:2026-12-28": "2026-12-28T00:23:55Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
