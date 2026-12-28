@@ -1448,7 +1448,7 @@ def render_last_chance_card(
     y = 222
     for ev in shown:
         game = str(ev.get("game") or "pogo")
-        g_label = "GO" if game == "pogo" else "TCGP"
+        g_label = "POKÉMON GO" if game == "pogo" else "TCG POCKET"
         g_bg = "#38BDF8" if game == "pogo" else "#A78BFA"
         g_fg = "#082F49" if game == "pogo" else "#2E1065"
 
@@ -1459,25 +1459,41 @@ def render_last_chance_card(
             outline="#F59E0B",
             width=2,
         )
-        _draw_pill(draw, PADDING + 16, y + 26, g_label, g_bg, g_fg, badge_font)
+        pill_w = _draw_pill(draw, PADDING + 14, y + 26, g_label, g_bg, g_fg, badge_font)
 
         ev_title = _clean_for_pillow(str(ev.get("title") or "Evento"))
         if ev.get("kind") == "code" and ev.get("promo_code"):
             main_txt = f"Código: {_clean_for_pillow(str(ev['promo_code']))}"
-            sub_txt = _clean_for_pillow(str(ev.get("rewards") or "Recompensa gratis"))
+            where_short = "store.pokemongolive.com/offer-redemption" if game == "pogo" else "gift.pokemontcgpocket.com/es/"
+            sub_txt = f"{_clean_for_pillow(str(ev.get('rewards') or 'Recompensa gratis'))} • {where_short}"
         else:
             main_txt = ev_title
             parts = []
             if ev.get("shiny_status") == "active":
                 parts.append("Shiny ACTIVO")
-            if ev.get("schedule_label"):
-                parts.append(_clean_for_pillow(str(ev["schedule_label"])))
-            elif ev.get("game") == "tcgp":
-                parts.append("Con mazos QR" if ev.get("recommended_decks") else "Sin combates")
+            if game == "pogo":
+                parts.append("Binoculares -> Hoy/Eventos")
+            else:
+                parts.append("Inicio -> Misiones/Regalos")
             sub_txt = " • ".join(parts) or "Termina hoy antes de medianoche"
 
-        tx = PADDING + 135
-        max_tw = width - PADDING - tx - 24
+        thumb_reserved = 0
+        img_url = str(ev.get("image_url") or "").strip()
+        if img_url and session is not None:
+            thumb = _fetch_image(img_url, session)
+            if thumb is not None:
+                try:
+                    t_img = thumb.convert("RGBA")
+                    t_img.thumbnail((116, row_h - 14), Image.Resampling.LANCZOS)
+                    tx_img = width - PADDING - t_img.width - 12
+                    ty_img = y + (row_h - t_img.height) // 2
+                    img.paste(t_img, (tx_img, ty_img), t_img)
+                    thumb_reserved = t_img.width + 24
+                except Exception:
+                    pass
+
+        tx = PADDING + 14 + pill_w + 14
+        max_tw = max(240, width - PADDING - tx - 24 - thumb_reserved)
         draw.text((tx, y + 16), _wrap_text(draw, main_txt, row_title_font, max_tw, 1)[0], font=row_title_font, fill="#F8FAFC")
         draw.text((tx, y + 50), _wrap_text(draw, sub_txt, row_sub_font, max_tw, 1)[0], font=row_sub_font, fill="#FDE68A")
         y += row_h + 12

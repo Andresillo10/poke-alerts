@@ -221,10 +221,16 @@ def build_weekly_codes_caption(entries: list[ActiveCodeEntry], *, week_label: st
     ]
     for idx, ent in enumerate(entries, 1):
         g_ico = "⚡" if ent.game == "pogo" else "🃏"
+        where = (
+            "store.pokemongolive.com/offer-redemption (o botón Canjear abajo)"
+            if ent.game == "pogo"
+            else "gift.pokemontcgpocket.com/es/ con tu ID de apoyo ➔ Inicio ➔ Regalos 🎁"
+        )
         lines.append(
             f"{idx}️⃣ {g_ico} <b>{html.escape(ent.game_label)}</b>\n"
             f"   🔑 <code>{html.escape(ent.code)}</code>\n"
             f"   🎉 {html.escape(ent.rewards_es)}\n"
+            f"   📍 <i>Dónde reclamar: {html.escape(where)}</i>\n"
             f"   ⏳ <i>{html.escape(ent.window_label)}</i>"
         )
     lines.append("")

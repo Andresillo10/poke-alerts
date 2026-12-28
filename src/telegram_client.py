@@ -198,6 +198,8 @@ def build_telegram_caption(item: AlertItem) -> str:
     if item.promo_code:
         if item.rewards:
             lines.append(f"🎉 <b>Premio:</b> {html.escape(_shorten_line(item.rewards, 110))}")
+        claim_where = build_claim_location_es(item.game, "code", item.title)
+        lines.append(f"📍 <b>Dónde reclamar:</b> {html.escape(claim_where)}")
         lines.append("")
         lines.append(
             f"<blockquote>🔑 <b>Código (toca para copiar):</b>\n<code>{html.escape(item.promo_code)}</code></blockquote>"
@@ -335,33 +337,64 @@ def build_inline_keyboard(item: AlertItem) -> dict[str, list[list[dict[str, str]
     return {"inline_keyboard": rows}
 
 
+def build_claim_location_es(game: str, kind: str, title: str = "") -> str:
+    """Devuelve la ruta exacta paso a paso de dónde ingresar a reclamar según el juego y tipo."""
+    low = (title or "").lower()
+    if kind == "code":
+        if game == "pogo":
+            return "Web oficial store.pokemongolive.com/offer-redemption (o botón «Canjear» abajo con tu cuenta GO)"
+        return "gift.pokemontcgpocket.com/es/ con tu ID de apoyo (Menú ☰ ➔ ID de apoyo) y recoge en Inicio ➔ Regalos 🎁"
+    if game == "pogo":
+        if any(k in low for k in ("investigac", "misi", "research", "temporal")):
+            return "Pokémon GO ➔ Binoculares (abajo derecha) ➔ pestaña Eventos / Hoy"
+        if any(k in low for k in ("incursi", "raid", "max", "dinamax", "gigamax")):
+            return "Pokémon GO ➔ Mapa (Gimnasios / Nodos de Energía) y Binoculares ➔ Eventos"
+        return "Pokémon GO ➔ Binoculares (abajo derecha) ➔ pestaña Hoy / Eventos"
+    if any(k in low for k in ("elección mágica", "wonder pick", "outbreak", "chansey")):
+        return "TCG Pocket ➔ Inicio ➔ Elección Mágica y Misiones"
+    if any(k in low for k in ("drop", "combate", "solo", "botín", "emblema", "ranked")):
+        return "TCG Pocket ➔ Combates ➔ Solo / Eventos y luego Inicio ➔ Misiones"
+    return "TCG Pocket ➔ Inicio ➔ Misiones / Regalos 🎁"
+
+
 def build_last_chance_message(
     events: list[dict],
 ) -> tuple[str, dict[str, list[list[dict[str, str]]]]]:
-    """Construye un único mensaje compacto de '⚠️ ¡Último día!' para códigos y eventos que vencen hoy."""
+    """Construye un único mensaje compacto de '⚠️ ¡Último día!' indicando juego exacto y dónde reclamar."""
     lines = [
         "⏳ <b>¡ÚLTIMO DÍA HOY!</b> — No dejes vencer estas recompensas:",
         "",
     ]
     row_btns: list[dict[str, str]] = []
-    for ev in events[:6]:
-        g_ico = "⚡" if ev.get("game") == "pogo" else "🃏"
+    for ev in events[:5]:
+        game = str(ev.get("game") or "pogo")
+        g_ico = "⚡" if game == "pogo" else "🃏"
+        g_name = "Pokémon GO" if game == "pogo" else "Pokémon TCG Pocket"
         title = html.escape(str(ev.get("title") or "Evento"))
-        if ev.get("kind") == "code" and ev.get("promo_code"):
+        kind = str(ev.get("kind") or "event")
+        where = html.escape(build_claim_location_es(game, kind, str(ev.get("title") or "")))
+        if kind == "code" and ev.get("promo_code"):
             code = html.escape(str(ev["promo_code"]))
-            rew = html.escape(_shorten_line(str(ev.get("rewards") or "Recompensa gratis"), 70))
-            lines.append(f"🎁 {g_ico} <b>Código:</b> <code>{code}</code> — {rew}")
+            rew = html.escape(_shorten_line(str(ev.get("rewards") or "Recompensa gratis"), 65))
+            lines.append(
+                f"🎁 {g_ico} <b>{g_name}</b> — Código: <code>{code}</code>\n"
+                f"   🎉 {rew}\n"
+                f"   📍 <i>Dónde reclamar: {where}</i>"
+            )
             if ev.get("redeem_url") and len(row_btns) < 2:
                 row_btns.append({"text": f"🎁 Canjear {ev['promo_code'][:12]}", "url": str(ev["redeem_url"])})
         else:
             extra = ""
             if ev.get("shiny_status") == "active":
                 extra = " • ✨ Shiny activo"
-            elif ev.get("game") == "tcgp":
+            elif game == "tcgp":
                 extra = " • ⚔️ Con mazos QR" if ev.get("recommended_decks") else " • ✅ Sin combates"
-            lines.append(f"🔥 {g_ico} <b>{title}</b>{extra}")
+            lines.append(
+                f"🔥 {g_ico} <b>{g_name}</b> — <b>{title}</b>{extra}\n"
+                f"   📍 <i>Dónde entrar: {where}</i>"
+            )
     lines.append("")
-    lines.append("💡 <i>Toca el botón para ver guías, códigos o mazos antes de medianoche.</i>")
+    lines.append("💡 <i>Toca el botón abajo para abrir el canje directo o el Panel Web antes de medianoche.</i>")
     rows: list[list[dict[str, str]]] = [row_btns] if row_btns else []
     if DASHBOARD_PUBLIC_URL:
         rows.append([{"text": "📡 Ver Radar de Hoy en Panel Web", "url": DASHBOARD_PUBLIC_URL}])
