@@ -2948,6 +2948,55 @@ class CorePipelineTests(unittest.TestCase):
         self.assertEqual(assets[0].name, "Mega Starmie ex")
         self.assertEqual(assets[0].image_url, "https://www.serebii.net/tcgpocket/legendofthesilverocean/21.jpg")
 
+    def test_v27_verified_odds_boost_and_claim_locations(self) -> None:
+        from src.telegram_client import (
+            build_claim_location_es,
+            build_last_chance_message,
+            build_pre_event_reminder_message,
+            detect_verified_odds_boost_es,
+        )
+
+        # 1. Tasas oficiales comprobadas (0 mitos) y bloqueo cuando shiny_status='unavailable'
+        self.assertEqual(
+            detect_verified_odds_boost_es(game="pogo", title="Día de Incursiones: Lucario", shiny_status="active")[0],
+            "Shiny ~1/10",
+        )
+        self.assertIsNone(
+            detect_verified_odds_boost_es(game="pogo", title="Día de Incursiones Clon", shiny_status="unavailable")
+        )
+        self.assertEqual(
+            detect_verified_odds_boost_es(game="pogo", title="Community Day: Charcadet", shiny_status="active")[0],
+            "Shiny ~1/25",
+        )
+        self.assertEqual(
+            detect_verified_odds_boost_es(game="tcgp", title="Evento Botín Lapras ex")[0],
+            "Sobre Promo 100% Experto",
+        )
+        self.assertIsNone(
+            detect_verified_odds_boost_es(game="tcgp", title="Sobres con esquina doblada truco viral")
+        )
+
+        # 2. Rutas exactas de reclamo + nombre completo del juego en Último Día y ~1h antes
+        self.assertIn("offer-redemption", build_claim_location_es("pogo", "code"))
+        self.assertIn("gift.pokemontcgpocket.com", build_claim_location_es("tcgp", "code"))
+
+        lc_txt, _ = build_last_chance_message([
+            {"game": "pogo", "kind": "event", "title": "Día de Incursiones: Mega Lucario", "shiny_status": "active"},
+            {"game": "tcgp", "kind": "code", "promo_code": "GIFT2026", "rewards": "12 Relojes"},
+        ])
+        self.assertIn("Pokémon GO", lc_txt)
+        self.assertIn("Pokémon TCG Pocket", lc_txt)
+        self.assertIn("Shiny ~1/10", lc_txt)
+        self.assertIn("Dónde reclamar:", lc_txt)
+        self.assertLessEqual(len(lc_txt), 1024)
+
+        pre_txt, _ = build_pre_event_reminder_message(
+            {"id": "pogo:cd", "game": "pogo", "title": "Día de la Comunidad: Charcadet", "shiny_status": "active"},
+            mins_left=45,
+        )
+        self.assertIn("Shiny ~1/25", pre_txt)
+        self.assertLessEqual(len(pre_txt), 1024)
+
 
 if __name__ == "__main__":
     unittest.main()

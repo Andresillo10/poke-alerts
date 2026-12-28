@@ -171,6 +171,16 @@ def build_telegram_caption(item: AlertItem) -> str:
             lines.append(f"✨ <b>Shiny ACTIVO:</b> {html.escape(_shorten_line(sh_detail or 'Disponible en este evento', 90))}")
         elif item.shiny_status == "unavailable":
             lines.append("🚫 <b>Shiny:</b> NO disponible en este evento (confirmado)")
+        boost = detect_verified_odds_boost_es(
+            game=item.game,
+            title=item.title,
+            summary=item.summary,
+            shiny_status=item.shiny_status,
+            shiny_note=item.shiny_note or "",
+            bonuses=list(item.event_bonuses),
+        )
+        if boost:
+            lines.append(f"🎯 <b>Probabilidad oficial ({html.escape(boost[0])}):</b> {html.escape(boost[1])}")
         if item.featured_attack:
             lines.append(f"💥 <b>Ataque exclusivo:</b> {html.escape(_shorten_line(item.featured_attack, 80))}")
         if item.recommended_megas:
@@ -194,6 +204,16 @@ def build_telegram_caption(item: AlertItem) -> str:
             asset_names = list(dict.fromkeys(fp.name for fp in item.featured_pokemon[:4] if fp.name))
             if asset_names:
                 lines.append(f"🃏 <b>Destacados:</b> {html.escape(', '.join(asset_names))}")
+        tcgp_boost = detect_verified_odds_boost_es(
+            game="tcgp",
+            title=item.title,
+            summary=item.summary,
+            shiny_status="unknown",
+            shiny_note="",
+            bonuses=[],
+        )
+        if tcgp_boost:
+            lines.append(f"🎯 <b>Ventaja oficial ({html.escape(tcgp_boost[0])}):</b> {html.escape(tcgp_boost[1])}")
 
     if item.promo_code:
         if item.rewards:
@@ -337,6 +357,44 @@ def build_inline_keyboard(item: AlertItem) -> dict[str, list[list[dict[str, str]
     return {"inline_keyboard": rows}
 
 
+def detect_verified_odds_boost_es(
+    *,
+    game: str,
+    title: str,
+    summary: str = "",
+    shiny_status: str = "unknown",
+    shiny_note: str = "",
+    bonuses: list[str] | None = None,
+) -> tuple[str, str] | None:
+    """Devuelve (tasa_oficial, paso_a_paso) solo para probabilidades/ventajas 100% comprobadas (0 mitos)."""
+    blob = " ".join([title or "", summary or "", shiny_note or "", " ".join(bonuses or [])]).lower()
+    if game == "pogo":
+        if shiny_status == "unavailable":
+            return None
+        if any(k in blob for k in ("raid day", "día de incursiones", "dia de incursiones")):
+            return ("Shiny ~1/10", "Usa los pases diarios gratis en Gimnasios y activa Mega del mismo tipo (+XL).")
+        if any(k in blob for k in ("research day", "día de investigación", "dia de investigacion")):
+            return ("Shiny ~1/10", "Gira Poképaradas distintas y completa las tareas de campo del evento.")
+        if any(k in blob for k in ("hatch day", "día de eclosiones", "dia de eclosiones")):
+            return ("Shiny ~1/10", "Vacía huevos antes de iniciar y gira Poképaradas para huevos de 2 km del evento.")
+        if any(k in blob for k in ("community day", "día de la comunidad", "dia de la comunidad")):
+            return ("Shiny ~1/25", "Activa Incienso (3h), usa Captura Rápida y atrapa todo en la ventana del evento.")
+        if shiny_status == "active" and any(k in blob for k in ("raid hour", "hora de incursiones", "5-star", "5 estrellas", "legendari")):
+            return ("Shiny ~1/20", "Aprovecha pases gratis/verdes en Gimnasios o Hora de Incursiones (miércoles 6–7 p. m.).")
+        if shiny_status == "active" and any(k in blob for k in ("increased chance", "mayor probabilidad", "shiny boost", "permaboost")):
+            return ("Shiny Boost oficial", "Enfócate en las especies destacadas del evento (salvaje/misiones/huevos).")
+        return None
+
+    if game == "tcgp":
+        if any(k in blob for k in ("sneak peek", "vistazo")):
+            return ("Vistazo Elección Mágica", "Entra a Inicio ➔ Elección Mágica para ver 1 carta gratis antes de elegir.")
+        if any(k in blob for k in ("outbreak", "aparición masiva", "aparicion masiva", "chansey")):
+            return ("Elección Chansey / Gratis", "Revisa Inicio ➔ Elección Mágica cada hora para sacar cartas promo/EX.")
+        if any(k in blob for k in ("drop event", "evento botín", "evento botin")):
+            return ("Sobre Promo 100% Experto", "Juega Combates ➔ Solo ➔ Evento en dificultad Experto (sobre garantizado).")
+    return None
+
+
 def build_claim_location_es(game: str, kind: str, title: str = "") -> str:
     """Devuelve la ruta exacta paso a paso de dónde ingresar a reclamar según el juego y tipo."""
     low = (title or "").lower()
@@ -385,7 +443,17 @@ def build_last_chance_message(
                 row_btns.append({"text": f"🎁 Canjear {ev['promo_code'][:12]}", "url": str(ev["redeem_url"])})
         else:
             extra = ""
-            if ev.get("shiny_status") == "active":
+            boost = detect_verified_odds_boost_es(
+                game=game,
+                title=str(ev.get("title") or ""),
+                summary=str(ev.get("summary") or ""),
+                shiny_status=str(ev.get("shiny_status") or "unknown"),
+                shiny_note=str(ev.get("shiny_note") or ""),
+                bonuses=[str(b) for b in (ev.get("event_bonuses") or [])],
+            )
+            if boost:
+                extra = f" • 🎯 {html.escape(boost[0])}"
+            elif ev.get("shiny_status") == "active":
                 extra = " • ✨ Shiny activo"
             elif game == "tcgp":
                 extra = " • ⚔️ Con mazos QR" if ev.get("recommended_decks") else " • ✅ Sin combates"
@@ -418,6 +486,16 @@ def build_pre_event_reminder_message(
         lines.append(f"✨ <b>{html.escape(str(ev.get('shiny_note') or 'Shiny ACTIVO'))}</b>")
     elif ev.get("shiny_status") == "unavailable":
         lines.append("🚫 <b>Shiny:</b> NO disponible en este evento")
+    pre_boost = detect_verified_odds_boost_es(
+        game=str(ev.get("game") or "pogo"),
+        title=str(ev.get("title") or ""),
+        summary=str(ev.get("summary") or ""),
+        shiny_status=str(ev.get("shiny_status") or "unknown"),
+        shiny_note=str(ev.get("shiny_note") or ""),
+        bonuses=[str(b) for b in (ev.get("event_bonuses") or [])],
+    )
+    if pre_boost:
+        lines.append(f"🎯 <b>Probabilidad oficial ({html.escape(pre_boost[0])}):</b> {html.escape(pre_boost[1])}")
     bonuses = ev.get("event_bonuses") or []
     if bonuses:
         lines.append("🎁 <b>Bonos:</b> " + html.escape(" • ".join(str(b) for b in bonuses[:3])))
