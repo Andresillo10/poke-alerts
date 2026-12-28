@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27 19:23 COT",
+  "generated_at": "2026-12-28 00:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
     "tcgp": 21,
     "codes_active": 4,
-    "active": 27,
-    "upcoming": 55,
+    "active": 28,
+    "upcoming": 54,
     "ended": 91
   },
   "events": [
@@ -234,6 +234,108 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:dynamax-magikarp-max-monday",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combates Max",
+      "title": "Dynamax Magikarp durante Lunes Max",
+      "title_original": "Dynamax Magikarp during Max Monday",
+      "summary": "Dynamax Magikarp podrá aparecer en Combates Max desde el 28 de diciembre de 2026 hasta el 3 de enero de 2027. Estos Pokémon Dynamax pueden aparecer en Combates Max en Destinos de ensueño. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
+      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
+      "requires_battles": true,
+      "activities": [
+        "🌀 Combates Max en Nodos",
+        "⏰ Lunes 6:00–7:00 p. m."
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "date_range_label": "28 dic 2026 → 28 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Magikarp (PC 100%: 157 (Nv.20) • 196 (Nv.25))",
+      "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-28/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Magikarp",
+          "subtitle": "PC 100%: 157 (Nv.20) • 196 (Nv.25)",
+          "primary_type": "water",
+          "badge_label": "GUÍA RAID GO",
+          "left_heading": "DATOS Y DEBILIDADES",
+          "left_rows": [
+            "Tipos: Agua",
+            "PC 100% Nv.20: 157",
+            "PC 100% Clima Nv.25: 196",
+            "Clima: Según tipo",
+            "— DEBILIDADES CLAVE —",
+            "• Eléctrico (×1.6)",
+            "• Planta (×1.6)"
+          ],
+          "right_heading": "TOP 6 COUNTERS RAID",
+          "right_rows": [
+            "1. Zekrom Oscuro (Rayo Carga + Rayo Fusión)",
+            "2. Kyurem Negro (Cola Dragón + Rayo Fusión)",
+            "3. Regieleki (Voltiocambio + Thunder Cage)",
+            "4. Mega Sceptile (Recurrente + Planta Feroz)",
+            "5. Xurkitree (Impactrueno + Trueno)",
+            "6. Thundurus (Incarnate) Oscuro (Impactrueno + Trueno)"
+          ],
+          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 157 (normal) o 196 (potenciado).",
+          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
+          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
+          "info_label": "🔎 Ver detalle del evento",
+          "info_url": "",
+          "context_label": "Evento GO: Magikarp Dinamax durante Lunes Max"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Magikarp",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00_shiny.png",
+          "role": "Dinamax",
+          "cp_normal": 157,
+          "cp_boosted": 196
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Magikarp",
+      "schedule_label": "Lun 28 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gyarados",
+        "Mega Sharpedo"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/max-mondays-2026-12-28/"
+      ],
+      "published_at": "2026-12-28T00:23:50Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:gift-holiday",
@@ -913,8 +1015,8 @@
       "promo_code": null,
       "redeem_url": null,
       "start_date": "2026-12-20",
-      "end_date": "2026-12-30",
-      "date_range_label": "20 dic 2026 → 30 dic 2026",
+      "end_date": "2026-12-31",
+      "date_range_label": "20 dic 2026 → 31 dic 2026",
       "status": "activo",
       "tactical_summary": "3 mazos QR: Miraidon ex Magnezone, Entei ex Charizard, Mega Altaria ex Espeon",
       "search_filter": "",
@@ -1092,7 +1194,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-27T23:23:30Z",
+      "decks_checked_at": "2026-12-28T05:23:35Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -1105,7 +1207,7 @@
       ],
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -1628,7 +1730,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-27T23:23:30Z",
+      "decks_checked_at": "2026-12-28T05:23:35Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1704,7 +1806,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-27T23:23:30Z",
+      "decks_checked_at": "2026-12-28T05:23:35Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2059,7 +2161,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-27T23:23:30Z",
+      "decks_checked_at": "2026-12-28T05:23:35Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2768,108 +2870,6 @@
       "published_at": "2026-12-17T18:23:36Z",
       "first_seen_at": "2026-12-17T18:23:36Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:dynamax-magikarp-max-monday",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Combates Max",
-      "title": "Dynamax Magikarp durante Lunes Max",
-      "title_original": "Dynamax Magikarp during Max Monday",
-      "summary": "Dynamax Magikarp podrá aparecer en Combates Max desde el 28 de diciembre de 2026 hasta el 3 de enero de 2027. Estos Pokémon Dynamax pueden aparecer en Combates Max en Destinos de ensueño. Combates Max estará disponible de 6:00 a. m. a 9:00 p. m. hora local los lunes. Nodos Energéticos se actualizará con más frecuencia. Nodos Energéticos adicional estará activo los lunes en comparación con el resto de la semana.",
-      "action_guide": "Qué tienes que hacer: camina hacia los Nodos Energéticos (torres moradas) en el mapa (con hora destacada el lunes de 6:00 a 7:00 p. m. hora local), recoge tu cupo diario de Partículas Max y vence al jefe en Combates Max usando Pokémon Dinamax/Gigamax con ventaja de tipo (prioriza subir el Ataque Max). Revisa abajo el PC 100% IV y counters.",
-      "requires_battles": true,
-      "activities": [
-        "🌀 Combates Max en Nodos",
-        "⏰ Lunes 6:00–7:00 p. m."
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Combates Max Dinamax Gigamax Partículas Max Nodos",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "date_range_label": "28 dic 2026 → 28 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Magikarp (PC 100%: 157 (Nv.20) • 196 (Nv.25))",
-      "search_filter": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
-      "guide_url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Magikarp",
-          "subtitle": "PC 100%: 157 (Nv.20) • 196 (Nv.25)",
-          "primary_type": "water",
-          "badge_label": "GUÍA RAID GO",
-          "left_heading": "DATOS Y DEBILIDADES",
-          "left_rows": [
-            "Tipos: Agua",
-            "PC 100% Nv.20: 157",
-            "PC 100% Clima Nv.25: 196",
-            "Clima: Según tipo",
-            "— DEBILIDADES CLAVE —",
-            "• Eléctrico (×1.6)",
-            "• Planta (×1.6)"
-          ],
-          "right_heading": "TOP 6 COUNTERS RAID",
-          "right_rows": [
-            "1. Zekrom Oscuro (Rayo Carga + Rayo Fusión)",
-            "2. Kyurem Negro (Cola Dragón + Rayo Fusión)",
-            "3. Regieleki (Voltiocambio + Thunder Cage)",
-            "4. Mega Sceptile (Recurrente + Planta Feroz)",
-            "5. Xurkitree (Impactrueno + Trueno)",
-            "6. Thundurus (Incarnate) Oscuro (Impactrueno + Trueno)"
-          ],
-          "explanation": "Vulnerable a Eléctrico, Planta. Lidera tu equipo con Zekrom Oscuro y verifica el 100% IV al capturar: 157 (normal) o 196 (potenciado).",
-          "search_label": "Filtro de búsqueda Counters (toca para copiar):",
-          "search_string": "Zekrom,Kyurem,Regieleki,Sceptile,Xurkitree,Thundurus",
-          "info_label": "🔎 Ver detalle del evento",
-          "info_url": "",
-          "context_label": "Evento GO: Magikarp Dinamax durante Lunes Max"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Magikarp",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00_shiny.png",
-          "role": "Dinamax",
-          "cp_normal": 157,
-          "cp_boosted": 196
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Magikarp",
-      "schedule_label": "Lun 28 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Kyogre Primigenio",
-        "Mega Gyarados",
-        "Mega Sharpedo"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-      ],
-      "published_at": "2026-12-28T00:23:50Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
     },
     {
       "id": "pogo:minun-plusle-spotlight",
@@ -3859,7 +3859,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4659,7 +4659,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5615,7 +5615,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -6932,7 +6932,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -7724,7 +7724,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -9856,7 +9856,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-28T00:23:50Z"
+      "last_updated_at": "2026-12-28T05:23:49Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
