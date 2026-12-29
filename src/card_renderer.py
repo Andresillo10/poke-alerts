@@ -1413,8 +1413,8 @@ def render_last_chance_card(
     output_path.parent.mkdir(parents=True, exist_ok=True)
     shown = events[:5]
     width = 1080
-    row_h = 92
-    height = max(560, 240 + len(shown) * (row_h + 12) + 86)
+    row_h = 116
+    height = max(580, 240 + len(shown) * (row_h + 14) + 86)
     img = Image.new("RGB", (width, height), "#1A0F14")
     draw = ImageDraw.Draw(img)
 
@@ -1478,25 +1478,60 @@ def render_last_chance_card(
             sub_txt = " • ".join(parts) or "Termina hoy antes de medianoche"
 
         thumb_reserved = 0
-        img_url = str(ev.get("image_url") or "").strip()
-        if img_url and session is not None:
-            thumb = _fetch_image(img_url, session)
-            if thumb is not None:
-                try:
-                    t_img = thumb.convert("RGBA")
-                    t_img.thumbnail((116, row_h - 14), Image.Resampling.LANCZOS)
-                    tx_img = width - PADDING - t_img.width - 12
-                    ty_img = y + (row_h - t_img.height) // 2
-                    img.paste(t_img, (tx_img, ty_img), t_img)
-                    thumb_reserved = t_img.width + 24
-                except Exception:
-                    pass
+        cand_urls: list[str] = []
+        for fp in (ev.get("featured_pokemon") or []):
+            if isinstance(fp, dict) and fp.get("image_url"):
+                cand_urls.append(str(fp["image_url"]).strip())
+        if ev.get("banner_image_url"):
+            cand_urls.append(str(ev["banner_image_url"]).strip())
+        if ev.get("image_url"):
+            cand_urls.append(str(ev["image_url"]).strip())
+        for dk in (ev.get("recommended_decks") or []):
+            if isinstance(dk, dict):
+                for cc in (dk.get("cover_cards") or []):
+                    if isinstance(cc, dict) and cc.get("image_url"):
+                        cand_urls.append(str(cc["image_url"]).strip())
+                        break
+        # Respaldo oficial del juego si es un código sin banner
+        if not cand_urls:
+            if game == "pogo":
+                cand_urls.append("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png")
+            else:
+                cand_urls.append("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png")
+
+        if session is not None:
+            for img_url in cand_urls:
+                if not img_url:
+                    continue
+                thumb = _fetch_image(img_url, session)
+                if thumb is not None:
+                    try:
+                        t_img = thumb.convert("RGBA")
+                        t_img.thumbnail((156, row_h - 14), Image.Resampling.LANCZOS)
+                        box_w = max(96, t_img.width + 12)
+                        box_h = row_h - 12
+                        bx0 = width - PADDING - box_w - 10
+                        by0 = y + 6
+                        draw.rounded_rectangle(
+                            (bx0, by0, bx0 + box_w, by0 + box_h),
+                            radius=12,
+                            fill="#26131C",
+                            outline="#F59E0B",
+                            width=1,
+                        )
+                        tx_img = bx0 + (box_w - t_img.width) // 2
+                        ty_img = by0 + (box_h - t_img.height) // 2
+                        img.paste(t_img, (tx_img, ty_img), t_img)
+                        thumb_reserved = box_w + 22
+                        break
+                    except Exception:
+                        pass
 
         tx = PADDING + 14 + pill_w + 14
-        max_tw = max(240, width - PADDING - tx - 24 - thumb_reserved)
-        draw.text((tx, y + 16), _wrap_text(draw, main_txt, row_title_font, max_tw, 1)[0], font=row_title_font, fill="#F8FAFC")
-        draw.text((tx, y + 50), _wrap_text(draw, sub_txt, row_sub_font, max_tw, 1)[0], font=row_sub_font, fill="#FDE68A")
-        y += row_h + 12
+        max_tw = max(220, width - PADDING - tx - 24 - thumb_reserved)
+        draw.text((tx, y + 22), _wrap_text(draw, main_txt, row_title_font, max_tw, 1)[0], font=row_title_font, fill="#F8FAFC")
+        draw.text((tx, y + 60), _wrap_text(draw, sub_txt, row_sub_font, max_tw, 1)[0], font=row_sub_font, fill="#FDE68A")
+        y += row_h + 14
 
     draw.line((PADDING, height - 76, width - PADDING, height - 76), fill="#78350F", width=2)
     draw.text((PADDING, height - 60), "Toca el botón para abrir guías, códigos o mazos", font=footer_font, fill="#FDE68A")
