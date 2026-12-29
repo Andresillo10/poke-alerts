@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-28T22:23:35Z",
-  "last_commit_heartbeat_utc": "2026-12-28T22:23:35Z",
+  "last_run_utc": "2026-12-29T00:23:37Z",
+  "last_commit_heartbeat_utc": "2026-12-29T00:23:37Z",
   "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
@@ -126,7 +126,7 @@
     "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
     "scrapedduck:raidhour20261230": "2026-11-25T00:24:58Z",
     "scrapedduck:pokemonspotlighthour2026-12-31": "2026-11-25T00:24:58Z",
-    "scrapedduck:new-years-2027": "2026-11-25T00:51:28Z",
+    "scrapedduck:new-years-2027": "2026-12-29T00:23:37Z",
     "scrapedduck:go-pass-december-2026": "2026-12-01T00:24:07Z",
     "scrapedduck:shadow-dialga-in-shadow-raids-december-2026": "2026-12-02T00:23:47Z",
     "scrapedduck:mega-falinks-in-mega-raids-december-2026": "2026-11-25T00:51:28Z",
@@ -326,7 +326,7 @@
     "pogo:mega-glalie-in-mega-raids": "2026-11-25T00:24:58Z",
     "pogo:tornadus-therian-forme-thundurus-therian-forme-and-landorus": "2026-11-25T00:24:58Z",
     "pogo:plusle-and-minun-spotlight-hour": "2026-11-25T00:24:58Z",
-    "pogo:new-year-2027": "2026-11-25T00:51:28Z",
+    "pogo:new-year-2027": "2026-12-29T00:23:37Z",
     "pogo:go-pass-december": "2026-12-01T00:24:07Z",
     "pogo:shadow-dialga-in-shadow-raids": "2026-11-25T00:51:28Z",
     "pogo:mega-falinks-in-mega-raids": "2026-11-25T00:51:28Z",
@@ -565,7 +565,9 @@
     "scrapedduck:chingling-hatch-day-2026": "2026-12-26T00:10:50Z",
     "pogo:chingling-hatch-day": "2026-12-26T00:10:50Z",
     "scrapedduck:max-mondays-2026-12-28": "2026-12-28T00:23:55Z",
-    "pogo:dynamax-magikarp-during-max-monday": "2026-12-28T00:23:55Z"
+    "pogo:dynamax-magikarp-during-max-monday": "2026-12-28T00:23:55Z",
+    "scrapedduck:new-years-2027": "2026-12-29T00:23:37Z",
+    "pogo:new-year-2027": "2026-12-29T00:23:37Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -633,7 +635,8 @@
     "pogo:gift-holiday:2026-12-25": "2026-12-25T00:23:39Z",
     "tcgp:gift-new-year:2026-12-25": "2026-12-25T00:23:39Z",
     "pogo:chingling-hatch:2026-12-26": "2026-12-26T00:10:50Z",
-    "pogo:dynamax-magikarp-max-monday:2026-12-28": "2026-12-28T00:23:55Z"
+    "pogo:dynamax-magikarp-max-monday:2026-12-28": "2026-12-28T00:23:55Z",
+    "pogo:2027-new-year:2026-12-29": "2026-12-29T00:23:37Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,

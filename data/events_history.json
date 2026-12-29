@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28 14:23 COT",
+  "generated_at": "2026-12-28 19:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
@@ -3381,7 +3381,7 @@
       ],
       "milestones": [
         "🌿 Pokémon salvajes: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby",
-        "🔥 Chance Variocolor: Aipom, Abra, Popplio (Increased)",
+        "🔥 Mayor probabilidad de encontrar a Abra Variocolor, Aipom Variocolor y Popplio Variocolor de Investigación de Campo y Investigación Temporal",
         "🔥 Mayor probabilidad de encontrar Abra Variocolor",
         "🔥 Aipom Variocolor",
         "🔥 and Popplio Variocolor from Investigación de Campo and Investigación Temporal"
@@ -3391,7 +3391,7 @@
       "rewards": "Bonificaciones: Mayor probabilidad de encontrar Abra Variocolor; Aipom Variocolor; and Popplio Variocolor from Investigación de Campo and Investigación Temporal",
       "highlights": [
         "Pokémon salvajes: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby",
-        "Bonificaciones: Chance Variocolor: Aipom, Abra, Popplio (Increased)"
+        "Bonificaciones: Mayor probabilidad de encontrar a Abra Variocolor, Aipom Variocolor y Popplio Variocolor de Investigación de Campo y Investigación Temporal"
       ],
       "promo_code": null,
       "redeem_url": null,
@@ -3431,83 +3431,83 @@
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
       "featured_pokemon": [
         {
-          "name": "Pichu",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/172.png",
+          "name": "Party Top Hat Pikachu",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
           "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/172.png",
-          "role": "Destacado",
-          "cp_normal": 406,
-          "cp_boosted": 440
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.s.icon.png",
+          "role": "Raid 1★",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Ribbon Jigglypuff",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.s.icon.png",
+          "role": "Raid 1★",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "New Years Hat Hoothoot",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.s.icon.png",
+          "role": "Raid 1★",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Pichu",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00_shiny.png",
+          "role": "Huevos",
+          "cp_normal": 270,
+          "cp_boosted": 338
         },
         {
           "name": "Cleffa",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/173.png",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/173.png",
-          "role": "Destacado",
-          "cp_normal": 575,
-          "cp_boosted": 623
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00_shiny.png",
+          "role": "Huevos",
+          "cp_normal": 383,
+          "cp_boosted": 479
         },
         {
           "name": "Igglybuff",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/174.png",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/174.png",
-          "role": "Destacado",
-          "cp_normal": 459,
-          "cp_boosted": 497
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00_shiny.png",
+          "role": "Huevos",
+          "cp_normal": 306,
+          "cp_boosted": 382
         },
         {
           "name": "Togepi",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/175.png",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/175.png",
-          "role": "Destacado",
-          "cp_normal": 564,
-          "cp_boosted": 611
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00_shiny.png",
+          "role": "Huevos",
+          "cp_normal": 375,
+          "cp_boosted": 470
         },
         {
           "name": "Tyrogue",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/236.png",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
           "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/236.png",
-          "role": "Destacado",
-          "cp_normal": 421,
-          "cp_boosted": 457
-        },
-        {
-          "name": "Smoochum",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/238.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/238.png",
-          "role": "Destacado",
-          "cp_normal": 1107,
-          "cp_boosted": 1199
-        },
-        {
-          "name": "Elekid",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/239.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/239.png",
-          "role": "Destacado",
-          "cp_normal": 1034,
-          "cp_boosted": 1120
-        },
-        {
-          "name": "Magby",
-          "image_url": "https://www.serebii.net/pokemongo/pokemon/240.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/240.png",
-          "role": "Destacado",
-          "cp_normal": 1134,
-          "cp_boosted": 1229
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00_shiny.png",
+          "role": "Huevos",
+          "cp_normal": 281,
+          "cp_boosted": 351
         }
       ],
       "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Pichu, Cleffa, Igglybuff (+6)",
+      "shiny_note": "Shiny ACTIVO: Party Top Hat Pikachu, Ribbon Jigglypuff, New Years Hat Hoothoot (+13)",
       "schedule_label": "Del 29 dic 2026 (10:00 a. m.) al 04 ene 2027 (8:00 p. m.)",
       "event_bonuses": [
-        "Chance Variocolor: Aipom, Abra, Popplio (Increased)"
+        "Mayor probabilidad de encontrar a Abra Variocolor, Aipom Variocolor y Popplio Variocolor de Investigación de Campo y Investigación Temporal"
       ],
       "paid_ticket_price": null,
       "paid_ticket_price_cop": null,
@@ -3529,9 +3529,9 @@
         "https://leekduck.com/events/new-years-2027/",
         "https://www.serebii.net/pokemongo/events/newyear's2027.shtml"
       ],
-      "published_at": "2026-11-25T00:51:28Z",
+      "published_at": "2026-12-29T00:23:32Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-26T05:23:29Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "pogo:falinks-mega-raid",
@@ -3859,7 +3859,7 @@
       ],
       "published_at": "2026-11-25T14:26:18Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-28T19:23:24Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4659,7 +4659,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T19:23:24Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5615,7 +5615,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T19:23:24Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -6932,7 +6932,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T19:23:24Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -7724,7 +7724,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-28T19:23:24Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -9856,7 +9856,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-28T19:23:24Z"
+      "last_updated_at": "2026-12-29T00:23:32Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
