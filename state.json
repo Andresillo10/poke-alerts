@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-29T10:23:32Z",
-  "last_commit_heartbeat_utc": "2026-12-29T10:23:32Z",
+  "last_run_utc": "2026-12-29T14:23:37Z",
+  "last_commit_heartbeat_utc": "2026-12-29T14:23:37Z",
   "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
@@ -421,7 +421,9 @@
     "pogo:mega-raid-skarmory": "2026-12-22",
     "tcgp:card-holidays-promo-themed-winter": "2026-12-26",
     "pogo:gift-holiday": "2026-12-28",
-    "pogo:2026-holiday-winter": "2026-12-28"
+    "pogo:2026-holiday-winter": "2026-12-28",
+    "pogo:lugia-raid": "2026-12-29",
+    "pogo:glalie-mega-raid": "2026-12-29"
   },
   "pre_event_notified": {
     "pogo:dialga-raid-shadow@2026-12-20": "2026-12-20T10:23:24Z",
