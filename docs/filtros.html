@@ -291,7 +291,17 @@
       </div>
       <div class="head-actions">
         <a class="btn btn-secondary btn-sm" href="./index.html">← Monitor de Eventos</a>
-        <button class="btn btn-sm" id="btnLangToggle" onclick="toggleLang()">🇪🇸 Juego: Español</button>
+        <select id="langSelect" class="btn btn-sm" aria-label="Idioma de los filtros de Pokémon GO" onchange="setFilterLang(this.value)" style="background:var(--surface-2);color:var(--text);border:1px solid var(--border);cursor:pointer;">
+          <option value="es" selected>🇨🇴 Idioma: Español (LATAM)</option>
+          <option value="en">🇺🇸 Idioma: English</option>
+          <option value="pt">🇧🇷 Idioma: Português (BR)</option>
+          <option value="fr">🇫🇷 Idioma: Français</option>
+          <option value="de">🇩🇪 Idioma: Deutsch</option>
+          <option value="it">🇮🇹 Idioma: Italiano</option>
+          <option value="ja">🇯🇵 Idioma: 日本語</option>
+          <option value="ko">🇰🇷 Idioma: 한국어</option>
+          <option value="zh">🇹🇼 Idioma: 繁體中文</option>
+        </select>
         <button class="btn btn-primary btn-sm" onclick="downloadCheatSheet()">📄 Descargar Guía (.txt)</button>
       </div>
     </header>
@@ -366,9 +376,12 @@
       <div id="encGrid" class="cards-grid"></div>
     </section>
 
-    <!-- Mini Referencia de los 6 Símbolos -->
+    <!-- Mini Referencia de los 6 Símbolos y Cómo Combinar Filtros -->
     <section class="ck-panel" style="background:var(--surface);border-color:var(--selection);">
-      <h2 class="sec-title"><span>🧩 Los 6 símbolos mágicos de Pokémon GO (por si quieres editar a mano)</span></h2>
+      <h2 class="sec-title"><span>🧩 Cómo combinar filtros en Pokémon GO (los 6 operadores clave)</span></h2>
+      <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px;">
+        Puedes unir varios filtros en una sola búsqueda usando <code>&amp;</code> (cumplir ambos), <code>,</code> (uno u otro) y <code>!</code> (excluir). Ejemplos reales: <code>!favorito&amp;!variocolor&amp;0*,1*,2*</code> (limpieza segura) • <code>oscuro&amp;@frustración</code> (quitar Frustración) • <code>+eevee&amp;3*,4*</code> (toda la familia Eevee buena).
+      </p>
       <div class="symbols-grid">
         <div class="sym-card"><div class="sym-key">, (Coma)</div><div class="sym-txt">Significa <strong>«O»</strong>. Ej: <code>gible,deino</code> muestra ambos.</div></div>
         <div class="sym-card"><div class="sym-key">&amp; (Y)</div><div class="sym-txt">Debe cumplir <strong>ambas</strong> reglas. Ej: <code>variocolor&amp;3*</code>.</div></div>
@@ -690,7 +703,11 @@
       ["variocolor", "shiny"],
       ["legendario", "legendary"],
       ["ultrabeast", "ultra beasts"],
+      ["ultraente", "ultra beasts"],
+      ["evolucionar por intercambio", "tradeevolve"],
+      ["evolucionar nuevo", "evolvenew"],
       ["evolucionar", "evolve"],
+      ["megaevolucionar", "megaevolve"],
       ["antigüedad", "age"],
       ["distancia", "distance"],
       ["favorito", "favorite"],
@@ -699,28 +716,118 @@
       ["defensa", "defense"],
       ["ataque", "attack"],
       ["oscuro", "shadow"],
+      ["purificado", "purified"],
+      ["con suerte", "lucky"],
+      ["singular", "mythical"],
       ["mítico", "mythical"],
       ["suerte", "lucky"],
+      ["disfraz", "costume"],
       ["evento", "costume"],
+      ["intercambiado", "traded"],
+      ["eclosionado", "hatched"],
+      ["solo huevos", "eggsonly"],
+      ["defensor", "defender"],
+      ["compañero", "buddy"],
+      ["@frustración", "@frustration"],
+      ["@retribución", "@return"],
+      ["@especial", "@special"],
+      ["@clima", "@weather"],
+      ["macho", "male"],
+      ["hembra", "female"],
+      ["año", "year"],
+      ["pc", "cp"],
       ["ps", "hp"],
     ];
 
+    const LANG_TOKEN_MAPS = {
+      en: ES_TO_EN_TOKENS,
+      pt: [
+        ["variocolor", "brilhante"], ["legendario", "lendário"], ["singular", "mítico"], ["ultraente", "ultracriatura"],
+        ["oscuro", "sombroso"], ["purificado", "purificado"], ["con suerte", "sortudo"], ["favorito", "favorito"],
+        ["disfraz", "fantasia"], ["evolucionar", "evoluir"], ["antigüedad", "idade"], ["distancia", "distância"],
+        ["ataque", "ataque"], ["defensa", "defesa"], ["intercambiado", "trocado"], ["eclosionado", "chocado"],
+        ["defensor", "defensor"], ["compañero", "companheiro"], ["@frustración", "@frustração"], ["@especial", "@especial"],
+        ["@clima", "@clima"], ["macho", "macho"], ["hembra", "fêmea"], ["año", "ano"], ["pc", "pc"], ["ps", "ps"],
+      ],
+      fr: [
+        ["variocolor", "chromatique"], ["legendario", "légendaire"], ["singular", "fabuleux"], ["ultraente", "ultra-chimère"],
+        ["oscuro", "obscur"], ["purificado", "purifié"], ["con suerte", "chanceux"], ["favorito", "favori"],
+        ["disfraz", "costumé"], ["evolucionar", "évoluer"], ["antigüedad", "âge"], ["distancia", "distance"],
+        ["ataque", "attaque"], ["defensa", "défense"], ["intercambiado", "échangé"], ["eclosionado", "éclos"],
+        ["defensor", "défenseur"], ["compañero", "copain"], ["@frustración", "@frustration"], ["@especial", "@spécial"],
+        ["@clima", "@météo"], ["macho", "mâle"], ["hembra", "femelle"], ["año", "année"], ["pc", "pc"], ["ps", "pv"],
+      ],
+      de: [
+        ["variocolor", "schillernd"], ["legendario", "legendär"], ["singular", "mysteriös"], ["ultraente", "ultrabestie"],
+        ["oscuro", "crypto"], ["purificado", "erlöst"], ["con suerte", "glücks"], ["favorito", "favorit"],
+        ["disfraz", "kostümiert"], ["evolucionar", "entwickeln"], ["antigüedad", "alter"], ["distancia", "distanz"],
+        ["ataque", "angriff"], ["defensa", "verteidigung"], ["intercambiado", "getauscht"], ["eclosionado", "geschlüpft"],
+        ["defensor", "verteidiger"], ["compañero", "kumpel"], ["@frustración", "@frustration"], ["@especial", "@spezial"],
+        ["@clima", "@wetter"], ["macho", "männlich"], ["hembra", "weiblich"], ["año", "jahr"], ["pc", "wp"], ["ps", "kp"],
+      ],
+      it: [
+        ["variocolor", "cromatico"], ["legendario", "leggendario"], ["singular", "misterioso"], ["ultraente", "ultracreatura"],
+        ["oscuro", "ombra"], ["purificado", "purificato"], ["con suerte", "fortunato"], ["favorito", "preferito"],
+        ["disfraz", "in costume"], ["evolucionar", "fai evolvere"], ["antigüedad", "età"], ["distancia", "distanza"],
+        ["ataque", "attacco"], ["defensa", "difesa"], ["intercambiado", "scambiato"], ["eclosionado", "schiuso"],
+        ["defensor", "difensore"], ["compañero", "compagno"], ["@frustración", "@frustrazione"], ["@especial", "@speciale"],
+        ["@clima", "@meteo"], ["macho", "maschio"], ["hembra", "femmina"], ["año", "anno"], ["pc", "pl"], ["ps", "ps"],
+      ],
+      ja: [
+        ["variocolor", "色違い"], ["legendario", "伝説のポケモン"], ["singular", "幻"], ["ultraente", "ウルトラビースト"],
+        ["oscuro", "シャドウ"], ["purificado", "ライト"], ["con suerte", "キラ"], ["favorito", "お気に入り"],
+        ["disfraz", "特別"], ["evolucionar", "進化できる"], ["antigüedad", "日数"], ["distancia", "距離"],
+        ["ataque", "こうげき"], ["defensa", "ぼうぎょ"], ["intercambiado", "交換"], ["eclosionado", "タマゴ"],
+        ["defensor", "防衛"], ["compañero", "相棒"], ["@frustración", "@やつあたり"], ["@especial", "@とくべつ"],
+        ["@clima", "@天候"], ["macho", "オス"], ["hembra", "メス"], ["año", "年"], ["pc", "cp"], ["ps", "hp"],
+      ],
+      ko: [
+        ["variocolor", "색이다른"], ["legendario", "전설의포켓몬"], ["singular", "환상의포켓몬"], ["ultraente", "울트라비스트"],
+        ["oscuro", "그림자"], ["purificado", "정화"], ["con suerte", "반짝반짝"], ["favorito", "즐겨찾기"],
+        ["disfraz", "의상"], ["evolucionar", "진화"], ["antigüedad", "일수"], ["distancia", "거리"],
+        ["ataque", "공격"], ["defensa", "방어"], ["intercambiado", "교환"], ["eclosionado", "부화"],
+        ["defensor", "방어"], ["compañero", "파트너"], ["@frustración", "@화풀이"], ["@especial", "@스페셜"],
+        ["@clima", "@날씨"], ["macho", "수컷"], ["hembra", "암컷"], ["año", "년"], ["pc", "cp"], ["ps", "hp"],
+      ],
+      zh: [
+        ["variocolor", "異色"], ["legendario", "傳說的寶可夢"], ["singular", "幻之寶可夢"], ["ultraente", "究極異獸"],
+        ["oscuro", "暗影"], ["purificado", "淨化"], ["con suerte", "亮晶晶"], ["favorito", "我的最愛"],
+        ["disfraz", "扮裝"], ["evolucionar", "可進化"], ["antigüedad", "天數"], ["distancia", "距離"],
+        ["ataque", "攻擊"], ["defensa", "防禦"], ["intercambiado", "交換"], ["eclosionado", "孵化"],
+        ["defensor", "防禦者"], ["compañero", "夥伴"], ["@frustración", "@遷怒"], ["@especial", "@特別"],
+        ["@clima", "@天氣"], ["macho", "雄性"], ["hembra", "雌性"], ["año", "年"], ["pc", "cp"], ["ps", "hp"],
+      ],
+    };
+
+    const LANG_LABELS = {
+      es: "🇨🇴 Español (LATAM)", en: "🇺🇸 English", pt: "🇧🇷 Português (BR)",
+      fr: "🇫🇷 Français", de: "🇩🇪 Deutsch", it: "🇮🇹 Italiano",
+      ja: "🇯🇵 日本語", ko: "🇰🇷 한국어", zh: "🇹🇼 繁體中文",
+    };
+
     function localizeFilterCode(code) {
-      if (gameLang !== "en") return code;
+      if (gameLang === "es") return code;
+      const pairs = LANG_TOKEN_MAPS[gameLang] || ES_TO_EN_TOKENS;
       let out = String(code || "");
-      for (const [esTok, enTok] of ES_TO_EN_TOKENS) {
-        out = out.replace(new RegExp(esTok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), enTok);
+      for (const [esTok, targetTok] of pairs) {
+        out = out.replace(new RegExp(esTok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), targetTok);
       }
       return out;
     }
 
-    function toggleLang() {
-      gameLang = gameLang === "es" ? "en" : "es";
-      const btn = document.getElementById("btnLangToggle");
-      if (btn) btn.textContent = gameLang === "es" ? "🇪🇸 Juego: Español" : "🇺🇸 Juego: English";
+    function setFilterLang(lang) {
+      gameLang = LANG_LABELS[lang] ? lang : "es";
+      const sel = document.getElementById("langSelect");
+      if (sel && sel.value !== gameLang) sel.value = gameLang;
+      renderLiveEventFilters();
       renderBuilder();
       renderCatalog();
-      showToast(gameLang === "es" ? "🇪🇸 Filtros en Español (Pokémon GO)" : "🇺🇸 Filters switched to English (Pokémon GO)");
+      renderEncyclopedia();
+      showToast(`🌐 Filtros en ${LANG_LABELS[gameLang]}`);
+    }
+
+    function toggleLang() {
+      setFilterLang(gameLang === "es" ? "en" : "es");
     }
 
     function loadSaved() {
