@@ -710,7 +710,11 @@
         { id: "dist", label: "✈️ distancia100- (+100 km)", token: "distancia100-", desc: "más de 100 km para XL" },
         { id: "max", label: "🌀 dinamax,gigamax", token: "dinamax,gigamax", desc: "Dinamax o Gigamax" },
         { id: "mega", label: "🧬 megaevolución1-3", token: "megaevolución1-3", desc: "Megas desbloqueadas" },
-        { id: "xxl", label: "📏 xxl,xxs", token: "xxl,xxs", desc: "tamaño XXL o XXS" },
+        { id: "big", label: "▲ xxl,xl (Grandes)", token: "xxl,xl", desc: "tamaño grande (XXL / XL)" },
+        { id: "small", label: "▼ xxs,xs (Pequeños)", token: "xxs,xs", desc: "tamaño pequeño (XXS / XS)" },
+        { id: "male", label: "♂ macho", token: "macho", desc: "solo machos" },
+        { id: "female", label: "♀ hembra", token: "hembra", desc: "solo hembras" },
+        { id: "genderless", label: "◎ sin género", token: "sin género", desc: "sin género" },
       ],
       ck10: [
         { id: "ck_l", label: "ⓛ Copa Chica (500)", token: "ⓛ", noLoc: true, desc: "símbolo ⓛ (500)" },
@@ -722,6 +726,7 @@
         { id: "ck_d", label: "♛ Disfraz CK10", token: "♛", noLoc: true, desc: "símbolo ♛ (Disfraz)" },
         { id: "ck_xxl", label: "▲ XXL Grande", token: "▲", noLoc: true, desc: "símbolo ▲ (XXL Grande)" },
         { id: "ck_xxs", label: "▼ XXS Pequeño", token: "▼", noLoc: true, desc: "símbolo ▼ (XXS Pequeño)" },
+        { id: "ck_ng", label: "◎ Sin Género", token: "◎", noLoc: true, desc: "símbolo ◎ (Sin Género)" },
       ]
     };
 
@@ -784,6 +789,7 @@
       ["@retribución", "@return"],
       ["@especial", "@special"],
       ["@clima", "@weather"],
+      ["sin género", "genderunknown"],
       ["macho", "male"],
       ["hembra", "female"],
       ["año", "year"],
@@ -1305,8 +1311,9 @@
       { cat: "🏆 Símbolos CK10", name: "Disfraz / Evento (Nuevo símbolo CK10)", code: "♛", noLoc: true, desc: "Corona CK10 para distinguir Pokémon con disfraz o de evento especial al renombrar." },
       { cat: "🏆 Símbolos CK10", name: "XXL / Más Grande (Exhibiciones)", code: "▲", noLoc: true, desc: "Triángulo arriba 100% universal para marcar tus 2 Pokémon más grandes (XXL) de cada especie." },
       { cat: "🏆 Símbolos CK10", name: "XXS / Más Pequeño (Colección)", code: "▼", noLoc: true, desc: "Triángulo abajo 100% universal para marcar tus 2 Pokémon más pequeños (XXS) de cada especie." },
-      { cat: "🏆 Símbolos CK10", name: "Todas tus ligas y marcas CK10 (sin !)", code: "Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛,▲,▼", noLoc: true, desc: "Muestra en tu bolsa TODOS los Pokémon renombrados con cualquiera de tus 9 símbolos CK10." },
-      { cat: "🏆 Símbolos CK10", name: "Excluir tus ligas y marcas CK10 (Limpieza)", code: "!Ⓤ&!Ⓖ&!ⓛ&!Ⓜ&!©&!✦&!♛&!▲&!▼", noLoc: true, desc: "Oculta todos los Pokémon marcados con tus 9 símbolos CK10 para limpiar el resto sin riesgo." },
+      { cat: "🏆 Símbolos CK10", name: "Sin Género (Neutro CK10)", code: "◎", noLoc: true, desc: "Círculo neutro 100% universal para marcar Pokémon sin género (ej. Magnemite, Staryu, Legendarios)." },
+      { cat: "🏆 Símbolos CK10", name: "Todas tus ligas y marcas CK10 (sin !)", code: "Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛,▲,▼,◎", noLoc: true, desc: "Muestra en tu bolsa TODOS los Pokémon renombrados con cualquiera de tus 10 símbolos CK10." },
+      { cat: "🏆 Símbolos CK10", name: "Excluir tus ligas y marcas CK10 (Limpieza)", code: "!Ⓤ&!Ⓖ&!ⓛ&!Ⓜ&!©&!✦&!♛&!▲&!▼&!◎", noLoc: true, desc: "Oculta todos los Pokémon marcados con tus 10 símbolos CK10 para limpiar el resto sin riesgo." },
 
       // 2. Valoración, Favoritos e IVs
       { cat: "⭐ Valoración e IVs", name: "Favoritos", code: "favoritos", desc: "Muestra solo los Pokémon marcados con la estrella ★ de favorito (en Español LATAM es favoritos con s)." },
@@ -1354,8 +1361,13 @@
       { cat: "📏 PC, Tamaño y Edad", name: "Hasta 500 PC (Copa Chica)", code: "pc-500", desc: "Pokémon con 500 PC o menos." },
       { cat: "📏 PC, Tamaño y Edad", name: "Hasta 1500 PC (Liga Súper)", code: "pc-1500", desc: "Pokémon con 1500 PC o menos." },
       { cat: "📏 PC, Tamaño y Edad", name: "Hasta 2500 PC (Liga Ultra)", code: "pc-2500", desc: "Pokémon con 2500 PC o menos." },
-      { cat: "📏 PC, Tamaño y Edad", name: "Tamaño XXS / XS / XL / XXL", code: "xxl,xxs", desc: "Encuentra Pokémon gigantes (XXL, útiles para Exhibiciones) o diminutos (XXS)." },
-      { cat: "📏 PC, Tamaño y Edad", name: "Género (Macho / Hembra / Sin género)", code: "hembra", desc: "Filtra por género (cambia por macho, hembra o sin género)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Tamaños Grandes (XXL y XL)", code: "xxl,xl", desc: "Encuentra Pokémon grandes y gigantes (XXL ideales para ganar Exhibiciones)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Solo Gigantes (XXL)", code: "xxl", desc: "Muestra únicamente Pokémon XXL (los más grandes de su especie)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Tamaños Pequeños (XXS y XS)", code: "xxs,xs", desc: "Encuentra Pokémon pequeños y diminutos (XXS / XS)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Solo Diminutos (XXS)", code: "xxs", desc: "Muestra únicamente Pokémon XXS (los más pequeños de su especie)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Género: Solo Machos (♂)", code: "macho", desc: "Muestra únicamente Pokémon machos." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Género: Solo Hembras (♀)", code: "hembra", desc: "Muestra únicamente Pokémon hembras." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Género: Sin Género (◎)", code: "sin género", desc: "Muestra Pokémon sin género (Magnemite, Staryu, Porygon, Beldum, Legendarios, etc.)." },
       { cat: "📏 PC, Tamaño y Edad", name: "Capturados hoy (Últimas 24h)", code: "antigüedad0", desc: "Muestra solo lo que atrapaste en las últimas 24 horas." },
       { cat: "📏 PC, Tamaño y Edad", name: "Capturados última semana", code: "antigüedad0-7", desc: "Pokémon capturados en los últimos 7 días." },
       { cat: "📏 PC, Tamaño y Edad", name: "Antiguos (+1 año / Lucky Trade)", code: "antigüedad365-", desc: "Pokémon con más de 1 año de antigüedad (mayor probabilidad de intercambio con suerte)." },
