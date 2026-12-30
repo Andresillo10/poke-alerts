@@ -420,6 +420,19 @@
 
   <div class="toast" id="toast">✅ ¡Filtro copiado! Pégalo en la lupa 🔍 de Pokémon GO</div>
 
+  <!-- Barra flotante fija: acompaña siempre con vista en vivo + Copiar + Deshacer + Borrar -->
+  <div id="stickyBuilderBar" style="position:fixed;left:10px;right:10px;bottom:68px;z-index:900;max-width:1100px;margin:0 auto;background:rgba(15,23,42,0.96);border:1px solid var(--accent);border-radius:14px;padding:8px 12px;box-shadow:0 10px 28px rgba(0,0,0,.45);display:flex;align-items:center;gap:8px;flex-wrap:wrap;backdrop-filter:blur(8px);">
+    <div style="flex:1;min-width:180px;overflow:hidden;">
+      <div style="font-size:10.5px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.4px;">🔍 Así va quedando tu filtro</div>
+      <div id="stickyCode" style="font-family:ui-monospace,Consolas,monospace;font-size:12.5px;color:#38BDF8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">(vacío — toca cualquier filtro)</div>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <button type="button" class="btn btn-primary btn-sm" onclick="copyBuilder(this)">📋 Copiar</button>
+      <button type="button" id="btnUndoSticky" class="btn btn-secondary btn-sm" onclick="undoLastAction()" disabled style="opacity:.5;">↩️ Deshacer</button>
+      <button type="button" class="btn btn-danger btn-sm" onclick="clearBuilder()">🧹 Borrar</button>
+    </div>
+  </div>
+
   <nav class="mobile-bottom-nav" aria-label="Navegación en celular">
     <a class="mnav-btn" href="./index.html"><span class="mnav-ico">🏠</span><span>Todo</span></a>
     <a class="mnav-btn" href="./index.html?game=pogo"><span class="mnav-ico">⚡</span><span>GO</span></a>
@@ -950,7 +963,32 @@
       return parts.join("&");
     }
 
+    let undoStack = [];
+    function snapshotBuilderState() {
+      return {
+        entries: selectedEntries.map(e => ({ ...e })),
+        custom: (document.getElementById("customSpecies")?.value || ""),
+      };
+    }
+    function pushUndo() {
+      undoStack.push(snapshotBuilderState());
+      if (undoStack.length > 30) undoStack.shift();
+    }
+    function undoLastAction() {
+      if (!undoStack.length) {
+        showToast("ℹ️ No hay acciones para deshacer");
+        return;
+      }
+      const prev = undoStack.pop();
+      selectedEntries = prev.entries;
+      const cs = document.getElementById("customSpecies");
+      if (cs) cs.value = prev.custom;
+      renderBuilder();
+      showToast("↩️ Última acción deshecha");
+    }
+
     function setChipMode(id, mode) {
+      pushUndo();
       const idx = selectedEntries.findIndex(e => e.id === id);
       if (idx !== -1 && selectedEntries[idx].mode === mode) {
         selectedEntries.splice(idx, 1);
@@ -978,6 +1016,7 @@
         showToast("⚠️ Escribe el nombre de tu etiqueta (ej: limpiar o pvp)");
         return;
       }
+      pushUndo();
       const token = `#${raw}`;
       const id = `tag:${raw.toLowerCase()}`;
       selectedEntries = selectedEntries.filter(e => e.id !== id);
@@ -989,6 +1028,7 @@
     function moveEntry(idx, delta) {
       const target = idx + delta;
       if (target < 0 || target >= selectedEntries.length) return;
+      pushUndo();
       const tmp = selectedEntries[idx];
       selectedEntries[idx] = selectedEntries[target];
       selectedEntries[target] = tmp;
@@ -996,11 +1036,13 @@
     }
 
     function removeEntry(idx) {
+      pushUndo();
       selectedEntries.splice(idx, 1);
       renderBuilder();
     }
 
     function clearBuilder() {
+      pushUndo();
       selectedEntries = [];
       document.getElementById("customSpecies").value = "";
       const ti = document.getElementById("customTagInput");
@@ -1009,6 +1051,7 @@
     }
 
     function loadIntoBuilder(code) {
+      pushUndo();
       selectedEntries = [];
       document.getElementById("customSpecies").value = code;
       renderBuilder();
@@ -1115,6 +1158,13 @@
       document.getElementById("builderExplain").textContent = descs.length
         ? `Orden exacto aplicado: ${descs.join(" ➔ ")}.`
         : "Toca cualquier filtro 1 vez para incluirlo, 2 veces para excluirlo con «!», y reordénalos con ◀ ▶.";
+      const stickyCodeEl = document.getElementById("stickyCode");
+      if (stickyCodeEl) stickyCodeEl.textContent = code || "(vacío — toca cualquier filtro)";
+      const undoBtn = document.getElementById("btnUndoSticky");
+      if (undoBtn) {
+        undoBtn.disabled = undoStack.length === 0;
+        undoBtn.style.opacity = undoStack.length === 0 ? "0.45" : "1";
+      }
       renderSaved();
     }
 
