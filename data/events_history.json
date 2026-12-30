@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 16:23 COT",
+  "generated_at": "2026-12-29 19:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
@@ -3075,31 +3075,6 @@
           "info_label": "🔎 Ver detalle del evento",
           "info_url": "",
           "context_label": "Evento GO: Mega Falinks en Megaincursiones"
-        },
-        {
-          "title": "Plan Táctico de Incursiones",
-          "subtitle": "Jefes actuales en rotación y checklist previo",
-          "primary_type": "fire",
-          "badge_label": "GUÍA RAIDS GO",
-          "left_heading": "ROTACIÓN ACTUAL Y OBJETIVOS",
-          "left_rows": [
-            "Cresselia: PC 100% 1633/2041",
-            "Darkrai: PC 100% 2136/2671",
-            "Mega Beedrill: PC 100% 1054/1318",
-            "Mega Houndoom: PC 100% 1505/1882"
-          ],
-          "right_heading": "PREPARACIÓN RECOMENDADA",
-          "right_rows": [
-            "Activa Mega Nv.3 del mismo tipo ( + Caramelos XL)",
-            "Arma equipo predefinido antes de entrar al lobby",
-            "Combina Huevo Suerte si encadenas varias incursiones"
-          ],
-          "explanation": "Prepara equipo con ventaja elemental y activa una Mega Evolución del tipo del jefe para maximizar Caramelos XL tras cada captura.",
-          "search_label": "Filtro rápido de atacantes / megas:",
-          "search_string": "Falinks",
-          "info_label": "🔎 Ver jefes en LeekDuck",
-          "info_url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-          "context_label": "Evento GO: Mega Falinks en Megaincursiones"
         }
       ],
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
@@ -3136,9 +3111,9 @@
       "urls": [
         "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-30T00:23:37Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-26T06:07:12Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "pogo:landorus-raid-therian-thundurus-tornadus",
@@ -3278,31 +3253,31 @@
       "banner_image_url": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
       "featured_pokemon": [
         {
-          "name": "Tornadus (Tótem)",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png",
+          "name": "Tornadus (Avatar)",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
           "role": "Incursión",
-          "cp_normal": 1837,
-          "cp_boosted": 2296
+          "cp_normal": null,
+          "cp_boosted": null
         },
         {
-          "name": "Thundurus (Tótem)",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12_shiny.png",
+          "name": "Thundurus (Avatar)",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
           "role": "Incursión",
-          "cp_normal": 2091,
-          "cp_boosted": 2614
+          "cp_normal": null,
+          "cp_boosted": null
         },
         {
-          "name": "Landorus (Tótem)",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12_shiny.png",
+          "name": "Landorus (Avatar)",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
           "role": "Incursión",
-          "cp_normal": 2241,
-          "cp_boosted": 2801
+          "cp_normal": null,
+          "cp_boosted": null
         }
       ],
       "shiny_status": "active",
@@ -3328,9 +3303,9 @@
         "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
         "https://leekduck.com/events/raidhour20261230/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-30T00:23:37Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-29T21:23:26Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "pogo:machop-spotlight",
@@ -4130,7 +4105,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-29T21:23:26Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -5086,7 +5061,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-29T21:23:26Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -6403,7 +6378,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-29T21:23:26Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -7195,7 +7170,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-29T21:23:26Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -9327,7 +9302,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-29T21:23:26Z"
+      "last_updated_at": "2026-12-30T00:23:37Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
