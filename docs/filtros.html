@@ -343,11 +343,14 @@
       <div class="chip-group-label">1. Calidad / IVs</div>
       <div class="chips" id="grpIvs"></div>
 
-      <div class="chip-group-label">2. Estado, Favoritos, Etiquetas (#) y Rareza (1 clic = Incluir • 2 clics = Excluir !)</div>
+      <div class="chip-group-label">2. Estado, Favoritos, Ataques Especiales (`@especial`) y Rareza (clic en el nombre = ✅ Incluir • clic en <strong>!</strong> = 🚫 Excluir)</div>
       <div class="chips" id="grpState"></div>
 
-      <div class="chip-group-label">3. Tiempo, Intercambios, Eventos y Símbolos CK10</div>
+      <div class="chip-group-label">3. Tiempo, Intercambios, Eventos y Max</div>
       <div class="chips" id="grpEvent"></div>
+
+      <div class="chip-group-label" style="color:#FACC15;">4. 🏆 Mis Símbolos CK10 / Poke Genie (por separado — 1 clic para Incluir o Excluir con !)</div>
+      <div class="chips" id="grpCk10"></div>
 
       <div id="orderWrap" style="margin-top:10px;display:none;">
         <div class="chip-group-label" style="color:var(--accent);">🔀 Orden exacto de tu filtro (usa ◀ ▶ para cambiar el orden):</div>
@@ -674,13 +677,18 @@
       state: [
         { id: "fav", label: "⭐ favoritos", token: "favoritos", desc: "favoritos ★" },
         { id: "shiny", label: "✨ variocolor", token: "variocolor", desc: "variocolor (Shiny)" },
+        { id: "special", label: "🌟 @especial (Legacy)", token: "@especial", desc: "con ataque especial/Legacy" },
         { id: "shadow", label: "😈 oscuro", token: "oscuro", desc: "oscuros (Shadow)" },
         { id: "purified", label: "🕊️ purificado", token: "purificado", desc: "purificados" },
+        { id: "lucky", label: "🍀 con suerte", token: "con suerte", desc: "con suerte (Lucky)" },
         { id: "tagany", label: "🏷️ # (Con etiqueta)", token: "#", desc: "con etiqueta (#)" },
         { id: "costume", label: "♛ disfraz", token: "disfraz", desc: "con disfraz/evento" },
         { id: "evo", label: "⚡ evolucionar", token: "evolucionar", desc: "listos para evolucionar" },
         { id: "frust", label: "💢 @frustración", token: "@frustración", desc: "con Frustración" },
         { id: "leg", label: "👑 legendario", token: "legendario", desc: "legendarios" },
+        { id: "myth", label: "🔮 singular", token: "singular", desc: "singulares (míticos)" },
+        { id: "ub", label: "🌌 ultraente", token: "ultraente", desc: "ultraentes" },
+        { id: "traded", label: "🤝 intercambiado", token: "intercambiado", desc: "intercambiados" },
       ],
       event: [
         { id: "cd26", label: "✨ Solo CD Dic 2026", token: CD_2026_BASE, desc: "14 evoluciones 2026 (sin Hisui)" },
@@ -689,7 +697,16 @@
         { id: "dist", label: "✈️ distancia100- (+100 km)", token: "distancia100-", desc: "más de 100 km para XL" },
         { id: "max", label: "🌀 dinamax,gigamax", token: "dinamax,gigamax", desc: "Dinamax o Gigamax" },
         { id: "mega", label: "🧬 megaevolución1-3", token: "megaevolución1-3", desc: "Megas desbloqueadas" },
-        { id: "ck10", label: "🏆 Símbolos CK10 (Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛)", token: "Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛", noLoc: true, desc: "tus símbolos CK10" },
+        { id: "xxl", label: "📏 xxl,xxs", token: "xxl,xxs", desc: "tamaño XXL o XXS" },
+      ],
+      ck10: [
+        { id: "ck_l", label: "ⓛ Copa Chica (500)", token: "ⓛ", noLoc: true, desc: "símbolo ⓛ (500)" },
+        { id: "ck_g", label: "Ⓖ Liga Súper (1500)", token: "Ⓖ", noLoc: true, desc: "símbolo Ⓖ (1500)" },
+        { id: "ck_u", label: "Ⓤ Liga Ultra (2500)", token: "Ⓤ", noLoc: true, desc: "símbolo Ⓤ (2500)" },
+        { id: "ck_m", label: "Ⓜ Liga Máster", token: "Ⓜ", noLoc: true, desc: "símbolo Ⓜ (Máster)" },
+        { id: "ck_c", label: "© Me sirve", token: "©", noLoc: true, desc: "símbolo © (Me sirve)" },
+        { id: "ck_s", label: "✦ Shiny CK10", token: "✦", noLoc: true, desc: "símbolo ✦ (Shiny)" },
+        { id: "ck_d", label: "♛ Disfraz CK10", token: "♛", noLoc: true, desc: "símbolo ♛ (Disfraz)" },
       ]
     };
 
@@ -901,7 +918,7 @@
     }
 
     function allBuilderItems() {
-      return [...BUILDER_GROUPS.ivs, ...BUILDER_GROUPS.state, ...BUILDER_GROUPS.event];
+      return [...BUILDER_GROUPS.ivs, ...BUILDER_GROUPS.state, ...BUILDER_GROUPS.event, ...BUILDER_GROUPS.ck10];
     }
 
     function findBuilderItem(id) {
@@ -933,19 +950,25 @@
       return parts.join("&");
     }
 
-    function toggleChip(id) {
+    function setChipMode(id, mode) {
       const idx = selectedEntries.findIndex(e => e.id === id);
-      if (idx === -1) {
+      if (idx !== -1 && selectedEntries[idx].mode === mode) {
+        selectedEntries.splice(idx, 1);
+      } else {
         for (const conflict of (MUTUAL_EXCLUSIONS[id] || [])) {
           selectedEntries = selectedEntries.filter(e => e.id !== conflict);
         }
-        selectedEntries.push({ id, mode: "include" });
-      } else if (selectedEntries[idx].mode === "include") {
-        selectedEntries[idx].mode = "exclude";
-      } else {
-        selectedEntries.splice(idx, 1);
+        if (idx !== -1) {
+          selectedEntries[idx].mode = mode;
+        } else {
+          selectedEntries.push({ id, mode });
+        }
       }
       renderBuilder();
+    }
+
+    function toggleChip(id) {
+      setChipMode(id, "include");
     }
 
     function addCustomTag(exclude) {
@@ -1038,13 +1061,19 @@
     }
 
     function renderBuilder() {
-      for (const [grpKey, domId] of [["ivs", "grpIvs"], ["state", "grpState"], ["event", "grpEvent"]]) {
-        document.getElementById(domId).innerHTML = BUILDER_GROUPS[grpKey].map(item => {
+      for (const [grpKey, domId] of [["ivs", "grpIvs"], ["state", "grpState"], ["event", "grpEvent"], ["ck10", "grpCk10"]]) {
+        const dom = document.getElementById(domId);
+        if (!dom) continue;
+        dom.innerHTML = BUILDER_GROUPS[grpKey].map(item => {
           const entry = selectedEntries.find(e => e.id === item.id);
-          const cls = !entry ? "" : (entry.mode === "exclude" ? "on" : "on");
-          const style = entry && entry.mode === "exclude" ? 'style="background:#7F1D1D;border-color:#F87171;color:#FEE2E2;"' : "";
-          const prefix = !entry ? "" : (entry.mode === "exclude" ? "🚫 !" : "✅ ");
-          return `<button type="button" class="chip ${cls}" ${style} onclick="toggleChip('${item.id}')">${prefix}${esc(item.label)}</button>`;
+          const isInc = entry && entry.mode === "include";
+          const isExc = entry && entry.mode === "exclude";
+          return `
+            <span style="display:inline-flex;align-items:center;border-radius:999px;overflow:hidden;border:1px solid ${isExc ? "#F87171" : (isInc ? "var(--accent)" : "var(--border)")};background:${isExc ? "#7F1D1D" : (isInc ? "rgba(6,182,212,.22)" : "var(--surface-2)")};">
+              <button type="button" onclick="setChipMode('${item.id}','include')" style="background:none;border:none;color:${isExc ? "#FEE2E2" : "var(--text)"};padding:6px 10px;font-size:12px;font-weight:600;cursor:pointer;" title="1 clic para INCLUIR">${isInc ? "✅ " : ""}${esc(item.label)}</button>
+              <button type="button" onclick="setChipMode('${item.id}','exclude')" style="background:${isExc ? "#DC2626" : "rgba(244,63,94,.16)"};border:none;border-left:1px solid rgba(255,255,255,.12);color:${isExc ? "#FFFFFF" : "#FDA4AF"};padding:6px 8px;font-size:11.5px;font-weight:800;cursor:pointer;" title="1 clic para EXCLUIR con !">!</button>
+            </span>
+          `;
         }).join("");
       }
 
