@@ -403,7 +403,7 @@
       <div class="symbols-grid">
         <div class="sym-card"><div class="sym-key">, (Coma)</div><div class="sym-txt">Significa <strong>«O»</strong>. Ej: <code>gible,deino</code> muestra ambos.</div></div>
         <div class="sym-card"><div class="sym-key">&amp; (Y)</div><div class="sym-txt">Debe cumplir <strong>ambas</strong> reglas. Ej: <code>variocolor&amp;3*</code>.</div></div>
-        <div class="sym-card"><div class="sym-key">! (NO)</div><div class="sym-txt"><strong>Excluye</strong> lo que no quieres tocar. Ej: <code>!favorito</code>.</div></div>
+        <div class="sym-card"><div class="sym-key">! (NO)</div><div class="sym-txt"><strong>Excluye</strong> lo que no quieres tocar. Ej: <code>!favoritos</code>.</div></div>
         <div class="sym-card"><div class="sym-key">- (Rango)</div><div class="sym-txt">Rango numérico o de días. Ej: <code>pc1000-1500</code> o <code>antigüedad0-7</code>.</div></div>
         <div class="sym-card"><div class="sym-key">+ (Familia)</div><div class="sym-txt">Toda la línea evolutiva. Ej: <code>+gible</code> incluye Gabite y Garchomp.</div></div>
         <div class="sym-card"><div class="sym-key">@ (Ataque)</div><div class="sym-txt">Busca por movimiento o tipo. Ej: <code>@frustración</code> o <code>@hielo</code>.</div></div>
@@ -483,7 +483,7 @@
         title: "Limpieza segura total de bolsa (descarte masivo)",
         desc: "Muestra 0★, 1★ y 2★ descartables protegiendo automáticamente Favoritos, Brillantes, Oscuros, 4★, Legendarios, Míticos, Ultraentes, Suerte, Eventos y Dinamax/Gigamax.",
         tip: "💡 Si juegas PvP, revisa primero tus candidatos PvP antes de transferir.",
-        code: "0*,1*,2*&!variocolor&!oscuro&!favorito&!4*&!legendario&!mítico&!ultrabeast&!suerte&!evento&!dinamax&!gigamax",
+        code: "0*,1*,2*&!variocolor&!oscuro&!favoritos&!4*&!legendario&!mítico&!ultrabeast&!suerte&!evento&!dinamax&!gigamax",
         tags: "limpiar basura transferir descarte espacio bolsa seguro"
       },
       {
@@ -494,7 +494,7 @@
         title: "Limpiar capturas de HOY (tras caminar o usar Go Plus)",
         desc: "Filtra solo lo que atrapaste en las últimas 24 horas que sea 0–2★ y no sea valioso, ideal después de usar tu Pokémon GO Plus automática.",
         tip: "💡 Cambia antigüedad0 por antigüedad0-7 para limpiar toda la última semana.",
-        code: "antigüedad0&0*,1*,2*&!variocolor&!favorito&!oscuro&!4*&!legendario&!suerte&!dinamax&!gigamax",
+        code: "antigüedad0&0*,1*,2*&!variocolor&!favoritos&!oscuro&!4*&!legendario&!suerte&!dinamax&!gigamax",
         tags: "hoy limpiar go plus autocatch descarte 24 horas"
       },
       {
@@ -593,7 +593,7 @@
         title: "Lejanos (+100 km) para Caramelo XL garantizado",
         desc: "Pokémon atrapados o eclosionados a más de 100 km de distancia: al intercambiarlos por Pokémon locales dan +3 caramelos y 1 Caramelo XL seguro.",
         tip: "💡 Ideal para intercambiar tus Frigibax, Gible o Legendarios locales y farmear XL.",
-        code: "distancia100-&!favorito&!variocolor",
+        code: "distancia100-&!favoritos&!variocolor",
         tags: "distancia 100 km intercambio caramelo xl huevos amigos"
       },
       {
@@ -604,7 +604,7 @@
         title: "Antiguos (+1 año) con mayor probabilidad de Suerte",
         desc: "Pokémon atrapados hace más de 365 días (aumentan la probabilidad de salir con Suerte al intercambiar).",
         tip: "💡 Si tienes de 2016–2019, consérvalos para intercambios importantes.",
-        code: "antigüedad365-&!favorito",
+        code: "antigüedad365-&!favoritos",
         tags: "antiguos suerte lucky trade viejos 365"
       },
       {
@@ -730,7 +730,7 @@
       ["antigüedad", "age"],
       ["distancia", "distance"],
       ["favoritos", "favorite"],
-      ["favorito", "favorite"],
+      ["favoritos", "favorite"],
       ["gigamax", "gigantamax"],
       ["dinamax", "dynamax"],
       ["defensa", "defense"],
@@ -763,7 +763,7 @@
       en: ES_TO_EN_TOKENS,
       pt: [
         ["variocolor", "brilhante"], ["legendario", "lendário"], ["singular", "mítico"], ["ultraente", "ultracriatura"],
-        ["oscuro", "sombroso"], ["purificado", "purificado"], ["con suerte", "sortudo"], ["favorito", "favorito"],
+        ["oscuro", "sombroso"], ["purificado", "purificado"], ["con suerte", "sortudo"], ["favoritos", "favorito"],
         ["disfraz", "fantasia"], ["evolucionar", "evoluir"], ["antigüedad", "idade"], ["distancia", "distância"],
         ["ataque", "ataque"], ["defensa", "defesa"], ["intercambiado", "trocado"], ["eclosionado", "chocado"],
         ["defensor", "defensor"], ["compañero", "companheiro"], ["@frustración", "@frustração"], ["@especial", "@especial"],
@@ -771,7 +771,7 @@
       ],
       fr: [
         ["variocolor", "chromatique"], ["legendario", "légendaire"], ["singular", "fabuleux"], ["ultraente", "ultra-chimère"],
-        ["oscuro", "obscur"], ["purificado", "purifié"], ["con suerte", "chanceux"], ["favorito", "favori"],
+        ["oscuro", "obscur"], ["purificado", "purifié"], ["con suerte", "chanceux"], ["favoritos", "favori"],
         ["disfraz", "costumé"], ["evolucionar", "évoluer"], ["antigüedad", "âge"], ["distancia", "distance"],
         ["ataque", "attaque"], ["defensa", "défense"], ["intercambiado", "échangé"], ["eclosionado", "éclos"],
         ["defensor", "défenseur"], ["compañero", "copain"], ["@frustración", "@frustration"], ["@especial", "@spécial"],
@@ -779,7 +779,7 @@
       ],
       de: [
         ["variocolor", "schillernd"], ["legendario", "legendär"], ["singular", "mysteriös"], ["ultraente", "ultrabestie"],
-        ["oscuro", "crypto"], ["purificado", "erlöst"], ["con suerte", "glücks"], ["favorito", "favorit"],
+        ["oscuro", "crypto"], ["purificado", "erlöst"], ["con suerte", "glücks"], ["favoritos", "favorit"],
         ["disfraz", "kostümiert"], ["evolucionar", "entwickeln"], ["antigüedad", "alter"], ["distancia", "distanz"],
         ["ataque", "angriff"], ["defensa", "verteidigung"], ["intercambiado", "getauscht"], ["eclosionado", "geschlüpft"],
         ["defensor", "verteidiger"], ["compañero", "kumpel"], ["@frustración", "@frustration"], ["@especial", "@spezial"],
@@ -787,7 +787,7 @@
       ],
       it: [
         ["variocolor", "cromatico"], ["legendario", "leggendario"], ["singular", "misterioso"], ["ultraente", "ultracreatura"],
-        ["oscuro", "ombra"], ["purificado", "purificato"], ["con suerte", "fortunato"], ["favorito", "preferito"],
+        ["oscuro", "ombra"], ["purificado", "purificato"], ["con suerte", "fortunato"], ["favoritos", "preferito"],
         ["disfraz", "in costume"], ["evolucionar", "fai evolvere"], ["antigüedad", "età"], ["distancia", "distanza"],
         ["ataque", "attacco"], ["defensa", "difesa"], ["intercambiado", "scambiato"], ["eclosionado", "schiuso"],
         ["defensor", "difensore"], ["compañero", "compagno"], ["@frustración", "@frustrazione"], ["@especial", "@speciale"],
@@ -795,7 +795,7 @@
       ],
       ja: [
         ["variocolor", "色違い"], ["legendario", "伝説のポケモン"], ["singular", "幻"], ["ultraente", "ウルトラビースト"],
-        ["oscuro", "シャドウ"], ["purificado", "ライト"], ["con suerte", "キラ"], ["favorito", "お気に入り"],
+        ["oscuro", "シャドウ"], ["purificado", "ライト"], ["con suerte", "キラ"], ["favoritos", "お気に入り"],
         ["disfraz", "特別"], ["evolucionar", "進化できる"], ["antigüedad", "日数"], ["distancia", "距離"],
         ["ataque", "こうげき"], ["defensa", "ぼうぎょ"], ["intercambiado", "交換"], ["eclosionado", "タマゴ"],
         ["defensor", "防衛"], ["compañero", "相棒"], ["@frustración", "@やつあたり"], ["@especial", "@とくべつ"],
@@ -803,7 +803,7 @@
       ],
       ko: [
         ["variocolor", "색이다른"], ["legendario", "전설의포켓몬"], ["singular", "환상의포켓몬"], ["ultraente", "울트라비스트"],
-        ["oscuro", "그림자"], ["purificado", "정화"], ["con suerte", "반짝반짝"], ["favorito", "즐겨찾기"],
+        ["oscuro", "그림자"], ["purificado", "정화"], ["con suerte", "반짝반짝"], ["favoritos", "즐겨찾기"],
         ["disfraz", "의상"], ["evolucionar", "진화"], ["antigüedad", "일수"], ["distancia", "거리"],
         ["ataque", "공격"], ["defensa", "방어"], ["intercambiado", "교환"], ["eclosionado", "부화"],
         ["defensor", "방어"], ["compañero", "파트너"], ["@frustración", "@화풀이"], ["@especial", "@스페셜"],
@@ -811,7 +811,7 @@
       ],
       zh: [
         ["variocolor", "異色"], ["legendario", "傳說的寶可夢"], ["singular", "幻之寶可夢"], ["ultraente", "究極異獸"],
-        ["oscuro", "暗影"], ["purificado", "淨化"], ["con suerte", "亮晶晶"], ["favorito", "我的最愛"],
+        ["oscuro", "暗影"], ["purificado", "淨化"], ["con suerte", "亮晶晶"], ["favoritos", "我的最愛"],
         ["disfraz", "扮裝"], ["evolucionar", "可進化"], ["antigüedad", "天數"], ["distancia", "距離"],
         ["ataque", "攻擊"], ["defensa", "防禦"], ["intercambiado", "交換"], ["eclosionado", "孵化"],
         ["defensor", "防禦者"], ["compañero", "夥伴"], ["@frustración", "@遷怒"], ["@especial", "@特別"],
