@@ -240,7 +240,7 @@ def build_weekly_codes_caption(entries: list[ActiveCodeEntry], *, week_label: st
 
 def build_weekly_codes_keyboard(entries: list[ActiveCodeEntry]) -> dict[str, list[list[dict[str, str]]]]:
     """Genera botones directos de canje (hasta 4 códigos en 2 filas) + acceso al Panel Web."""
-    from src.config import DASHBOARD_PUBLIC_URL
+    from src.config import DASHBOARD_FILTERS_URL, DASHBOARD_PUBLIC_URL
 
     rows: list[list[dict[str, str]]] = []
     cur: list[dict[str, str]] = []
@@ -253,6 +253,8 @@ def build_weekly_codes_keyboard(entries: list[ActiveCodeEntry]) -> dict[str, lis
             cur = []
     if cur:
         rows.append(cur)
+    if DASHBOARD_FILTERS_URL:
+        rows.append([{"text": "🛠️ Enciclopedia de Filtros GO", "url": DASHBOARD_FILTERS_URL}])
     if DASHBOARD_PUBLIC_URL:
         rows.append([{"text": "🌐 Abrir Panel Web y Eventos", "url": DASHBOARD_PUBLIC_URL}])
     return {"inline_keyboard": rows}

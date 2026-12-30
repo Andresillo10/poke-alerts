@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageOps
 import requests
 
 from src.card_renderer import _clean_for_pillow, _draw_pill, _load_font, _wrap_text, apply_ck10_watermark
-from src.config import CK10_SIGNATURE, DASHBOARD_PUBLIC_URL, REQUEST_TIMEOUT_SEC, TELEGRAM_CAPTION_LIMIT
+from src.config import CK10_SIGNATURE, DASHBOARD_FILTERS_URL, DASHBOARD_PUBLIC_URL, REQUEST_TIMEOUT_SEC, TELEGRAM_CAPTION_LIMIT
 
 LOGGER = logging.getLogger(__name__)
 
@@ -476,6 +476,8 @@ def build_field_research_caption(
         lines.append(f"• <b>{html.escape(t.text_es)}:</b> {html.escape(mons)}")
 
     rows: list[list[dict[str, str]]] = []
+    if DASHBOARD_FILTERS_URL:
+        rows.append([{"text": "🛠️ Enciclopedia de Filtros GO", "url": DASHBOARD_FILTERS_URL}])
     if DASHBOARD_PUBLIC_URL:
         rows.append([{"text": "🌐 Ver eventos y Panel Web", "url": DASHBOARD_PUBLIC_URL}])
     return "\n".join(lines)[:TELEGRAM_CAPTION_LIMIT], {"inline_keyboard": rows}
