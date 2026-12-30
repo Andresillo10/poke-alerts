@@ -350,6 +350,22 @@
 
     <main id="catalogGrid" class="cards-grid"></main>
 
+    <!-- Enciclopedia Interactiva Filtro por Filtro (100% Pokémon GO + Símbolos CK10) -->
+    <section id="encyclopediaSection" class="ck-panel" style="background:var(--surface);border-color:var(--accent);margin-top:18px;" aria-label="Enciclopedia completa filtro por filtro">
+      <h2 class="sec-title" style="margin-bottom:6px;">
+        <span>📚 Enciclopedia Interactiva Filtro por Filtro (100% Pokémon GO + Símbolos CK10)</span>
+        <span class="pill ok" id="encCountPill">0 filtros</span>
+      </h2>
+      <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px;">
+        Todos los filtros oficiales de Pokémon GO uno por uno + tus símbolos CK10 / Poke Genie (<code>Ⓤ</code> <code>Ⓖ</code> <code>ⓛ</code> <code>Ⓜ</code> <code>©</code> <code>✦</code> <code>♛</code>). Toca <strong>📋 Copiar</strong> para pegarlo directo en la lupa 🔍 del juego.
+      </p>
+      <div class="search-bar" style="margin:0 0 12px;">
+        <input type="search" id="encSearch" placeholder="🔎 Buscar filtro exacto: favoritos, variocolor, oscuro, Ⓤ, ✦, ♛, disfraz, dinamax, alola, @especial..." oninput="renderEncyclopedia()" />
+        <div class="cat-tabs" id="encTabs"></div>
+      </div>
+      <div id="encGrid" class="cards-grid"></div>
+    </section>
+
     <!-- Mini Referencia de los 6 Símbolos -->
     <section class="ck-panel" style="background:var(--surface);border-color:var(--selection);">
       <h2 class="sec-title"><span>🧩 Los 6 símbolos mágicos de Pokémon GO (por si quieres editar a mano)</span></h2>
@@ -985,9 +1001,154 @@
       `;
     }
 
+    const FILTER_ENCYCLOPEDIA = [
+      // 1. Símbolos CK10 / Poke Genie (sin ! + combos)
+      { cat: "🏆 Símbolos CK10", name: "Copa Chica (500 PC)", code: "ⓛ", noLoc: true, desc: "Símbolo Poke Genie para identificar Pokémon listos para Copa Chica (hasta 500 PC)." },
+      { cat: "🏆 Símbolos CK10", name: "Liga Súper (1500 PC)", code: "Ⓖ", noLoc: true, desc: "Símbolo Poke Genie para Pokémon de Liga Súper (hasta 1500 PC)." },
+      { cat: "🏆 Símbolos CK10", name: "Liga Ultra (2500 PC)", code: "Ⓤ", noLoc: true, desc: "Símbolo Poke Genie para Pokémon de Liga Ultra (hasta 2500 PC)." },
+      { cat: "🏆 Símbolos CK10", name: "Liga Máster (Sin límite)", code: "Ⓜ", noLoc: true, desc: "Símbolo CK10/Poke Genie para Pokémon de Liga Máster (IV alto / 100%)." },
+      { cat: "🏆 Símbolos CK10", name: "Me sirve / Colección CK10", code: "©", noLoc: true, desc: "Símbolo personal de Andrés para marcar Pokémon útiles o de colección que debes conservar." },
+      { cat: "🏆 Símbolos CK10", name: "Shiny / Variocolor (Nuevo símbolo CK10)", code: "✦", noLoc: true, desc: "Símbolo limpio y compatible con el buscador de Pokémon GO para renombrar tus Shinies." },
+      { cat: "🏆 Símbolos CK10", name: "Disfraz / Evento (Nuevo símbolo CK10)", code: "♛", noLoc: true, desc: "Corona CK10 para distinguir Pokémon con disfraz o de evento especial al renombrar." },
+      { cat: "🏆 Símbolos CK10", name: "Todas tus ligas y marcas CK10 (sin !)", code: "Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛", noLoc: true, desc: "Muestra en tu bolsa TODOS los Pokémon renombrados con cualquiera de tus símbolos CK10." },
+      { cat: "🏆 Símbolos CK10", name: "Excluir tus ligas y marcas CK10 (Limpieza)", code: "!Ⓤ&!Ⓖ&!ⓛ&!Ⓜ&!©&!✦&!♛", noLoc: true, desc: "Oculta todos los Pokémon marcados con tus símbolos CK10 para limpiar el resto sin riesgo." },
+
+      // 2. Valoración, Favoritos e IVs
+      { cat: "⭐ Valoración e IVs", name: "Favoritos", code: "favorito", desc: "Muestra solo los Pokémon marcados con la estrella ★ de favorito." },
+      { cat: "⭐ Valoración e IVs", name: "0 estrellas (0% – 49%)", code: "0*", desc: "Pokémon con valoración de 0 estrellas (generalmente para transferir salvo PvP)." },
+      { cat: "⭐ Valoración e IVs", name: "1 estrella (51% – 64%)", code: "1*", desc: "Pokémon con valoración de 1 estrella." },
+      { cat: "⭐ Valoración e IVs", name: "2 estrellas (67% – 80%)", code: "2*", desc: "Pokémon con valoración de 2 estrellas (muchos Top PvP caen aquí)." },
+      { cat: "⭐ Valoración e IVs", name: "3 estrellas (82% – 98%)", code: "3*", desc: "Pokémon con valoración de 3 estrellas (IVs altos)." },
+      { cat: "⭐ Valoración e IVs", name: "4 estrellas (100% Hundo)", code: "4*", desc: "Pokémon perfectos 15/15/15 (100% IV)." },
+      { cat: "⭐ Valoración e IVs", name: "Ataque 0 (Nulo)", code: "0ataque", desc: "Pokémon con 0 puntos de Ataque (ideal para buscar Top PvP)." },
+      { cat: "⭐ Valoración e IVs", name: "Ataque bajo (1–5)", code: "1ataque", desc: "Pokémon con IV de Ataque entre 1 y 5." },
+      { cat: "⭐ Valoración e IVs", name: "Ataque medio (6–10)", code: "2ataque", desc: "Pokémon con IV de Ataque entre 6 y 10." },
+      { cat: "⭐ Valoración e IVs", name: "Ataque alto (11–14)", code: "3ataque", desc: "Pokémon con IV de Ataque entre 11 y 14." },
+      { cat: "⭐ Valoración e IVs", name: "Ataque perfecto (15)", code: "4ataque", desc: "Pokémon con 15/15 en Ataque." },
+      { cat: "⭐ Valoración e IVs", name: "Defensa 0 / 1 / 2 / 3 / 4", code: "3-4defensa", desc: "Filtra por rango de Defensa (0=0, 1=1-5, 2=6-10, 3=11-14, 4=15)." },
+      { cat: "⭐ Valoración e IVs", name: "PS (Salud) 0 / 1 / 2 / 3 / 4", code: "3-4ps", desc: "Filtra por rango de PS/Salud (0=0, 1=1-5, 2=6-10, 3=11-14, 4=15)." },
+      { cat: "⭐ Valoración e IVs", name: "Radar IV PvP (Ataque bajo + Def/PS altos)", code: "0-1ataque&3-4defensa&3-4ps", desc: "Encuentra candidatos ideales de Copa Chica, Súper y Ultra en 1 segundo." },
+
+      // 3. Especiales y Rareza
+      { cat: "✨ Especiales", name: "Variocolor (Shiny)", code: "variocolor", desc: "Muestra todos tus Pokémon Shiny." },
+      { cat: "✨ Especiales", name: "Oscuro (Shadow)", code: "oscuro", desc: "Pokémon oscuros rescatados del Team GO Rocket (+20% daño)." },
+      { cat: "✨ Especiales", name: "Purificado", code: "purificado", desc: "Pokémon que ya fueron purificados (+2/+2/+2 IVs)." },
+      { cat: "✨ Especiales", name: "Con Suerte (Lucky)", code: "con suerte", desc: "Pokémon obtenidos con suerte (mitad de Polvo Estelar para subir)." },
+      { cat: "✨ Especiales", name: "Legendario", code: "legendario", desc: "Todos tus Pokémon Legendarios." },
+      { cat: "✨ Especiales", name: "Singular (Mítico)", code: "singular", desc: "Pokémon Singulares como Mew, Celebi, Jirachi, Meltan, etc." },
+      { cat: "✨ Especiales", name: "Ultraente", code: "ultraente", desc: "Ultraentes (Nihilego, Buzzwole, Kartana, Guzzlord, Necrozma, etc.)." },
+      { cat: "✨ Especiales", name: "Disfraz (Evento)", code: "disfraz", desc: "Todos los Pokémon con gorros, gafas o disfraces de evento." },
+      { cat: "✨ Especiales", name: "Fondo Especial / Ubicación", code: "fondo", desc: "Pokémon con fondo especial de evento o de ciudad/ubicación." },
+      { cat: "✨ Especiales", name: "Intercambiado", code: "intercambiado", desc: "Pokémon recibidos por intercambio (no se pueden volver a intercambiar)." },
+      { cat: "✨ Especiales", name: "Eclosionado (De Huevo)", code: "eclosionado", desc: "Pokémon nacidos de huevos." },
+      { cat: "✨ Especiales", name: "Solo Huevos (Bebés)", code: "solo huevos", desc: "Especies bebé que solo salen de huevos (Pichu, Togepi, Riolu, etc.)." },
+      { cat: "✨ Especiales", name: "Defensor de Gimnasio", code: "defensor", desc: "Pokémon que están actualmente defendiendo un Gimnasio." },
+
+      // 4. Combate, Evolución, Megas y Max
+      { cat: "⚡ Evolución y Max", name: "Puede evolucionar", code: "evolucionar", desc: "Pokémon para los que ya tienes caramelos suficientes para evolucionar." },
+      { cat: "⚡ Evolución y Max", name: "Evolución nueva (Pokédex)", code: "evolucionar nuevo", desc: "Evoluciones que aún no tienes registradas en tu Pokédex." },
+      { cat: "⚡ Evolución y Max", name: "Evoluciona con Objeto", code: "objeto", desc: "Pokémon que requieren Piedra Sinnoh, Teselia, Escama Dragón, etc." },
+      { cat: "⚡ Evolución y Max", name: "Evolución gratis por Intercambio", code: "evolucionar por intercambio", desc: "Pokémon que evolucionan con 0 caramelos si fueron intercambiados." },
+      { cat: "⚡ Evolución y Max", name: "Puede Megaevolucionar", code: "megaevolucionar", desc: "Pokémon con Megaenergía lista para Megaevolucionar." },
+      { cat: "⚡ Evolución y Max", name: "Mega Nivel 1 / 2 / 3", code: "mega1-3", desc: "Filtra por nivel Mega (mega0 sin mega, mega1 base, mega2 alto, mega3 máximo +XL)." },
+      { cat: "⚡ Evolución y Max", name: "Dinamax", code: "dinamax", desc: "Todos tus Pokémon con capacidad Dinamax." },
+      { cat: "⚡ Evolución y Max", name: "Gigamax", code: "gigamax", desc: "Todos tus Pokémon con forma Gigamax." },
+      { cat: "⚡ Evolución y Max", name: "Compañero (Nivel 0 a 5)", code: "compañero1-5", desc: "Filtra por nivel de amistad (compañero5 = Mejor Compañero con cinta)." },
+
+      // 5. PC, Tamaño, Género y Edad
+      { cat: "📏 PC, Tamaño y Edad", name: "Hasta 500 PC (Copa Chica)", code: "pc-500", desc: "Pokémon con 500 PC o menos." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Hasta 1500 PC (Liga Súper)", code: "pc-1500", desc: "Pokémon con 1500 PC o menos." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Hasta 2500 PC (Liga Ultra)", code: "pc-2500", desc: "Pokémon con 2500 PC o menos." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Tamaño XXS / XS / XL / XXL", code: "xxl,xxs", desc: "Encuentra Pokémon gigantes (XXL, útiles para Exhibiciones) o diminutos (XXS)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Género (Macho / Hembra / Sin género)", code: "hembra", desc: "Filtra por género (cambia por macho, hembra o sin género)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Capturados hoy (Últimas 24h)", code: "antigüedad0", desc: "Muestra solo lo que atrapaste en las últimas 24 horas." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Capturados última semana", code: "antigüedad0-7", desc: "Pokémon capturados en los últimos 7 días." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Antiguos (+1 año / Lucky Trade)", code: "antigüedad365-", desc: "Pokémon con más de 1 año de antigüedad (mayor probabilidad de intercambio con suerte)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Distancia +100 km (Caramelo XL)", code: "distancia100-", desc: "Pokémon capturados a más de 100 km (garantizan Caramelo XL al intercambiar)." },
+      { cat: "📏 PC, Tamaño y Edad", name: "Por año de captura", code: "año2026", desc: "Muestra Pokémon capturados en el año indicado (ej. año2016-2019, año2026)." },
+
+      // 6. Ataques (@) y los 18 Tipos
+      { cat: "🎯 Ataques y Tipos", name: "Ataques Legacy / Exclusivos", code: "@especial", desc: "Pokémon con ataques exclusivos de Community Day, evento o MT Élite." },
+      { cat: "🎯 Ataques y Tipos", name: "Oscuros con Frustración", code: "@frustración", desc: "Oscuros a los que aún les falta quitar Frustración en evento Team GO Rocket." },
+      { cat: "🎯 Ataques y Tipos", name: "Purificados con Retribución", code: "@retribución", desc: "Pokémon purificados que conservan el ataque Retribución." },
+      { cat: "🎯 Ataques y Tipos", name: "Potenciados por el clima actual", code: "@clima", desc: "Pokémon con ataques potenciados ahora mismo por el clima del juego." },
+      { cat: "🎯 Ataques y Tipos", name: "Con 2.º ataque cargado desbloqueado", code: "!@3", desc: "Muestra Pokémon que ya tienen desbloqueado el segundo ataque cargado." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Acero", code: "acero", desc: "Todos los Pokémon de tipo Acero." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Agua", code: "agua", desc: "Todos los Pokémon de tipo Agua." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Bicho", code: "bicho", desc: "Todos los Pokémon de tipo Bicho." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Dragón", code: "dragón", desc: "Todos los Pokémon de tipo Dragón." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Eléctrico", code: "eléctrico", desc: "Todos los Pokémon de tipo Eléctrico." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Fantasma", code: "fantasma", desc: "Todos los Pokémon de tipo Fantasma." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Fuego", code: "fuego", desc: "Todos los Pokémon de tipo Fuego." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Hada", code: "hada", desc: "Todos los Pokémon de tipo Hada." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Hielo", code: "hielo", desc: "Todos los Pokémon de tipo Hielo." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Lucha", code: "lucha", desc: "Todos los Pokémon de tipo Lucha." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Normal", code: "normal", desc: "Todos los Pokémon de tipo Normal." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Planta", code: "planta", desc: "Todos los Pokémon de tipo Planta." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Psíquico", code: "psíquico", desc: "Todos los Pokémon de tipo Psíquico." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Roca", code: "roca", desc: "Todos los Pokémon de tipo Roca." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Siniestro", code: "siniestro", desc: "Todos los Pokémon de tipo Siniestro." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Tierra", code: "tierra", desc: "Todos los Pokémon de tipo Tierra." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Veneno", code: "veneno", desc: "Todos los Pokémon de tipo Veneno." },
+      { cat: "🎯 Ataques y Tipos", name: "Tipo Volador", code: "volador", desc: "Todos los Pokémon de tipo Volador." },
+
+      // 7. Regiones
+      { cat: "🌍 Regiones", name: "Kanto (Gen 1)", code: "kanto", desc: "Pokémon de la región de Kanto (#001–#151)." },
+      { cat: "🌍 Regiones", name: "Johto (Gen 2)", code: "johto", desc: "Pokémon de la región de Johto (#152–#251)." },
+      { cat: "🌍 Regiones", name: "Hoenn (Gen 3)", code: "hoenn", desc: "Pokémon de la región de Hoenn (#252–#386)." },
+      { cat: "🌍 Regiones", name: "Sinnoh (Gen 4)", code: "sinnoh", desc: "Pokémon de la región de Sinnoh (#387–#493)." },
+      { cat: "🌍 Regiones", name: "Teselia / Unova (Gen 5)", code: "teselia", desc: "Pokémon de la región de Teselia (#494–#649)." },
+      { cat: "🌍 Regiones", name: "Kalos (Gen 6)", code: "kalos", desc: "Pokémon de la región de Kalos (#650–#721)." },
+      { cat: "🌍 Regiones", name: "Alola (Gen 7 + formas Alola)", code: "alola", desc: "Pokémon y formas regionales de Alola." },
+      { cat: "🌍 Regiones", name: "Galar (Gen 8 + formas Galar)", code: "galar", desc: "Pokémon y formas regionales de Galar." },
+      { cat: "🌍 Regiones", name: "Hisui (Formas Hisui)", code: "hisui", desc: "Pokémon y formas regionales de Hisui." },
+      { cat: "🌍 Regiones", name: "Paldea (Gen 9 + formas Paldea)", code: "paldea", desc: "Pokémon y formas regionales de Paldea." },
+
+      // 8. Operadores y Etiquetas
+      { cat: "🔧 Etiquetas", name: "Cualquier Pokémon con Etiqueta", code: "#", desc: "Muestra todos los Pokémon que ya tienen al menos una etiqueta asignada." },
+      { cat: "🔧 Etiquetas", name: "Sin ninguna Etiqueta", code: "!#", desc: "Muestra solo Pokémon que todavía no has etiquetado." },
+      { cat: "🔧 Etiquetas", name: "Toda la familia evolutiva (+)", code: "+eevee", desc: "El signo + delante de un nombre incluye todas sus pre-evoluciones y evoluciones." },
+    ];
+
+    let activeEncCat = "Todos";
+    function renderEncyclopedia() {
+      const grid = document.getElementById("encGrid");
+      const tabs = document.getElementById("encTabs");
+      const pill = document.getElementById("encCountPill");
+      if (!grid || !tabs) return;
+      const cats = ["Todos", ...Array.from(new Set(FILTER_ENCYCLOPEDIA.map(x => x.cat)))];
+      tabs.innerHTML = cats.map(c => `<button class="cat-tab ${activeEncCat === c ? "active" : ""}" onclick="activeEncCat='${c}';renderEncyclopedia();">${esc(c)}</button>`).join("");
+      const q = (document.getElementById("encSearch")?.value || "").trim().toLowerCase();
+      const filtered = FILTER_ENCYCLOPEDIA.filter(item => {
+        if (activeEncCat !== "Todos" && item.cat !== activeEncCat) return false;
+        if (!q) return true;
+        return item.name.toLowerCase().includes(q) || item.code.toLowerCase().includes(q) || item.desc.toLowerCase().includes(q) || item.cat.toLowerCase().includes(q);
+      });
+      if (pill) pill.textContent = `${filtered.length} filtros`;
+      grid.innerHTML = filtered.map((item, idx) => {
+        const displayCode = item.noLoc ? item.code : localizeFilterCode(item.code);
+        const canNegate = !displayCode.startsWith("!") && !displayCode.includes("&") && !displayCode.includes(",");
+        return `
+          <article class="f-card">
+            <div class="f-top">
+              <h3 class="f-title" style="font-size:13.5px;">${esc(item.name)}</h3>
+              <span class="pill blue">${esc(item.cat)}</span>
+            </div>
+            <div class="f-desc">${esc(item.desc)}</div>
+            <div class="f-code">${esc(displayCode)}</div>
+            <div class="f-actions">
+              <button class="btn btn-primary btn-sm" onclick="copyText(${JSON.stringify(displayCode)}, this)">📋 Copiar</button>
+              ${canNegate ? `<button class="btn btn-secondary btn-sm" onclick="copyText(${JSON.stringify("!" + displayCode)}, this)">🚫 Excluir (!)</button>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
     renderLiveEventFilters();
     renderBuilder();
     renderCatalog();
+    renderEncyclopedia();
 
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});
