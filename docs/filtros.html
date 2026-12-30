@@ -308,38 +308,55 @@
 
     <div class="howto-strip">
       <strong>📲 Cómo usarlo en 3 pasos:</strong>
-      (1) Toca <strong>📋 Copiar</strong> en el filtro que necesites aquí abajo →
-      (2) Abre Pokémon GO, ve a tu bolsa de Pokémon y toca la <strong>lupa 🔍</strong> →
-      (3) <strong>Pega</strong>. <em>Truco:</em> mantén presionado el filtro en «Recientes» dentro del juego para guardarlo en tus <strong>Favoritos</strong> con nombre propio.
+      (1) Toca <strong>📋 Copiar</strong> en el filtro que necesites →
+      (2) Abre Pokémon GO, ve a tu bolsa y toca la <strong>lupa 🔍</strong> →
+      (3) <strong>Pega</strong>.
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+        <a class="btn btn-secondary btn-sm" href="#builderSection">🛠️ 1. Constructor (Incluir / Excluir / Orden)</a>
+        <a class="btn btn-secondary btn-sm" href="#recipesSection">⭐ 2. Recetas Listas</a>
+        <a class="btn btn-secondary btn-sm" href="#encyclopediaSection">📚 3. Enciclopedia Filtro por Filtro</a>
+        <a class="btn btn-secondary btn-sm" href="#combineSection">🧩 4. Cómo Combinar</a>
+      </div>
     </div>
 
     <!-- Filtros automáticos de los Eventos de Pokémon GO Activos HOY -->
     <section id="liveEventFilters" class="live-ev-filters" style="display:none;" aria-label="Filtros de eventos activos hoy"></section>
 
     <!-- Constructor Interactivo: Arma tu propio filtro y pégalo -->
-    <section class="builder-panel" aria-label="Constructor interactivo de filtros">
+    <section id="builderSection" class="builder-panel" aria-label="Constructor interactivo de filtros">
       <h2 class="sec-title">
-        <span>🛠️ Arma tu propio filtro personalizado (y pégalo en Pokémon GO)</span>
+        <span>🛠️ 1. Constructor Personalizado (toca 1 vez = ✅ Incluir • 2 veces = 🚫 Excluir ! • 3 veces = Quitar)</span>
         <button class="btn btn-sm" onclick="clearBuilder()">🧹 Reiniciar</button>
       </h2>
 
       <div class="builder-row">
-        <input type="text" id="customSpecies" placeholder="Opcional: escribe un Pokémon, familia o etiqueta (ej: +gible  o  pikachu,eevee  o  #CD2026)" oninput="renderBuilder()" />
+        <input type="text" id="customSpecies" placeholder="Opcional: escribe Pokémon o familia (ej: +gible  o  pikachu,eevee)" oninput="renderBuilder()" />
         <button class="btn btn-secondary" onclick="document.getElementById('customSpecies').value=''; renderBuilder();">✕ Borrar texto</button>
+      </div>
+
+      <div class="builder-row" style="margin-top:6px;">
+        <input type="text" id="customTagInput" placeholder="🏷️ Agregar etiqueta propia sin # (ej: limpiar, pvp, intercambio, CD2026)" />
+        <button class="btn btn-primary btn-sm" onclick="addCustomTag(false)">+ #etiqueta</button>
+        <button class="btn btn-secondary btn-sm" onclick="addCustomTag(true)">🚫 !#etiqueta</button>
       </div>
 
       <div class="chip-group-label">1. Calidad / IVs</div>
       <div class="chips" id="grpIvs"></div>
 
-      <div class="chip-group-label">2. Protecciones y Estado (para limpiar sin borrar valiosos o filtrar oscuros)</div>
+      <div class="chip-group-label">2. Estado, Favoritos, Etiquetas (#) y Rareza (1 clic = Incluir • 2 clics = Excluir !)</div>
       <div class="chips" id="grpState"></div>
 
-      <div class="chip-group-label">3. Tiempo, Intercambios y Eventos</div>
+      <div class="chip-group-label">3. Tiempo, Intercambios, Eventos y Símbolos CK10</div>
       <div class="chips" id="grpEvent"></div>
+
+      <div id="orderWrap" style="margin-top:10px;display:none;">
+        <div class="chip-group-label" style="color:var(--accent);">🔀 Orden exacto de tu filtro (usa ◀ ▶ para cambiar el orden):</div>
+        <div class="chips" id="orderList"></div>
+      </div>
 
       <div class="output-box">
         <div class="code-line" id="builderCode">Selecciona botones arriba o escribe un Pokémon para generar tu filtro…</div>
-        <div class="output-desc" id="builderExplain">Puedes combinar varias opciones; el sistema une todo automáticamente con «&amp;».</div>
+        <div class="output-desc" id="builderExplain">Toca cualquier filtro 1 vez para incluirlo, 2 veces para excluirlo con «!», y reordénalos arriba con ◀ ▶.</div>
         <div class="output-actions">
           <button class="btn btn-primary" onclick="copyBuilder(this)">📋 Copiar mi filtro</button>
           <button class="btn btn-secondary" onclick="saveCurrentFilter()">💾 Guardar en Mis Filtros</button>
@@ -353,7 +370,8 @@
     </section>
 
     <!-- Buscador y Categorías del Recetario Listo para Copiar -->
-    <section class="search-bar" aria-label="Buscador de filtros listos">
+    <section id="recipesSection" class="search-bar" aria-label="Buscador de filtros listos">
+      <h2 class="sec-title" style="margin-bottom:8px;"><span>⭐ 2. Recetas Listas para Copiar (por objetivo)</span></h2>
       <input type="search" id="searchFilter" placeholder="🔎 Busca qué quieres hacer: limpiar, pvp, hundo, oscuro, frustración, evolucionar, bisharp, xl, shiny..." oninput="renderCatalog()" />
       <div class="cat-tabs" id="catTabs"></div>
     </section>
@@ -377,10 +395,10 @@
     </section>
 
     <!-- Mini Referencia de los 6 Símbolos y Cómo Combinar Filtros -->
-    <section class="ck-panel" style="background:var(--surface);border-color:var(--selection);">
-      <h2 class="sec-title"><span>🧩 Cómo combinar filtros en Pokémon GO (los 6 operadores clave)</span></h2>
+    <section id="combineSection" class="ck-panel" style="background:var(--surface);border-color:var(--selection);">
+      <h2 class="sec-title"><span>🧩 4. Cómo combinar filtros en Pokémon GO (los 6 operadores clave)</span></h2>
       <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px;">
-        Puedes unir varios filtros en una sola búsqueda usando <code>&amp;</code> (cumplir ambos), <code>,</code> (uno u otro) y <code>!</code> (excluir). Ejemplos reales: <code>!favorito&amp;!variocolor&amp;0*,1*,2*</code> (limpieza segura) • <code>oscuro&amp;@frustración</code> (quitar Frustración) • <code>+eevee&amp;3*,4*</code> (toda la familia Eevee buena).
+        Puedes unir varios filtros usando <code>&amp;</code> (cumplir ambos), <code>,</code> (uno u otro) y <code>!</code> (excluir). <strong>Sobre el orden:</strong> con solo <code>&amp;</code> (ej. <code>variocolor&amp;favoritos</code> vs <code>favoritos&amp;variocolor</code>) devuelve el mismo grupo (el orden visual lo define el botón de ordenar de tu bolsa), pero <strong>cuando mezclas <code>,</code> con <code>&amp;</code> el orden SÍ cambia el resultado</strong> porque <code>,</code> agrupa primero. Ejemplos reales: <code>!favoritos&amp;!variocolor&amp;0*,1*,2*</code> • <code>oscuro&amp;@frustración</code> • <code>+eevee&amp;3*,4*</code>.
       </p>
       <div class="symbols-grid">
         <div class="sym-card"><div class="sym-key">, (Coma)</div><div class="sym-txt">Significa <strong>«O»</strong>. Ej: <code>gible,deino</code> muestra ambos.</div></div>
@@ -654,15 +672,15 @@
         { id: "012*", label: "🧹 0*,1*,2* (Descarte)", token: "0*,1*,2*", desc: "IVs bajos (0–2★)" },
       ],
       state: [
+        { id: "fav", label: "⭐ favoritos", token: "favoritos", desc: "favoritos ★" },
+        { id: "shiny", label: "✨ variocolor", token: "variocolor", desc: "variocolor (Shiny)" },
+        { id: "shadow", label: "😈 oscuro", token: "oscuro", desc: "oscuros (Shadow)" },
+        { id: "purified", label: "🕊️ purificado", token: "purificado", desc: "purificados" },
+        { id: "tagany", label: "🏷️ # (Con etiqueta)", token: "#", desc: "con etiqueta (#)" },
+        { id: "costume", label: "♛ disfraz", token: "disfraz", desc: "con disfraz/evento" },
         { id: "evo", label: "⚡ evolucionar", token: "evolucionar", desc: "listos para evolucionar" },
-        { id: "shiny", label: "✨ variocolor", token: "variocolor", desc: "solo brillantes" },
-        { id: "noshiny", label: "🛡️ !variocolor", token: "!variocolor", desc: "proteger brillantes" },
-        { id: "nofav", label: "🔒 !favorito", token: "!favorito", desc: "proteger favoritos" },
-        { id: "noshadow", label: "🛡️ !oscuro", token: "!oscuro", desc: "excluir oscuros" },
-        { id: "shadow", label: "😈 oscuro", token: "oscuro", desc: "solo oscuros" },
-        { id: "frust", label: "💢 @frustración", token: "@frustración", desc: "tienen Frustración" },
-        { id: "nofrust", label: "✅ !@frustración", token: "!@frustración", desc: "sin Frustración" },
-        { id: "noleg", label: "🛡️ !legendario/mítico/UB", token: "!legendario&!mítico&!ultrabeast", desc: "proteger raros" },
+        { id: "frust", label: "💢 @frustración", token: "@frustración", desc: "con Frustración" },
+        { id: "leg", label: "👑 legendario", token: "legendario", desc: "legendarios" },
       ],
       event: [
         { id: "cd26", label: "✨ Solo CD Dic 2026", token: CD_2026_BASE, desc: "14 evoluciones 2026 (sin Hisui)" },
@@ -671,16 +689,11 @@
         { id: "dist", label: "✈️ distancia100- (+100 km)", token: "distancia100-", desc: "más de 100 km para XL" },
         { id: "max", label: "🌀 dinamax,gigamax", token: "dinamax,gigamax", desc: "Dinamax o Gigamax" },
         { id: "mega", label: "🧬 megaevolución1-3", token: "megaevolución1-3", desc: "Megas desbloqueadas" },
+        { id: "ck10", label: "🏆 Símbolos CK10 (Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛)", token: "Ⓤ,Ⓖ,ⓛ,Ⓜ,©,✦,♛", noLoc: true, desc: "tus símbolos CK10" },
       ]
     };
 
     const MUTUAL_EXCLUSIONS = {
-      "shiny": ["noshiny"],
-      "noshiny": ["shiny"],
-      "shadow": ["noshadow"],
-      "noshadow": ["shadow"],
-      "frust": ["nofrust"],
-      "nofrust": ["frust"],
       "012*": ["4*", "34*"],
       "4*": ["012*", "34*"],
       "34*": ["012*", "4*"],
@@ -691,9 +704,15 @@
     const isCdDec2026Window = Date.now() <= Date.parse("2026-12-14T05:00:00Z");
     let gameLang = "es";
     let activeCat = "all";
-    let selectedChips = new Set(
-      isCdDec2026Window ? ["cd26", "nofrust"] : ["012*", "noshiny", "nofav", "noshadow"]
-    );
+    // Lista ordenada: respeta el orden exacto elegido por el usuario + modo include/exclude
+    let selectedEntries = isCdDec2026Window
+      ? [{ id: "cd26", mode: "include" }, { id: "frust", mode: "exclude" }]
+      : [
+          { id: "012*", mode: "include" },
+          { id: "shiny", mode: "exclude" },
+          { id: "fav", mode: "exclude" },
+          { id: "shadow", mode: "exclude" },
+        ];
     let savedFilters = loadSaved();
 
     const ES_TO_EN_TOKENS = [
@@ -710,6 +729,7 @@
       ["megaevolucionar", "megaevolve"],
       ["antigüedad", "age"],
       ["distancia", "distance"],
+      ["favoritos", "favorite"],
       ["favorito", "favorite"],
       ["gigamax", "gigantamax"],
       ["dinamax", "dynamax"],
@@ -884,36 +904,89 @@
       return [...BUILDER_GROUPS.ivs, ...BUILDER_GROUPS.state, ...BUILDER_GROUPS.event];
     }
 
+    function findBuilderItem(id) {
+      return allBuilderItems().find(x => x.id === id) || null;
+    }
+
+    function formatEntryToken(entry) {
+      if (entry.customToken) {
+        return entry.mode === "exclude" ? `!${entry.customToken}` : entry.customToken;
+      }
+      const item = findBuilderItem(entry.id);
+      if (!item) return "";
+      const raw = item.noLoc ? item.token : localizeFilterCode(item.token);
+      if (entry.mode !== "exclude") return raw;
+      if (raw.includes(",")) {
+        return raw.split(",").map(s => `!${s.trim()}`).join("&");
+      }
+      return raw.startsWith("!") ? raw : `!${raw}`;
+    }
+
     function getBuiltCode() {
       const parts = [];
       const custom = (document.getElementById("customSpecies").value || "").trim();
-      if (custom) parts.push(custom);
-      for (const item of allBuilderItems()) {
-        if (selectedChips.has(item.id)) parts.push(item.token);
+      if (custom) parts.push(localizeFilterCode(custom));
+      for (const entry of selectedEntries) {
+        const tok = formatEntryToken(entry);
+        if (tok) parts.push(tok);
       }
-      return localizeFilterCode(parts.join("&"));
+      return parts.join("&");
     }
 
     function toggleChip(id) {
-      if (selectedChips.has(id)) {
-        selectedChips.delete(id);
-      } else {
+      const idx = selectedEntries.findIndex(e => e.id === id);
+      if (idx === -1) {
         for (const conflict of (MUTUAL_EXCLUSIONS[id] || [])) {
-          selectedChips.delete(conflict);
+          selectedEntries = selectedEntries.filter(e => e.id !== conflict);
         }
-        selectedChips.add(id);
+        selectedEntries.push({ id, mode: "include" });
+      } else if (selectedEntries[idx].mode === "include") {
+        selectedEntries[idx].mode = "exclude";
+      } else {
+        selectedEntries.splice(idx, 1);
       }
+      renderBuilder();
+    }
+
+    function addCustomTag(exclude) {
+      const inp = document.getElementById("customTagInput");
+      const raw = (inp?.value || "").trim().replace(/^!+/, "").replace(/^#+/, "").trim();
+      if (!raw) {
+        showToast("⚠️ Escribe el nombre de tu etiqueta (ej: limpiar o pvp)");
+        return;
+      }
+      const token = `#${raw}`;
+      const id = `tag:${raw.toLowerCase()}`;
+      selectedEntries = selectedEntries.filter(e => e.id !== id);
+      selectedEntries.push({ id, mode: exclude ? "exclude" : "include", customToken: token, customLabel: `🏷️ ${token}` });
+      if (inp) inp.value = "";
+      renderBuilder();
+    }
+
+    function moveEntry(idx, delta) {
+      const target = idx + delta;
+      if (target < 0 || target >= selectedEntries.length) return;
+      const tmp = selectedEntries[idx];
+      selectedEntries[idx] = selectedEntries[target];
+      selectedEntries[target] = tmp;
+      renderBuilder();
+    }
+
+    function removeEntry(idx) {
+      selectedEntries.splice(idx, 1);
       renderBuilder();
     }
 
     function clearBuilder() {
-      selectedChips.clear();
+      selectedEntries = [];
       document.getElementById("customSpecies").value = "";
+      const ti = document.getElementById("customTagInput");
+      if (ti) ti.value = "";
       renderBuilder();
     }
 
     function loadIntoBuilder(code) {
-      selectedChips.clear();
+      selectedEntries = [];
       document.getElementById("customSpecies").value = code;
       renderBuilder();
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -966,21 +1039,53 @@
 
     function renderBuilder() {
       for (const [grpKey, domId] of [["ivs", "grpIvs"], ["state", "grpState"], ["event", "grpEvent"]]) {
-        document.getElementById(domId).innerHTML = BUILDER_GROUPS[grpKey].map(item => `
-          <button type="button" class="chip ${selectedChips.has(item.id) ? "on" : ""}" onclick="toggleChip('${item.id}')">${esc(item.label)}</button>
-        `).join("");
+        document.getElementById(domId).innerHTML = BUILDER_GROUPS[grpKey].map(item => {
+          const entry = selectedEntries.find(e => e.id === item.id);
+          const cls = !entry ? "" : (entry.mode === "exclude" ? "on" : "on");
+          const style = entry && entry.mode === "exclude" ? 'style="background:#7F1D1D;border-color:#F87171;color:#FEE2E2;"' : "";
+          const prefix = !entry ? "" : (entry.mode === "exclude" ? "🚫 !" : "✅ ");
+          return `<button type="button" class="chip ${cls}" ${style} onclick="toggleChip('${item.id}')">${prefix}${esc(item.label)}</button>`;
+        }).join("");
       }
+
+      const orderWrap = document.getElementById("orderWrap");
+      const orderList = document.getElementById("orderList");
+      if (orderWrap && orderList) {
+        if (!selectedEntries.length) {
+          orderWrap.style.display = "none";
+        } else {
+          orderWrap.style.display = "block";
+          orderList.innerHTML = selectedEntries.map((entry, idx) => {
+            const tok = formatEntryToken(entry);
+            const isEx = entry.mode === "exclude";
+            return `
+              <span class="chip on" style="${isEx ? "background:#7F1D1D;border-color:#F87171;color:#FEE2E2;" : ""}display:inline-flex;align-items:center;gap:5px;cursor:default;">
+                <strong>${idx + 1}.</strong> <code>${esc(tok)}</code>
+                ${idx > 0 ? `<button type="button" onclick="moveEntry(${idx},-1)" style="background:none;border:none;color:inherit;cursor:pointer;padding:0 2px;" title="Mover a la izquierda">◀</button>` : ""}
+                ${idx < selectedEntries.length - 1 ? `<button type="button" onclick="moveEntry(${idx},1)" style="background:none;border:none;color:inherit;cursor:pointer;padding:0 2px;" title="Mover a la derecha">▶</button>` : ""}
+                <button type="button" onclick="removeEntry(${idx})" style="background:none;border:none;color:inherit;cursor:pointer;padding:0 2px;" title="Quitar">✕</button>
+              </span>
+            `;
+          }).join("");
+        }
+      }
+
       const code = getBuiltCode();
       const descs = [];
       const custom = (document.getElementById("customSpecies").value || "").trim();
       if (custom) descs.push(`texto «${custom}»`);
-      for (const item of allBuilderItems()) {
-        if (selectedChips.has(item.id)) descs.push(item.desc);
+      for (const entry of selectedEntries) {
+        if (entry.customLabel) {
+          descs.push(entry.mode === "exclude" ? `excluir ${entry.customLabel}` : `solo ${entry.customLabel}`);
+        } else {
+          const item = findBuilderItem(entry.id);
+          if (item) descs.push(entry.mode === "exclude" ? `excluir ${item.desc}` : `solo ${item.desc}`);
+        }
       }
       document.getElementById("builderCode").textContent = code || "Selecciona botones arriba o escribe un Pokémon para generar tu filtro…";
       document.getElementById("builderExplain").textContent = descs.length
-        ? `Busca Pokémon que cumplan: ${descs.join(" + ")}.`
-        : "Puedes combinar varias opciones; el sistema une todo automáticamente con «&».";
+        ? `Orden exacto aplicado: ${descs.join(" ➔ ")}.`
+        : "Toca cualquier filtro 1 vez para incluirlo, 2 veces para excluirlo con «!», y reordénalos con ◀ ▶.";
       renderSaved();
     }
 
@@ -1121,7 +1226,7 @@
       { cat: "🏆 Símbolos CK10", name: "Excluir tus ligas y marcas CK10 (Limpieza)", code: "!Ⓤ&!Ⓖ&!ⓛ&!Ⓜ&!©&!✦&!♛", noLoc: true, desc: "Oculta todos los Pokémon marcados con tus símbolos CK10 para limpiar el resto sin riesgo." },
 
       // 2. Valoración, Favoritos e IVs
-      { cat: "⭐ Valoración e IVs", name: "Favoritos", code: "favorito", desc: "Muestra solo los Pokémon marcados con la estrella ★ de favorito." },
+      { cat: "⭐ Valoración e IVs", name: "Favoritos", code: "favoritos", desc: "Muestra solo los Pokémon marcados con la estrella ★ de favorito (en Español LATAM es favoritos con s)." },
       { cat: "⭐ Valoración e IVs", name: "0 estrellas (0% – 49%)", code: "0*", desc: "Pokémon con valoración de 0 estrellas (generalmente para transferir salvo PvP)." },
       { cat: "⭐ Valoración e IVs", name: "1 estrella (51% – 64%)", code: "1*", desc: "Pokémon con valoración de 1 estrella." },
       { cat: "⭐ Valoración e IVs", name: "2 estrellas (67% – 80%)", code: "2*", desc: "Pokémon con valoración de 2 estrellas (muchos Top PvP caen aquí)." },
