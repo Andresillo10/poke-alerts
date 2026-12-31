@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31 00:23 COT",
+  "generated_at": "2026-12-31 15:23 COT",
   "stats": {
-    "total": 173,
+    "total": 174,
     "pogo": 152,
-    "tcgp": 21,
+    "tcgp": 22,
     "codes_active": 4,
     "active": 22,
-    "upcoming": 50,
+    "upcoming": 51,
     "ended": 101
   },
   "events": [
@@ -459,7 +459,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-31T04:23:23Z",
+      "decks_checked_at": "2026-12-31T20:23:18Z",
       "decks_updated_at": "2026-12-18T22:23:30Z",
       "decks_updated_label": "18 dic · 17:23 COT",
       "sources": [
@@ -1482,7 +1482,7 @@
       ],
       "published_at": "2026-12-30T00:23:37Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-30T16:14:59Z"
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -1602,7 +1602,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-31T04:23:23Z",
+      "decks_checked_at": "2026-12-31T20:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1678,7 +1678,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-31T04:23:23Z",
+      "decks_checked_at": "2026-12-31T20:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2033,7 +2033,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2026-12-31T04:23:23Z",
+      "decks_checked_at": "2026-12-31T20:23:18Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3522,7 +3522,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T05:23:22Z"
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -3651,6 +3651,245 @@
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "tcgp:legend-limited-ocean-silver",
+      "game": "tcgp",
+      "game_label": "Pokémon TCG Pocket",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Combate TCG Pocket",
+      "title": "Partidas limitadas Legend of the Silver Ocean C2 y C1",
+      "title_original": "Legend of the Silver Ocean C2 & C1 Limited Battles",
+      "summary": "Este evento es el segundo evento Partida limitada. Proporciona Misiones Diarias para obtener sobres de cartas promo, así como una variedad de artículos cosméticos. Tiene como tema Mega Starmie. Solo puedes usar cartas de Legend of the Silver Ocean, Fusión Dual y un puñado de Cartas Promo, en este evento.",
+      "action_guide": "SÍ toca hacer combates (con restricción). Entra a Partidas ➔ Versus ➔ Encuentro de evento usando solo cartas de Fusión Dual (C1) y Promo-C Vol. 1: toca ganar 9 batallas para llevarte todos los premios, además de iniciar sesión, abrir sobres con energía, hacer Elecciones Mágicas. Abajo te propongo 3 mazos con sinergia listos para importar por QR.",
+      "requires_battles": true,
+      "activities": [
+        "⚔️ Combates Versus (regla limitada)",
+        "📦 Abrir sobres",
+        "✨ Elección Mágica",
+        "📅 Iniciar sesión"
+      ],
+      "milestones": [
+        "Gana 1 batalla → 1× Noxious Nightmare (Portada)",
+        "Gana 3 batallas → 1× Mega Starmie (Moneda)",
+        "Gana 5 batallas → 1× Mega Starmie (Fundas)",
+        "Gana 9 batallas → 1× Mega Starmie (Tapete)",
+        "Inicia sesión → Cupón de evento",
+        "Abre 1 sobre con energía → 1× Sobre Promo C Series Vol. 2",
+        "Abre 2 sobres con energía → Cupón de evento",
+        "Participa en 1 batalla → 1× Sobre Promo C Series Vol. 2",
+        "Participa en 2 batallas → Cupón de evento",
+        "Haz 1 Elección Mágica → 1× Sobre Promo C Series Vol. 2",
+        "Haz 2 Elecciones Mágicas → Cupón de evento",
+        "Completa 1 misión → 1× Cupón de evento",
+        "Completa 2 misiones → 2× Reloj de Arena Mágico",
+        "Completa 3 misiones → 3× Reloj de Arena de Sobres",
+        "Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2)",
+        "🃏 Cartas y sobres destacados: Venomoth, Sobre Promo Serie C vol. 2, Bellsprout, Weepinbell, Mega Victreebel ex, Heracross"
+      ],
+      "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
+      "search_aliases": "Fusión Dual Dual Fusion C1 Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
+      "rewards": "Misiones: Gana 1 batalla → 1× Noxious Nightmare (Portada) | Gana 3 batallas → 1× Mega Starmie (Moneda) | Gana 5 batallas → 1× Mega Starmie (Fundas) | Gana 9 batallas → 1× Mega Starmie (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo C Series Vol. 2 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo C Series Vol. 2 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo C Series Vol. 2 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 1 misión → 1× Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2) | Cartas y sobres destacados: Venomoth, Sobre Promo Serie C vol. 2, Bellsprout, Weepinbell, Mega Victreebel ex, Heracross",
+      "highlights": [
+        "Misiones: Gana 1 batalla → 1× Noxious Nightmare (Portada) | Gana 3 batallas → 1× Mega Starmie (Moneda) | Gana 5 batallas → 1× Mega Starmie (Fundas) | Gana 9 batallas → 1× Mega Starmie (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo C Series Vol. 2 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo C Series Vol. 2 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo C Series Vol. 2 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 1 misión → 1× Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2)",
+        "Cartas y sobres destacados: Venomoth, Sobre Promo Serie C vol. 2, Bellsprout, Weepinbell, Mega Victreebel ex, Heracross"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-15",
+      "date_range_label": "01 ene 2027 → 15 ene 2027",
+      "status": "proximo",
+      "tactical_summary": "3 mazos QR: Meta Sinergia, Control Lucha, Temática C1",
+      "search_filter": "",
+      "guide_url": "https://ptcgpocket.gg/tier-list/",
+      "recommended_decks": [
+        {
+          "title": "Opción 1: Meta Sinergia",
+          "mission_tag": "Sinergia rápida y consistente",
+          "energy_label": "Psíquico",
+          "strategy": "Combo Rabbit Jumping en energía Psíquico: Raboot en banca suma +3 monedas por copia para disparar el daño de Azumarill y Lopunny.",
+          "cards": [
+            "2× Azumarill",
+            "2× Buneary",
+            "2× Lopunny",
+            "2× Marill",
+            "2× Raboot",
+            "2× Scorbunny",
+            "2× Poké Ball",
+            "2× Investigación de Profesores",
+            "2× Elección de Serena",
+            "2× Velocidad X"
+          ],
+          "qr_payload": "CJiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAwAWYgAWYgAWZIAWZIAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gBBQ==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CJiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAwAWYgAWYgAWZIAWZIAVeYAVeYAVfAAVfAAV04AV04AV1gAV1gBBQ%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/tier-list/",
+          "badge": "EVENTO TCG POCKET",
+          "cover_cards": [
+            {
+              "name": "Azumarill",
+              "card_id": "c1-059",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_059_EN_SM.webp"
+            },
+            {
+              "name": "Lopunny",
+              "card_id": "c1-116",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_116_EN_SM.webp"
+            }
+          ]
+        },
+        {
+          "title": "Opción 2: Control Lucha",
+          "mission_tag": "Aceleración y control",
+          "energy_label": "Lucha",
+          "strategy": "Aceleración con Rika en energía Lucha: carga 2 energías Lucha directo a Paldean Clodsire (130 daño) o Whiscash para atacar rápido.",
+          "cards": [
+            "2× Barboach",
+            "2× Paldean Clodsire",
+            "2× Paldean Wooper",
+            "2× Whiscash",
+            "2× Estación Abandonada",
+            "2× Repelente Máximo",
+            "2× Poké Ball",
+            "2× Investigación de Profesores",
+            "2× Rika",
+            "2× Elección de Serena"
+          ],
+          "qr_payload": "DJidVpidVpiddJiddJiWqJiWqJiWnpiWnpidTJidTJidEJidEAgAV+QAV+QAV+4AV+4AXBwAXBwAWBYAWBYBBg==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=DJidVpidVpiddJiddJiWqJiWqJiWnpiWnpidTJidTJidEJidEAgAV%2BQAV%2BQAV%2B4AV%2B4AXBwAXBwAWBYAWBYBBg%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/tier-list/",
+          "badge": "EVENTO TCG POCKET",
+          "cover_cards": [
+            {
+              "name": "Paldean Clodsire",
+              "card_id": "c1-074",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_074_EN_SM.webp"
+            },
+            {
+              "name": "Whiscash",
+              "card_id": "c1-078",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_078_EN_SM.webp"
+            }
+          ]
+        },
+        {
+          "title": "Opción 3: Temática C1",
+          "mission_tag": "Alternativa Oscuridad",
+          "energy_label": "Oscuridad",
+          "strategy": "Control en energía Oscuridad: Pidgeot habilita Provocación de Azul para arrastrar amenazas de la banca rival junto a Umbreon.",
+          "cards": [
+            "2× Eevee",
+            "2× Pidgeot",
+            "2× Pidgeotto",
+            "2× Pidgey",
+            "2× Umbreon",
+            "2× Provocación de Azul",
+            "2× Poké Ball",
+            "2× Investigación de Profesores",
+            "2× Elección de Serena",
+            "2× Velocidad X"
+          ],
+          "qr_payload": "CpidQpidQpiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAoAWTgAWTgAWFIAWFIAXQIAXQIAXQwAXQwAWRoAWRoBBw==",
+          "qr_url": "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=24&format=png&download=1&data=CpidQpidQpiWqJiWqJiWnpiWnpidTJidTJiWlJiWlAoAWTgAWTgAWFIAWFIAXQIAXQIAXQwAXQwAWRoAWRoBBw%3D%3D",
+          "champion_url": "",
+          "source_url": "https://ptcgpocket.gg/tier-list/",
+          "badge": "EVENTO TCG POCKET",
+          "cover_cards": [
+            {
+              "name": "Pidgeot",
+              "card_id": "c1-104",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_104_EN_SM.webp"
+            },
+            {
+              "name": "Umbreon",
+              "card_id": "c1-084",
+              "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_084_EN_SM.webp"
+            }
+          ]
+        }
+      ],
+      "tactical_cards": [],
+      "banner_image_url": "https://www.serebii.net/tcgpocket/legendofthesilveroceanlimitedbattles.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Venomoth",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/14.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Bellsprout",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/15.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Weepinbell",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/16.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Mega Victreebel ex",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/17.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Heracross",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/18.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        },
+        {
+          "name": "Volcarona",
+          "image_url": "https://www.serebii.net/tcgpocket/th/promo-c/19.jpg",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Carta Promo",
+          "cp_normal": null,
+          "cp_boosted": null
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [],
+      "decks_checked_at": "2026-12-31T20:23:18Z",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Serebii TCGP"
+      ],
+      "urls": [
+        "https://www.serebii.net/tcgpocket/events/legendofthesilveroceanc2&c1limitedbattles.shtml"
+      ],
+      "published_at": "2026-12-31T20:23:31Z",
+      "first_seen_at": "2026-12-31T20:23:31Z",
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "pogo:charcadet-community",
@@ -4478,7 +4717,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T05:23:22Z"
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5795,7 +6034,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T05:23:22Z"
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -6587,7 +6826,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T05:23:22Z"
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8719,7 +8958,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-31T05:23:22Z"
+      "last_updated_at": "2026-12-31T20:23:31Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

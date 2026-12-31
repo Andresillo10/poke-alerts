@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-31T10:23:50Z",
-  "last_commit_heartbeat_utc": "2026-12-31T10:23:50Z",
+  "last_run_utc": "2026-12-31T20:23:32Z",
+  "last_commit_heartbeat_utc": "2026-12-31T20:23:32Z",
   "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
@@ -206,7 +206,8 @@
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanemblemevent.shtml": "2026-12-20T00:23:45Z",
     "scrapedduck:gigantamax-toxtricity-max-battle-day-2027": "2026-12-21T22:23:34Z",
     "scrapedduck:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2": "2026-12-22T01:23:24Z",
-    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-25T00:23:39Z"
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/newyeargiftmissions.shtml": "2026-12-25T00:23:39Z",
+    "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanc2&c1limitedbattles.shtml": "2026-12-31T20:23:32Z"
   },
   "seen_topics": {
     "pogo:code:ADIDASXPOKEMON": "2026-11-17T18:05:14Z",
@@ -415,7 +416,8 @@
     "tcgp:new-year-gift": "2026-12-25T00:23:39Z",
     "pogo:tornadus-therian-forme-thundurus-therian-forme-landorus-therian-forme-raid-hour": "2026-12-30T00:23:39Z",
     "pogo:mega-falinks-mega-raids": "2026-12-30T00:23:39Z",
-    "pogo:plusle-minun-spotlight-hour": "2026-12-31T00:23:37Z"
+    "pogo:plusle-minun-spotlight-hour": "2026-12-31T00:23:37Z",
+    "tcgp:legend-silver-ocean-c2-c1-limited-battles": "2026-12-31T20:23:32Z"
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",
