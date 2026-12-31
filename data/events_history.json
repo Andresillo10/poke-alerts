@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 23:23 COT",
+  "generated_at": "2026-12-31 00:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
     "tcgp": 21,
     "codes_active": 4,
-    "active": 21,
-    "upcoming": 51,
+    "active": 22,
+    "upcoming": 50,
     "ended": 101
   },
   "events": [
@@ -473,6 +473,140 @@
       "published_at": "2026-12-20T00:23:45Z",
       "first_seen_at": "2026-12-17T09:23:54Z",
       "last_updated_at": "2026-12-31T04:23:31Z"
+    },
+    {
+      "id": "pogo:minun-plusle-spotlight",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Hora Destacada",
+      "title": "Plusle y Minun Hora del Pokémon Destacado",
+      "title_original": "Plusle and Minun Spotlight Hour",
+      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p.m. metro. hora local. 31 de Diciembre: Los Pokémon destacados son Plusle y Minun y el bono especial es 2× Caramelos por captura.",
+      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
+      "requires_battles": false,
+      "activities": [
+        "🔦 Capturar 6:00–7:00 p. m.",
+        "✨ Bonus activo 1 hora"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Plusle, Minun",
+        "✨ Variocolor disponibles: Plusle",
+        "🔥 2× Caramelos por captura"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
+      "rewards": "Bonificaciones: 2× Caramelos por captura | Pokémon destacados: Plusle, Minun | Variocolor disponibles: Plusle",
+      "highlights": [
+        "Pokémon destacados: Plusle, Minun",
+        "Variocolor disponibles: Plusle",
+        "Bonificaciones: 2× Caramelos por captura"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_range_label": "31 dic 2026 → 31 dic 2026",
+      "status": "activo",
+      "tactical_summary": "Plusle (Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1524 / 1651) • Minun (Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1452 / 1573)",
+      "search_filter": "+Plusle&4*,3*",
+      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plusle",
+          "subtitle": "Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1524 / 1651",
+          "primary_type": "electric",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Plusle (PC 100%)",
+            "• Salvaje máx Nv.30: 1524",
+            "• Clima máx Nv.35:  1651",
+            "• Misión / Huevo:   762 / 1016"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Eléctrico): Chispa + Rayo"
+          ],
+          "explanation": "Familia Plusle: revisa 1524 (Nv.30) y 1651 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Chispa + Rayo.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Plusle&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/plusle/",
+          "context_label": "Evento GO: Plusle y Minun Hora del Pokémon Destacado"
+        },
+        {
+          "title": "Minun",
+          "subtitle": "Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1452 / 1573",
+          "primary_type": "electric",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Minun (PC 100%)",
+            "• Salvaje máx Nv.30: 1452",
+            "• Clima máx Nv.35:  1573",
+            "• Misión / Huevo:   726 / 968"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Eléctrico): Chispa + Rayo"
+          ],
+          "explanation": "Familia Minun: revisa 1452 (Nv.30) y 1573 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Chispa + Rayo.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Minun&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minun/",
+          "context_label": "Evento GO: Plusle y Minun Hora del Pokémon Destacado"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Plusle",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00_shiny.png",
+          "role": "Salvaje",
+          "cp_normal": 1524,
+          "cp_boosted": 1651
+        },
+        {
+          "name": "Minun",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00_shiny.png",
+          "role": "Salvaje",
+          "cp_normal": 1452,
+          "cp_boosted": 1573
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO: Plusle, Minun",
+      "schedule_label": "Jue 31 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
+      "event_bonuses": [
+        "2× Caramelos por captura"
+      ],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Mega Ampharos"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
+      ],
+      "published_at": "2026-12-31T00:23:34Z",
+      "first_seen_at": "2026-11-24T21:25:16Z",
+      "last_updated_at": "2026-12-31T05:23:22Z"
     },
     {
       "id": "pogo:duolingo-go",
@@ -2258,140 +2392,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:minun-plusle-spotlight",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Hora Destacada",
-      "title": "Plusle y Minun Hora del Pokémon Destacado",
-      "title_original": "Plusle and Minun Spotlight Hour",
-      "summary": "Pokémon Hora del Pokémon Destacado contará con un Pokémon diferente y un bono especial durante una hora a las 6:00 p.m. metro. hora local. 31 de Diciembre: Los Pokémon destacados son Plusle y Minun y el bono especial es 2× Caramelos por captura.",
-      "action_guide": "Qué tienes que hacer: este evento dura únicamente 1 hora (6:00 p. m. a 7:00 p. m. hora local). Sal a capturar al Pokémon destacado con Incienso (y Trozo Estrella o Huevo Suerte según el bonus) y luego pega el filtro de caja de abajo para detectar rápido los 100% IV o PvP.",
-      "requires_battles": false,
-      "activities": [
-        "🔦 Capturar 6:00–7:00 p. m.",
-        "✨ Bonus activo 1 hora"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Plusle, Minun",
-        "✨ Variocolor disponibles: Plusle",
-        "🔥 2× Caramelos por captura"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Hora Destacada Spotlight Hour 6pm",
-      "rewards": "Bonificaciones: 2× Caramelos por captura | Pokémon destacados: Plusle, Minun | Variocolor disponibles: Plusle",
-      "highlights": [
-        "Pokémon destacados: Plusle, Minun",
-        "Variocolor disponibles: Plusle",
-        "Bonificaciones: 2× Caramelos por captura"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_range_label": "31 dic 2026 → 31 dic 2026",
-      "status": "proximo",
-      "tactical_summary": "Plusle (Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1524 / 1651) • Minun (Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1452 / 1573)",
-      "search_filter": "+Plusle&4*,3*",
-      "guide_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Plusle",
-          "subtitle": "Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1524 / 1651",
-          "primary_type": "electric",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Plusle (PC 100%)",
-            "• Salvaje máx Nv.30: 1524",
-            "• Clima máx Nv.35:  1651",
-            "• Misión / Huevo:   762 / 1016"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Eléctrico): Chispa + Rayo"
-          ],
-          "explanation": "Familia Plusle: revisa 1524 (Nv.30) y 1651 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Chispa + Rayo.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Plusle&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/plusle/",
-          "context_label": "Evento GO: Plusle y Minun Hora del Pokémon Destacado"
-        },
-        {
-          "title": "Minun",
-          "subtitle": "Tipos: Eléctrico • Salvaje Hundo Nv.30/35: 1452 / 1573",
-          "primary_type": "electric",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Minun (PC 100%)",
-            "• Salvaje máx Nv.30: 1452",
-            "• Clima máx Nv.35:  1573",
-            "• Misión / Huevo:   726 / 968"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Eléctrico): Chispa + Rayo"
-          ],
-          "explanation": "Familia Minun: revisa 1452 (Nv.30) y 1573 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Chispa + Rayo.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Minun&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/minun/",
-          "context_label": "Evento GO: Plusle y Minun Hora del Pokémon Destacado"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Plusle",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00_shiny.png",
-          "role": "Salvaje",
-          "cp_normal": 1524,
-          "cp_boosted": 1651
-        },
-        {
-          "name": "Minun",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00_shiny.png",
-          "role": "Salvaje",
-          "cp_normal": 1452,
-          "cp_boosted": 1573
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO: Plusle, Minun",
-      "schedule_label": "Jue 31 dic 2026 • 6:00 p. m. – 7:00 p. m. (hora local)",
-      "event_bonuses": [
-        "2× Caramelos por captura"
-      ],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Mega Ampharos"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
-      ],
-      "published_at": "2026-12-31T00:23:34Z",
-      "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-31T00:23:34Z"
-    },
-    {
       "id": "pogo:classic-community-january",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -3522,7 +3522,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T04:23:31Z"
+      "last_updated_at": "2026-12-31T05:23:22Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4478,7 +4478,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T04:23:31Z"
+      "last_updated_at": "2026-12-31T05:23:22Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5795,7 +5795,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T04:23:31Z"
+      "last_updated_at": "2026-12-31T05:23:22Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -6587,7 +6587,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-31T04:23:31Z"
+      "last_updated_at": "2026-12-31T05:23:22Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8719,7 +8719,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-31T04:23:31Z"
+      "last_updated_at": "2026-12-31T05:23:22Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
