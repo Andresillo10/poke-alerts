@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 17:23 COT",
+  "generated_at": "2026-12-30 19:23 COT",
   "stats": {
     "total": 173,
     "pogo": 152,
@@ -2306,14 +2306,14 @@
           "left_rows": [
             "Base: Plusle (PC 100%)",
             "• Salvaje máx Nv.30: 1524",
-            "• Clima máx Nv.35: 1651",
-            "• Misión/Huevo: 762/1016"
+            "• Clima máx Nv.35:  1651",
+            "• Misión / Huevo:   762 / 1016"
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "PvE Raids (Eléctrico): Spark + Thunderbolt"
+            "PvE Raids (Eléctrico): Chispa + Rayo"
           ],
-          "explanation": "Familia Plusle: revisa 1524 (Nv.30) y 1651 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Spark + Thunderbolt.",
+          "explanation": "Familia Plusle: revisa 1524 (Nv.30) y 1651 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Chispa + Rayo.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Plusle&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
@@ -2329,42 +2329,18 @@
           "left_rows": [
             "Base: Minun (PC 100%)",
             "• Salvaje máx Nv.30: 1452",
-            "• Clima máx Nv.35: 1573",
-            "• Misión/Huevo: 726/968"
+            "• Clima máx Nv.35:  1573",
+            "• Misión / Huevo:   726 / 968"
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "PvE Raids (Eléctrico): Spark + Thunderbolt"
+            "PvE Raids (Eléctrico): Chispa + Rayo"
           ],
-          "explanation": "Familia Minun: revisa 1452 (Nv.30) y 1573 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Spark + Thunderbolt.",
+          "explanation": "Familia Minun: revisa 1452 (Nv.30) y 1573 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Chispa + Rayo.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Minun&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
           "info_url": "https://pvpoke.com/rankings/all/1500/overall/minun/",
-          "context_label": "Evento GO: Plusle y Minun Hora del Pokémon Destacado"
-        },
-        {
-          "title": "Guía y Bonificaciones del Evento",
-          "subtitle": "Resumen accionable, prioridades y filtro rápido de caja",
-          "primary_type": "water",
-          "badge_label": "GUÍA EVENTO GO",
-          "left_heading": "CLAVES Y RECOMPENSAS",
-          "left_rows": [
-            "Bonuses: 2× Catch Candy",
-            "Featured Pokémon: Plusle, Minun",
-            "Shinies available: Plusle"
-          ],
-          "right_heading": "ACCIÓN RECOMENDADA",
-          "right_rows": [
-            "Revisa Investigaciones Temporales antes del cierre",
-            "Usa bayas Pinia/Frambu en los encuentros prioritarios",
-            "Marca el evento en el panel al completar sus premios"
-          ],
-          "explanation": "Plusle y Minun Hora del Pokémon Destacado: prioriza las bonificaciones activas y filtra tus capturas al instante con el buscador.",
-          "search_label": "Filtro de especies del evento en tu caja:",
-          "search_string": "Plusle,Minun&3*,4*,shiny",
-          "info_label": "📘 Abrir fuente oficial",
-          "info_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
           "context_label": "Evento GO: Plusle y Minun Hora del Pokémon Destacado"
         }
       ],
@@ -2400,8 +2376,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [
-        "Mega Ampharos",
-        "Mega Manectric"
+        "Mega Ampharos"
       ],
       "decks_checked_at": "",
       "decks_updated_at": "",
@@ -2412,9 +2387,9 @@
       "urls": [
         "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
       ],
-      "published_at": "2026-11-25T14:26:18Z",
+      "published_at": "2026-12-31T00:23:34Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
+      "last_updated_at": "2026-12-31T00:23:34Z"
     },
     {
       "id": "pogo:classic-community-january",
@@ -3547,7 +3522,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-30T22:23:44Z"
+      "last_updated_at": "2026-12-31T00:23:34Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4503,7 +4478,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-30T22:23:44Z"
+      "last_updated_at": "2026-12-31T00:23:34Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5820,7 +5795,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-30T22:23:44Z"
+      "last_updated_at": "2026-12-31T00:23:34Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -6612,7 +6587,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2026-12-30T22:23:44Z"
+      "last_updated_at": "2026-12-31T00:23:34Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8744,7 +8719,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2026-12-30T22:23:44Z"
+      "last_updated_at": "2026-12-31T00:23:34Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

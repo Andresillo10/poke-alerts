@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2026-12-30T11:23:34Z",
-  "last_commit_heartbeat_utc": "2026-12-30T11:23:34Z",
+  "last_run_utc": "2026-12-31T00:23:37Z",
+  "last_commit_heartbeat_utc": "2026-12-31T00:23:37Z",
   "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
@@ -125,7 +125,7 @@
     "scrapedduck:lugia-in-5-star-raid-battles-december-2026": "2026-11-25T00:24:58Z",
     "scrapedduck:mega-glalie-in-mega-raids-december-2026": "2026-12-23T00:24:07Z",
     "scrapedduck:raidhour20261230": "2026-12-30T00:23:39Z",
-    "scrapedduck:pokemonspotlighthour2026-12-31": "2026-11-25T00:24:58Z",
+    "scrapedduck:pokemonspotlighthour2026-12-31": "2026-12-31T00:23:37Z",
     "scrapedduck:new-years-2027": "2026-12-29T00:23:37Z",
     "scrapedduck:go-pass-december-2026": "2026-12-01T00:24:07Z",
     "scrapedduck:shadow-dialga-in-shadow-raids-december-2026": "2026-12-02T00:23:47Z",
@@ -414,7 +414,8 @@
     "pogo:mega-glalie-mega-raids": "2026-12-23T00:24:07Z",
     "tcgp:new-year-gift": "2026-12-25T00:23:39Z",
     "pogo:tornadus-therian-forme-thundurus-therian-forme-landorus-therian-forme-raid-hour": "2026-12-30T00:23:39Z",
-    "pogo:mega-falinks-mega-raids": "2026-12-30T00:23:39Z"
+    "pogo:mega-falinks-mega-raids": "2026-12-30T00:23:39Z",
+    "pogo:plusle-minun-spotlight-hour": "2026-12-31T00:23:37Z"
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",
@@ -579,7 +580,9 @@
     "scrapedduck:raidhour20261230": "2026-12-30T00:23:39Z",
     "pogo:tornadus-therian-forme-thundurus-therian-forme-landorus-therian-forme-raid-hour": "2026-12-30T00:23:39Z",
     "scrapedduck:mega-falinks-in-mega-raids-december-2026": "2026-12-30T00:23:39Z",
-    "pogo:mega-falinks-mega-raids": "2026-12-30T00:23:39Z"
+    "pogo:mega-falinks-mega-raids": "2026-12-30T00:23:39Z",
+    "scrapedduck:pokemonspotlighthour2026-12-31": "2026-12-31T00:23:37Z",
+    "pogo:plusle-minun-spotlight-hour": "2026-12-31T00:23:37Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -650,7 +653,8 @@
     "pogo:dynamax-magikarp-max-monday:2026-12-28": "2026-12-28T00:23:55Z",
     "pogo:2027-new-year:2026-12-29": "2026-12-29T00:23:37Z",
     "pogo:landorus-raid-therian-thundurus-tornadus:2026-12-30": "2026-12-30T00:23:39Z",
-    "pogo:falinks-mega-raid:2026-12-30": "2026-12-30T00:23:39Z"
+    "pogo:falinks-mega-raid:2026-12-30": "2026-12-30T00:23:39Z",
+    "pogo:minun-plusle-spotlight:2026-12-31": "2026-12-31T00:23:37Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
