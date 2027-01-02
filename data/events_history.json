@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 15:23 COT",
+  "generated_at": "2027-01-01 19:23 COT",
   "stats": {
     "total": 174,
     "pogo": 152,
@@ -988,7 +988,7 @@
       ],
       "published_at": "2026-12-30T00:23:37Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "tcgp:2027-new-year",
@@ -2396,16 +2396,16 @@
           "left_rows": [
             "Base: Treecko (PC 100%)",
             "• Salvaje máx Nv.30: 902",
-            "• Clima máx Nv.35: 977",
-            "• Misión/Huevo: 451/601",
+            "• Clima máx Nv.35:  977",
+            "• Misión / Huevo:   451 / 601",
             "Final: Sceptile",
             "• PC 100% Nv.40/50: 2757 / 3117"
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "PvE Raids (Planta): Bullet Seed + Frenzy Plant"
+            "PvE Raids (Planta): Recurrente + Planta Feroz"
           ],
-          "explanation": "Familia Treecko → Grovyle → Sceptile: revisa 902 (Nv.30) y 977 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Bullet Seed + Frenzy Plant.",
+          "explanation": "Familia Treecko → Grovyle → Sceptile: revisa 902 (Nv.30) y 977 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Treecko&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
@@ -2421,16 +2421,16 @@
           "left_rows": [
             "Base: Grovyle (PC 100%)",
             "• Salvaje máx Nv.30: 1434",
-            "• Clima máx Nv.35: 1553",
-            "• Misión/Huevo: 717/956",
+            "• Clima máx Nv.35:  1553",
+            "• Misión / Huevo:   717 / 956",
             "Final: Sceptile",
             "• PC 100% Nv.40/50: 2757 / 3117"
           ],
           "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "PvE Raids (Planta): Bullet Seed + Frenzy Plant"
+            "PvE Raids (Planta): Recurrente + Planta Feroz"
           ],
-          "explanation": "Familia Grovyle → Sceptile: revisa 1434 (Nv.30) y 1553 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Bullet Seed + Frenzy Plant.",
+          "explanation": "Familia Grovyle → Sceptile: revisa 1434 (Nv.30) y 1553 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
           "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
           "search_string": "+Grovyle&4*,3*",
           "info_label": "📊 Ver ranking en PvPoke",
@@ -2438,27 +2438,26 @@
           "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
         },
         {
-          "title": "Plan Día de la Comunidad",
-          "subtitle": "Ventana Legacy, Mega Caramelos XL y limpieza rápida",
+          "title": "Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 2363 / 2560",
           "primary_type": "grass",
-          "badge_label": "PLAN CD GO",
-          "left_heading": "REGLAS CLAVE DEL EVENTO",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
           "left_rows": [
-            "Ventana principal de capturas (3 horas locales)",
-            "Evoluciona hasta 5 h después para Ataque Legacy",
-            "Mayor probabilidad de Shiny y Módulos Cebo extendidos"
+            "Base: Sceptile (PC 100%)",
+            "• Salvaje máx Nv.30: 2363",
+            "• Clima máx Nv.35:  2560",
+            "• Misión / Huevo:   1181 / 1575"
           ],
-          "right_heading": "CHECKLIST EN CAJA Y CAPTURA",
+          "right_heading": "VEREDICTO PvP Y RAIDS",
           "right_rows": [
-            "Activa Mega Evolución Nv.3 del tipo del protagonista",
-            "Conserva 4* (Hundo) + IV bajos en ataque para PvP",
-            "Limpia caja al instante con el filtro inferior"
+            "PvE Raids (Planta): Recurrente + Planta Feroz"
           ],
-          "explanation": "Ten espacio libre en caja, Ultra Balls listas y una Mega Nv.3 activa durante todo el horario para multiplicar Caramelos XL y no perder el ataque exclusivo al evolucionar.",
-          "search_label": "Filtro de limpieza rápida (no shiny / no 100%):",
-          "search_string": "0*,1*,2*&!shiny&!4*",
-          "info_label": "📘 Ver calendario oficial",
-          "info_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+          "explanation": "Familia Sceptile: revisa 2363 (Nv.30) y 2560 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Sceptile&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
           "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
         }
       ],
@@ -2500,9 +2499,9 @@
       "urls": [
         "https://leekduck.com/events/january-communitydayclassic2027/"
       ],
-      "published_at": "2026-12-14T21:23:35Z",
+      "published_at": "2027-01-02T00:23:56Z",
       "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2026-12-19T15:02:14Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "pogo:dynamax-max-monday-roggenrola",
@@ -3406,7 +3405,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4362,7 +4361,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5439,7 +5438,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -6231,7 +6230,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8363,7 +8362,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T00:23:56Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",

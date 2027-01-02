@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "last_run_utc": "2027-01-01T10:23:34Z",
-  "last_commit_heartbeat_utc": "2027-01-01T10:23:34Z",
+  "last_run_utc": "2027-01-02T00:23:58Z",
+  "last_commit_heartbeat_utc": "2027-01-02T00:23:58Z",
   "last_weekly_meta_week": "2026-W52",
   "last_weekly_filters_week": "2026-W52",
   "one_time_ping_sent": "2026-11-18-09",
@@ -76,7 +76,7 @@
     "scrapedduck:raid-day-december-2026": "2026-11-18T09:54:04Z",
     "scrapedduck:hatch-day-december-2026": "2026-11-18T09:54:04Z",
     "scrapedduck:duolingo-timed-research-2026": "2026-11-18T09:54:04Z",
-    "scrapedduck:january-communitydayclassic2027": "2026-11-18T09:54:04Z",
+    "scrapedduck:january-communitydayclassic2027": "2027-01-02T00:23:58Z",
     "scrapedduck:super-mega-raid-day-january-2027": "2026-11-18T09:54:04Z",
     "scrapedduck:pokemon-x-adidas-2026": "2026-11-18T09:54:04Z",
     "scrapedduck:january-communityday2027": "2026-11-18T12:34:10Z",
@@ -417,7 +417,8 @@
     "pogo:tornadus-therian-forme-thundurus-therian-forme-landorus-therian-forme-raid-hour": "2026-12-30T00:23:39Z",
     "pogo:mega-falinks-mega-raids": "2026-12-30T00:23:39Z",
     "pogo:plusle-minun-spotlight-hour": "2026-12-31T00:23:37Z",
-    "tcgp:legend-silver-ocean-c2-c1-limited-battles": "2027-01-01T00:23:49Z"
+    "tcgp:legend-silver-ocean-c2-c1-limited-battles": "2027-01-01T00:23:49Z",
+    "pogo:treecko-community-day-classic": "2027-01-02T00:23:58Z"
   },
   "last_chance_notified": {
     "pogo:catch-duolingo-language-new": "2026-12-21",
@@ -591,7 +592,9 @@
     "scrapedduck:pokemonspotlighthour2026-12-31": "2026-12-31T00:23:37Z",
     "pogo:plusle-minun-spotlight-hour": "2026-12-31T00:23:37Z",
     "serebii-tcgp:https://www.serebii.net/tcgpocket/events/legendofthesilveroceanc2&c1limitedbattles.shtml": "2027-01-01T00:23:49Z",
-    "tcgp:legend-silver-ocean-c2-c1-limited-battles": "2027-01-01T00:23:49Z"
+    "tcgp:legend-silver-ocean-c2-c1-limited-battles": "2027-01-01T00:23:49Z",
+    "scrapedduck:january-communitydayclassic2027": "2027-01-02T00:23:58Z",
+    "pogo:treecko-community-day-classic": "2027-01-02T00:23:58Z"
   },
   "sent_fingerprints": {
     "pogo:go-paraiso-sumerjanse-tropical:nodate": "2026-11-25T18:23:25Z",
@@ -664,7 +667,8 @@
     "pogo:landorus-raid-therian-thundurus-tornadus:2026-12-30": "2026-12-30T00:23:39Z",
     "pogo:falinks-mega-raid:2026-12-30": "2026-12-30T00:23:39Z",
     "pogo:minun-plusle-spotlight:2026-12-31": "2026-12-31T00:23:37Z",
-    "tcgp:legend-limited-ocean-silver:2027-01-01": "2027-01-01T00:23:49Z"
+    "tcgp:legend-limited-ocean-silver:2027-01-01": "2027-01-01T00:23:49Z",
+    "pogo:classic-community-treecko:2027-01-02": "2027-01-02T00:23:58Z"
   },
   "source_failures": {
     "LeekDuck Promo": 0,
