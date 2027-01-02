@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 22:23 COT",
+  "generated_at": "2027-01-02 00:23 COT",
   "stats": {
     "total": 174,
     "pogo": 152,
     "tcgp": 22,
     "codes_active": 4,
-    "active": 20,
-    "upcoming": 49,
-    "ended": 105
+    "active": 21,
+    "upcoming": 47,
+    "ended": 106
   },
   "events": [
     {
@@ -234,6 +234,234 @@
       "published_at": "2026-11-18T16:29:39Z",
       "first_seen_at": "2026-11-18T16:29:39Z",
       "last_updated_at": "2026-12-19T15:21:35Z"
+    },
+    {
+      "id": "pogo:classic-community-january",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Día de la Comunidad",
+      "title": "Enero Día de la Comunidad Clásico",
+      "title_original": "January Community Day Classic",
+      "summary": "El evento Día de la Comunidad Classic de enero se llevará a cabo el 2 de enero de 2027 de 2 p. m. a 5 p. m. Estén atentos para más detalles.",
+      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
+      "requires_battles": false,
+      "activities": [
+        "🌿 Capturar salvajes (3 h)",
+        "⚡ Evolucionar por Ataque Legacy"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_range_label": "02 ene 2027 -> 02 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Plan Día de la Comunidad (Ventana Legacy, Mega Caramelos XL y limpieza rápida)",
+      "search_filter": "0*,1*,2*&!shiny&!4*",
+      "guide_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Plan Día de la Comunidad",
+          "subtitle": "Ventana Legacy, Mega Caramelos XL y limpieza rápida",
+          "primary_type": "grass",
+          "badge_label": "PLAN CD GO",
+          "left_heading": "REGLAS CLAVE DEL EVENTO",
+          "left_rows": [
+            "Ventana principal de capturas (3 horas locales)",
+            "Evoluciona hasta 5 h después para Ataque Legacy",
+            "Mayor probabilidad de Shiny y Módulos Cebo extendidos"
+          ],
+          "right_heading": "CHECKLIST EN CAJA Y CAPTURA",
+          "right_rows": [
+            "Activa Mega Evolución Nv.3 del tipo del protagonista",
+            "Conserva 4* (Hundo) + IV bajos en ataque para PvP",
+            "Limpia caja al instante con el filtro inferior"
+          ],
+          "explanation": "Ten espacio libre en caja, Ultra Balls listas y una Mega Nv.3 activa durante todo el horario para multiplicar Caramelos XL y no perder el ataque exclusivo al evolucionar.",
+          "search_label": "Filtro de limpieza rápida (no shiny / no 100%):",
+          "search_string": "0*,1*,2*&!shiny&!4*",
+          "info_label": "📘 Ver calendario oficial",
+          "info_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+          "context_label": "Evento GO: Enero Día de la Comunidad Clásico"
+        }
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "published_at": "2026-11-25T14:26:18Z",
+      "first_seen_at": "2026-11-18T16:29:39Z",
+      "last_updated_at": "2026-12-07T18:38:19Z"
+    },
+    {
+      "id": "pogo:classic-community-treecko",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "event",
+      "kind_label": "Evento",
+      "category": "Día de la Comunidad",
+      "title": "Treecko Día de la Comunidad Classic",
+      "title_original": "Treecko Community Day Classic",
+      "summary": "¡Treecko, el Pokémon Wood Gecko, aparecerá durante el Clásico del Día de la Comunidad de Enero! El evento se llevará a cabo el sábado 2 de enero de 2027 a las 14:00 horas. a las 5:00 p.m. hora local.",
+      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
+      "requires_battles": false,
+      "activities": [
+        "🌿 Capturar salvajes (3 h)",
+        "⚡ Evolucionar por Ataque Legacy"
+      ],
+      "milestones": [
+        "🌿 Pokémon destacados: Treecko",
+        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile",
+        "🔥 Mayor aparición salvaje",
+        "🔥 3× PX por captura",
+        "🔥 Incienso de 3 horas"
+      ],
+      "deck_intro": "",
+      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
+      "rewards": "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas | Pokémon destacados: Treecko | Variocolor disponibles: Treecko, Grovyle, Sceptile",
+      "highlights": [
+        "Pokémon destacados: Treecko",
+        "Variocolor disponibles: Treecko, Grovyle, Sceptile",
+        "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas"
+      ],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_range_label": "02 ene 2027 → 02 ene 2027",
+      "status": "activo",
+      "tactical_summary": "Treecko → Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977) • Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553)",
+      "search_filter": "+Treecko&4*,3*",
+      "guide_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Treecko → Grovyle → Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Treecko (PC 100%)",
+            "• Salvaje máx Nv.30: 902",
+            "• Clima máx Nv.35:  977",
+            "• Misión / Huevo:   451 / 601",
+            "Final: Sceptile",
+            "• PC 100% Nv.40/50: 2757 / 3117"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Recurrente + Planta Feroz"
+          ],
+          "explanation": "Familia Treecko → Grovyle → Sceptile: revisa 902 (Nv.30) y 977 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Treecko&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
+          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
+        },
+        {
+          "title": "Grovyle → Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Grovyle (PC 100%)",
+            "• Salvaje máx Nv.30: 1434",
+            "• Clima máx Nv.35:  1553",
+            "• Misión / Huevo:   717 / 956",
+            "Final: Sceptile",
+            "• PC 100% Nv.40/50: 2757 / 3117"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Recurrente + Planta Feroz"
+          ],
+          "explanation": "Familia Grovyle → Sceptile: revisa 1434 (Nv.30) y 1553 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Grovyle&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
+          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
+        },
+        {
+          "title": "Sceptile",
+          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 2363 / 2560",
+          "primary_type": "grass",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Sceptile (PC 100%)",
+            "• Salvaje máx Nv.30: 2363",
+            "• Clima máx Nv.35:  2560",
+            "• Misión / Huevo:   1181 / 1575"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Planta): Recurrente + Planta Feroz"
+          ],
+          "explanation": "Familia Sceptile: revisa 2363 (Nv.30) y 2560 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Sceptile&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
+          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
+        }
+      ],
+      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
+      "featured_pokemon": [
+        {
+          "name": "Treecko",
+          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+          "can_be_shiny": true,
+          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png",
+          "role": "Salvaje",
+          "cp_normal": 902,
+          "cp_boosted": 977
+        }
+      ],
+      "shiny_status": "active",
+      "shiny_note": "Shiny ACTIVO (prob. aumentada): Treecko, Grovyle, Sceptile",
+      "schedule_label": "Sáb 02 ene 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
+      "event_bonuses": [
+        "3× PX por captura",
+        "Incienso de 3 horas",
+        "Módulos Cebo de 1 hora"
+      ],
+      "paid_ticket_price": "US$1.99",
+      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
+      "paid_ticket_bonuses": [],
+      "featured_attack": "Sceptile: Planta Feroz",
+      "recommended_megas": [
+        "Mega Sceptile",
+        "Mega Venusaur",
+        "Mega Abomasnow"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "ScrapedDuck JSON"
+      ],
+      "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "published_at": "2027-01-02T00:23:56Z",
+      "first_seen_at": "2026-12-14T21:23:35Z",
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "pogo:earn-every-xp",
@@ -2183,327 +2411,6 @@
       "last_updated_at": "2026-12-19T15:21:35Z"
     },
     {
-      "id": "pogo:debut-equipo-pesca-reunan-wishiwashi",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "news",
-      "kind_label": "Noticia",
-      "category": "Noticia Oficial",
-      "title": "¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!",
-      "title_original": "¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!",
-      "summary": "Desde el martes 19 de enero a las 10 a. m. hasta el lunes 25 de enero de 2027 a las 8 p. m. (hora local)",
-      "action_guide": "Desde el martes 19 de enero a las 10 a. m. hasta el lunes 25 de enero de 2027 a las 8 p. m. (hora local)",
-      "requires_battles": false,
-      "activities": [
-        "📢 Anuncio oficial"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2026-12-18",
-      "end_date": null,
-      "date_range_label": "18 dic 2026 → 18 dic 2026",
-      "status": "activo",
-      "tactical_summary": "Wishiwashi (Tipos: Agua • Salvaje Hundo Nv.30/35: 297 / 322)",
-      "search_filter": "+Wishiwashi&4*,3*",
-      "guide_url": "https://pokemongolive.com/es_MX/news/gone-fishing-2027",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Wishiwashi",
-          "subtitle": "Tipos: Agua • Salvaje Hundo Nv.30/35: 297 / 322",
-          "primary_type": "water",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Wishiwashi (PC 100%)",
-            "• Salvaje máx Nv.30: 297",
-            "• Clima máx Nv.35: 322",
-            "• Misión/Huevo: 148/198"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Agua): Waterfall + Surf"
-          ],
-          "explanation": "Familia Wishiwashi: revisa 297 (Nv.30) y 322 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Waterfall + Surf.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Wishiwashi&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/wishiwashi/",
-          "context_label": "Evento GO: ¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!"
-        }
-      ],
-      "banner_image_url": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
-      "featured_pokemon": [
-        {
-          "name": "Wishiwashi",
-          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
-          "can_be_shiny": null,
-          "shiny_image_url": null,
-          "role": "Debut",
-          "cp_normal": 198,
-          "cp_boosted": 247
-        }
-      ],
-      "shiny_status": "unknown",
-      "shiny_note": null,
-      "schedule_label": null,
-      "event_bonuses": [],
-      "paid_ticket_price": null,
-      "paid_ticket_price_cop": null,
-      "paid_ticket_bonuses": [],
-      "featured_attack": null,
-      "recommended_megas": [
-        "Kyogre Primigenio",
-        "Mega Gyarados",
-        "Mega Sharpedo"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "Pokémon GO Live (ES)"
-      ],
-      "urls": [
-        "https://pokemongolive.com/es_MX/news/gone-fishing-2027"
-      ],
-      "published_at": "2026-12-18T21:23:24Z",
-      "first_seen_at": "2026-12-18T21:23:24Z",
-      "last_updated_at": "2026-12-19T15:21:35Z"
-    },
-    {
-      "id": "pogo:classic-community-january",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Día de la Comunidad",
-      "title": "Enero Día de la Comunidad Clásico",
-      "title_original": "January Community Day Classic",
-      "summary": "El evento Día de la Comunidad Classic de enero se llevará a cabo el 2 de enero de 2027 de 2 p. m. a 5 p. m. Estén atentos para más detalles.",
-      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
-      "requires_battles": false,
-      "activities": [
-        "🌿 Capturar salvajes (3 h)",
-        "⚡ Evolucionar por Ataque Legacy"
-      ],
-      "milestones": [],
-      "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
-      "rewards": "Consultar detalle oficial / misiones en juego",
-      "highlights": [],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "date_range_label": "02 ene 2027 -> 02 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Plan Día de la Comunidad (Ventana Legacy, Mega Caramelos XL y limpieza rápida)",
-      "search_filter": "0*,1*,2*&!shiny&!4*",
-      "guide_url": "https://leekduck.com/events/january-communitydayclassic2027/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Plan Día de la Comunidad",
-          "subtitle": "Ventana Legacy, Mega Caramelos XL y limpieza rápida",
-          "primary_type": "grass",
-          "badge_label": "PLAN CD GO",
-          "left_heading": "REGLAS CLAVE DEL EVENTO",
-          "left_rows": [
-            "Ventana principal de capturas (3 horas locales)",
-            "Evoluciona hasta 5 h después para Ataque Legacy",
-            "Mayor probabilidad de Shiny y Módulos Cebo extendidos"
-          ],
-          "right_heading": "CHECKLIST EN CAJA Y CAPTURA",
-          "right_rows": [
-            "Activa Mega Evolución Nv.3 del tipo del protagonista",
-            "Conserva 4* (Hundo) + IV bajos en ataque para PvP",
-            "Limpia caja al instante con el filtro inferior"
-          ],
-          "explanation": "Ten espacio libre en caja, Ultra Balls listas y una Mega Nv.3 activa durante todo el horario para multiplicar Caramelos XL y no perder el ataque exclusivo al evolucionar.",
-          "search_label": "Filtro de limpieza rápida (no shiny / no 100%):",
-          "search_string": "0*,1*,2*&!shiny&!4*",
-          "info_label": "📘 Ver calendario oficial",
-          "info_url": "https://leekduck.com/events/january-communitydayclassic2027/",
-          "context_label": "Evento GO: Enero Día de la Comunidad Clásico"
-        }
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "published_at": "2026-11-25T14:26:18Z",
-      "first_seen_at": "2026-11-18T16:29:39Z",
-      "last_updated_at": "2026-12-07T18:38:19Z"
-    },
-    {
-      "id": "pogo:classic-community-treecko",
-      "game": "pogo",
-      "game_label": "Pokémon GO",
-      "kind": "event",
-      "kind_label": "Evento",
-      "category": "Día de la Comunidad",
-      "title": "Treecko Día de la Comunidad Classic",
-      "title_original": "Treecko Community Day Classic",
-      "summary": "¡Treecko, el Pokémon Wood Gecko, aparecerá durante el Clásico del Día de la Comunidad de Enero! El evento se llevará a cabo el sábado 2 de enero de 2027 a las 14:00 horas. a las 5:00 p.m. hora local.",
-      "action_guide": "Qué tienes que hacer: sal a capturar en estado salvaje durante las 3 horas del evento con una Mega Evolución Nv.3 del mismo tipo activa para multiplicar Caramelos XL y buscar Shiny. Muy importante: evoluciona antes de 5 horas tras el cierre para obtener el Ataque Exclusivo (Legacy).",
-      "requires_battles": false,
-      "activities": [
-        "🌿 Capturar salvajes (3 h)",
-        "⚡ Evolucionar por Ataque Legacy"
-      ],
-      "milestones": [
-        "🌿 Pokémon destacados: Treecko",
-        "✨ Variocolor disponibles: Treecko, Grovyle, Sceptile",
-        "🔥 Mayor aparición salvaje",
-        "🔥 3× PX por captura",
-        "🔥 Incienso de 3 horas"
-      ],
-      "deck_intro": "",
-      "search_aliases": "Día de la Comunidad Community Day Legacy Caramelos XL",
-      "rewards": "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas | Pokémon destacados: Treecko | Variocolor disponibles: Treecko, Grovyle, Sceptile",
-      "highlights": [
-        "Pokémon destacados: Treecko",
-        "Variocolor disponibles: Treecko, Grovyle, Sceptile",
-        "Bonificaciones: Mayor aparición salvaje; 3× PX por captura; Incienso de 3 horas"
-      ],
-      "promo_code": null,
-      "redeem_url": null,
-      "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "date_range_label": "02 ene 2027 → 02 ene 2027",
-      "status": "proximo",
-      "tactical_summary": "Treecko → Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977) • Grovyle → Sceptile (Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553)",
-      "search_filter": "+Treecko&4*,3*",
-      "guide_url": "https://leekduck.com/events/january-communitydayclassic2027/",
-      "recommended_decks": [],
-      "tactical_cards": [
-        {
-          "title": "Treecko → Grovyle → Sceptile",
-          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 902 / 977",
-          "primary_type": "grass",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Treecko (PC 100%)",
-            "• Salvaje máx Nv.30: 902",
-            "• Clima máx Nv.35:  977",
-            "• Misión / Huevo:   451 / 601",
-            "Final: Sceptile",
-            "• PC 100% Nv.40/50: 2757 / 3117"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Planta): Recurrente + Planta Feroz"
-          ],
-          "explanation": "Familia Treecko → Grovyle → Sceptile: revisa 902 (Nv.30) y 977 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Treecko&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
-          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
-        },
-        {
-          "title": "Grovyle → Sceptile",
-          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 1434 / 1553",
-          "primary_type": "grass",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Grovyle (PC 100%)",
-            "• Salvaje máx Nv.30: 1434",
-            "• Clima máx Nv.35:  1553",
-            "• Misión / Huevo:   717 / 956",
-            "Final: Sceptile",
-            "• PC 100% Nv.40/50: 2757 / 3117"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Planta): Recurrente + Planta Feroz"
-          ],
-          "explanation": "Familia Grovyle → Sceptile: revisa 1434 (Nv.30) y 1553 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Grovyle&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
-          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
-        },
-        {
-          "title": "Sceptile",
-          "subtitle": "Tipos: Planta • Salvaje Hundo Nv.30/35: 2363 / 2560",
-          "primary_type": "grass",
-          "badge_label": "HUNDO & PvP GO",
-          "left_heading": "TABLA PC 100% (HUNDO)",
-          "left_rows": [
-            "Base: Sceptile (PC 100%)",
-            "• Salvaje máx Nv.30: 2363",
-            "• Clima máx Nv.35:  2560",
-            "• Misión / Huevo:   1181 / 1575"
-          ],
-          "right_heading": "VEREDICTO PvP Y RAIDS",
-          "right_rows": [
-            "PvE Raids (Planta): Recurrente + Planta Feroz"
-          ],
-          "explanation": "Familia Sceptile: revisa 2363 (Nv.30) y 2560 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Recurrente + Planta Feroz.",
-          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
-          "search_string": "+Sceptile&4*,3*",
-          "info_label": "📊 Ver ranking en PvPoke",
-          "info_url": "https://pvpoke.com/rankings/all/1500/overall/sceptile/",
-          "context_label": "Evento GO: Treecko Día de la Comunidad Clásico"
-        }
-      ],
-      "banner_image_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
-      "featured_pokemon": [
-        {
-          "name": "Treecko",
-          "image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
-          "can_be_shiny": true,
-          "shiny_image_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png",
-          "role": "Salvaje",
-          "cp_normal": 902,
-          "cp_boosted": 977
-        }
-      ],
-      "shiny_status": "active",
-      "shiny_note": "Shiny ACTIVO (prob. aumentada): Treecko, Grovyle, Sceptile",
-      "schedule_label": "Sáb 02 ene 2027 • 2:00 p. m. – 5:00 p. m. (hora local)",
-      "event_bonuses": [
-        "3× PX por captura",
-        "Incienso de 3 horas",
-        "Módulos Cebo de 1 hora"
-      ],
-      "paid_ticket_price": "US$1.99",
-      "paid_ticket_price_cop": "~$7.900 COP aprox. (ref. US$1.99)",
-      "paid_ticket_bonuses": [],
-      "featured_attack": "Sceptile: Planta Feroz",
-      "recommended_megas": [
-        "Mega Sceptile",
-        "Mega Venusaur",
-        "Mega Abomasnow"
-      ],
-      "decks_checked_at": "",
-      "decks_updated_at": "",
-      "decks_updated_label": "",
-      "sources": [
-        "ScrapedDuck JSON"
-      ],
-      "urls": [
-        "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "published_at": "2027-01-02T00:23:56Z",
-      "first_seen_at": "2026-12-14T21:23:35Z",
-      "last_updated_at": "2027-01-02T00:23:56Z"
-    },
-    {
       "id": "pogo:dynamax-max-monday-roggenrola",
       "game": "pogo",
       "game_label": "Pokémon GO",
@@ -3405,7 +3312,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T03:23:27Z"
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4361,7 +4268,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T03:23:27Z"
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5438,7 +5345,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T03:23:27Z"
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -6230,7 +6137,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T03:23:27Z"
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8362,7 +8269,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2027-01-02T03:23:27Z"
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
@@ -18748,6 +18655,99 @@
       "published_at": "2026-12-15T21:23:25Z",
       "first_seen_at": "2026-12-15T21:23:25Z",
       "last_updated_at": "2026-12-30T05:23:24Z"
+    },
+    {
+      "id": "pogo:debut-equipo-pesca-reunan-wishiwashi",
+      "game": "pogo",
+      "game_label": "Pokémon GO",
+      "kind": "news",
+      "kind_label": "Noticia",
+      "category": "Noticia Oficial",
+      "title": "¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!",
+      "title_original": "¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!",
+      "summary": "Desde el martes 19 de enero a las 10 a. m. hasta el lunes 25 de enero de 2027 a las 8 p. m. (hora local)",
+      "action_guide": "Desde el martes 19 de enero a las 10 a. m. hasta el lunes 25 de enero de 2027 a las 8 p. m. (hora local)",
+      "requires_battles": false,
+      "activities": [
+        "📢 Anuncio oficial"
+      ],
+      "milestones": [],
+      "deck_intro": "",
+      "search_aliases": "",
+      "rewards": "Consultar detalle oficial / misiones en juego",
+      "highlights": [],
+      "promo_code": null,
+      "redeem_url": null,
+      "start_date": "2026-12-18",
+      "end_date": null,
+      "date_range_label": "18 dic 2026 → 18 dic 2026",
+      "status": "finalizado",
+      "tactical_summary": "Wishiwashi (Tipos: Agua • Salvaje Hundo Nv.30/35: 297 / 322)",
+      "search_filter": "+Wishiwashi&4*,3*",
+      "guide_url": "https://pokemongolive.com/es_MX/news/gone-fishing-2027",
+      "recommended_decks": [],
+      "tactical_cards": [
+        {
+          "title": "Wishiwashi",
+          "subtitle": "Tipos: Agua • Salvaje Hundo Nv.30/35: 297 / 322",
+          "primary_type": "water",
+          "badge_label": "HUNDO & PvP GO",
+          "left_heading": "TABLA PC 100% (HUNDO)",
+          "left_rows": [
+            "Base: Wishiwashi (PC 100%)",
+            "• Salvaje máx Nv.30: 297",
+            "• Clima máx Nv.35: 322",
+            "• Misión/Huevo: 148/198"
+          ],
+          "right_heading": "VEREDICTO PvP Y RAIDS",
+          "right_rows": [
+            "PvE Raids (Agua): Waterfall + Surf"
+          ],
+          "explanation": "Familia Wishiwashi: revisa 297 (Nv.30) y 322 (clima) para 100% IV; en competitivo enfocado en caramelos y para incursiones con Waterfall + Surf.",
+          "search_label": "Filtro de caja (familia + 3★/4★, toca para copiar):",
+          "search_string": "+Wishiwashi&4*,3*",
+          "info_label": "📊 Ver ranking en PvPoke",
+          "info_url": "https://pvpoke.com/rankings/all/1500/overall/wishiwashi/",
+          "context_label": "Evento GO: ¡Reúnan a su equipo para el debut de Wishiwashi durante el evento De pesca!"
+        }
+      ],
+      "banner_image_url": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
+      "featured_pokemon": [
+        {
+          "name": "Wishiwashi",
+          "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
+          "can_be_shiny": null,
+          "shiny_image_url": null,
+          "role": "Debut",
+          "cp_normal": 198,
+          "cp_boosted": 247
+        }
+      ],
+      "shiny_status": "unknown",
+      "shiny_note": null,
+      "schedule_label": null,
+      "event_bonuses": [],
+      "paid_ticket_price": null,
+      "paid_ticket_price_cop": null,
+      "paid_ticket_bonuses": [],
+      "featured_attack": null,
+      "recommended_megas": [
+        "Kyogre Primigenio",
+        "Mega Gyarados",
+        "Mega Sharpedo"
+      ],
+      "decks_checked_at": "",
+      "decks_updated_at": "",
+      "decks_updated_label": "",
+      "sources": [
+        "Pokémon GO Live (ES)"
+      ],
+      "urls": [
+        "https://pokemongolive.com/es_MX/news/gone-fishing-2027"
+      ],
+      "published_at": "2026-12-18T21:23:24Z",
+      "first_seen_at": "2026-12-18T21:23:24Z",
+      "last_updated_at": "2027-01-02T05:23:47Z"
     },
     {
       "id": "pogo:6-8-disfrutar-este-fin-inicien-november-semana-sesion-solo-una",
