@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 19:23 COT",
+  "generated_at": "2027-01-01 21:23 COT",
   "stats": {
     "total": 174,
     "pogo": 152,
@@ -1108,7 +1108,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2027-01-01T19:23:40Z",
+      "decks_checked_at": "2027-01-02T02:23:45Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1184,7 +1184,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2027-01-01T19:23:40Z",
+      "decks_checked_at": "2027-01-02T02:23:45Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1234,7 +1234,7 @@
         "🃏 Cartas y sobres destacados: Venomoth, Sobre Promo C Series Vol. 2, Bellsprout, Weepinbell, Mega Victreebel ex, Heracross"
       ],
       "deck_intro": "Mira, como este evento requiere combates, te propongo estos 3 mazos optimizados por sinergia respetando la regla limitada (solo Fusión Dual C1 / Promo-C) para cumplirlo (sigo revisando si aparece uno mejor).",
-      "search_aliases": "Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
+      "search_aliases": "Fusión Dual Dual Fusion C1 Partidas limitadas Partidas ilimitadas Combates limitados Versus Encuentro de evento",
       "rewards": "Misiones: Gana 1 batalla → 1× Noxious Nightmare (Portada) | Gana 3 batallas → 1× Mega Starmie (Moneda) | Gana 5 batallas → 1× Mega Starmie (Fundas) | Gana 9 batallas → 1× Mega Starmie (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo C Series Vol. 2 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo C Series Vol. 2 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo C Series Vol. 2 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 1 misión → 1× Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2) | Cartas y sobres destacados: Venomoth, Sobre Promo Serie C vol. 2, Bellsprout, Weepinbell, Mega Victreebel ex, Heracross",
       "highlights": [
         "Misiones: Gana 1 batalla → 1× Noxious Nightmare (Portada) | Gana 3 batallas → 1× Mega Starmie (Moneda) | Gana 5 batallas → 1× Mega Starmie (Fundas) | Gana 9 batallas → 1× Mega Starmie (Tapete) | Inicia sesión → Cupón de evento | Abre 1 sobre con energía → 1× Sobre Promo C Series Vol. 2 | Abre 2 sobres con energía → Cupón de evento | Participa en 1 batalla → 1× Sobre Promo C Series Vol. 2 | Participa en 2 batallas → Cupón de evento | Haz 1 Elección Mágica → 1× Sobre Promo C Series Vol. 2 | Haz 2 Elecciones Mágicas → Cupón de evento | Completa 1 misión → 1× Cupón de evento | Completa 2 misiones → 2× Reloj de Arena Mágico | Completa 3 misiones → 3× Reloj de Arena de Sobres | Completa 4 misiones → Cupón de Canje de Carta Promo (Sobre Promo C Series Vol. 2)",
@@ -1425,7 +1425,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2027-01-01T19:23:40Z",
+      "decks_checked_at": "2027-01-02T02:23:45Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -1436,7 +1436,7 @@
       ],
       "published_at": "2027-01-01T00:23:37Z",
       "first_seen_at": "2026-12-31T20:23:31Z",
-      "last_updated_at": "2027-01-01T20:23:25Z"
+      "last_updated_at": "2027-01-02T02:23:48Z"
     },
     {
       "id": "pogo:adidas",
@@ -1746,7 +1746,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2027-01-01T19:23:40Z",
+      "decks_checked_at": "2027-01-02T02:23:45Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -2020,7 +2020,7 @@
       "paid_ticket_bonuses": [],
       "featured_attack": null,
       "recommended_megas": [],
-      "decks_checked_at": "2027-01-01T19:23:40Z",
+      "decks_checked_at": "2027-01-02T02:23:45Z",
       "decks_updated_at": "",
       "decks_updated_label": "",
       "sources": [
@@ -3405,7 +3405,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T00:23:56Z"
+      "last_updated_at": "2027-01-02T02:23:48Z"
     },
     {
       "id": "pogo:shroomish-spotlight",
@@ -4361,7 +4361,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T00:23:56Z"
+      "last_updated_at": "2027-01-02T02:23:48Z"
     },
     {
       "id": "pogo:finneon-goldeen-remoraid-spotlight",
@@ -5438,7 +5438,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T00:23:56Z"
+      "last_updated_at": "2027-01-02T02:23:48Z"
     },
     {
       "id": "tcgp:card-light-promo-relay-themed-up",
@@ -6230,7 +6230,7 @@
       ],
       "published_at": "2026-12-15T15:24:25Z",
       "first_seen_at": "2026-12-15T15:24:25Z",
-      "last_updated_at": "2027-01-02T00:23:56Z"
+      "last_updated_at": "2027-01-02T02:23:48Z"
     },
     {
       "id": "pogo:palkia-raid-shadow",
@@ -8362,7 +8362,7 @@
       ],
       "published_at": "2026-12-01T00:24:06Z",
       "first_seen_at": "2026-11-24T21:25:16Z",
-      "last_updated_at": "2027-01-02T00:23:56Z"
+      "last_updated_at": "2027-01-02T02:23:48Z"
     },
     {
       "id": "pogo:2027-aquariids-eta-minior-showers",
